@@ -1,0 +1,25 @@
+var x86__64__acpi_8c =
+[
+    [ "__attribute__", "struct____attribute____.html", "struct____attribute____" ],
+    [ "X64_ACPI_MAX_CPUS", "x86__64__acpi_8c.html#a64249290a63a148a78d5efee6c67f73f", null ],
+    [ "AuACPIEnable", "x86__64__acpi_8c.html#a1930b9418ebfe275a1db289fceda53fc", null ],
+    [ "AuACPIGetMCFG", "x86__64__acpi_8c.html#addbd031e374e56a00fe6e64792b764e4", null ],
+    [ "AuACPIGetRSDP", "x86__64__acpi_8c.html#a60ac4e7accd335369d545fad8b125766", null ],
+    [ "AuACPIInitialise", "x86__64__acpi_8c.html#a0819c5c01e3e7da29261c837b68665f5", null ],
+    [ "AuACPIPCIESupported", "x86__64__acpi_8c.html#a1ee8bee05c0b9b081be0b090732495a3", null ],
+    [ "AuACPIShutdown", "x86__64__acpi_8c.html#af2141d04ff7f156ed5510ca0b04a846b", null ],
+    [ "AuGetCPUCount", "x86__64__acpi_8c.html#ada3d95aa4ca0f3c26ce69ec113e7f19e", null ],
+    [ "X64AcpiGetCPUCount", "x86__64__acpi_8c.html#af4b67ba0b3935d97749ff042c8076d70", null ],
+    [ "X64AcpiGetHPETBase", "x86__64__acpi_8c.html#a64dc01bb2837b21a7c7c9f1e1cc7a537", null ],
+    [ "X64AcpiGetIOApic", "x86__64__acpi_8c.html#a4e37a27ac983b80d9625955f6db7746b", null ],
+    [ "X64AcpiGetIOApicCount", "x86__64__acpi_8c.html#a7bfbacddc430412ccc5bb401246ef829", null ],
+    [ "X64AcpiGetLapicBase", "x86__64__acpi_8c.html#ab848ba8bc3a7324929938608a4a9103e", null ],
+    [ "X64AcpiGetLapicId", "x86__64__acpi_8c.html#a20200c662665cdc808c3497f36414e86", null ],
+    [ "X64AcpiGetPMTimerPort", "x86__64__acpi_8c.html#a033b1eb471801f746d631a8dc098d383", null ],
+    [ "X64AcpiIsaToGsi", "x86__64__acpi_8c.html#ae52f3eb5068ebb77931d1d1a1ba3480b", null ],
+    [ "X64AcpiReset", "x86__64__acpi_8c.html#aa6577d716c52731be827a95a231732cd", null ],
+    [ "X64AcpiShutdown", "x86__64__acpi_8c.html#a13eda3062e2eb65d63dd6c6b94a2b3bb", null ],
+    [ "flags", "x86__64__acpi_8c.html#a1e87af3c18a2fd36c61faf89949bdc3f", null ],
+    [ "gsi", "x86__64__acpi_8c.html#a5d1b912e56811a7e8718c919c74d89b8", null ],
+    [ "isa", "x86__64__acpi_8c.html#a758c73e3ba31d7698bcce6affe547fa0", null ]
+];

@@ -97,9 +97,9 @@ $(function(){initNavTree('structdrm__pagemap__devmem__ops.html','','structdrm__p
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:afa51d2026d62f259cd9d75fa971ead68" id="r_afa51d2026d62f259cd9d75fa971ead68"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afa51d2026d62f259cd9d75fa971ead68">devmem_release</a> )(struct <a class="el" href="structdrm__pagemap__devmem.html">drm_pagemap_devmem</a> *devmem_allocation)</td></tr>
-<tr class="memitem:af1f9d71ab44480c5cd691e736da07bc0" id="r_af1f9d71ab44480c5cd691e736da07bc0"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af1f9d71ab44480c5cd691e736da07bc0">populate_devmem_pfn</a> )(struct <a class="el" href="structdrm__pagemap__devmem.html">drm_pagemap_devmem</a> *devmem_allocation, unsigned long npages, unsigned long *pfn)</td></tr>
-<tr class="memitem:a380c7100d2ade650e1fbbdcb64eb9733" id="r_a380c7100d2ade650e1fbbdcb64eb9733"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a380c7100d2ade650e1fbbdcb64eb9733">copy_to_devmem</a> )(struct <a class="el" href="structpage.html">page</a> **<a class="el" href="audrv_8c.html#a68500bf3713e530f85d34c2ce24997d8">pages</a>, struct <a class="el" href="structdrm__pagemap__addr.html">drm_pagemap_addr</a> *pagemap_addr, unsigned long npages, struct <a class="el" href="structdma__fence.html">dma_fence</a> *pre_migrate_fence)</td></tr>
-<tr class="memitem:a139fc230508211d5afb9a85107d97360" id="r_a139fc230508211d5afb9a85107d97360"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a139fc230508211d5afb9a85107d97360">copy_to_ram</a> )(struct <a class="el" href="structpage.html">page</a> **<a class="el" href="audrv_8c.html#a68500bf3713e530f85d34c2ce24997d8">pages</a>, struct <a class="el" href="structdrm__pagemap__addr.html">drm_pagemap_addr</a> *pagemap_addr, unsigned long npages, struct <a class="el" href="structdma__fence.html">dma_fence</a> *pre_migrate_fence)</td></tr>
+<tr class="memitem:af1f9d71ab44480c5cd691e736da07bc0" id="r_af1f9d71ab44480c5cd691e736da07bc0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af1f9d71ab44480c5cd691e736da07bc0">populate_devmem_pfn</a> )(struct <a class="el" href="structdrm__pagemap__devmem.html">drm_pagemap_devmem</a> *devmem_allocation, unsigned long npages, unsigned long *pfn)</td></tr>
+<tr class="memitem:a380c7100d2ade650e1fbbdcb64eb9733" id="r_a380c7100d2ade650e1fbbdcb64eb9733"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a380c7100d2ade650e1fbbdcb64eb9733">copy_to_devmem</a> )(struct <a class="el" href="structpage.html">page</a> **<a class="el" href="audrv_8c.html#a68500bf3713e530f85d34c2ce24997d8">pages</a>, struct <a class="el" href="structdrm__pagemap__addr.html">drm_pagemap_addr</a> *pagemap_addr, unsigned long npages, struct <a class="el" href="structdma__fence.html">dma_fence</a> *pre_migrate_fence)</td></tr>
+<tr class="memitem:a139fc230508211d5afb9a85107d97360" id="r_a139fc230508211d5afb9a85107d97360"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a139fc230508211d5afb9a85107d97360">copy_to_ram</a> )(struct <a class="el" href="structpage.html">page</a> **<a class="el" href="audrv_8c.html#a68500bf3713e530f85d34c2ce24997d8">pages</a>, struct <a class="el" href="structdrm__pagemap__addr.html">drm_pagemap_addr</a> *pagemap_addr, unsigned long npages, struct <a class="el" href="structdma__fence.html">dma_fence</a> *pre_migrate_fence)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>struct <a class="el" href="structdrm__pagemap__devmem__ops.html">drm_pagemap_devmem_ops</a> - Operations structure for GPU SVM device memory</p>
@@ -112,7 +112,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* drm_pagemap_devmem_ops::copy_to_devmem) (struct <a class="el" href="structpage.html">page</a> **<a class="el" href="audrv_8c.html#a68500bf3713e530f85d34c2ce24997d8">pages</a>, struct <a class="el" href="structdrm__pagemap__addr.html">drm_pagemap_addr</a> *pagemap_addr, unsigned long npages, struct <a class="el" href="structdma__fence.html">dma_fence</a> *pre_migrate_fence)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* drm_pagemap_devmem_ops::copy_to_devmem) (struct <a class="el" href="structpage.html">page</a> **<a class="el" href="audrv_8c.html#a68500bf3713e530f85d34c2ce24997d8">pages</a>, struct <a class="el" href="structdrm__pagemap__addr.html">drm_pagemap_addr</a> *pagemap_addr, unsigned long npages, struct <a class="el" href="structdma__fence.html">dma_fence</a> *pre_migrate_fence)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -129,7 +129,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* drm_pagemap_devmem_ops::copy_to_ram) (struct <a class="el" href="structpage.html">page</a> **<a class="el" href="audrv_8c.html#a68500bf3713e530f85d34c2ce24997d8">pages</a>, struct <a class="el" href="structdrm__pagemap__addr.html">drm_pagemap_addr</a> *pagemap_addr, unsigned long npages, struct <a class="el" href="structdma__fence.html">dma_fence</a> *pre_migrate_fence)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* drm_pagemap_devmem_ops::copy_to_ram) (struct <a class="el" href="structpage.html">page</a> **<a class="el" href="audrv_8c.html#a68500bf3713e530f85d34c2ce24997d8">pages</a>, struct <a class="el" href="structdrm__pagemap__addr.html">drm_pagemap_addr</a> *pagemap_addr, unsigned long npages, struct <a class="el" href="structdma__fence.html">dma_fence</a> *pre_migrate_fence)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -162,7 +162,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* drm_pagemap_devmem_ops::populate_devmem_pfn) (struct <a class="el" href="structdrm__pagemap__devmem.html">drm_pagemap_devmem</a> *devmem_allocation, unsigned long npages, unsigned long *pfn)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* drm_pagemap_devmem_ops::populate_devmem_pfn) (struct <a class="el" href="structdrm__pagemap__devmem.html">drm_pagemap_devmem</a> *devmem_allocation, unsigned long npages, unsigned long *pfn)</td>
         </tr>
       </table>
 </div><div class="memdoc">

@@ -97,34 +97,39 @@ $(function(){initNavTree('setjmp_8h_source.html','',''); });
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="preprocessor">#include &lt;<a class="code" href="__xeneva_8h.html">_xeneva.h</a>&gt;</span></div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="setjmp_8h.html#af6f91e0473c7c9b8a7bceb6d35a1d56d">   34</a></span><span class="preprocessor">#define _JBLEN 9</span></div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="setjmp_8h.html#a48e403a8e085db88dbc3d2a9a97ed187">   35</a></span><span class="keyword">typedef</span> <span class="keywordtype">long</span> <span class="keywordtype">long</span> <a class="code hl_typedef" href="setjmp_8h.html#a48e403a8e085db88dbc3d2a9a97ed187">jmp_buf</a>[<a class="code hl_define" href="setjmp_8h.html#af6f91e0473c7c9b8a7bceb6d35a1d56d">_JBLEN</a>];</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="comment">//#pragma pack(push,1)</span></div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="comment">//typedef struct __jmp_buf_tag {</span></div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="comment">//  __jmp_buf __jb;</span></div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="comment">//  unsigned long __fl;</span></div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="comment">//  unsigned long __ss[128 / sizeof(long)];</span></div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="comment">//} jmp_buf;</span></div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="comment">//#pragma pack(pop)</span></div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="preprocessor">#ifdef __cplusplus</span></div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><a class="code hl_define" href="__xeneva_8h.html#ab246fc80dcb7c6e842a5c117d20a2719">XE_EXTERN</a> {</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="setjmp_8h.html#adf19037a34144275cb8db6916146d637">   48</a></span>    <a class="code hl_define" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> <span class="keywordtype">int</span> <a class="code hl_function" href="setjmp_8h.html#adf19037a34144275cb8db6916146d637">setjmp</a>(<a class="code hl_typedef" href="setjmp_8h.html#a48e403a8e085db88dbc3d2a9a97ed187">jmp_buf</a>);</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="setjmp_8h.html#a742ead9c319aea54d7382dd22d3e6749">   49</a></span>    <a class="code hl_define" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> <span class="keywordtype">void</span> <a class="code hl_function" href="setjmp_8h.html#a742ead9c319aea54d7382dd22d3e6749">longjmp</a>(<a class="code hl_typedef" href="setjmp_8h.html#a48e403a8e085db88dbc3d2a9a97ed187">jmp_buf</a>, <span class="keywordtype">int</span>);</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="preprocessor">#ifdef ARCH_X64</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="comment">/* rbx rbp rdi rsi r12-r15 rsp rip, xmm6-xmm15, MXCSR, x87 CW: setjmp_x86_64.S */</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">#define _JBLEN 32</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">#else</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="setjmp_8h.html#af6f91e0473c7c9b8a7bceb6d35a1d56d">   38</a></span><span class="preprocessor">#define _JBLEN 9</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="setjmp_8h.html#a48e403a8e085db88dbc3d2a9a97ed187">   40</a></span><span class="keyword">typedef</span> <span class="keywordtype">long</span> <span class="keywordtype">long</span> <a class="code hl_typedef" href="setjmp_8h.html#a48e403a8e085db88dbc3d2a9a97ed187">jmp_buf</a>[<a class="code hl_define" href="setjmp_8h.html#af6f91e0473c7c9b8a7bceb6d35a1d56d">_JBLEN</a>];</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="comment">//#pragma pack(push,1)</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="comment">//typedef struct __jmp_buf_tag {</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="comment">//  __jmp_buf __jb;</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="comment">//  unsigned long __fl;</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="comment">//  unsigned long __ss[128 / sizeof(long)];</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="comment">//} jmp_buf;</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="comment">//#pragma pack(pop)</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="preprocessor">#ifdef __cplusplus</span></div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>}</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><a class="code hl_define" href="__xeneva_8h.html#ab246fc80dcb7c6e842a5c117d20a2719">XE_EXTERN</a> {</div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="setjmp_8h.html#adf19037a34144275cb8db6916146d637">   53</a></span>    <a class="code hl_define" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> <span class="keywordtype">int</span> <a class="code hl_function" href="setjmp_8h.html#adf19037a34144275cb8db6916146d637">setjmp</a>(<a class="code hl_typedef" href="setjmp_8h.html#a48e403a8e085db88dbc3d2a9a97ed187">jmp_buf</a>);</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="setjmp_8h.html#a742ead9c319aea54d7382dd22d3e6749">   54</a></span>    <a class="code hl_define" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> <span class="keywordtype">void</span> <a class="code hl_function" href="setjmp_8h.html#a742ead9c319aea54d7382dd22d3e6749">longjmp</a>(<a class="code hl_typedef" href="setjmp_8h.html#a48e403a8e085db88dbc3d2a9a97ed187">jmp_buf</a>, <span class="keywordtype">int</span>);</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="preprocessor">#ifdef __cplusplus</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>}</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="preprocessor">#endif</span></div>
 <div class="ttc" id="a__xeneva_8h_html"><div class="ttname"><a href="__xeneva_8h.html">_xeneva.h</a></div></div>
 <div class="ttc" id="a__xeneva_8h_html_a3640283d666d4a8b25a736424ee25866"><div class="ttname"><a href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a></div><div class="ttdeci">#define XE_LIB</div><div class="ttdef"><b>Definition</b> _xeneva.h:55</div></div>
 <div class="ttc" id="a__xeneva_8h_html_ab246fc80dcb7c6e842a5c117d20a2719"><div class="ttname"><a href="__xeneva_8h.html#ab246fc80dcb7c6e842a5c117d20a2719">XE_EXTERN</a></div><div class="ttdeci">#define XE_EXTERN</div><div class="ttdef"><b>Definition</b> _xeneva.h:50</div></div>
-<div class="ttc" id="asetjmp_8h_html_a48e403a8e085db88dbc3d2a9a97ed187"><div class="ttname"><a href="setjmp_8h.html#a48e403a8e085db88dbc3d2a9a97ed187">jmp_buf</a></div><div class="ttdeci">long long jmp_buf[_JBLEN]</div><div class="ttdef"><b>Definition</b> setjmp.h:35</div></div>
+<div class="ttc" id="asetjmp_8h_html_a48e403a8e085db88dbc3d2a9a97ed187"><div class="ttname"><a href="setjmp_8h.html#a48e403a8e085db88dbc3d2a9a97ed187">jmp_buf</a></div><div class="ttdeci">long long jmp_buf[_JBLEN]</div><div class="ttdef"><b>Definition</b> setjmp.h:40</div></div>
 <div class="ttc" id="asetjmp_8h_html_a742ead9c319aea54d7382dd22d3e6749"><div class="ttname"><a href="setjmp_8h.html#a742ead9c319aea54d7382dd22d3e6749">longjmp</a></div><div class="ttdeci">XE_LIB void longjmp(jmp_buf, int)</div></div>
 <div class="ttc" id="asetjmp_8h_html_adf19037a34144275cb8db6916146d637"><div class="ttname"><a href="setjmp_8h.html#adf19037a34144275cb8db6916146d637">setjmp</a></div><div class="ttdeci">XE_LIB int setjmp(jmp_buf)</div></div>
-<div class="ttc" id="asetjmp_8h_html_af6f91e0473c7c9b8a7bceb6d35a1d56d"><div class="ttname"><a href="setjmp_8h.html#af6f91e0473c7c9b8a7bceb6d35a1d56d">_JBLEN</a></div><div class="ttdeci">#define _JBLEN</div><div class="ttdef"><b>Definition</b> setjmp.h:34</div></div>
+<div class="ttc" id="asetjmp_8h_html_af6f91e0473c7c9b8a7bceb6d35a1d56d"><div class="ttname"><a href="setjmp_8h.html#af6f91e0473c7c9b8a7bceb6d35a1d56d">_JBLEN</a></div><div class="ttdeci">#define _JBLEN</div><div class="ttdef"><b>Definition</b> setjmp.h:38</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

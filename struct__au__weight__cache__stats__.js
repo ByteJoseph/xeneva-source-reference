@@ -1,0 +1,28 @@
+var struct__au__weight__cache__stats__ =
+[
+    [ "async_loads", "struct__au__weight__cache__stats__.html#aee62352cc0880ca499240b6401f43d1b", null ],
+    [ "backed_bytes", "struct__au__weight__cache__stats__.html#a00602350ff7ee6af719a6c87804ae0e0", null ],
+    [ "backed_frames", "struct__au__weight__cache__stats__.html#a1a1ca7622fa131c8ed6b31abe10287f4", null ],
+    [ "bytes_loaded", "struct__au__weight__cache__stats__.html#a2d21c63de32753c8d847397bf46fef45", null ],
+    [ "capacity_bytes", "struct__au__weight__cache__stats__.html#a3d1f2853cc83da3d7c4de036ce2a53d5", null ],
+    [ "cold_hints", "struct__au__weight__cache__stats__.html#a7947b81c7d93384072ead38cf7a39ff9", null ],
+    [ "evictions", "struct__au__weight__cache__stats__.html#a56bf559af13d25465650a178b4fb9f80", null ],
+    [ "frame_size", "struct__au__weight__cache__stats__.html#a008cc98669225e312602e7ccc41de72a", null ],
+    [ "free_frames", "struct__au__weight__cache__stats__.html#a724431c9cda961907dd02f3bf4e898c8", null ],
+    [ "grown_groups", "struct__au__weight__cache__stats__.html#a563757e3892668a940dedd6f8cece0ec", null ],
+    [ "held_frames", "struct__au__weight__cache__stats__.html#adc1980ee96f73804b9f3762ced7b086d", null ],
+    [ "hits", "struct__au__weight__cache__stats__.html#a8fcc0afd3da47750325606c52b886350", null ],
+    [ "installs", "struct__au__weight__cache__stats__.html#a0d72be5a633ab89abf2e36f34e3bcb24", null ],
+    [ "load_errors", "struct__au__weight__cache__stats__.html#a4c06d23c9b1f6e6c96c4269a319241ad", null ],
+    [ "load_waits", "struct__au__weight__cache__stats__.html#a96a4fcabdec8678c6306ad82aa28e186", null ],
+    [ "lru_frames", "struct__au__weight__cache__stats__.html#aaf159b8d1e58ee2bba01afd7fad89e33", null ],
+    [ "misses", "struct__au__weight__cache__stats__.html#a51c6bc3806403187fa787bc2c76ac2bd", null ],
+    [ "models", "struct__au__weight__cache__stats__.html#ac90c4af2abd99d06e16e4341e73046d5", null ],
+    [ "no_frame", "struct__au__weight__cache__stats__.html#a3205385957b53b23d0ae7ba84e61d8ca", null ],
+    [ "parks", "struct__au__weight__cache__stats__.html#afeea8611380a19c9ff426ec6a2329d18", null ],
+    [ "pin_limit", "struct__au__weight__cache__stats__.html#a4d51c478a773d439b8445ebc9ed0c368", null ],
+    [ "pinned_frames", "struct__au__weight__cache__stats__.html#ab32cf40bf227734c36137f52f903a770", null ],
+    [ "prefetches", "struct__au__weight__cache__stats__.html#a0db3756085e01a7937388ea63113f71d", null ],
+    [ "shrunk_groups", "struct__au__weight__cache__stats__.html#aed163d34935698dcfb4dc28a25d9d43f", null ],
+    [ "total_frames", "struct__au__weight__cache__stats__.html#ae038b5e1cbc352257959eaf7de55cf18", null ]
+];

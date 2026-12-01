@@ -6,5 +6,6 @@ var bordoisila__io_8h =
     [ "_bordoisila_readw", "bordoisila__io_8h.html#a659d8d6e9d02d004e044bc20089be592", null ],
     [ "_bordoisila_writeb", "bordoisila__io_8h.html#ab9ad5ae4effac3b334acfd63cfec25d5", null ],
     [ "_bordoisila_writel", "bordoisila__io_8h.html#a96b012ccfae4d6ca3af5cb718ef14afd", null ],
-    [ "_bordoisila_writew", "bordoisila__io_8h.html#ac295fb938dc4a443c7b2d7ff2dda2233", null ]
+    [ "_bordoisila_writew", "bordoisila__io_8h.html#aabf8e3c5bee337f283af72c43319cbcc", null ],
+    [ "BORDOISILA_REG", "bordoisila__io_8h.html#a062e1e8cdfaebba91e35deba9a5cd2b1", null ]
 ];

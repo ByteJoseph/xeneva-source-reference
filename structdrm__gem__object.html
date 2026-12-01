@@ -254,7 +254,7 @@ Public Attributes</h2></td></tr>
 <tr id="pub-attribs-0" class="groupHeader"><td colspan="2"><div class="groupHeader">:</div></td></tr>
 <tr><td colspan="2" class="ititle"><div class="groupText"><p>Global name for this object, starts at 1. 0 means unnamed. Access is covered by &amp;<a class="el" href="structdrm__device.html#ac2df8157a1a3fff5a3666a6bd25df3c4">drm_device.object_name_lock</a>. This is used by the GEM_FLINK and GEM_OPEN ioctls. </p>
 </div></td></tr>
-<tr class="memitem:a0dc1dedfed59555cfd360359ca2f03e4" id="r_a0dc1dedfed59555cfd360359ca2f03e4"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0dc1dedfed59555cfd360359ca2f03e4">name</a></td></tr>
+<tr class="memitem:a0dc1dedfed59555cfd360359ca2f03e4" id="r_a0dc1dedfed59555cfd360359ca2f03e4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0dc1dedfed59555cfd360359ca2f03e4">name</a></td></tr>
 <tr class="memitem:a9265aa3967deb6730a041d9e89599b9e" id="r_a9265aa3967deb6730a041d9e89599b9e"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structdma__buf.html">dma_buf</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9265aa3967deb6730a041d9e89599b9e">dma_buf</a></td></tr>
 <tr class="memitem:a0cfdf012463f10030d18be4a99eb5bde" id="r_a0cfdf012463f10030d18be4a99eb5bde"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structdma__buf__attachment.html">dma_buf_attachment</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0cfdf012463f10030d18be4a99eb5bde">import_attach</a></td></tr>
 <tr class="memitem:a5816d7662807df191d53575cbbd694bf" id="r_a5816d7662807df191d53575cbbd694bf"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structdma__resv.html">dma_resv</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5816d7662807df191d53575cbbd694bf">resv</a></td></tr>
@@ -368,7 +368,7 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>@gpuva: Fields used by GPUVM to manage mappings pointing to this GEM object.</p>
 <p>When DRM_GPUVM_IMMEDIATE_MODE is set, this list is protected by the mutex. Otherwise, the list is protected by the GEMs &amp;<a class="el" href="structdma__resv.html">dma_resv</a> lock.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that all entries in this list must agree on whether DRM_GPUVM_IMMEDIATE_MODE is set. </p>
+<p>Note that all entries in this list must agree on whether DRM_GPUVM_IMMEDIATE_MODE is set. </p>
 
 </div>
 </div>
@@ -385,7 +385,7 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>@handle_count:</p>
 <p>This is the GEM file_priv handle count of this object.</p>
-<p>Each handle also holds a reference. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that when the handle_count drops to 0 any global names (e.g. the id in the flink namespace) will be cleared.</p>
+<p>Each handle also holds a reference. Note that when the handle_count drops to 0 any global names (e.g. the id in the flink namespace) will be cleared.</p>
 <p>Protected by &amp;<a class="el" href="structdrm__device.html#ac2df8157a1a3fff5a3666a6bd25df3c4">drm_device.object_name_lock</a>. </p>
 
 </div>
@@ -405,7 +405,7 @@ Public Attributes</h2></td></tr>
 <p>dma-buf attachment backing this object.</p>
 <p>Any foreign <a class="el" href="structdma__buf.html">dma_buf</a> imported as a gem object has this set to the attachment point for the device. This is invariant over the lifetime of a gem object.</p>
 <p>The &amp;<a class="el" href="structdrm__gem__object__funcs.html#a7aa00e0303dffcb1727d09709a6ad452">drm_gem_object_funcs.free</a> callback is responsible for cleaning up the <a class="el" href="structdma__buf.html">dma_buf</a> attachment and references acquired at import time.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that the drm gem/prime core does not depend upon drivers setting this field any more. So for drivers where this doesn't make sense (e.g. virtual devices or a displaylink behind an usb bus) they can simply leave it as NULL. </p>
+<p>Note that the drm gem/prime core does not depend upon drivers setting this field any more. So for drivers where this doesn't make sense (e.g. virtual devices or a displaylink behind an usb bus) they can simply leave it as NULL. </p>
 
 </div>
 </div>
@@ -481,7 +481,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int drm_gem_object::name</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> drm_gem_object::name</td>
         </tr>
       </table>
 </div><div class="memdoc">

@@ -113,8 +113,8 @@ Collaboration diagram for virtio_dma_buf_ops:</div>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:afb19fa3506f2aee4e41d4aee042d1866" id="r_afb19fa3506f2aee4e41d4aee042d1866"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structdma__buf__ops.html">dma_buf_ops</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afb19fa3506f2aee4e41d4aee042d1866">ops</a></td></tr>
-<tr class="memitem:a9aaa2e3a95a0e888d6b397a1c5a75117" id="r_a9aaa2e3a95a0e888d6b397a1c5a75117"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9aaa2e3a95a0e888d6b397a1c5a75117">device_attach</a> )(struct <a class="el" href="structdma__buf.html">dma_buf</a> *<a class="el" href="structdma__buf.html">dma_buf</a>, struct <a class="el" href="structdma__buf__attachment.html">dma_buf_attachment</a> *attach)</td></tr>
-<tr class="memitem:a1c4884cd60a3edb531425bc6b5e6204c" id="r_a1c4884cd60a3edb531425bc6b5e6204c"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1c4884cd60a3edb531425bc6b5e6204c">get_uuid</a> )(struct <a class="el" href="structdma__buf.html">dma_buf</a> *<a class="el" href="structdma__buf.html">dma_buf</a>, <a class="el" href="structuuid__t.html">uuid_t</a> *uuid)</td></tr>
+<tr class="memitem:a9aaa2e3a95a0e888d6b397a1c5a75117" id="r_a9aaa2e3a95a0e888d6b397a1c5a75117"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9aaa2e3a95a0e888d6b397a1c5a75117">device_attach</a> )(struct <a class="el" href="structdma__buf.html">dma_buf</a> *<a class="el" href="structdma__buf.html">dma_buf</a>, struct <a class="el" href="structdma__buf__attachment.html">dma_buf_attachment</a> *attach)</td></tr>
+<tr class="memitem:a1c4884cd60a3edb531425bc6b5e6204c" id="r_a1c4884cd60a3edb531425bc6b5e6204c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1c4884cd60a3edb531425bc6b5e6204c">get_uuid</a> )(struct <a class="el" href="structdma__buf.html">dma_buf</a> *<a class="el" href="structdma__buf.html">dma_buf</a>, <a class="el" href="structuuid__t.html">uuid_t</a> *uuid)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>struct <a class="el" href="structvirtio__dma__buf__ops.html">virtio_dma_buf_ops</a> - operations possible on exported object dma-buf @ops: the base <a class="el" href="structdma__buf__ops.html">dma_buf_ops</a>. ops.attach MUST be virtio_dma_buf_attach. @device_attach: [optional] callback invoked by virtio_dma_buf_attach during all attach operations. @get_uid: [required] callback to get the uuid of the exported object. </p>
@@ -126,7 +126,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* virtio_dma_buf_ops::device_attach) (struct <a class="el" href="structdma__buf.html">dma_buf</a> *<a class="el" href="structdma__buf.html">dma_buf</a>, struct <a class="el" href="structdma__buf__attachment.html">dma_buf_attachment</a> *attach)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* virtio_dma_buf_ops::device_attach) (struct <a class="el" href="structdma__buf.html">dma_buf</a> *<a class="el" href="structdma__buf.html">dma_buf</a>, struct <a class="el" href="structdma__buf__attachment.html">dma_buf_attachment</a> *attach)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -140,7 +140,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* virtio_dma_buf_ops::get_uuid) (struct <a class="el" href="structdma__buf.html">dma_buf</a> *<a class="el" href="structdma__buf.html">dma_buf</a>, <a class="el" href="structuuid__t.html">uuid_t</a> *uuid)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* virtio_dma_buf_ops::get_uuid) (struct <a class="el" href="structdma__buf.html">dma_buf</a> *<a class="el" href="structdma__buf.html">dma_buf</a>, <a class="el" href="structuuid__t.html">uuid_t</a> *uuid)</td>
         </tr>
       </table>
 </div><div class="memdoc">

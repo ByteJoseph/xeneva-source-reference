@@ -1024,7 +1024,7 @@ Unspecified if <code class="param">hash_alg</code> is not a supported hash algor
 </div><!-- fragment --><p>Deterministic ECDSA signature with hashing.</p>
 <p>This is the deterministic ECDSA signature scheme defined by RFC 6979.</p>
 <p>The representation of a signature is the same as with <a class="el" href="#ga7e3ce9f514a227d5ba5d8318870452e3">PSA_ALG_ECDSA()</a>.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that when this algorithm is used for verification, signatures made with randomized ECDSA (<a class="el" href="#ga7e3ce9f514a227d5ba5d8318870452e3">PSA_ALG_ECDSA</a>(<code class="param">hash_alg</code>)) with the same private key are accepted. In other words, <a class="el" href="#ga11da566bcd341661c8de921e2ca5ed03">PSA_ALG_DETERMINISTIC_ECDSA</a>(<code class="param">hash_alg</code>) differs from <a class="el" href="#ga7e3ce9f514a227d5ba5d8318870452e3">PSA_ALG_ECDSA</a>(<code class="param">hash_alg</code>) only for signature, not for verification.</p>
+<p>Note that when this algorithm is used for verification, signatures made with randomized ECDSA (<a class="el" href="#ga7e3ce9f514a227d5ba5d8318870452e3">PSA_ALG_ECDSA</a>(<code class="param">hash_alg</code>)) with the same private key are accepted. In other words, <a class="el" href="#ga11da566bcd341661c8de921e2ca5ed03">PSA_ALG_DETERMINISTIC_ECDSA</a>(<code class="param">hash_alg</code>) differs from <a class="el" href="#ga7e3ce9f514a227d5ba5d8318870452e3">PSA_ALG_ECDSA</a>(<code class="param">hash_alg</code>) only for signature, not for verification.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">hash_alg</td><td>A hash algorithm (<code>PSA_ALG_XXX</code> value such that <a class="el" href="#gac9280662bb482590b4b33d1dcd32930f">PSA_ALG_IS_HASH</a>(<code class="param">hash_alg</code>) is true). This includes <a class="el" href="#gaa1288ea8bd397a8a3f5e19e94110f2e4">PSA_ALG_ANY_HASH</a> when specifying the algorithm in a usage policy.</td></tr>
@@ -1211,7 +1211,7 @@ Unspecified if <code class="param">hash_alg</code> is not a supported hash algor
       </table>
 </div><div class="memdoc">
 <p>ECDSA signature without hashing.</p>
-<p>This is the same signature scheme as <a class="el" href="#ga7e3ce9f514a227d5ba5d8318870452e3">PSA_ALG_ECDSA()</a>, but without specifying a hash algorithm. This algorithm may only be used to sign or verify a sequence of bytes that should be an already-calculated hash. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that the input is padded with zeros on the left or truncated on the left as required to fit the curve size. </p>
+<p>This is the same signature scheme as <a class="el" href="#ga7e3ce9f514a227d5ba5d8318870452e3">PSA_ALG_ECDSA()</a>, but without specifying a hash algorithm. This algorithm may only be used to sign or verify a sequence of bytes that should be an already-calculated hash. Note that the input is padded with zeros on the left or truncated on the left as required to fit the curve size. </p>
 
 </div>
 </div>
@@ -4330,7 +4330,7 @@ For ChaCha20, the initial counter value is 0. To encrypt or decrypt with the ini
 </div><div class="memdoc">
 <p>Key for a cipher or MAC algorithm based on DES or 3DES (Triple-DES).</p>
 <p>The size of the key can be 64 bits (single DES), 128 bits (2-key 3DES) or 192 bits (3-key 3DES).</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that single DES and 2-key 3DES are weak and strongly deprecated and should only be used to decrypt legacy data. 3-key 3DES is weak and deprecated and should only be used in legacy protocols. </p>
+<p>Note that single DES and 2-key 3DES are weak and strongly deprecated and should only be used to decrypt legacy data. 3-key 3DES is weak and deprecated and should only be used in legacy protocols. </p>
 
 </div>
 </div>

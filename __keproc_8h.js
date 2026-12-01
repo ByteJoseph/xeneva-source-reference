@@ -1,8 +1,17 @@
 var __keproc_8h =
 [
     [ "_sys_proc_list_", "struct__sys__proc__list__.html", "struct__sys__proc__list__" ],
+    [ "_sys_cpu_stats_", "struct__sys__cpu__stats__.html", "struct__sys__cpu__stats__" ],
+    [ "_xe_mem_stats_", "struct__xe__mem__stats__.html", "struct__xe__mem__stats__" ],
+    [ "_xe_proc_mem_", "struct__xe__proc__mem__.html", "struct__xe__proc__mem__" ],
+    [ "XE_CPU_ISOLATED", "__keproc_8h.html#a810259de843c37049fe978f0cfd31542", null ],
+    [ "XE_CPU_NOTICK", "__keproc_8h.html#ad818eef237326eac446ce9fcbb106df7", null ],
+    [ "XE_CPU_ONLINE", "__keproc_8h.html#a453718dc28dedc91ec1de0a08aac6393", null ],
     [ "_XEThreadEntry", "__keproc_8h.html#af08f23287ae39ab69ae6a8b2a0bc8006", null ],
+    [ "XECpuStats", "__keproc_8h.html#a83cb48031ea5bc250bdfd0ed40fa6dfb", null ],
+    [ "XEMemStats", "__keproc_8h.html#a568fd0a4429da1d3ae405dd3f9a4d0f0", null ],
     [ "XEProcessList", "__keproc_8h.html#ac5bd3387f24ccc81a0705f9f60e66560", null ],
+    [ "XEProcMem", "__keproc_8h.html#a9dcb54d23b4ae887b0dfc5e83d3b26d3", null ],
     [ "_proc_tokens_", "__keproc_8h.html#af1093d9200e682a14610af620b1c704b", [
       [ "PROCESS_TOKEN_NETWORK", "__keproc_8h.html#af1093d9200e682a14610af620b1c704ba1a906ee50e7c9bb166d33db1d715d2c9", null ],
       [ "PROCESS_TOKEN_DISPLAY", "__keproc_8h.html#af1093d9200e682a14610af620b1c704bad990c22390cc5c6a48d5f71d199c77c3", null ],
@@ -11,15 +20,21 @@ var __keproc_8h =
       [ "PROCESS_TOKEN_NETSERVER", "__keproc_8h.html#af1093d9200e682a14610af620b1c704ba5d08fa05b854ed0bde4b139716f1037b", null ],
       [ "PROCESS_TOKEN_LAUNCHER", "__keproc_8h.html#af1093d9200e682a14610af620b1c704ba8bbc79890b790b07c909ff22a6610d44", null ]
     ] ],
+    [ "_KeCpuGetIsolated", "__keproc_8h.html#a97d86520f35f3dd36703d86cb17287b5", null ],
+    [ "_KeCpuSetIsolated", "__keproc_8h.html#a8c8f973e9ca4006e3908c361fa5eebd4", null ],
     [ "_KeCreateProcess", "__keproc_8h.html#a9c17c3e3adcd83e280d53123985c4080", null ],
     [ "_KeCreateThread", "__keproc_8h.html#a8c0e2f7358f52c414d2c586df3a0a95b", null ],
+    [ "_KeCreateThreadArg", "__keproc_8h.html#a0d2cadc5dd3272e2d55ff5999d2224c3", null ],
     [ "_KeExitSubThread", "__keproc_8h.html#af6b84f1d666b278565b7032760262d68", null ],
+    [ "_KeFutex", "__keproc_8h.html#ac4aeed839293f1b634742a7b81fc1d53", null ],
+    [ "_KeGetCPUStats", "__keproc_8h.html#a57b374bdfd133367ca4f01cf15cb443b", null ],
     [ "_KeGetEnvironmentBlock", "__keproc_8h.html#a745abe354cd1abbc78b58c9927a187c0", null ],
+    [ "_KeGetMemStats", "__keproc_8h.html#aa20505c8e7e6165aad9a6558828cda36", null ],
     [ "_KeGetNumProcessCount", "__keproc_8h.html#aebb1ec2a1a4dfb6624c13286fa2b6fcc", null ],
     [ "_KeGetProcessHeapMem", "__keproc_8h.html#acdffb9f4356dc7e9f98be2140719b925", null ],
     [ "_KeGetProcessID", "__keproc_8h.html#a4fe4214cccad3a0bcf25a964955b0d0d", null ],
     [ "_KeGetSystemTimerTick", "__keproc_8h.html#ab86914e217759ddb453dafdd32734b2a", null ],
-    [ "_KeGetThreadID", "__keproc_8h.html#a4fc17041a4a10b157b00cac610320ad5", null ],
+    [ "_KeGetThreadID", "__keproc_8h.html#a66c0c59867b3cf3f6cbb78397b5b0478", null ],
     [ "_KePauseThread", "__keproc_8h.html#ac73c3038a505c8ce67aa4e6bae97f9ad", null ],
     [ "_KeProcessExit", "__keproc_8h.html#a1837d93a41965d3f277d461c7df171ef", null ],
     [ "_KeProcessFetch", "__keproc_8h.html#af357055bb43253c16750add19f4bc99f", null ],
@@ -34,5 +49,6 @@ var __keproc_8h =
     [ "_KeSendSignalToThread", "__keproc_8h.html#ab8947fbdcff09af879ee4528ea55f2a3", null ],
     [ "_KeSetFileToProcess", "__keproc_8h.html#a04f3a41fad35e24595e0312e5dead64f", null ],
     [ "_KeSetSignal", "__keproc_8h.html#a825bb3187a5b2100068e2cc0f877baef", null ],
+    [ "_KeThreadSetAffinity", "__keproc_8h.html#ac48cd32b061067e71fcf444794c2ee6a", null ],
     [ "_KeThreadWaitForTermination", "__keproc_8h.html#a8982f9c8149b7395d5732faaf2269b60", null ]
 ];

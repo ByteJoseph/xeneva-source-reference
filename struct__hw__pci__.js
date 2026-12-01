@@ -9,7 +9,7 @@ var struct__hw__pci__ =
     [ "func", "struct__hw__pci__.html#a564a48bcb7e8fea5f72a80a88981ea46", null ],
     [ "irq_pending", "struct__hw__pci__.html#a77a35e578730097d6b3f79d7bd9081e7", null ],
     [ "irq_total", "struct__hw__pci__.html#ac3a0dabf71060b9a92147f3fd95456e5", null ],
-    [ "irq_waiter", "struct__hw__pci__.html#aadd09c1461e05e69eda2b1c815e4198f", null ],
+    [ "irq_waiter", "struct__hw__pci__.html#a572fa1f3e477b9c50578e8ea06146e1f", null ],
     [ "maps", "struct__hw__pci__.html#a88416144389fd2886c67812a1a87a12e", null ],
     [ "ndmas", "struct__hw__pci__.html#abddde7e3d2eeb1144ac37e1a6228d894", null ],
     [ "nmaps", "struct__hw__pci__.html#acd3b2bfda75b73f6729eb6337058925f", null ],

@@ -1,0 +1,26 @@
+var struct__au__sound__card__stats__ =
+[
+    [ "late_player", "struct__au__sound__card__stats__.html#a11af075e3c118ab6fb1157ad082684fb", null ],
+    [ "late_usb", "struct__au__sound__card__stats__.html#ad5349cf241977773c3c49e1067a9e872", null ],
+    [ "max_gap_ms", "struct__au__sound__card__stats__.html#a4895b16879cb78733d3ed8f62cd00dd3", null ],
+    [ "name", "struct__au__sound__card__stats__.html#a720f857dc5c712bd7d7b6154a26f2b91", null ],
+    [ "queued_ms", "struct__au__sound__card__stats__.html#a3f6133db485f0eeacc761affaba8b35e", null ],
+    [ "rate", "struct__au__sound__card__stats__.html#aab6e203ffd2b50be3fed84c25e604676", null ],
+    [ "ring_ms", "struct__au__sound__card__stats__.html#ac0057b302a0484d2e11de0ab01659bd7", null ],
+    [ "sync", "struct__au__sound__card__stats__.html#a13557b9a22630aaf1730b9cbee37ec8f", null ],
+    [ "usb_bits", "struct__au__sound__card__stats__.html#a6cd199c94c9e397724964e21d247c988", null ],
+    [ "usb_channels", "struct__au__sound__card__stats__.html#af3bd073f8d8699b479aec632e38596c1", null ],
+    [ "usb_error_cc", "struct__au__sound__card__stats__.html#a9e2897ef3d1a6489810939c0535eac9d", null ],
+    [ "usb_errors", "struct__au__sound__card__stats__.html#a99feb2469cca6c24bc65b60b5e046c2e", null ],
+    [ "usb_high_speed", "struct__au__sound__card__stats__.html#abdf0ac2f1d3be93927c2c69b7d9ec669", null ],
+    [ "usb_interval_us", "struct__au__sound__card__stats__.html#a0b1abec1d1b27566a962d2c88adda2d6", null ],
+    [ "usb_max_packet", "struct__au__sound__card__stats__.html#abd16fcb06e9fa7ead9339a86939e087d", null ],
+    [ "usb_missed", "struct__au__sound__card__stats__.html#a6c2bf06b756aa8da513e244554c5115f", null ],
+    [ "usb_orphan", "struct__au__sound__card__stats__.html#a851af6c70d80387c4c95baf2ffd0b82e", null ],
+    [ "usb_orphan_cc", "struct__au__sound__card__stats__.html#a823f1ca0dedd50b830f534eded54db63", null ],
+    [ "usb_restarts", "struct__au__sound__card__stats__.html#a7ea7d872dea16d3928241368228cfd90", null ],
+    [ "usb_skipped", "struct__au__sound__card__stats__.html#a2c56d44f1e4b961025be1ce932387570", null ],
+    [ "usb_tds", "struct__au__sound__card__stats__.html#a9d751778248a2d62cc6f789e2f5d6c21", null ],
+    [ "usb_uac", "struct__au__sound__card__stats__.html#a7f6124fc92de0ab02d7a84d6d54c0801", null ],
+    [ "valid", "struct__au__sound__card__stats__.html#a9dfb14919dcca161c6971e585cb9c7e8", null ]
+];

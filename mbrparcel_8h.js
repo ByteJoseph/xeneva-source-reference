@@ -1,0 +1,25 @@
+var mbrparcel_8h =
+[
+    [ "MbrParcelHeader", "structMbrParcelHeader.html", "structMbrParcelHeader" ],
+    [ "MbrParcelSection", "structMbrParcelSection.html", "structMbrParcelSection" ],
+    [ "MbrManifest", "structMbrManifest.html", "structMbrManifest" ],
+    [ "MbrParcelBuilder", "structMbrParcelBuilder.html", "structMbrParcelBuilder" ],
+    [ "MbrParcelView", "structMbrParcelView.html", "structMbrParcelView" ],
+    [ "MBR_PARCEL_MAGIC", "mbrparcel_8h.html#abed0edfcea0b221e818ef829fdbe0964", null ],
+    [ "MBR_PARCEL_MAX_SECTIONS", "mbrparcel_8h.html#a21903ec3be178ed9f8dca2e895685868", null ],
+    [ "MBR_PARCEL_VERSION", "mbrparcel_8h.html#ac2c70d8a2eb489e02db4bc03a23deb3d", null ],
+    [ "MBR_PF_LINK_ONLY", "mbrparcel_8h.html#a597c666f1938bad5a267877d09d430bf", null ],
+    [ "MBR_PF_MOVE", "mbrparcel_8h.html#a40904f7f6a8608a504767a3f07140932", null ],
+    [ "MBR_SEC_ASSET", "mbrparcel_8h.html#a5f40c8dba1eb6ae6b273f477dacb9703", null ],
+    [ "MBR_SEC_BLOCK", "mbrparcel_8h.html#ae6981ea33af74293c74d86ca5d16ce38", null ],
+    [ "MBR_SEC_MANIFEST", "mbrparcel_8h.html#ab2dc3b9f0648d0be3759a032f0c8ab1c", null ],
+    [ "MBR_SEC_SIGNATURE", "mbrparcel_8h.html#a9b362ce0b5d010755d329eb3fc1ef5b9", null ],
+    [ "MBR_SEC_STATE", "mbrparcel_8h.html#afbd36162e0b4975a2c7b3ada403a769f", null ],
+    [ "MBR_SEC_WIDGET", "mbrparcel_8h.html#ad12065d5abace4c7b7cd56da0eb73c89", null ],
+    [ "MbrCrc32", "mbrparcel_8h.html#ada1b2c39a9ea0c4345f26a5ac38c09b4", null ],
+    [ "MbrParcelAdd", "mbrparcel_8h.html#aa51c985c8bc8bdd77a6f7ca7349a562f", null ],
+    [ "MbrParcelFind", "mbrparcel_8h.html#a3106ee7c4d5e7708e2b666b03504f7fd", null ],
+    [ "MbrParcelFinish", "mbrparcel_8h.html#aee3a1edeb03746630fd851cf92bda52d", null ],
+    [ "MbrParcelInit", "mbrparcel_8h.html#a28acad83cc55eb3ec8cd55d8e2e5a423", null ],
+    [ "MbrParcelOpen", "mbrparcel_8h.html#a7b04fc75f76d82c064a75ac90ff32843", null ]
+];

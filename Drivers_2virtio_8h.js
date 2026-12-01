@@ -22,6 +22,8 @@ var Drivers_2virtio_8h =
     [ "VIRTIO_NET_F_CSUM", "Drivers_2virtio_8h.html#a1dcc7c8878bfd583c8097790b2a9d0cc", null ],
     [ "VIRTIO_NET_F_CTRL_VQ", "Drivers_2virtio_8h.html#a906f7ea3378205543abb1435692bedef", null ],
     [ "VIRTIO_NET_F_GUEST_CSUM", "Drivers_2virtio_8h.html#a5f4322a66bff0dd9b715c2efac8eb354", null ],
+    [ "VIRTIO_NET_F_GUEST_TSO4", "Drivers_2virtio_8h.html#a27b690f89fac40c9316c6b70c5e8a133", null ],
+    [ "VIRTIO_NET_F_HOST_TSO4", "Drivers_2virtio_8h.html#a3c5cb9cd255d03e74a063b2da591a57c", null ],
     [ "VIRTIO_NET_F_MAC", "Drivers_2virtio_8h.html#af52bfce6f5b5b8c029e54a2b4ebc0983", null ],
     [ "VIRTIO_NET_HDR_GSO_NONE", "Drivers_2virtio_8h.html#a534bfb6e406b3c1cae1a9055464d508e", null ],
     [ "VIRTIO_PCI_CAP_COMMON_CFG", "Drivers_2virtio_8h.html#abe973314ff6177c350067feeef833698", null ],

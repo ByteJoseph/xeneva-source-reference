@@ -1559,7 +1559,7 @@ R10 Unsigned 64-bit integer denoting the number of pairs of data debug registers
 </div><div class="memdoc">
 <p>PAL Procedure - PAL_ENTER_IA_32_ENV.</p>
 <p>Enter IA-32 System environment. It is optional. The PAL procedure supports the Static Registers calling convention. It could be called at physical mode.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a>: Since this is a special call, it does not follow the PAL static register calling convention. GR28 contains the index of PAL_ENTER_IA_32_ENV within the list of PAL procedures. All other input arguments including GR29-GR31 are setup by SAL to values as required by the IA-32 operating system defined in Table 11-67. The registers that are designated as preserved, scratch, input arguments and procedure return values by the static procedure calling convention are not followed by this call. For instance, GR5 and GR6 need not be preserved since these are regarded as scratch by the IA-32 operating system. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a>: In an MP system, this call must be COMPLETED on the first CPU to enter the IA-32 System Environment (may or may not be the BSP) prior to being called on the remaining processors in the MP system.</p>
+<p>Note: Since this is a special call, it does not follow the PAL static register calling convention. GR28 contains the index of PAL_ENTER_IA_32_ENV within the list of PAL procedures. All other input arguments including GR29-GR31 are setup by SAL to values as required by the IA-32 operating system defined in Table 11-67. The registers that are designated as preserved, scratch, input arguments and procedure return values by the static procedure calling convention are not followed by this call. For instance, GR5 and GR6 need not be preserved since these are regarded as scratch by the IA-32 operating system. Note: In an MP system, this call must be COMPLETED on the first CPU to enter the IA-32 System Environment (may or may not be the BSP) prior to being called on the remaining processors in the MP system.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">Index</td><td>GR28 contains the index of the PAL_ENTER_IA_32_ENV call within the list of PAL procedures.</td></tr>
@@ -1580,10 +1580,10 @@ R10 Unsigned 64-bit integer denoting the number of pairs of data debug registers
 <p>6 - Error in SAL System Table</p>
 <p>7 - Inconsistent IA-32 state</p>
 <p>8 - IA-32 Firmware Internal Error</p>
-<p>9 - IA-32 Soft Reset (<a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a>: remaining register state is undefined for this termination reason)</p>
+<p>9 - IA-32 Soft Reset (Note: remaining register state is undefined for this termination reason)</p>
 <p>10 - Machine Check Error</p>
 <p>11 - Error in SAL I/O Intercept Table</p>
-<p>12 - Processor exit due to other processor in MP system terminating the IA32 system environment. (<a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a>: remaining register state is undefined for this termination reason.)</p>
+<p>12 - Processor exit due to other processor in MP system terminating the IA32 system environment. (Note: remaining register state is undefined for this termination reason.)</p>
 <p>13 - Itanium architecture-based state corruption by either SAL PMI handler or I/O Intercept callback function. </p>
 
 </div>

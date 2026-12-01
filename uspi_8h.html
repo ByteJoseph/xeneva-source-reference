@@ -172,7 +172,7 @@ Typedefs</h2></td></tr>
 <tr class="memitem:a994d61ca98df48ce5bf349d3563c2035" id="r_a994d61ca98df48ce5bf349d3563c2035"><td class="memItemLeft" align="right" valign="top">typedef void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a994d61ca98df48ce5bf349d3563c2035">TUSPiKeyPressedHandler</a>(<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *pString)</td></tr>
 <tr class="memitem:a16c7f72a95535b7ed98d48d2b4840cee" id="r_a16c7f72a95535b7ed98d48d2b4840cee"><td class="memItemLeft" align="right" valign="top">typedef void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a16c7f72a95535b7ed98d48d2b4840cee">TUSPiShutdownHandler</a>(void)</td></tr>
 <tr class="memitem:aec09f3d0a2cf80408601ee3514aff7c6" id="r_aec09f3d0a2cf80408601ee3514aff7c6"><td class="memItemLeft" align="right" valign="top">typedef void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aec09f3d0a2cf80408601ee3514aff7c6">TUSPiKeyStatusHandlerRaw</a>(unsigned char ucModifiers, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned char RawKeys[6])</td></tr>
-<tr class="memitem:a6ea39faa86d59ef43e0b44e84f307d9a" id="r_a6ea39faa86d59ef43e0b44e84f307d9a"><td class="memItemLeft" align="right" valign="top">typedef void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ea39faa86d59ef43e0b44e84f307d9a">TUSPiMouseStatusHandler</a>(unsigned nButtons, int nDisplacementX, int nDisplacementY)</td></tr>
+<tr class="memitem:a6ea39faa86d59ef43e0b44e84f307d9a" id="r_a6ea39faa86d59ef43e0b44e84f307d9a"><td class="memItemLeft" align="right" valign="top">typedef void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ea39faa86d59ef43e0b44e84f307d9a">TUSPiMouseStatusHandler</a>(unsigned nButtons, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> nDisplacementX, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> nDisplacementY)</td></tr>
 <tr class="memitem:a3d6dd0907434a4168cca8707af796d56" id="r_a3d6dd0907434a4168cca8707af796d56"><td class="memItemLeft" align="right" valign="top">typedef struct USPiGamePadState&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d6dd0907434a4168cca8707af796d56">USPiGamePadState</a></td></tr>
 <tr class="memitem:ae19c10da7a339c2a5e667ccc8c1a8486" id="r_ae19c10da7a339c2a5e667ccc8c1a8486"><td class="memItemLeft" align="right" valign="top">typedef void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae19c10da7a339c2a5e667ccc8c1a8486">TGamePadStatusHandler</a>(unsigned nDeviceIndex, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="structUSPiGamePadState.html">USPiGamePadState</a> *pGamePadState)</td></tr>
 <tr class="memitem:a6d21b5400ca88443cad566e8d1f36779" id="r_a6d21b5400ca88443cad566e8d1f36779"><td class="memItemLeft" align="right" valign="top">typedef void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6d21b5400ca88443cad566e8d1f36779">TUSPiMIDIPacketHandler</a>(unsigned nCable, unsigned nLength, <a class="el" href="linux_2kernel_8h.html#a92c50087ca0e64fa93fc59402c55f8ca">u8</a> *pPacket)</td></tr>
@@ -180,30 +180,30 @@ Typedefs</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ad1f7b105342176ec62f2a4e400ff4d3f" id="r_ad1f7b105342176ec62f2a4e400ff4d3f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad1f7b105342176ec62f2a4e400ff4d3f">USPiInitialize</a> (void)</td></tr>
-<tr class="memitem:ad164ebc72b4c94f9408df94b396ae21c" id="r_ad164ebc72b4c94f9408df94b396ae21c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad164ebc72b4c94f9408df94b396ae21c">USPiKeyboardAvailable</a> (void)</td></tr>
+<tr class="memitem:ad1f7b105342176ec62f2a4e400ff4d3f" id="r_ad1f7b105342176ec62f2a4e400ff4d3f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad1f7b105342176ec62f2a4e400ff4d3f">USPiInitialize</a> (void)</td></tr>
+<tr class="memitem:ad164ebc72b4c94f9408df94b396ae21c" id="r_ad164ebc72b4c94f9408df94b396ae21c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad164ebc72b4c94f9408df94b396ae21c">USPiKeyboardAvailable</a> (void)</td></tr>
 <tr class="memitem:a0f9ed9ceeea29962b17f52e10c7eedff" id="r_a0f9ed9ceeea29962b17f52e10c7eedff"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f9ed9ceeea29962b17f52e10c7eedff">USPiKeyboardRegisterKeyPressedHandler</a> (<a class="el" href="#a994d61ca98df48ce5bf349d3563c2035">TUSPiKeyPressedHandler</a> *pKeyPressedHandler)</td></tr>
 <tr class="memitem:a8d624fb9b9ffecb094b0110584b74427" id="r_a8d624fb9b9ffecb094b0110584b74427"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d624fb9b9ffecb094b0110584b74427">USPiKeyboardRegisterShutdownHandler</a> (<a class="el" href="#a16c7f72a95535b7ed98d48d2b4840cee">TUSPiShutdownHandler</a> *pShutdownHandler)</td></tr>
 <tr class="memitem:a6947737b03168e41ead467b4de3964b0" id="r_a6947737b03168e41ead467b4de3964b0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6947737b03168e41ead467b4de3964b0">USPiKeyboardUpdateLEDs</a> (void)</td></tr>
 <tr class="memitem:ad8f8aa647b6d73668790b549cda3ae6e" id="r_ad8f8aa647b6d73668790b549cda3ae6e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad8f8aa647b6d73668790b549cda3ae6e">USPiKeyboardRegisterKeyStatusHandlerRaw</a> (<a class="el" href="#aec09f3d0a2cf80408601ee3514aff7c6">TUSPiKeyStatusHandlerRaw</a> *pKeyStatusHandlerRaw)</td></tr>
 <tr class="memitem:ae023d4eb9b5983360474e7849d0793a1" id="r_ae023d4eb9b5983360474e7849d0793a1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae023d4eb9b5983360474e7849d0793a1">USPiKeyboardSetLEDs</a> (unsigned char ucLEDMask)</td></tr>
-<tr class="memitem:a6df65e4d055e9458863c72250743d7c4" id="r_a6df65e4d055e9458863c72250743d7c4"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6df65e4d055e9458863c72250743d7c4">USPiMouseAvailable</a> (void)</td></tr>
+<tr class="memitem:a6df65e4d055e9458863c72250743d7c4" id="r_a6df65e4d055e9458863c72250743d7c4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6df65e4d055e9458863c72250743d7c4">USPiMouseAvailable</a> (void)</td></tr>
 <tr class="memitem:ad71431ebd7dd1cab69340cc34e11b2d8" id="r_ad71431ebd7dd1cab69340cc34e11b2d8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad71431ebd7dd1cab69340cc34e11b2d8">USPiMouseRegisterStatusHandler</a> (<a class="el" href="#a6ea39faa86d59ef43e0b44e84f307d9a">TUSPiMouseStatusHandler</a> *pStatusHandler)</td></tr>
-<tr class="memitem:a0dd4625b534bd973e33ee62382d20ca3" id="r_a0dd4625b534bd973e33ee62382d20ca3"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0dd4625b534bd973e33ee62382d20ca3">USPiMassStorageDeviceAvailable</a> (void)</td></tr>
-<tr class="memitem:a8a4fea3b5e50d121fb16708e8f956773" id="r_a8a4fea3b5e50d121fb16708e8f956773"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8a4fea3b5e50d121fb16708e8f956773">USPiMassStorageDeviceRead</a> (unsigned long long ullOffset, void *pBuffer, unsigned nCount, unsigned nDeviceIndex)</td></tr>
-<tr class="memitem:a83263958a35da530827d1c0df8cf0c7b" id="r_a83263958a35da530827d1c0df8cf0c7b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a83263958a35da530827d1c0df8cf0c7b">USPiMassStorageDeviceWrite</a> (unsigned long long ullOffset, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *pBuffer, unsigned nCount, unsigned nDeviceIndex)</td></tr>
+<tr class="memitem:a0dd4625b534bd973e33ee62382d20ca3" id="r_a0dd4625b534bd973e33ee62382d20ca3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0dd4625b534bd973e33ee62382d20ca3">USPiMassStorageDeviceAvailable</a> (void)</td></tr>
+<tr class="memitem:a8a4fea3b5e50d121fb16708e8f956773" id="r_a8a4fea3b5e50d121fb16708e8f956773"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8a4fea3b5e50d121fb16708e8f956773">USPiMassStorageDeviceRead</a> (unsigned long long ullOffset, void *pBuffer, unsigned nCount, unsigned nDeviceIndex)</td></tr>
+<tr class="memitem:a83263958a35da530827d1c0df8cf0c7b" id="r_a83263958a35da530827d1c0df8cf0c7b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a83263958a35da530827d1c0df8cf0c7b">USPiMassStorageDeviceWrite</a> (unsigned long long ullOffset, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *pBuffer, unsigned nCount, unsigned nDeviceIndex)</td></tr>
 <tr class="memitem:aa2224644470228c34f6f9ea6ed2a3848" id="r_aa2224644470228c34f6f9ea6ed2a3848"><td class="memItemLeft" align="right" valign="top">unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa2224644470228c34f6f9ea6ed2a3848">USPiMassStorageDeviceGetCapacity</a> (unsigned nDeviceIndex)</td></tr>
-<tr class="memitem:a88ad3cd30909f2b1db82003bb5379020" id="r_a88ad3cd30909f2b1db82003bb5379020"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a88ad3cd30909f2b1db82003bb5379020">USPiEthernetAvailable</a> (void)</td></tr>
+<tr class="memitem:a88ad3cd30909f2b1db82003bb5379020" id="r_a88ad3cd30909f2b1db82003bb5379020"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a88ad3cd30909f2b1db82003bb5379020">USPiEthernetAvailable</a> (void)</td></tr>
 <tr class="memitem:a9fff0a1b070be3825df1267b32e4063b" id="r_a9fff0a1b070be3825df1267b32e4063b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9fff0a1b070be3825df1267b32e4063b">USPiGetMACAddress</a> (unsigned char Buffer[6])</td></tr>
-<tr class="memitem:a58b29e424f4755d23755b3798341c8c7" id="r_a58b29e424f4755d23755b3798341c8c7"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a58b29e424f4755d23755b3798341c8c7">USPiEthernetIsLinkUp</a> (void)</td></tr>
-<tr class="memitem:ac0a979ff6c6b0669b2985799e6408b07" id="r_ac0a979ff6c6b0669b2985799e6408b07"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac0a979ff6c6b0669b2985799e6408b07">USPiSendFrame</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *pBuffer, unsigned nLength)</td></tr>
-<tr class="memitem:a6c1ffb8244401159e2938860ee1b26ad" id="r_a6c1ffb8244401159e2938860ee1b26ad"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c1ffb8244401159e2938860ee1b26ad">USPiReceiveFrame</a> (void *pBuffer, unsigned *pResultLength)</td></tr>
-<tr class="memitem:ae28a1e200faf3faace08a2272d85403a" id="r_ae28a1e200faf3faace08a2272d85403a"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae28a1e200faf3faace08a2272d85403a">USPiGamePadAvailable</a> (void)</td></tr>
+<tr class="memitem:a58b29e424f4755d23755b3798341c8c7" id="r_a58b29e424f4755d23755b3798341c8c7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a58b29e424f4755d23755b3798341c8c7">USPiEthernetIsLinkUp</a> (void)</td></tr>
+<tr class="memitem:ac0a979ff6c6b0669b2985799e6408b07" id="r_ac0a979ff6c6b0669b2985799e6408b07"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac0a979ff6c6b0669b2985799e6408b07">USPiSendFrame</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *pBuffer, unsigned nLength)</td></tr>
+<tr class="memitem:a6c1ffb8244401159e2938860ee1b26ad" id="r_a6c1ffb8244401159e2938860ee1b26ad"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c1ffb8244401159e2938860ee1b26ad">USPiReceiveFrame</a> (void *pBuffer, unsigned *pResultLength)</td></tr>
+<tr class="memitem:ae28a1e200faf3faace08a2272d85403a" id="r_ae28a1e200faf3faace08a2272d85403a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae28a1e200faf3faace08a2272d85403a">USPiGamePadAvailable</a> (void)</td></tr>
 <tr class="memitem:a613055cca9dba4385684237a848560d4" id="r_a613055cca9dba4385684237a848560d4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="structUSPiGamePadState.html">USPiGamePadState</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a613055cca9dba4385684237a848560d4">USPiGamePadGetStatus</a> (unsigned nDeviceIndex)</td></tr>
 <tr class="memitem:afdc4ba796b644d074c65ecf32f85c6e4" id="r_afdc4ba796b644d074c65ecf32f85c6e4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afdc4ba796b644d074c65ecf32f85c6e4">USPiGamePadRegisterStatusHandler</a> (<a class="el" href="#ae19c10da7a339c2a5e667ccc8c1a8486">TGamePadStatusHandler</a> *pStatusHandler)</td></tr>
-<tr class="memitem:a48548d8166477eef2dd6ed8a57a7aa0c" id="r_a48548d8166477eef2dd6ed8a57a7aa0c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a48548d8166477eef2dd6ed8a57a7aa0c">USPiMIDIAvailable</a> (void)</td></tr>
+<tr class="memitem:a48548d8166477eef2dd6ed8a57a7aa0c" id="r_a48548d8166477eef2dd6ed8a57a7aa0c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a48548d8166477eef2dd6ed8a57a7aa0c">USPiMIDIAvailable</a> (void)</td></tr>
 <tr class="memitem:a38e1c452d18b1f84352a4e41730f231a" id="r_a38e1c452d18b1f84352a4e41730f231a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a38e1c452d18b1f84352a4e41730f231a">USPiMIDIRegisterPacketHandler</a> (<a class="el" href="#a6d21b5400ca88443cad566e8d1f36779">TUSPiMIDIPacketHandler</a> *pPacketHandler)</td></tr>
-<tr class="memitem:a23b734cf0834c765cebc118b586ee82b" id="r_a23b734cf0834c765cebc118b586ee82b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a23b734cf0834c765cebc118b586ee82b">USPiDeviceGetInformation</a> (unsigned nClass, unsigned nDeviceIndex, <a class="el" href="structTUSPiDeviceInformation.html">TUSPiDeviceInformation</a> *pInfo)</td></tr>
+<tr class="memitem:a23b734cf0834c765cebc118b586ee82b" id="r_a23b734cf0834c765cebc118b586ee82b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a23b734cf0834c765cebc118b586ee82b">USPiDeviceGetInformation</a> (unsigned nClass, unsigned nDeviceIndex, <a class="el" href="structTUSPiDeviceInformation.html">TUSPiDeviceInformation</a> *pInfo)</td></tr>
 </table>
 <a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
 <a id="a9d8a33b1a8b82b9913a0ba70438d45be" name="a9d8a33b1a8b82b9913a0ba70438d45be"></a>
@@ -676,7 +676,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef void TUSPiMouseStatusHandler(unsigned nButtons, int nDisplacementX, int nDisplacementY)</td>
+          <td class="memname">typedef void TUSPiMouseStatusHandler(unsigned nButtons, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> nDisplacementX, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> nDisplacementY)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -719,7 +719,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int USPiDeviceGetInformation </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> USPiDeviceGetInformation </td>
           <td>(</td>
           <td class="paramtype">unsigned</td>          <td class="paramname"><span class="paramname"><em>nClass</em></span>, </td>
         </tr>
@@ -745,7 +745,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int USPiEthernetAvailable </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> USPiEthernetAvailable </td>
           <td>(</td>
           <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -762,7 +762,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int USPiEthernetIsLinkUp </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> USPiEthernetIsLinkUp </td>
           <td>(</td>
           <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -779,7 +779,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int USPiGamePadAvailable </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> USPiGamePadAvailable </td>
           <td>(</td>
           <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -847,7 +847,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int USPiInitialize </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> USPiInitialize </td>
           <td>(</td>
           <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -864,7 +864,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int USPiKeyboardAvailable </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> USPiKeyboardAvailable </td>
           <td>(</td>
           <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -966,7 +966,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int USPiMassStorageDeviceAvailable </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> USPiMassStorageDeviceAvailable </td>
           <td>(</td>
           <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -1000,7 +1000,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int USPiMassStorageDeviceRead </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> USPiMassStorageDeviceRead </td>
           <td>(</td>
           <td class="paramtype">unsigned long long</td>          <td class="paramname"><span class="paramname"><em>ullOffset</em></span>, </td>
         </tr>
@@ -1031,7 +1031,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int USPiMassStorageDeviceWrite </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> USPiMassStorageDeviceWrite </td>
           <td>(</td>
           <td class="paramtype">unsigned long long</td>          <td class="paramname"><span class="paramname"><em>ullOffset</em></span>, </td>
         </tr>
@@ -1062,7 +1062,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int USPiMIDIAvailable </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> USPiMIDIAvailable </td>
           <td>(</td>
           <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -1096,7 +1096,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int USPiMouseAvailable </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> USPiMouseAvailable </td>
           <td>(</td>
           <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -1130,7 +1130,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int USPiReceiveFrame </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> USPiReceiveFrame </td>
           <td>(</td>
           <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>pBuffer</em></span>, </td>
         </tr>
@@ -1151,7 +1151,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int USPiSendFrame </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> USPiSendFrame </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *</td>          <td class="paramname"><span class="paramname"><em>pBuffer</em></span>, </td>
         </tr>

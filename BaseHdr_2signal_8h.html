@@ -92,26 +92,17 @@ $(function(){initNavTree('BaseHdr_2signal_8h.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &lt;<a class="el" href="BaseHdr_2stdint_8h_source.html">stdint.h</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="Hal_2AA64_2sched_8h_source.html">Hal/AA64/sched.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="Hal_2sched_8h_source.html">Hal/sched.h</a>&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for signal.h:</div>
 <div class="dyncontent">
 <div class="center"><img src="BaseHdr_2signal_8h__incl.png" border="0" usemap="#aXenevaOS_2BaseHdr_2signal_8h" loading="lazy" alt=""/></div>
 <map name="aXenevaOS_2BaseHdr_2signal_8h" id="aXenevaOS_2BaseHdr_2signal_8h">
 <area shape="rect" title=" " alt="" coords="5,5,208,33"/>
-<area shape="rect" href="BaseHdr_2stdint_8h.html" title=" " alt="" coords="9,81,79,109"/>
-<area shape="poly" title=" " alt="" coords="94,36,67,71,63,68,96,31"/>
-<area shape="rect" href="Hal_2AA64_2sched_8h.html" title=" " alt="" coords="103,81,238,109"/>
-<area shape="poly" title=" " alt="" coords="118,31,152,69,147,70,118,36"/>
-<area shape="rect" title=" " alt="" coords="86,232,156,260"/>
-<area shape="poly" title=" " alt="" coords="164,107,141,158,127,218,122,216,136,156,160,111"/>
-<area shape="rect" href="aa64cpu_8h.html" title=" " alt="" coords="150,157,303,184"/>
-<area shape="poly" title=" " alt="" coords="181,107,210,144,205,144,180,112"/>
-<area shape="poly" title=" " alt="" coords="210,184,153,226,151,221,205,186"/>
-<area shape="rect" title=" " alt="" coords="185,232,260,260"/>
-<area shape="poly" title=" " alt="" coords="228,183,226,218,222,215,224,187"/>
-<area shape="rect" title=" " alt="" coords="284,232,348,260"/>
-<area shape="poly" title=" " alt="" coords="243,182,291,223,286,222,242,187"/>
+<area shape="rect" href="BaseHdr_2stdint_8h.html" title=" " alt="" coords="18,81,88,109"/>
+<area shape="poly" title=" " alt="" coords="99,32,74,70,70,67,95,35"/>
+<area shape="rect" href="Hal_2sched_8h.html" title=" " alt="" coords="112,81,210,109"/>
+<area shape="poly" title=" " alt="" coords="117,31,145,68,140,68,115,36"/>
 </map>
 </div>
 </div>
@@ -120,7 +111,7 @@ Include dependency graph for signal.h:</div>
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
 <tr class="memitem:a1831f852d264659aa38c3bec509337fe" id="r_a1831f852d264659aa38c3bec509337fe"><td class="memItemLeft" align="right" valign="top">typedef enum <a class="el" href="#a5c3ec84f70f0659462126f145b94f674">_signal_num_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1831f852d264659aa38c3bec509337fe">AuSignalNumber</a></td></tr>
-<tr class="memitem:aba38ef7b8ae6bdcce2e509d702a3dce1" id="r_aba38ef7b8ae6bdcce2e509d702a3dce1"><td class="memItemLeft" align="right" valign="top">typedef void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aba38ef7b8ae6bdcce2e509d702a3dce1">AuSignalHandler</a>) (int signum)</td></tr>
+<tr class="memitem:aba38ef7b8ae6bdcce2e509d702a3dce1" id="r_aba38ef7b8ae6bdcce2e509d702a3dce1"><td class="memItemLeft" align="right" valign="top">typedef void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aba38ef7b8ae6bdcce2e509d702a3dce1">AuSignalHandler</a>) (<a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> signum)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -156,14 +147,14 @@ Enumerations</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ab8919beddd8dd26f866976a13f848a5c" id="r_ab8919beddd8dd26f866976a13f848a5c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab8919beddd8dd26f866976a13f848a5c">AuAllocSignal</a> (AA64Thread *thread, int sigNum)</td></tr>
-<tr class="memdesc:ab8919beddd8dd26f866976a13f848a5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuAllocSignal &ndash; allocate a signal onto the signal queue of thread.  <br /></td></tr>
-<tr class="memitem:af66d3c1feab0c89c1332a0d11f75b185" id="r_af66d3c1feab0c89c1332a0d11f75b185"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af66d3c1feab0c89c1332a0d11f75b185">AuSignalDeliver</a> (AA64Thread *<a class="el" href="sched_8c.html#a4158d48cec4f78258a7b3b5b535f6702">current_thread</a>)</td></tr>
-<tr class="memdesc:af66d3c1feab0c89c1332a0d11f75b185"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuSignalDeliver &ndash; deliver the current thread's signal.  <br /></td></tr>
-<tr class="memitem:a1863f8f709feebc9c78500fb7135e653" id="r_a1863f8f709feebc9c78500fb7135e653"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1863f8f709feebc9c78500fb7135e653">AuSignalDispatch</a> (AA64Thread *thr)</td></tr>
-<tr class="memdesc:a1863f8f709feebc9c78500fb7135e653"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuSignalDispatch &ndash; dispatch a signal.  <br /></td></tr>
-<tr class="memitem:abc48a2c1b61293da94e135cc17d26e00" id="r_abc48a2c1b61293da94e135cc17d26e00"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc48a2c1b61293da94e135cc17d26e00">AuSignalInitializeTrampoline</a> (AA64Thread *t)</td></tr>
-<tr class="memdesc:abc48a2c1b61293da94e135cc17d26e00"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuSignalInitializeTrampoline &ndash; installs return trampoline code to threads sig return address.  <br /></td></tr>
+<tr class="memitem:a18372537c6db3cdda033052ef5b6a781" id="r_a18372537c6db3cdda033052ef5b6a781"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a18372537c6db3cdda033052ef5b6a781">AuAllocSignal</a> (<a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *thread, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> sigNum)</td></tr>
+<tr class="memdesc:a18372537c6db3cdda033052ef5b6a781"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuAllocSignal &ndash; allocate a signal onto the signal queue of thread.  <br /></td></tr>
+<tr class="memitem:a513f00baa040373c872f4df4d979a9d8" id="r_a513f00baa040373c872f4df4d979a9d8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a513f00baa040373c872f4df4d979a9d8">AuSignalDeliver</a> (<a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *<a class="el" href="sched_8c.html#a634373ad5f2033f2e7901e73888e9dd2">current_thread</a>)</td></tr>
+<tr class="memdesc:a513f00baa040373c872f4df4d979a9d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuSignalDeliver &ndash; deliver the current thread's signal.  <br /></td></tr>
+<tr class="memitem:a86fd472fcaf7b5a9d248af0a2fd393f5" id="r_a86fd472fcaf7b5a9d248af0a2fd393f5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a86fd472fcaf7b5a9d248af0a2fd393f5">AuSignalDispatch</a> (<a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *thr)</td></tr>
+<tr class="memdesc:a86fd472fcaf7b5a9d248af0a2fd393f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuSignalDispatch &ndash; dispatch a signal.  <br /></td></tr>
+<tr class="memitem:a3c09b5a5e976c015ea67f52da5b9395c" id="r_a3c09b5a5e976c015ea67f52da5b9395c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3c09b5a5e976c015ea67f52da5b9395c">AuSignalInitializeTrampoline</a> (<a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *t)</td></tr>
+<tr class="memdesc:a3c09b5a5e976c015ea67f52da5b9395c"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuSignalInitializeTrampoline &ndash; installs return trampoline code to threads sig return address.  <br /></td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="aba38ef7b8ae6bdcce2e509d702a3dce1" name="aba38ef7b8ae6bdcce2e509d702a3dce1"></a>
@@ -173,7 +164,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef void(* AuSignalHandler) (int signum)</td>
+          <td class="memname">typedef void(* AuSignalHandler) (<a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> signum)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -249,8 +240,8 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
-<a id="ab8919beddd8dd26f866976a13f848a5c" name="ab8919beddd8dd26f866976a13f848a5c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab8919beddd8dd26f866976a13f848a5c">&#9670;&#160;</a></span>AuAllocSignal()</h2>
+<a id="a18372537c6db3cdda033052ef5b6a781" name="a18372537c6db3cdda033052ef5b6a781"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18372537c6db3cdda033052ef5b6a781">&#9670;&#160;</a></span>AuAllocSignal()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -259,14 +250,14 @@ Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">int AuAllocSignal </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> AuAllocSignal </td>
           <td>(</td>
-          <td class="paramtype">AA64Thread *</td>          <td class="paramname"><span class="paramname"><em>thr</em></span>, </td>
+          <td class="paramtype"><a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *</td>          <td class="paramname"><span class="paramname"><em>thr</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>signum</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>signum</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -296,8 +287,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="af66d3c1feab0c89c1332a0d11f75b185" name="af66d3c1feab0c89c1332a0d11f75b185"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af66d3c1feab0c89c1332a0d11f75b185">&#9670;&#160;</a></span>AuSignalDeliver()</h2>
+<a id="a513f00baa040373c872f4df4d979a9d8" name="a513f00baa040373c872f4df4d979a9d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a513f00baa040373c872f4df4d979a9d8">&#9670;&#160;</a></span>AuSignalDeliver()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -308,7 +299,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> AuSignalDeliver </td>
           <td>(</td>
-          <td class="paramtype">AA64Thread *</td>          <td class="paramname"><span class="paramname"><em>current_thread</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *</td>          <td class="paramname"><span class="paramname"><em>current_thread</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -329,8 +320,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a1863f8f709feebc9c78500fb7135e653" name="a1863f8f709feebc9c78500fb7135e653"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1863f8f709feebc9c78500fb7135e653">&#9670;&#160;</a></span>AuSignalDispatch()</h2>
+<a id="a86fd472fcaf7b5a9d248af0a2fd393f5" name="a86fd472fcaf7b5a9d248af0a2fd393f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a86fd472fcaf7b5a9d248af0a2fd393f5">&#9670;&#160;</a></span>AuSignalDispatch()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -339,9 +330,9 @@ Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">int AuSignalDispatch </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> AuSignalDispatch </td>
           <td>(</td>
-          <td class="paramtype">AA64Thread *</td>          <td class="paramname"><span class="paramname"><em>thr</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *</td>          <td class="paramname"><span class="paramname"><em>thr</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -362,8 +353,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="abc48a2c1b61293da94e135cc17d26e00" name="abc48a2c1b61293da94e135cc17d26e00"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abc48a2c1b61293da94e135cc17d26e00">&#9670;&#160;</a></span>AuSignalInitializeTrampoline()</h2>
+<a id="a3c09b5a5e976c015ea67f52da5b9395c" name="a3c09b5a5e976c015ea67f52da5b9395c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c09b5a5e976c015ea67f52da5b9395c">&#9670;&#160;</a></span>AuSignalInitializeTrampoline()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -374,7 +365,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname">void AuSignalInitializeTrampoline </td>
           <td>(</td>
-          <td class="paramtype">AA64Thread *</td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *</td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>

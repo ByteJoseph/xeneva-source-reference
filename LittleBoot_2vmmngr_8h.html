@@ -134,15 +134,47 @@ Macros</h2></td></tr>
 <tr class="memitem:a987eb4adc0ab7dba66bb0249d7772eed" id="r_a987eb4adc0ab7dba66bb0249d7772eed"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a987eb4adc0ab7dba66bb0249d7772eed">PTE_SH_NONE</a>&#160;&#160;&#160;(0 &lt;&lt; 8)</td></tr>
 <tr class="memitem:a980650b12d5c6ab3e842586f4b13767c" id="r_a980650b12d5c6ab3e842586f4b13767c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a980650b12d5c6ab3e842586f4b13767c">PTE_DEVICE</a>&#160;&#160;&#160;<a class="el" href="BaseHdr_2Mm_2vmmngr_8h.html#ab2286eb72eeae5deeac73dfed92947b7">PTE_ATTR_IDX_0</a></td></tr>
 <tr class="memitem:ab9f19ca09cf9a9ff285fdc980f4b190d" id="r_ab9f19ca09cf9a9ff285fdc980f4b190d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab9f19ca09cf9a9ff285fdc980f4b190d">PTE_NORMAL</a>&#160;&#160;&#160;<a class="el" href="BaseHdr_2Mm_2vmmngr_8h.html#a9efb63079a9c6d8e3c7b7c074f06ccc7">PTE_ATTR_IDX_1</a></td></tr>
+<tr class="memitem:a1ec0e1e29bf7605a5a7f31381ec67c60" id="r_a1ec0e1e29bf7605a5a7f31381ec67c60"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1ec0e1e29bf7605a5a7f31381ec67c60">LB_DIRECT_MAP_BASE</a>&#160;&#160;&#160;0xFFFF800000000000ULL</td></tr>
+<tr class="memitem:ae065afb712eaf30af4c4b42bad325359" id="r_ae065afb712eaf30af4c4b42bad325359"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae065afb712eaf30af4c4b42bad325359">LB_DIRECT_MAP_SIZE</a>&#160;&#160;&#160;0x80000000ULL</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a6773ad26f47f07d5c57cc167b5179e50" id="r_a6773ad26f47f07d5c57cc167b5179e50"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6773ad26f47f07d5c57cc167b5179e50">LBPagingInitialize</a> ()</td></tr>
+<tr class="memitem:a9c932f152d37911073ca18acae403f29" id="r_a9c932f152d37911073ca18acae403f29"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c932f152d37911073ca18acae403f29">LBPagingInitialize</a> (<a class="el" href="structmemory__region__t.html">memory_region_t</a> *ram, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> ram_count)</td></tr>
+<tr class="memitem:ad9bd11111ab5dd0b078644a272e09262" id="r_ad9bd11111ab5dd0b078644a272e09262"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad9bd11111ab5dd0b078644a272e09262">LBCacheSyncICache</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> start, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> <a class="el" href="littleboot_8c.html#af4f810c521bcfd87215d3007005a8325">end</a>)</td></tr>
+<tr class="memitem:aa06febe0346aea15301829a233fc10c1" id="r_aa06febe0346aea15301829a233fc10c1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa06febe0346aea15301829a233fc10c1">LBCacheCleanRange</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> start, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> <a class="el" href="littleboot_8c.html#af4f810c521bcfd87215d3007005a8325">end</a>)</td></tr>
 <tr class="memitem:a4dd38aa3f722445a40ecd18bf4efafcc" id="r_a4dd38aa3f722445a40ecd18bf4efafcc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4dd38aa3f722445a40ecd18bf4efafcc">LBPagingMap</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> virtual, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> physical)</td></tr>
 <tr class="memitem:a5e36434cd9584705a0c6810883d5e8d5" id="r_a5e36434cd9584705a0c6810883d5e8d5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5e36434cd9584705a0c6810883d5e8d5">LBPageTableWalk</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> virtual)</td></tr>
 <tr class="memitem:a957387bdc27e25cd8f313dacc5d7e54a" id="r_a957387bdc27e25cd8f313dacc5d7e54a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a957387bdc27e25cd8f313dacc5d7e54a">LBPagingFree</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> virt_addr, <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> free_physical)</td></tr>
 </table>
 <a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
+<a id="a1ec0e1e29bf7605a5a7f31381ec67c60" name="a1ec0e1e29bf7605a5a7f31381ec67c60"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ec0e1e29bf7605a5a7f31381ec67c60">&#9670;&#160;</a></span>LB_DIRECT_MAP_BASE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_DIRECT_MAP_BASE&#160;&#160;&#160;0xFFFF800000000000ULL</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae065afb712eaf30af4c4b42bad325359" name="ae065afb712eaf30af4c4b42bad325359"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae065afb712eaf30af4c4b42bad325359">&#9670;&#160;</a></span>LB_DIRECT_MAP_SIZE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_DIRECT_MAP_SIZE&#160;&#160;&#160;0x80000000ULL</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a997b65de6cc7f68e8022249bdca05004" name="a997b65de6cc7f68e8022249bdca05004"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a997b65de6cc7f68e8022249bdca05004">&#9670;&#160;</a></span>PTE_AF</h2>
 
@@ -306,6 +338,64 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="aa06febe0346aea15301829a233fc10c1" name="aa06febe0346aea15301829a233fc10c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa06febe0346aea15301829a233fc10c1">&#9670;&#160;</a></span>LBCacheCleanRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void LBCacheCleanRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>start</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>end</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad9bd11111ab5dd0b078644a272e09262" name="ad9bd11111ab5dd0b078644a272e09262"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9bd11111ab5dd0b078644a272e09262">&#9670;&#160;</a></span>LBCacheSyncICache()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void LBCacheSyncICache </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>start</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>end</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a5e36434cd9584705a0c6810883d5e8d5" name="a5e36434cd9584705a0c6810883d5e8d5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5e36434cd9584705a0c6810883d5e8d5">&#9670;&#160;</a></span>LBPageTableWalk()</h2>
 
@@ -360,8 +450,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a6773ad26f47f07d5c57cc167b5179e50" name="a6773ad26f47f07d5c57cc167b5179e50"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6773ad26f47f07d5c57cc167b5179e50">&#9670;&#160;</a></span>LBPagingInitialize()</h2>
+<a id="a9c932f152d37911073ca18acae403f29" name="a9c932f152d37911073ca18acae403f29"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c932f152d37911073ca18acae403f29">&#9670;&#160;</a></span>LBPagingInitialize()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -372,8 +462,12 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname">void LBPagingInitialize </td>
           <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="structmemory__region__t.html">memory_region_t</a> *</td>          <td class="paramname"><span class="paramname"><em>ram</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>ram_count</em></span>&#160;)</td>
         </tr>
       </table>
   </td>

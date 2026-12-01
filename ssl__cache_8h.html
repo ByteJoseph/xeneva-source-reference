@@ -323,13 +323,13 @@ Typedefs</h2></td></tr>
 Functions</h2></td></tr>
 <tr class="memitem:a90886fd9ad56471c5ebaed2e05086cd5" id="r_a90886fd9ad56471c5ebaed2e05086cd5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a90886fd9ad56471c5ebaed2e05086cd5">mbedtls_ssl_cache_init</a> (<a class="el" href="structmbedtls__ssl__cache__context.html">mbedtls_ssl_cache_context</a> *cache)</td></tr>
 <tr class="memdesc:a90886fd9ad56471c5ebaed2e05086cd5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize an SSL cache context.  <br /></td></tr>
-<tr class="memitem:a9b8d1a4920c468e41611e7f2b5828d1c" id="r_a9b8d1a4920c468e41611e7f2b5828d1c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b8d1a4920c468e41611e7f2b5828d1c">mbedtls_ssl_cache_get</a> (void *<a class="el" href="kthread_8h.html#a735984d41155bc1032e09bece8f8d66d">data</a>, unsigned char <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> *session_id, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> session_id_len, <a class="el" href="structmbedtls__ssl__session.html">mbedtls_ssl_session</a> *session)</td></tr>
+<tr class="memitem:a9b8d1a4920c468e41611e7f2b5828d1c" id="r_a9b8d1a4920c468e41611e7f2b5828d1c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b8d1a4920c468e41611e7f2b5828d1c">mbedtls_ssl_cache_get</a> (void *<a class="el" href="kthread_8h.html#a735984d41155bc1032e09bece8f8d66d">data</a>, unsigned char <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> *session_id, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> session_id_len, <a class="el" href="structmbedtls__ssl__session.html">mbedtls_ssl_session</a> *session)</td></tr>
 <tr class="memdesc:a9b8d1a4920c468e41611e7f2b5828d1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cache get callback implementation (Thread-safe if MBEDTLS_THREADING_C is enabled).  <br /></td></tr>
-<tr class="memitem:a43f93b715cb9ddb2543b44e691dc0569" id="r_a43f93b715cb9ddb2543b44e691dc0569"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a43f93b715cb9ddb2543b44e691dc0569">mbedtls_ssl_cache_set</a> (void *<a class="el" href="kthread_8h.html#a735984d41155bc1032e09bece8f8d66d">data</a>, unsigned char <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> *session_id, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> session_id_len, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="structmbedtls__ssl__session.html">mbedtls_ssl_session</a> *session)</td></tr>
+<tr class="memitem:a43f93b715cb9ddb2543b44e691dc0569" id="r_a43f93b715cb9ddb2543b44e691dc0569"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a43f93b715cb9ddb2543b44e691dc0569">mbedtls_ssl_cache_set</a> (void *<a class="el" href="kthread_8h.html#a735984d41155bc1032e09bece8f8d66d">data</a>, unsigned char <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> *session_id, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> session_id_len, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="structmbedtls__ssl__session.html">mbedtls_ssl_session</a> *session)</td></tr>
 <tr class="memdesc:a43f93b715cb9ddb2543b44e691dc0569"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cache set callback implementation (Thread-safe if MBEDTLS_THREADING_C is enabled).  <br /></td></tr>
-<tr class="memitem:a56612b99754a20b04bb93c4c7361bea6" id="r_a56612b99754a20b04bb93c4c7361bea6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a56612b99754a20b04bb93c4c7361bea6">mbedtls_ssl_cache_remove</a> (void *<a class="el" href="kthread_8h.html#a735984d41155bc1032e09bece8f8d66d">data</a>, unsigned char <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> *session_id, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> session_id_len)</td></tr>
+<tr class="memitem:a56612b99754a20b04bb93c4c7361bea6" id="r_a56612b99754a20b04bb93c4c7361bea6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a56612b99754a20b04bb93c4c7361bea6">mbedtls_ssl_cache_remove</a> (void *<a class="el" href="kthread_8h.html#a735984d41155bc1032e09bece8f8d66d">data</a>, unsigned char <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> *session_id, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> session_id_len)</td></tr>
 <tr class="memdesc:a56612b99754a20b04bb93c4c7361bea6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the cache entry by the session ID (Thread-safe if MBEDTLS_THREADING_C is enabled).  <br /></td></tr>
-<tr class="memitem:abc39c23cf3f791359104d9094bd9cf6f" id="r_abc39c23cf3f791359104d9094bd9cf6f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc39c23cf3f791359104d9094bd9cf6f">mbedtls_ssl_cache_set_max_entries</a> (<a class="el" href="structmbedtls__ssl__cache__context.html">mbedtls_ssl_cache_context</a> *cache, int <a class="el" href="minmax_8h.html#affe776513b24d84b39af8ab0930fef7f">max</a>)</td></tr>
+<tr class="memitem:abc39c23cf3f791359104d9094bd9cf6f" id="r_abc39c23cf3f791359104d9094bd9cf6f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc39c23cf3f791359104d9094bd9cf6f">mbedtls_ssl_cache_set_max_entries</a> (<a class="el" href="structmbedtls__ssl__cache__context.html">mbedtls_ssl_cache_context</a> *cache, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="minmax_8h.html#affe776513b24d84b39af8ab0930fef7f">max</a>)</td></tr>
 <tr class="memdesc:abc39c23cf3f791359104d9094bd9cf6f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the maximum number of cache entries (Default: MBEDTLS_SSL_CACHE_DEFAULT_MAX_ENTRIES (50)).  <br /></td></tr>
 <tr class="memitem:a93a35f5cd109f9d698bfac659905c0d8" id="r_a93a35f5cd109f9d698bfac659905c0d8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a93a35f5cd109f9d698bfac659905c0d8">mbedtls_ssl_cache_free</a> (<a class="el" href="structmbedtls__ssl__cache__context.html">mbedtls_ssl_cache_context</a> *cache)</td></tr>
 <tr class="memdesc:a93a35f5cd109f9d698bfac659905c0d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Free referenced items in a cache context and clear memory.  <br /></td></tr>
@@ -429,7 +429,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int mbedtls_ssl_cache_get </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> mbedtls_ssl_cache_get </td>
           <td>(</td>
           <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
         </tr>
@@ -499,7 +499,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int mbedtls_ssl_cache_remove </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> mbedtls_ssl_cache_remove </td>
           <td>(</td>
           <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
         </tr>
@@ -538,7 +538,7 @@ A negative error code on failure. </dd></dl>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int mbedtls_ssl_cache_set </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> mbedtls_ssl_cache_set </td>
           <td>(</td>
           <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
         </tr>
@@ -590,7 +590,7 @@ A negative error code on failure. </dd></dl>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>max</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>max</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">

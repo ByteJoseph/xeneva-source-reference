@@ -1,6 +1,8 @@
 var Process_2XEShell_2main_8cpp =
 [
+    [ "_xesh_init_request_", "struct__xesh__init__request__.html", "struct__xesh__init__request__" ],
     [ "XS_PARENT_MAX_FD", "Process_2XEShell_2main_8cpp.html#a8311141a7c37b28be852f0d7a00bd7b2", null ],
+    [ "XEShellInitRequest", "Process_2XEShell_2main_8cpp.html#aaeffc5c71255aa4567d80716b0485698", null ],
     [ "_term_handle_posix", "Process_2XEShell_2main_8cpp.html#a92c30ea7787edcd0da357785711871d2", null ],
     [ "main", "Process_2XEShell_2main_8cpp.html#a41bd65b248cf89c7666604794e3628a6", null ],
     [ "XEShellCD", "Process_2XEShell_2main_8cpp.html#aac3f1a55401a041df2872c889b6ff182", null ],

@@ -16,7 +16,6 @@ var x86__64__sched_8h =
     [ "AuSyscallParam", "x86__64__sched_8h.html#a5a808bdb1c740d35cb81d85bc6234254", null ],
     [ "AuThread", "x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911", null ],
     [ "AuThreadFrame", "x86__64__sched_8h.html#a179e5ed95e9dfeb1b1e79cbf3df3d675", null ],
-    [ "AuUserEntry", "x86__64__sched_8h.html#a961121dc5c326ea5b25d961f8b34c32e", null ],
     [ "SignalQueue", "x86__64__sched_8h.html#af9b9148127f1e026ba1757aba47be398", null ],
     [ "AuBlockThread", "x86__64__sched_8h.html#aabb23c4af95f7df8c337e8942217ff83", null ],
     [ "AuCreateKthread", "x86__64__sched_8h.html#afb18426a191ec41e6dcdbca50d40f17c", null ],

@@ -37,5 +37,6 @@ var searchData=
   ['kref_2eh_34',['kref.h',['../kref_8h.html',1,'']]],
   ['kstrtox_2eh_35',['kstrtox.h',['../kstrtox_8h.html',1,'']]],
   ['kthread_2eh_36',['kthread.h',['../kthread_8h.html',1,'']]],
-  ['ktime_2eh_37',['ktime.h',['../ktime_8h.html',1,'']]]
+  ['ktime_2eh_37',['ktime.h',['../ktime_8h.html',1,'']]],
+  ['kxhci_2ecpp_38',['kxhci.cpp',['../kxhci_8cpp.html',1,'']]]
 ];

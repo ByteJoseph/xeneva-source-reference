@@ -10,6 +10,7 @@ var structmalloc__state =
     [ "magic", "structmalloc__state.html#ac19e13bf018dc22419c38d8cbe839b62", null ],
     [ "max_footprint", "structmalloc__state.html#ac5c720358079598dfb5d699124e761c8", null ],
     [ "mflags", "structmalloc__state.html#a44ff83ca07796cad96f2289471c88d2d", null ],
+    [ "mutex", "structmalloc__state.html#aafbde3a2fbb7df9480eb14521e5624da", null ],
     [ "release_checks", "structmalloc__state.html#af2afbe4faf64185994d9c10cef2e0a3a", null ],
     [ "seg", "structmalloc__state.html#a899c69eca79f165b03913063a93d973a", null ],
     [ "smallbins", "structmalloc__state.html#a8dfd4fb1761196e55ed781f45e9b17ae", null ],

@@ -131,6 +131,11 @@ Include dependency graph for littleboot.c:</div>
 </map>
 </div>
 </div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:lb_5Frange_5Ft" id="r_lb_5Frange_5Ft"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structlb__range__t.html">lb_range_t</a></td></tr>
+<tr class="memitem:lb_5Fframebuffer_5Ft" id="r_lb_5Fframebuffer_5Ft"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structlb__framebuffer__t.html">lb_framebuffer_t</a></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
 <tr class="memitem:ac41f041a8512e2429fbf7a4954c36e89" id="r_ac41f041a8512e2429fbf7a4954c36e89"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac41f041a8512e2429fbf7a4954c36e89">MBOX_REQUEST</a>&#160;&#160;&#160;0</td></tr>
@@ -146,45 +151,342 @@ Macros</h2></td></tr>
 <tr class="memitem:a0b965669e32598f562bdbd53b66bc7d0" id="r_a0b965669e32598f562bdbd53b66bc7d0"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0b965669e32598f562bdbd53b66bc7d0">MBOX_TAG_GETSERIAL</a>&#160;&#160;&#160;0x1004</td></tr>
 <tr class="memitem:a690dee3b50b9b223a8b4d6246e572ad1" id="r_a690dee3b50b9b223a8b4d6246e572ad1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a690dee3b50b9b223a8b4d6246e572ad1">MBOX_TAG_SETCLKRATE</a>&#160;&#160;&#160;0x38002</td></tr>
 <tr class="memitem:a1b25a47e90c10169ee9f5782c5d8eafe" id="r_a1b25a47e90c10169ee9f5782c5d8eafe"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1b25a47e90c10169ee9f5782c5d8eafe">MBOX_TAG_LAST</a>&#160;&#160;&#160;0</td></tr>
-<tr class="memitem:aef072d78ad402062d2963764502b99f9" id="r_aef072d78ad402062d2963764502b99f9"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>&#160;&#160;&#160;(<a class="el" href="BaseHdr_2Mm_2vmmngr_8h.html#ace116e164b8e667f7fc36a49ce5fae53">MMIO_BASE</a>+0x0000B880)</td></tr>
-<tr class="memitem:abf244f1afdc6909b750da00edcbff1db" id="r_abf244f1afdc6909b750da00edcbff1db"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf244f1afdc6909b750da00edcbff1db">MBOX_READ</a>&#160;&#160;&#160;((volatile unsigned int*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x0))</td></tr>
-<tr class="memitem:af3966a635250ff4633d0e6bab004a54f" id="r_af3966a635250ff4633d0e6bab004a54f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af3966a635250ff4633d0e6bab004a54f">MBOX_POLL</a>&#160;&#160;&#160;((volatile unsigned int*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x10))</td></tr>
-<tr class="memitem:a78984e622031d7676098007d6410a70f" id="r_a78984e622031d7676098007d6410a70f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a78984e622031d7676098007d6410a70f">MBOX_SENDER</a>&#160;&#160;&#160;((volatile unsigned int*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x14))</td></tr>
-<tr class="memitem:a251d3f9896f351c3aa4a19b807bfaabc" id="r_a251d3f9896f351c3aa4a19b807bfaabc"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a251d3f9896f351c3aa4a19b807bfaabc">MBOX_STATUS</a>&#160;&#160;&#160;((volatile unsigned int*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x18))</td></tr>
-<tr class="memitem:aafc47e76a66e974579df046808470b7a" id="r_aafc47e76a66e974579df046808470b7a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aafc47e76a66e974579df046808470b7a">MBOX_CONFIG</a>&#160;&#160;&#160;((volatile unsigned int*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x1C))</td></tr>
-<tr class="memitem:a804836596dfb07efb149678b1b0a6117" id="r_a804836596dfb07efb149678b1b0a6117"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a804836596dfb07efb149678b1b0a6117">MBOX_WRITE</a>&#160;&#160;&#160;((volatile unsigned int*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x20))</td></tr>
+<tr class="memitem:aef072d78ad402062d2963764502b99f9" id="r_aef072d78ad402062d2963764502b99f9"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>&#160;&#160;&#160;<a class="el" href="littleboot_8h.html#a0439a314b2ab2801c5b38b9f7695ffbf">LB_MBOX_BASE</a></td></tr>
+<tr class="memitem:abf244f1afdc6909b750da00edcbff1db" id="r_abf244f1afdc6909b750da00edcbff1db"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf244f1afdc6909b750da00edcbff1db">MBOX_READ</a>&#160;&#160;&#160;((volatile unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x0))</td></tr>
+<tr class="memitem:af3966a635250ff4633d0e6bab004a54f" id="r_af3966a635250ff4633d0e6bab004a54f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af3966a635250ff4633d0e6bab004a54f">MBOX_POLL</a>&#160;&#160;&#160;((volatile unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x10))</td></tr>
+<tr class="memitem:a78984e622031d7676098007d6410a70f" id="r_a78984e622031d7676098007d6410a70f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a78984e622031d7676098007d6410a70f">MBOX_SENDER</a>&#160;&#160;&#160;((volatile unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x14))</td></tr>
+<tr class="memitem:a251d3f9896f351c3aa4a19b807bfaabc" id="r_a251d3f9896f351c3aa4a19b807bfaabc"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a251d3f9896f351c3aa4a19b807bfaabc">MBOX_STATUS</a>&#160;&#160;&#160;((volatile unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x18))</td></tr>
+<tr class="memitem:aafc47e76a66e974579df046808470b7a" id="r_aafc47e76a66e974579df046808470b7a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aafc47e76a66e974579df046808470b7a">MBOX_CONFIG</a>&#160;&#160;&#160;((volatile unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x1C))</td></tr>
+<tr class="memitem:a804836596dfb07efb149678b1b0a6117" id="r_a804836596dfb07efb149678b1b0a6117"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a804836596dfb07efb149678b1b0a6117">MBOX_WRITE</a>&#160;&#160;&#160;((volatile unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x20))</td></tr>
 <tr class="memitem:abf36e35b80c1d7394ced46aad2bc269e" id="r_abf36e35b80c1d7394ced46aad2bc269e"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf36e35b80c1d7394ced46aad2bc269e">MBOX_RESPONSE</a>&#160;&#160;&#160;0x80000000</td></tr>
 <tr class="memitem:a4053086ab1d7d2d0be58688faf32ddc7" id="r_a4053086ab1d7d2d0be58688faf32ddc7"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4053086ab1d7d2d0be58688faf32ddc7">MBOX_FULL</a>&#160;&#160;&#160;0x80000000</td></tr>
 <tr class="memitem:a7c265d9e6b4686f85fcc73aa40394d03" id="r_a7c265d9e6b4686f85fcc73aa40394d03"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c265d9e6b4686f85fcc73aa40394d03">MBOX_EMPTY</a>&#160;&#160;&#160;0x40000000</td></tr>
+<tr class="memitem:a3cff2d16a8c3de5b64819700e7718a57" id="r_a3cff2d16a8c3de5b64819700e7718a57"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3cff2d16a8c3de5b64819700e7718a57">MBOX_TAG_GETCLKRATE</a>&#160;&#160;&#160;0x30002</td></tr>
+<tr class="memitem:a5a727f89a268b0c955ad8654eae76e17" id="r_a5a727f89a268b0c955ad8654eae76e17"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5a727f89a268b0c955ad8654eae76e17">MBOX_CLOCK_CORE</a>&#160;&#160;&#160;4</td></tr>
+<tr class="memitem:abce3fa748ba8c352ab18636e807cbe61" id="r_abce3fa748ba8c352ab18636e807cbe61"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abce3fa748ba8c352ab18636e807cbe61">LB_CONSOLE_BAUD</a>&#160;&#160;&#160;115200</td></tr>
+<tr class="memitem:ac004e9c4a6e67b5a1e45cca40db501f7" id="r_ac004e9c4a6e67b5a1e45cca40db501f7"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac004e9c4a6e67b5a1e45cca40db501f7">LB_MAX_RAM_RANGES</a>&#160;&#160;&#160;8</td></tr>
+<tr class="memitem:a51837f1e2afd18ae9e57d7aa5bec026c" id="r_a51837f1e2afd18ae9e57d7aa5bec026c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a51837f1e2afd18ae9e57d7aa5bec026c">LB_MAX_DTB_RESERVED</a>&#160;&#160;&#160;16</td></tr>
+<tr class="memitem:a01b50610a0465f88d6d9420cfd871c98" id="r_a01b50610a0465f88d6d9420cfd871c98"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a01b50610a0465f88d6d9420cfd871c98">LB_PAGE_ALIGN_DOWN</a>(x)</td></tr>
+<tr class="memitem:a347dc7124ab887e148bd0bf51e104ee8" id="r_a347dc7124ab887e148bd0bf51e104ee8"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a347dc7124ab887e148bd0bf51e104ee8">LB_PAGE_ALIGN_UP</a>(x)</td></tr>
+<tr class="memitem:a36a080006f63bf27c237d2fa31b62d71" id="r_a36a080006f63bf27c237d2fa31b62d71"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a36a080006f63bf27c237d2fa31b62d71">LB_BLOCK_ALIGN_DOWN</a>(x)</td></tr>
+<tr class="memitem:a30b07a2eebfadb63fe8385c7f6553eb0" id="r_a30b07a2eebfadb63fe8385c7f6553eb0"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a30b07a2eebfadb63fe8385c7f6553eb0">LB_BLOCK_ALIGN_UP</a>(x)</td></tr>
+<tr class="memitem:ab8eace959fa7f5d3c482e45e6b3d5440" id="r_ab8eace959fa7f5d3c482e45e6b3d5440"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab8eace959fa7f5d3c482e45e6b3d5440">LB_MAX_RESERVED</a>&#160;&#160;&#160;(5 + <a class="el" href="#a51837f1e2afd18ae9e57d7aa5bec026c">LB_MAX_DTB_RESERVED</a>)</td></tr>
+<tr class="memitem:ad63fe96f6499a742cefaa857a896b6e5" id="r_ad63fe96f6499a742cefaa857a896b6e5"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad63fe96f6499a742cefaa857a896b6e5">MBOX_TAG_SET_PHYS_WH</a>&#160;&#160;&#160;0x48003</td></tr>
+<tr class="memitem:a61a50d43439fd75b2b261023ea0697bc" id="r_a61a50d43439fd75b2b261023ea0697bc"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a61a50d43439fd75b2b261023ea0697bc">MBOX_TAG_SET_VIRT_WH</a>&#160;&#160;&#160;0x48004</td></tr>
+<tr class="memitem:a202e64e3dea5da5500f76bef0ff92e6e" id="r_a202e64e3dea5da5500f76bef0ff92e6e"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a202e64e3dea5da5500f76bef0ff92e6e">MBOX_TAG_SET_DEPTH</a>&#160;&#160;&#160;0x48005</td></tr>
+<tr class="memitem:a526a8833fb83d7443014b0af21d91e24" id="r_a526a8833fb83d7443014b0af21d91e24"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a526a8833fb83d7443014b0af21d91e24">MBOX_TAG_SET_PIXEL_ORDER</a>&#160;&#160;&#160;0x48006</td></tr>
+<tr class="memitem:aeb1bee8e39542e386a08dbf482b87c7f" id="r_aeb1bee8e39542e386a08dbf482b87c7f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeb1bee8e39542e386a08dbf482b87c7f">MBOX_TAG_SET_VIRT_OFFSET</a>&#160;&#160;&#160;0x48009</td></tr>
+<tr class="memitem:a073f915d5c6a7f9087a4872272d83f7a" id="r_a073f915d5c6a7f9087a4872272d83f7a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a073f915d5c6a7f9087a4872272d83f7a">MBOX_TAG_ALLOCATE_BUFFER</a>&#160;&#160;&#160;0x40001</td></tr>
+<tr class="memitem:a489aac050ddbad78fbd96aebfb4a9cf9" id="r_a489aac050ddbad78fbd96aebfb4a9cf9"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a489aac050ddbad78fbd96aebfb4a9cf9">MBOX_TAG_GET_PITCH</a>&#160;&#160;&#160;0x40008</td></tr>
+<tr class="memitem:ac96e3a536808f02bfa7fce40bf80a330" id="r_ac96e3a536808f02bfa7fce40bf80a330"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac96e3a536808f02bfa7fce40bf80a330">LB_FB_WIDTH</a>&#160;&#160;&#160;1024</td></tr>
+<tr class="memitem:ae44cd971625ec1a5a4d312b5b1419ce2" id="r_ae44cd971625ec1a5a4d312b5b1419ce2"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae44cd971625ec1a5a4d312b5b1419ce2">LB_FB_HEIGHT</a>&#160;&#160;&#160;768</td></tr>
+<tr class="memitem:a7a19280c209b4f49a88a43284debba66" id="r_a7a19280c209b4f49a88a43284debba66"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7a19280c209b4f49a88a43284debba66">MBOX_TAG_GET_PHYS_WH</a>&#160;&#160;&#160;0x40003</td></tr>
+<tr class="memitem:a604fb8ec2a9e9c361f6c3dc07b2c90d0" id="r_a604fb8ec2a9e9c361f6c3dc07b2c90d0"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a604fb8ec2a9e9c361f6c3dc07b2c90d0">LB_DIAG_BLOCK_W</a>&#160;&#160;&#160;40</td></tr>
+<tr class="memitem:af071233d2eec65f47dcf8e5548ed9796" id="r_af071233d2eec65f47dcf8e5548ed9796"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af071233d2eec65f47dcf8e5548ed9796">LB_DIAG_GAP</a>&#160;&#160;&#160;6</td></tr>
+<tr class="memitem:a5e82a61156fcafc3d097aaf952a86506" id="r_a5e82a61156fcafc3d097aaf952a86506"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5e82a61156fcafc3d097aaf952a86506">LB_DIAG_ROWS</a>&#160;&#160;&#160;16</td></tr>
+<tr class="memitem:a3b4b1a5a2fe0001dc4e541e7c7d656b0" id="r_a3b4b1a5a2fe0001dc4e541e7c7d656b0"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3b4b1a5a2fe0001dc4e541e7c7d656b0">LB_DIAG_VA</a>&#160;&#160;&#160;0xFFFF900000000000ULL</td></tr>
+<tr class="memitem:a7084d90b9d2082eae529e643d40d0a01" id="r_a7084d90b9d2082eae529e643d40d0a01"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7084d90b9d2082eae529e643d40d0a01">LB_DIAG_FB_OK</a>&#160;&#160;&#160;1   /* blue  -- framebuffer allocated */</td></tr>
+<tr class="memitem:acdd2be472aea492c1ca94db7acfa8db1" id="r_acdd2be472aea492c1ca94db7acfa8db1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acdd2be472aea492c1ca94db7acfa8db1">LB_DIAG_MMU_ON</a>&#160;&#160;&#160;2   /* cyan  -- <a class="el" href="structpage.html">page</a> tables live */</td></tr>
+<tr class="memitem:af518fd320e67a15bc3b7c5846a1180f1" id="r_af518fd320e67a15bc3b7c5846a1180f1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af518fd320e67a15bc3b7c5846a1180f1">LB_DIAG_KERNEL</a>&#160;&#160;&#160;3   /* green -- xnkrnl.exe loaded */</td></tr>
+<tr class="memitem:a0d1f54a89365d3784491b1aac7d7d3ec" id="r_a0d1f54a89365d3784491b1aac7d7d3ec"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0d1f54a89365d3784491b1aac7d7d3ec">LB_DIAG_JUMP</a>&#160;&#160;&#160;4   /* white -- entering the kernel */</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a8cc6c2c5dacb126c55b0c3aa9dd0e552" id="r_a8cc6c2c5dacb126c55b0c3aa9dd0e552"><td class="memItemLeft" align="right" valign="top">volatile unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8cc6c2c5dacb126c55b0c3aa9dd0e552">__attribute__</a> ((aligned(16)))</td></tr>
+<tr class="memitem:a8cc6c2c5dacb126c55b0c3aa9dd0e552" id="r_a8cc6c2c5dacb126c55b0c3aa9dd0e552"><td class="memItemLeft" align="right" valign="top">volatile unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8cc6c2c5dacb126c55b0c3aa9dd0e552">__attribute__</a> ((aligned(16)))</td></tr>
 <tr class="memitem:a71987ae99bc1300a296276c480e4bb11" id="r_a71987ae99bc1300a296276c480e4bb11"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a71987ae99bc1300a296276c480e4bb11">LBUartInit</a> ()</td></tr>
 <tr class="memitem:adb7f782e19b3938d8b5f87dc7eed2213" id="r_adb7f782e19b3938d8b5f87dc7eed2213"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adb7f782e19b3938d8b5f87dc7eed2213">LBUartPutc</a> (char c)</td></tr>
-<tr class="memitem:a2ede658e1a1807c49b50dea237985c04" id="r_a2ede658e1a1807c49b50dea237985c04"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2ede658e1a1807c49b50dea237985c04">LBUartPutString</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *s)</td></tr>
+<tr class="memitem:a2ede658e1a1807c49b50dea237985c04" id="r_a2ede658e1a1807c49b50dea237985c04"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2ede658e1a1807c49b50dea237985c04">LBUartPutString</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *<a class="el" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a>)</td></tr>
 <tr class="memitem:a4e80ff31dab274552dda141abf748153" id="r_a4e80ff31dab274552dda141abf748153"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4e80ff31dab274552dda141abf748153">LBUartPrintHex</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> val)</td></tr>
 <tr class="memitem:ad64a0c408acb1758696362dbb9b3d2d9" id="r_ad64a0c408acb1758696362dbb9b3d2d9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad64a0c408acb1758696362dbb9b3d2d9">LBUartPrintInt</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> value)</td></tr>
-<tr class="memitem:a930605040ebb185d4db79938c74fabc0" id="r_a930605040ebb185d4db79938c74fabc0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a930605040ebb185d4db79938c74fabc0">subtract_resv</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> start, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> <a class="el" href="#af4f810c521bcfd87215d3007005a8325">end</a>, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> resvstart, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> resvend)</td></tr>
-<tr class="memitem:a55f18261a8622a41c916af90745e62e7" id="r_a55f18261a8622a41c916af90745e62e7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a55f18261a8622a41c916af90745e62e7">LBSubtractRegion</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> <a class="el" href="#aeae852f44f2b617e15b028ad84cd8355">mem_base</a>, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> <a class="el" href="#a05a2529f5c7b4f1040231c6539c20b15">mem_end</a>, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> regionStart, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> regionEnd)</td></tr>
 <tr class="memitem:a30eb41a93632469da34a745556b28d76" id="r_a30eb41a93632469da34a745556b28d76"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a30eb41a93632469da34a745556b28d76">LBInitializeMemoryMap</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> dtb)</td></tr>
+<tr class="memitem:a1ba6f7c40a3982617ff4bf5795fc0b4c" id="r_a1ba6f7c40a3982617ff4bf5795fc0b4c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1ba6f7c40a3982617ff4bf5795fc0b4c">LBGetDisplaySize</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *width, <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *height)</td></tr>
+<tr class="memitem:ad2753a30ddf2f2be36c6ae3bf9514958" id="r_ad2753a30ddf2f2be36c6ae3bf9514958"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad2753a30ddf2f2be36c6ae3bf9514958">LBFramebufferInitialize</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> width, <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> height)</td></tr>
+<tr class="memitem:aba672f9923d01eba533e3c12a6fc7b31" id="r_aba672f9923d01eba533e3c12a6fc7b31"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aba672f9923d01eba533e3c12a6fc7b31">LBDiagFail</a> ()</td></tr>
 <tr class="memitem:a3c75e4d6d18961dd563e46ef940b32c3" id="r_a3c75e4d6d18961dd563e46ef940b32c3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3c75e4d6d18961dd563e46ef940b32c3">LBExitEL2</a> ()</td></tr>
 <tr class="memitem:a73e836c5ad08d7fc1f0b8ade8517dc09" id="r_a73e836c5ad08d7fc1f0b8ade8517dc09"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a73e836c5ad08d7fc1f0b8ade8517dc09">LittleBootMain</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> dtb)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:a95b69b515056cf994f13dc7ae5c953e7" id="r_a95b69b515056cf994f13dc7ae5c953e7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structmemory__region__t.html">memory_region_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a95b69b515056cf994f13dc7ae5c953e7">usable_regions</a> [<a class="el" href="littleboot_8h.html#a8f6f4ad95ec678943ce2d8d7cdda73ec">MAX_MEMORY_REGN</a>]</td></tr>
-<tr class="memitem:a5192eb3bc71bc1423ac028afc382cdd5" id="r_a5192eb3bc71bc1423ac028afc382cdd5"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5192eb3bc71bc1423ac028afc382cdd5">usable_region_count</a> = 0</td></tr>
-<tr class="memitem:a97a1957ec250cc85aef64438a60cf796" id="r_a97a1957ec250cc85aef64438a60cf796"><td class="memItemLeft" align="right" valign="top"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a97a1957ec250cc85aef64438a60cf796">nextStart</a></td></tr>
+<tr class="memitem:a5192eb3bc71bc1423ac028afc382cdd5" id="r_a5192eb3bc71bc1423ac028afc382cdd5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5192eb3bc71bc1423ac028afc382cdd5">usable_region_count</a> = 0</td></tr>
+<tr class="memitem:a6063e42e7da7f333ec570a590dedd9e4" id="r_a6063e42e7da7f333ec570a590dedd9e4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structmemory__region__t.html">memory_region_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6063e42e7da7f333ec570a590dedd9e4">ram_ranges</a> [<a class="el" href="#ac004e9c4a6e67b5a1e45cca40db501f7">LB_MAX_RAM_RANGES</a>]</td></tr>
+<tr class="memitem:afc10ebfbd3ee13eb339e605104c7f6ff" id="r_afc10ebfbd3ee13eb339e605104c7f6ff"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afc10ebfbd3ee13eb339e605104c7f6ff">ram_range_count</a> = 0</td></tr>
 <tr class="memitem:a433fff092567e18c6f92251f275a5bec" id="r_a433fff092567e18c6f92251f275a5bec"><td class="memItemLeft" align="right" valign="top">char&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a433fff092567e18c6f92251f275a5bec">phys</a> []</td></tr>
 <tr class="memitem:af4f810c521bcfd87215d3007005a8325" id="r_af4f810c521bcfd87215d3007005a8325"><td class="memItemLeft" align="right" valign="top">char&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af4f810c521bcfd87215d3007005a8325">end</a> []</td></tr>
-<tr class="memitem:aa05f3e1b64e00ef6ffbedc093f3fb0d2" id="r_aa05f3e1b64e00ef6ffbedc093f3fb0d2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa05f3e1b64e00ef6ffbedc093f3fb0d2">nextIterationStart</a></td></tr>
 <tr class="memitem:abf053266e8dc0aa9d654343d3fbf3245" id="r_abf053266e8dc0aa9d654343d3fbf3245"><td class="memItemLeft" align="right" valign="top"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf053266e8dc0aa9d654343d3fbf3245">pmmngrdata</a> [1024 *1024]</td></tr>
 <tr class="memitem:aeae852f44f2b617e15b028ad84cd8355" id="r_aeae852f44f2b617e15b028ad84cd8355"><td class="memItemLeft" align="right" valign="top"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeae852f44f2b617e15b028ad84cd8355">mem_base</a></td></tr>
 <tr class="memitem:a05a2529f5c7b4f1040231c6539c20b15" id="r_a05a2529f5c7b4f1040231c6539c20b15"><td class="memItemLeft" align="right" valign="top"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a05a2529f5c7b4f1040231c6539c20b15">mem_end</a></td></tr>
 <tr class="memitem:ae177731dc45fab0258bb6f72ebf37785" id="r_ae177731dc45fab0258bb6f72ebf37785"><td class="memItemLeft" align="right" valign="top"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae177731dc45fab0258bb6f72ebf37785">mem_size</a></td></tr>
 </table>
 <a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
+<a id="a36a080006f63bf27c237d2fa31b62d71" name="a36a080006f63bf27c237d2fa31b62d71"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36a080006f63bf27c237d2fa31b62d71">&#9670;&#160;</a></span>LB_BLOCK_ALIGN_DOWN</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_BLOCK_ALIGN_DOWN</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Value:</b><div class="fragment"><div class="line">((x) &amp; ~0x1FFFFFULL)</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a30b07a2eebfadb63fe8385c7f6553eb0" name="a30b07a2eebfadb63fe8385c7f6553eb0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a30b07a2eebfadb63fe8385c7f6553eb0">&#9670;&#160;</a></span>LB_BLOCK_ALIGN_UP</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_BLOCK_ALIGN_UP</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Value:</b><div class="fragment"><div class="line">(((x) + 0x1FFFFFULL) &amp; ~0x1FFFFFULL)</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="abce3fa748ba8c352ab18636e807cbe61" name="abce3fa748ba8c352ab18636e807cbe61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abce3fa748ba8c352ab18636e807cbe61">&#9670;&#160;</a></span>LB_CONSOLE_BAUD</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_CONSOLE_BAUD&#160;&#160;&#160;115200</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a604fb8ec2a9e9c361f6c3dc07b2c90d0" name="a604fb8ec2a9e9c361f6c3dc07b2c90d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a604fb8ec2a9e9c361f6c3dc07b2c90d0">&#9670;&#160;</a></span>LB_DIAG_BLOCK_W</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_DIAG_BLOCK_W&#160;&#160;&#160;40</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7084d90b9d2082eae529e643d40d0a01" name="a7084d90b9d2082eae529e643d40d0a01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7084d90b9d2082eae529e643d40d0a01">&#9670;&#160;</a></span>LB_DIAG_FB_OK</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_DIAG_FB_OK&#160;&#160;&#160;1   /* blue  -- framebuffer allocated */</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af071233d2eec65f47dcf8e5548ed9796" name="af071233d2eec65f47dcf8e5548ed9796"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af071233d2eec65f47dcf8e5548ed9796">&#9670;&#160;</a></span>LB_DIAG_GAP</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_DIAG_GAP&#160;&#160;&#160;6</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0d1f54a89365d3784491b1aac7d7d3ec" name="a0d1f54a89365d3784491b1aac7d7d3ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d1f54a89365d3784491b1aac7d7d3ec">&#9670;&#160;</a></span>LB_DIAG_JUMP</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_DIAG_JUMP&#160;&#160;&#160;4   /* white -- entering the kernel */</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af518fd320e67a15bc3b7c5846a1180f1" name="af518fd320e67a15bc3b7c5846a1180f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af518fd320e67a15bc3b7c5846a1180f1">&#9670;&#160;</a></span>LB_DIAG_KERNEL</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_DIAG_KERNEL&#160;&#160;&#160;3   /* green -- xnkrnl.exe loaded */</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="acdd2be472aea492c1ca94db7acfa8db1" name="acdd2be472aea492c1ca94db7acfa8db1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acdd2be472aea492c1ca94db7acfa8db1">&#9670;&#160;</a></span>LB_DIAG_MMU_ON</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_DIAG_MMU_ON&#160;&#160;&#160;2   /* cyan  -- <a class="el" href="structpage.html">page</a> tables live */</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5e82a61156fcafc3d097aaf952a86506" name="a5e82a61156fcafc3d097aaf952a86506"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e82a61156fcafc3d097aaf952a86506">&#9670;&#160;</a></span>LB_DIAG_ROWS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_DIAG_ROWS&#160;&#160;&#160;16</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3b4b1a5a2fe0001dc4e541e7c7d656b0" name="a3b4b1a5a2fe0001dc4e541e7c7d656b0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b4b1a5a2fe0001dc4e541e7c7d656b0">&#9670;&#160;</a></span>LB_DIAG_VA</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_DIAG_VA&#160;&#160;&#160;0xFFFF900000000000ULL</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae44cd971625ec1a5a4d312b5b1419ce2" name="ae44cd971625ec1a5a4d312b5b1419ce2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae44cd971625ec1a5a4d312b5b1419ce2">&#9670;&#160;</a></span>LB_FB_HEIGHT</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_FB_HEIGHT&#160;&#160;&#160;768</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac96e3a536808f02bfa7fce40bf80a330" name="ac96e3a536808f02bfa7fce40bf80a330"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac96e3a536808f02bfa7fce40bf80a330">&#9670;&#160;</a></span>LB_FB_WIDTH</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_FB_WIDTH&#160;&#160;&#160;1024</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a51837f1e2afd18ae9e57d7aa5bec026c" name="a51837f1e2afd18ae9e57d7aa5bec026c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a51837f1e2afd18ae9e57d7aa5bec026c">&#9670;&#160;</a></span>LB_MAX_DTB_RESERVED</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_MAX_DTB_RESERVED&#160;&#160;&#160;16</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac004e9c4a6e67b5a1e45cca40db501f7" name="ac004e9c4a6e67b5a1e45cca40db501f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac004e9c4a6e67b5a1e45cca40db501f7">&#9670;&#160;</a></span>LB_MAX_RAM_RANGES</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_MAX_RAM_RANGES&#160;&#160;&#160;8</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab8eace959fa7f5d3c482e45e6b3d5440" name="ab8eace959fa7f5d3c482e45e6b3d5440"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8eace959fa7f5d3c482e45e6b3d5440">&#9670;&#160;</a></span>LB_MAX_RESERVED</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_MAX_RESERVED&#160;&#160;&#160;(5 + <a class="el" href="#a51837f1e2afd18ae9e57d7aa5bec026c">LB_MAX_DTB_RESERVED</a>)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a01b50610a0465f88d6d9420cfd871c98" name="a01b50610a0465f88d6d9420cfd871c98"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a01b50610a0465f88d6d9420cfd871c98">&#9670;&#160;</a></span>LB_PAGE_ALIGN_DOWN</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_PAGE_ALIGN_DOWN</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Value:</b><div class="fragment"><div class="line">((x) &amp; ~0xFFFULL)</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a347dc7124ab887e148bd0bf51e104ee8" name="a347dc7124ab887e148bd0bf51e104ee8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a347dc7124ab887e148bd0bf51e104ee8">&#9670;&#160;</a></span>LB_PAGE_ALIGN_UP</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LB_PAGE_ALIGN_UP</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Value:</b><div class="fragment"><div class="line">(((x) + 0xFFFULL) &amp; ~0xFFFULL)</div>
+</div><!-- fragment -->
+</div>
+</div>
 <a id="a46807c257cfc53bc7ccf0d501159bde4" name="a46807c257cfc53bc7ccf0d501159bde4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a46807c257cfc53bc7ccf0d501159bde4">&#9670;&#160;</a></span>MBOX_CH_BTNS</h2>
 
@@ -311,6 +613,20 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a5a727f89a268b0c955ad8654eae76e17" name="a5a727f89a268b0c955ad8654eae76e17"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a727f89a268b0c955ad8654eae76e17">&#9670;&#160;</a></span>MBOX_CLOCK_CORE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MBOX_CLOCK_CORE&#160;&#160;&#160;4</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="aafc47e76a66e974579df046808470b7a" name="aafc47e76a66e974579df046808470b7a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aafc47e76a66e974579df046808470b7a">&#9670;&#160;</a></span>MBOX_CONFIG</h2>
 
@@ -318,7 +634,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define MBOX_CONFIG&#160;&#160;&#160;((volatile unsigned int*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x1C))</td>
+          <td class="memname">#define MBOX_CONFIG&#160;&#160;&#160;((volatile unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x1C))</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -360,7 +676,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define MBOX_POLL&#160;&#160;&#160;((volatile unsigned int*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x10))</td>
+          <td class="memname">#define MBOX_POLL&#160;&#160;&#160;((volatile unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x10))</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -374,7 +690,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define MBOX_READ&#160;&#160;&#160;((volatile unsigned int*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x0))</td>
+          <td class="memname">#define MBOX_READ&#160;&#160;&#160;((volatile unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x0))</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -424,7 +740,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define MBOX_SENDER&#160;&#160;&#160;((volatile unsigned int*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x14))</td>
+          <td class="memname">#define MBOX_SENDER&#160;&#160;&#160;((volatile unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x14))</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -438,7 +754,63 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define MBOX_STATUS&#160;&#160;&#160;((volatile unsigned int*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x18))</td>
+          <td class="memname">#define MBOX_STATUS&#160;&#160;&#160;((volatile unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x18))</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a073f915d5c6a7f9087a4872272d83f7a" name="a073f915d5c6a7f9087a4872272d83f7a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a073f915d5c6a7f9087a4872272d83f7a">&#9670;&#160;</a></span>MBOX_TAG_ALLOCATE_BUFFER</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MBOX_TAG_ALLOCATE_BUFFER&#160;&#160;&#160;0x40001</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7a19280c209b4f49a88a43284debba66" name="a7a19280c209b4f49a88a43284debba66"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a19280c209b4f49a88a43284debba66">&#9670;&#160;</a></span>MBOX_TAG_GET_PHYS_WH</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MBOX_TAG_GET_PHYS_WH&#160;&#160;&#160;0x40003</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a489aac050ddbad78fbd96aebfb4a9cf9" name="a489aac050ddbad78fbd96aebfb4a9cf9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a489aac050ddbad78fbd96aebfb4a9cf9">&#9670;&#160;</a></span>MBOX_TAG_GET_PITCH</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MBOX_TAG_GET_PITCH&#160;&#160;&#160;0x40008</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3cff2d16a8c3de5b64819700e7718a57" name="a3cff2d16a8c3de5b64819700e7718a57"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3cff2d16a8c3de5b64819700e7718a57">&#9670;&#160;</a></span>MBOX_TAG_GETCLKRATE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MBOX_TAG_GETCLKRATE&#160;&#160;&#160;0x30002</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -473,6 +845,76 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a202e64e3dea5da5500f76bef0ff92e6e" name="a202e64e3dea5da5500f76bef0ff92e6e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a202e64e3dea5da5500f76bef0ff92e6e">&#9670;&#160;</a></span>MBOX_TAG_SET_DEPTH</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MBOX_TAG_SET_DEPTH&#160;&#160;&#160;0x48005</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad63fe96f6499a742cefaa857a896b6e5" name="ad63fe96f6499a742cefaa857a896b6e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad63fe96f6499a742cefaa857a896b6e5">&#9670;&#160;</a></span>MBOX_TAG_SET_PHYS_WH</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MBOX_TAG_SET_PHYS_WH&#160;&#160;&#160;0x48003</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a526a8833fb83d7443014b0af21d91e24" name="a526a8833fb83d7443014b0af21d91e24"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a526a8833fb83d7443014b0af21d91e24">&#9670;&#160;</a></span>MBOX_TAG_SET_PIXEL_ORDER</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MBOX_TAG_SET_PIXEL_ORDER&#160;&#160;&#160;0x48006</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aeb1bee8e39542e386a08dbf482b87c7f" name="aeb1bee8e39542e386a08dbf482b87c7f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb1bee8e39542e386a08dbf482b87c7f">&#9670;&#160;</a></span>MBOX_TAG_SET_VIRT_OFFSET</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MBOX_TAG_SET_VIRT_OFFSET&#160;&#160;&#160;0x48009</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a61a50d43439fd75b2b261023ea0697bc" name="a61a50d43439fd75b2b261023ea0697bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a61a50d43439fd75b2b261023ea0697bc">&#9670;&#160;</a></span>MBOX_TAG_SET_VIRT_WH</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MBOX_TAG_SET_VIRT_WH&#160;&#160;&#160;0x48004</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a690dee3b50b9b223a8b4d6246e572ad1" name="a690dee3b50b9b223a8b4d6246e572ad1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a690dee3b50b9b223a8b4d6246e572ad1">&#9670;&#160;</a></span>MBOX_TAG_SETCLKRATE</h2>
 
@@ -494,7 +936,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define MBOX_WRITE&#160;&#160;&#160;((volatile unsigned int*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x20))</td>
+          <td class="memname">#define MBOX_WRITE&#160;&#160;&#160;((volatile unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>*)(<a class="el" href="#aef072d78ad402062d2963764502b99f9">VIDEOCORE_MBOX</a>+0x20))</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -508,7 +950,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define VIDEOCORE_MBOX&#160;&#160;&#160;(<a class="el" href="BaseHdr_2Mm_2vmmngr_8h.html#ace116e164b8e667f7fc36a49ce5fae53">MMIO_BASE</a>+0x0000B880)</td>
+          <td class="memname">#define VIDEOCORE_MBOX&#160;&#160;&#160;<a class="el" href="littleboot_8h.html#a0439a314b2ab2801c5b38b9f7695ffbf">LB_MBOX_BASE</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -523,7 +965,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">volatile unsigned int __attribute__ </td>
+          <td class="memname">volatile unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> __attribute__ </td>
           <td>(</td>
           <td class="paramtype">(aligned(16))</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -531,6 +973,23 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Make a mailbox call. Returns 0 on failure, non-zero on success </p>
+
+</div>
+</div>
+<a id="aba672f9923d01eba533e3c12a6fc7b31" name="aba672f9923d01eba533e3c12a6fc7b31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba672f9923d01eba533e3c12a6fc7b31">&#9670;&#160;</a></span>LBDiagFail()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void LBDiagFail </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -551,6 +1010,48 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="ad2753a30ddf2f2be36c6ae3bf9514958" name="ad2753a30ddf2f2be36c6ae3bf9514958"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2753a30ddf2f2be36c6ae3bf9514958">&#9670;&#160;</a></span>LBFramebufferInitialize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> LBFramebufferInitialize </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a></td>          <td class="paramname"><span class="paramname"><em>width</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a></td>          <td class="paramname"><span class="paramname"><em>height</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1ba6f7c40a3982617ff4bf5795fc0b4c" name="a1ba6f7c40a3982617ff4bf5795fc0b4c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ba6f7c40a3982617ff4bf5795fc0b4c">&#9670;&#160;</a></span>LBGetDisplaySize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> LBGetDisplaySize </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *</td>          <td class="paramname"><span class="paramname"><em>width</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *</td>          <td class="paramname"><span class="paramname"><em>height</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a30eb41a93632469da34a745556b28d76" name="a30eb41a93632469da34a745556b28d76"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a30eb41a93632469da34a745556b28d76">&#9670;&#160;</a></span>LBInitializeMemoryMap()</h2>
 
@@ -562,37 +1063,6 @@ Variables</h2></td></tr>
           <td>(</td>
           <td class="paramtype"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>dtb</em></span></td><td>)</td>
           <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a55f18261a8622a41c916af90745e62e7" name="a55f18261a8622a41c916af90745e62e7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a55f18261a8622a41c916af90745e62e7">&#9670;&#160;</a></span>LBSubtractRegion()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void LBSubtractRegion </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>mem_base</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>mem_end</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>regionStart</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>regionEnd</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -701,37 +1171,6 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a930605040ebb185d4db79938c74fabc0" name="a930605040ebb185d4db79938c74fabc0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a930605040ebb185d4db79938c74fabc0">&#9670;&#160;</a></span>subtract_resv()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void subtract_resv </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>start</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>end</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>resvstart</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>resvend</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
 <a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variable Documentation</h2>
 <a id="af4f810c521bcfd87215d3007005a8325" name="af4f810c521bcfd87215d3007005a8325"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af4f810c521bcfd87215d3007005a8325">&#9670;&#160;</a></span>end</h2>
@@ -797,34 +1236,6 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="aa05f3e1b64e00ef6ffbedc093f3fb0d2" name="aa05f3e1b64e00ef6ffbedc093f3fb0d2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa05f3e1b64e00ef6ffbedc093f3fb0d2">&#9670;&#160;</a></span>nextIterationStart</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> nextIterationStart</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a97a1957ec250cc85aef64438a60cf796" name="a97a1957ec250cc85aef64438a60cf796"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a97a1957ec250cc85aef64438a60cf796">&#9670;&#160;</a></span>nextStart</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> nextStart</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
 <a id="a433fff092567e18c6f92251f275a5bec" name="a433fff092567e18c6f92251f275a5bec"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a433fff092567e18c6f92251f275a5bec">&#9670;&#160;</a></span>phys</h2>
 
@@ -861,6 +1272,34 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="afc10ebfbd3ee13eb339e605104c7f6ff" name="afc10ebfbd3ee13eb339e605104c7f6ff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc10ebfbd3ee13eb339e605104c7f6ff">&#9670;&#160;</a></span>ram_range_count</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> ram_range_count = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6063e42e7da7f333ec570a590dedd9e4" name="a6063e42e7da7f333ec570a590dedd9e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6063e42e7da7f333ec570a590dedd9e4">&#9670;&#160;</a></span>ram_ranges</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structmemory__region__t.html">memory_region_t</a> ram_ranges[<a class="el" href="#ac004e9c4a6e67b5a1e45cca40db501f7">LB_MAX_RAM_RANGES</a>]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a5192eb3bc71bc1423ac028afc382cdd5" name="a5192eb3bc71bc1423ac028afc382cdd5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5192eb3bc71bc1423ac028afc382cdd5">&#9670;&#160;</a></span>usable_region_count</h2>
 
@@ -868,7 +1307,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int usable_region_count = 0</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> usable_region_count = 0</td>
         </tr>
       </table>
 </div><div class="memdoc">

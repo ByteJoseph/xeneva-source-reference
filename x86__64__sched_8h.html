@@ -242,7 +242,6 @@ Macros</h2></td></tr>
 Typedefs</h2></td></tr>
 <tr class="memitem:a179e5ed95e9dfeb1b1e79cbf3df3d675" id="r_a179e5ed95e9dfeb1b1e79cbf3df3d675"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__frame__.html">_frame_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a179e5ed95e9dfeb1b1e79cbf3df3d675">AuThreadFrame</a></td></tr>
 <tr class="memitem:a5a808bdb1c740d35cb81d85bc6234254" id="r_a5a808bdb1c740d35cb81d85bc6234254"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__syscall__param__.html">_syscall_param_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5a808bdb1c740d35cb81d85bc6234254">AuSyscallParam</a></td></tr>
-<tr class="memitem:a961121dc5c326ea5b25d961f8b34c32e" id="r_a961121dc5c326ea5b25d961f8b34c32e"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__uentry__.html">_uentry_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a961121dc5c326ea5b25d961f8b34c32e">AuUserEntry</a></td></tr>
 <tr class="memitem:af9b9148127f1e026ba1757aba47be398" id="r_af9b9148127f1e026ba1757aba47be398"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__signal__queue__.html">_signal_queue_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af9b9148127f1e026ba1757aba47be398">SignalQueue</a></td></tr>
 <tr class="memitem:a1f1fc5c493317b7cd383a4e491027911" id="r_a1f1fc5c493317b7cd383a4e491027911"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__au__thread__.html">_au_thread_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1f1fc5c493317b7cd383a4e491027911">AuThread</a></td></tr>
 </table><table class="memberdecls">
@@ -254,12 +253,18 @@ Functions</h2></td></tr>
 <tr class="memitem:a145408f7c354eb6dd3ef05907ac033fe" id="r_a145408f7c354eb6dd3ef05907ac033fe"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a145408f7c354eb6dd3ef05907ac033fe">AuSchedulerInitAp</a> ()</td></tr>
 <tr class="memitem:afb18426a191ec41e6dcdbca50d40f17c" id="r_afb18426a191ec41e6dcdbca50d40f17c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afb18426a191ec41e6dcdbca50d40f17c">AuCreateKthread</a> (void(*<a class="el" href="process_8h.html#a12532d9e7797b0d9089521c02528e113">entry</a>)(<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a>), <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> stack, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> cr3, char *<a class="el" href="drm__crtc_8h.html#aed88e009d7772dfc9026cb1f5492b458">name</a>)</td></tr>
 <tr class="memitem:a6a3e6d89c6b651d97970b0f0f6842c86" id="r_a6a3e6d89c6b651d97970b0f0f6842c86"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6a3e6d89c6b651d97970b0f0f6842c86">AuGetCurrentThread</a> ()</td></tr>
+<tr class="memdesc:a6a3e6d89c6b651d97970b0f0f6842c86"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuGetCurrentThread &ndash; thread running on the calling core, NULL before per cpu data or the scheduler is set up.  <br /></td></tr>
 <tr class="memitem:a8d8f69b3fb88bec0cd6c704fc6e5530c" id="r_a8d8f69b3fb88bec0cd6c704fc6e5530c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d8f69b3fb88bec0cd6c704fc6e5530c">AuKThreadCopy</a> (<a class="el" href="#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *dest, <a class="el" href="#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *src)</td></tr>
 <tr class="memitem:aabb23c4af95f7df8c337e8942217ff83" id="r_aabb23c4af95f7df8c337e8942217ff83"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aabb23c4af95f7df8c337e8942217ff83">AuBlockThread</a> (<a class="el" href="#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *thread)</td></tr>
+<tr class="memdesc:aabb23c4af95f7df8c337e8942217ff83"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuBlockThread &ndash; blocks a running thread.  <br /></td></tr>
 <tr class="memitem:a75fac024a31b7a2032136f465d4cb112" id="r_a75fac024a31b7a2032136f465d4cb112"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75fac024a31b7a2032136f465d4cb112">AuSleepThread</a> (<a class="el" href="#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *thread, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> ms)</td></tr>
+<tr class="memdesc:a75fac024a31b7a2032136f465d4cb112"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuSleepThread &ndash; block a running thread and put it into sleep list.  <br /></td></tr>
 <tr class="memitem:a03beccaf597f3f7c3210ef167d613b3a" id="r_a03beccaf597f3f7c3210ef167d613b3a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a03beccaf597f3f7c3210ef167d613b3a">AuUnblockThread</a> (<a class="el" href="#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *t)</td></tr>
+<tr class="memdesc:a03beccaf597f3f7c3210ef167d613b3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuUnblockThread &ndash; unblocks a thread and insert it to ready list.  <br /></td></tr>
 <tr class="memitem:abf0cf55ef530dd12388d3677150fa2a7" id="r_abf0cf55ef530dd12388d3677150fa2a7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf0cf55ef530dd12388d3677150fa2a7">AuThreadMoveToTrash</a> (<a class="el" href="#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *t)</td></tr>
+<tr class="memdesc:abf0cf55ef530dd12388d3677150fa2a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuThreadMoveToTrash &ndash; move given thread to trash.  <br /></td></tr>
 <tr class="memitem:adba350e7d38ea23cfe93b94e34c5f43e" id="r_adba350e7d38ea23cfe93b94e34c5f43e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adba350e7d38ea23cfe93b94e34c5f43e">AuThreadCleanTrash</a> (<a class="el" href="#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *t)</td></tr>
+<tr class="memdesc:adba350e7d38ea23cfe93b94e34c5f43e"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuThreadCleanTrash &ndash; clean a thread from trash list.  <br /></td></tr>
 <tr class="memitem:a827ffc2ad91be8dbe04c8283063863d4" id="r_a827ffc2ad91be8dbe04c8283063863d4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a827ffc2ad91be8dbe04c8283063863d4">AuThreadFindByID</a> (<a class="el" href="acefiex_8h.html#adf4d876453337156dde61095e1f20223">uint16_t</a> id)</td></tr>
 <tr class="memitem:a691175a65cb262fa7ca1275fed980867" id="r_a691175a65cb262fa7ca1275fed980867"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a691175a65cb262fa7ca1275fed980867">AuThreadFindByIDBlockList</a> (<a class="el" href="acefiex_8h.html#adf4d876453337156dde61095e1f20223">uint16_t</a> id)</td></tr>
 <tr class="memitem:a0210e77b181aef6ea58df68e6b5db364" id="r_a0210e77b181aef6ea58df68e6b5db364"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0210e77b181aef6ea58df68e6b5db364">AuForceScheduler</a> ()</td></tr>
@@ -433,20 +438,6 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a961121dc5c326ea5b25d961f8b34c32e" name="a961121dc5c326ea5b25d961f8b34c32e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a961121dc5c326ea5b25d961f8b34c32e">&#9670;&#160;</a></span>AuUserEntry</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef struct <a class="el" href="struct__uentry__.html">_uentry_</a> <a class="el" href="#a961121dc5c326ea5b25d961f8b34c32e">AuUserEntry</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
 <a id="af9b9148127f1e026ba1757aba47be398" name="af9b9148127f1e026ba1757aba47be398"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af9b9148127f1e026ba1757aba47be398">&#9670;&#160;</a></span>SignalQueue</h2>
 
@@ -476,6 +467,15 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>AuBlockThread &ndash; blocks a running thread. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">thread</td><td>&ndash; Pointer to thread</td></tr>
+    <tr><td class="paramname">thread</td><td>&ndash; Pointer to AA64 Thread </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -553,6 +553,8 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>AuGetCurrentThread &ndash; thread running on the calling core, NULL before per cpu data or the scheduler is set up. </p>
 
 </div>
 </div>
@@ -717,6 +719,15 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>AuSleepThread &ndash; block a running thread and put it into sleep list. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">thread</td><td>&ndash; Pointer to thread</td></tr>
+    <tr><td class="paramname">thread</td><td>&ndash; Pointer to AA64 Thread </td></tr>
+  </table>
+  </dd>
+</dl>
+
 </div>
 </div>
 <a id="adba350e7d38ea23cfe93b94e34c5f43e" name="adba350e7d38ea23cfe93b94e34c5f43e"></a>
@@ -741,6 +752,8 @@ Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>AuThreadCleanTrash &ndash; clean a thread from trash list. </p>
 
 </div>
 </div>
@@ -801,6 +814,14 @@ Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>AuThreadMoveToTrash &ndash; move given thread to trash. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">t</td><td>&ndash; Thread to move to trash </td></tr>
+  </table>
+  </dd>
+</dl>
+
 </div>
 </div>
 <a id="a03beccaf597f3f7c3210ef167d613b3a" name="a03beccaf597f3f7c3210ef167d613b3a"></a>
@@ -812,11 +833,19 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void AuUnblockThread </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *</td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *</td>          <td class="paramname"><span class="paramname"><em>thread</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>AuUnblockThread &ndash; unblocks a thread and insert it to ready list. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">t</td><td>&ndash; pointer to thread </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

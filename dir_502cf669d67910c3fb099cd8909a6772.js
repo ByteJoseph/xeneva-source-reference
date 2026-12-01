@@ -13,6 +13,7 @@ var dir_502cf669d67910c3fb099cd8909a6772 =
     [ "_ketty.h", "__ketty_8h.html", "__ketty_8h" ],
     [ "_keycode.h", "__keycode_8h.html", "__keycode_8h" ],
     [ "_procheap.h", "__procheap_8h.html", "__procheap_8h" ],
+    [ "ctrlsettings.h", "ctrlsettings_8h.html", "ctrlsettings_8h" ],
     [ "iocodes.h", "iocodes_8h.html", "iocodes_8h" ],
     [ "mman.h", "Libs_2XEClib_2includes_2sys_2mman_8h.html", "Libs_2XEClib_2includes_2sys_2mman_8h" ],
     [ "netdb.h", "netdb_8h.html", "netdb_8h" ],

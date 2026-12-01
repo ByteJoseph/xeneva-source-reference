@@ -92,8 +92,8 @@ $(function(){initNavTree('sched__edf_8c.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &lt;stdint.h&gt;</code><br />
-<code>#include &lt;<a class="el" href="Hal_2AA64_2sched_8h_source.html">Hal/AA64/sched.h</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="aa64lowlevel_8h_source.html">Hal/AA64/aa64lowlevel.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="Hal_2sched_8h_source.html">Hal/sched.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="BaseHdr_2Hal_2lowlevel_8h_source.html">Hal/lowlevel.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="uart_8h_source.html">Drivers/uart.h</a>&gt;</code><br />
 <code>#include &lt;timer.h&gt;</code><br />
 <code>#include &lt;<a class="el" href="__null_8h_source.html">_null.h</a>&gt;</code><br />
@@ -102,69 +102,61 @@ Include dependency graph for sched_edf.c:</div>
 <div class="dyncontent">
 <div class="center"><img src="sched__edf_8c__incl.png" border="0" usemap="#aXenevaOS_2KernelAA64_2Hal_2sched__edf_8c" loading="lazy" alt=""/></div>
 <map name="aXenevaOS_2KernelAA64_2Hal_2sched__edf_8c" id="aXenevaOS_2KernelAA64_2Hal_2sched__edf_8c">
-<area shape="rect" title=" " alt="" coords="322,5,490,50"/>
-<area shape="rect" title=" " alt="" coords="64,342,135,370"/>
-<area shape="poly" title=" " alt="" coords="320,37,247,46,167,59,98,77,72,88,53,100,33,122,19,144,11,166,8,189,10,212,16,237,38,293,51,313,70,332,64,333,47,317,33,295,11,239,5,213,3,188,6,165,14,141,29,119,50,96,69,83,96,72,166,54,246,41,324,34"/>
-<area shape="rect" href="Hal_2AA64_2sched_8h.html" title=" " alt="" coords="64,98,199,126"/>
-<area shape="poly" title=" " alt="" coords="331,53,191,95,189,91,335,49"/>
-<area shape="rect" href="aa64lowlevel_8h.html" title=" " alt="" coords="231,174,416,201"/>
-<area shape="poly" title=" " alt="" coords="397,48,339,161,335,158,393,52"/>
-<area shape="rect" href="uart_8h.html" title=" " alt="" coords="398,98,508,126"/>
-<area shape="poly" title=" " alt="" coords="419,48,440,85,435,84,418,53"/>
-<area shape="rect" title=" " alt="" coords="532,98,600,126"/>
-<area shape="poly" title=" " alt="" coords="449,48,530,90,524,91,448,53"/>
-<area shape="rect" href="__null_8h.html" title=" " alt="" coords="623,98,688,126"/>
-<area shape="poly" title=" " alt="" coords="472,48,611,94,606,96,472,53"/>
-<area shape="poly" title=" " alt="" coords="97,129,69,148,56,160,46,175,39,194,37,215,44,257,62,296,83,329,77,330,57,299,39,258,31,215,33,193,41,172,52,157,66,143,100,124"/>
-<area shape="rect" href="aa64cpu_8h.html" title=" " alt="" coords="55,174,208,201"/>
-<area shape="poly" title=" " alt="" coords="132,124,134,159,129,157,131,129"/>
-<area shape="poly" title=" " alt="" coords="131,201,107,327,102,326,126,203"/>
-<area shape="rect" title=" " alt="" coords="286,258,361,286"/>
-<area shape="poly" title=" " alt="" coords="163,199,281,250,276,253,162,205"/>
-<area shape="rect" title=" " alt="" coords="137,258,200,286"/>
-<area shape="poly" title=" " alt="" coords="138,199,159,244,154,244,137,204"/>
-<area shape="poly" title=" " alt="" coords="325,200,326,244,321,241,322,204"/>
-<area shape="poly" title=" " alt="" coords="457,124,461,161,460,182,455,202,441,235,425,258,404,277,374,296,318,323,258,340,200,350,151,355,150,350,199,345,257,335,316,318,371,292,401,273,421,255,436,232,450,200,455,181,456,161,454,128"/>
-<area shape="poly" title=" " alt="" coords="454,124,448,162,441,183,430,203,401,231,369,253,366,248,398,227,425,200,436,181,443,161,450,128"/>
-<area shape="rect" href="aa64hcode_8h.html" title=" " alt="" coords="541,174,645,201"/>
-<area shape="poly" title=" " alt="" coords="478,124,557,166,552,166,477,129"/>
-<area shape="rect" href="imx8mp_8h.html" title=" " alt="" coords="668,174,856,201"/>
-<area shape="poly" title=" " alt="" coords="508,124,694,169,689,170,508,129"/>
-<area shape="rect" href="imx8mp__uart_8h.html" title=" " alt="" coords="608,249,783,294"/>
-<area shape="poly" title=" " alt="" coords="754,201,724,239,721,235,749,203"/>
-<area shape="poly" title=" " alt="" coords="608,288,151,350,150,345,607,282"/>
+<area shape="rect" title=" " alt="" coords="199,5,366,50"/>
+<area shape="rect" title=" " alt="" coords="112,342,183,370"/>
+<area shape="poly" title=" " alt="" coords="197,42,94,65,52,81,26,100,11,129,9,160,17,192,33,225,54,256,77,284,123,331,118,332,73,288,49,259,28,227,12,194,4,161,6,128,22,96,49,76,93,60,200,38"/>
+<area shape="rect" href="Hal_2sched_8h.html" title=" " alt="" coords="36,98,134,126"/>
+<area shape="poly" title=" " alt="" coords="228,53,132,94,129,89,231,48"/>
+<area shape="rect" href="BaseHdr_2Hal_2lowlevel_8h.html" title=" " alt="" coords="157,98,271,126"/>
+<area shape="poly" title=" " alt="" coords="263,52,237,87,233,84,266,48"/>
+<area shape="rect" href="uart_8h.html" title=" " alt="" coords="295,98,405,126"/>
+<area shape="poly" title=" " alt="" coords="300,48,332,86,327,86,300,53"/>
+<area shape="rect" title=" " alt="" coords="430,98,497,126"/>
+<area shape="poly" title=" " alt="" coords="330,48,423,91,418,92,330,53"/>
+<area shape="rect" href="__null_8h.html" title=" " alt="" coords="521,98,585,126"/>
+<area shape="poly" title=" " alt="" coords="354,48,508,95,503,97,354,53"/>
+<area shape="poly" title=" " alt="" coords="292,127,223,149,193,162,175,175,155,212,145,252,144,293,146,328,141,326,138,293,140,252,150,210,171,172,191,157,221,144,297,124"/>
+<area shape="rect" href="aa64hcode_8h.html" title=" " alt="" coords="185,174,289,201"/>
+<area shape="poly" title=" " alt="" coords="328,128,271,167,268,163,332,125"/>
+<area shape="rect" title=" " alt="" coords="313,174,388,201"/>
+<area shape="poly" title=" " alt="" coords="352,124,353,159,348,157,349,128"/>
+<area shape="rect" href="imx8mp_8h.html" title=" " alt="" coords="413,174,600,201"/>
+<area shape="poly" title=" " alt="" coords="378,124,467,166,462,167,378,129"/>
+<area shape="rect" href="imx8mp__uart_8h.html" title=" " alt="" coords="301,249,477,294"/>
+<area shape="poly" title=" " alt="" coords="490,201,433,243,431,238,485,203"/>
+<area shape="poly" title=" " alt="" coords="327,294,198,340,197,335,322,295"/>
 </map>
 </div>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:af8240d38d0d2bf07c67101ff73262da7" id="r_af8240d38d0d2bf07c67101ff73262da7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af8240d38d0d2bf07c67101ff73262da7">AuEDFSetParams</a> (AA64Thread *thread, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> period_us, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> wcet_us)</td></tr>
-<tr class="memdesc:af8240d38d0d2bf07c67101ff73262da7"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuEDFSetParams &ndash; admit a thread to the EDF class.  <br /></td></tr>
-<tr class="memitem:a49d888667c6965295e440226703e0b06" id="r_a49d888667c6965295e440226703e0b06"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a49d888667c6965295e440226703e0b06">AuEDFRemove</a> (AA64Thread *thread)</td></tr>
-<tr class="memdesc:a49d888667c6965295e440226703e0b06"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuEDFRemove &ndash; drop a thread's EDF reservation.  <br /></td></tr>
-<tr class="memitem:a7d142b1fc8101d0b1fbc600380996b21" id="r_a7d142b1fc8101d0b1fbc600380996b21"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7d142b1fc8101d0b1fbc600380996b21">AuEDFWaitPeriod</a> (AA64Thread *thread)</td></tr>
-<tr class="memdesc:a7d142b1fc8101d0b1fbc600380996b21"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuEDFWaitPeriod &ndash; end current job, sleep until next release Must be called by the EDF thread itself (thread context, not IRQ). Counts a deadline miss when the job overran, catches up whole missed periods, then blocks until the next release and yields the CPU.  <br /></td></tr>
+<tr class="memitem:a52f1752ed9418ebca370479159b87dbf" id="r_a52f1752ed9418ebca370479159b87dbf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a52f1752ed9418ebca370479159b87dbf">AuEDFSetParams</a> (<a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *thread, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> period_us, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> wcet_us)</td></tr>
+<tr class="memdesc:a52f1752ed9418ebca370479159b87dbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuEDFSetParams &ndash; admit a thread to the EDF class.  <br /></td></tr>
+<tr class="memitem:a6f74c14d8d6f87e9047f12973329878b" id="r_a6f74c14d8d6f87e9047f12973329878b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6f74c14d8d6f87e9047f12973329878b">AuEDFRemove</a> (<a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *thread)</td></tr>
+<tr class="memdesc:a6f74c14d8d6f87e9047f12973329878b"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuEDFRemove &ndash; drop a thread's EDF reservation.  <br /></td></tr>
+<tr class="memitem:a02e595db188c1d3009b48f2e6ea32c7b" id="r_a02e595db188c1d3009b48f2e6ea32c7b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a02e595db188c1d3009b48f2e6ea32c7b">AuEDFWaitPeriod</a> (<a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *thread)</td></tr>
+<tr class="memdesc:a02e595db188c1d3009b48f2e6ea32c7b"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuEDFWaitPeriod &ndash; end current job, sleep until next release Must be called by the EDF thread itself (thread context, not IRQ). Counts a deadline miss when the job overran, catches up whole missed periods, then blocks until the next release and yields the CPU.  <br /></td></tr>
 <tr class="memitem:a81f46dc136e4607a1e80dbe838a87cc2" id="r_a81f46dc136e4607a1e80dbe838a87cc2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a81f46dc136e4607a1e80dbe838a87cc2">AuEDFHandleReleases</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> now_us)</td></tr>
-<tr class="memdesc:a81f46dc136e4607a1e80dbe838a87cc2"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuEDFHandleReleases &ndash; wake EDF threads whose release arrived Called once per timer tick from AuScheduleThread. Accepts BLOCKED and LEFT_IN_KERNEL: <a class="el" href="sched_8c.html#ae996da84e66e4fb09f1cb4ee9a6fd0c2" title="AuScheduleNext – forcefully schedule to idle thread.">AuScheduleNext()</a> (used to yield after WaitPeriod) always parks as LEFT_IN_KERNEL, mirroring AuHandleSleepThreads which likewise wakes sleepers out of that state &ndash; the cooperative resume path in AuScheduleThread restores them correctly.  <br /></td></tr>
-<tr class="memitem:a4c6de1ef1b4aeb6a8ad7b0907021e060" id="r_a4c6de1ef1b4aeb6a8ad7b0907021e060"><td class="memItemLeft" align="right" valign="top">AA64Thread *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4c6de1ef1b4aeb6a8ad7b0907021e060">AuEDFPickNext</a> (void)</td></tr>
-<tr class="memdesc:a4c6de1ef1b4aeb6a8ad7b0907021e060"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuEDFPickNext &ndash; earliest absolute deadline among runnable EDF threads Accepts READY and LEFT_IN_KERNEL (parked by AuScheduleNext): the LEFT_IN_KERNEL resume branch in AuScheduleThread restores parked threads from their cooperative frame either way.  <br /></td></tr>
-<tr class="memitem:a7a91838699bfae22ae8b52876ea4aab5" id="r_a7a91838699bfae22ae8b52876ea4aab5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7a91838699bfae22ae8b52876ea4aab5">AuEDFGetMisses</a> (AA64Thread *thread)</td></tr>
+<tr class="memdesc:a81f46dc136e4607a1e80dbe838a87cc2"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuEDFHandleReleases &ndash; wake EDF threads whose release arrived Called once per timer tick from AuScheduleThread. Accepts BLOCKED and LEFT_IN_KERNEL: <a class="el" href="sched__common_8h.html#ae996da84e66e4fb09f1cb4ee9a6fd0c2" title="AuScheduleNext – forcefully schedule to idle thread.">AuScheduleNext()</a> (used to yield after WaitPeriod) always parks as LEFT_IN_KERNEL, mirroring AuHandleSleepThreads which likewise wakes sleepers out of that state &ndash; the cooperative resume path in AuScheduleThread restores them correctly.  <br /></td></tr>
+<tr class="memitem:ae30c6f56c0b31dca37692bb2b49a061b" id="r_ae30c6f56c0b31dca37692bb2b49a061b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae30c6f56c0b31dca37692bb2b49a061b">AuEDFPickNext</a> (void)</td></tr>
+<tr class="memdesc:ae30c6f56c0b31dca37692bb2b49a061b"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuEDFPickNext &ndash; earliest absolute deadline among runnable EDF threads Accepts READY and LEFT_IN_KERNEL (parked by AuScheduleNext): the LEFT_IN_KERNEL resume branch in AuScheduleThread restores parked threads from their cooperative frame either way.  <br /></td></tr>
+<tr class="memitem:af11d3adca57391ce8599c7060f2fd975" id="r_af11d3adca57391ce8599c7060f2fd975"><td class="memItemLeft" align="right" valign="top"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af11d3adca57391ce8599c7060f2fd975">AuEDFGetMisses</a> (<a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *thread)</td></tr>
 <tr class="memitem:a4caa3fbe6a6ca0d596c2cfea06df6647" id="r_a4caa3fbe6a6ca0d596c2cfea06df6647"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4caa3fbe6a6ca0d596c2cfea06df6647">AuEDFSelfTestStart</a> (void)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:a332987b4e319816120998a11a994ab6a" id="r_a332987b4e319816120998a11a994ab6a"><td class="memItemLeft" align="right" valign="top">AA64Thread *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a332987b4e319816120998a11a994ab6a">thread_list_head</a></td></tr>
-<tr class="memitem:a0e572d8a9e21280c6e0b54b43ec7123f" id="r_a0e572d8a9e21280c6e0b54b43ec7123f"><td class="memItemLeft" align="right" valign="top">AA64Thread *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0e572d8a9e21280c6e0b54b43ec7123f">blocked_thr_head</a></td></tr>
-<tr class="memitem:addd60bd817905b251137134d154b8863" id="r_addd60bd817905b251137134d154b8863"><td class="memItemLeft" align="right" valign="top">AA64Thread *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#addd60bd817905b251137134d154b8863">_idle_thr</a></td></tr>
+<tr class="memitem:adf99f20feda8be5ad8c52921df199cd8" id="r_adf99f20feda8be5ad8c52921df199cd8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adf99f20feda8be5ad8c52921df199cd8">thread_list_head</a></td></tr>
+<tr class="memitem:ac09e476e3bd979fb0bd1e576b6812773" id="r_ac09e476e3bd979fb0bd1e576b6812773"><td class="memItemLeft" align="right" valign="top"><a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac09e476e3bd979fb0bd1e576b6812773">blocked_thr_head</a></td></tr>
+<tr class="memitem:a17eea560fddae8bf6f47fd121c684cb9" id="r_a17eea560fddae8bf6f47fd121c684cb9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a17eea560fddae8bf6f47fd121c684cb9">_idle_thr</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Earliest-Deadline-First real-time class for the AA64 scheduler.</p>
-<p>Model: implicit-deadline periodic tasks. An EDF thread publishes (period, wcet); each job released every period has absolute deadline release + period. Admission control enforces total utilization &lt;= 1 (Q16 fixed point), so admitted tasks are schedulable on one CPU.</p>
+<p><a class="el" href="structModel.html">Model</a>: implicit-deadline periodic tasks. An EDF thread publishes (period, wcet); each job released every period has absolute deadline release + period. Admission control enforces total utilization &lt;= 1 (Q16 fixed point), so admitted tasks are schedulable on one CPU.</p>
 <p>Two-class design: EDF threads strictly preempt best-effort threads, which keep the existing round-robin behavior untouched. Threads that never call AuEDFSetParams see zero behavior change.</p>
 <p>No WCET enforcement (cooperative): an overrunning job is charged a deadline miss and re-armed, never killed. Timebase is the CNTV microsecond counter (AuGetCurrentUS), tick granularity for wakeups. </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
-<a id="a7a91838699bfae22ae8b52876ea4aab5" name="a7a91838699bfae22ae8b52876ea4aab5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7a91838699bfae22ae8b52876ea4aab5">&#9670;&#160;</a></span>AuEDFGetMisses()</h2>
+<a id="af11d3adca57391ce8599c7060f2fd975" name="af11d3adca57391ce8599c7060f2fd975"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af11d3adca57391ce8599c7060f2fd975">&#9670;&#160;</a></span>AuEDFGetMisses()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -172,7 +164,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> AuEDFGetMisses </td>
           <td>(</td>
-          <td class="paramtype">AA64Thread *</td>          <td class="paramname"><span class="paramname"><em>thread</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *</td>          <td class="paramname"><span class="paramname"><em>thread</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -195,18 +187,18 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>AuEDFHandleReleases &ndash; wake EDF threads whose release arrived Called once per timer tick from AuScheduleThread. Accepts BLOCKED and LEFT_IN_KERNEL: <a class="el" href="sched_8c.html#ae996da84e66e4fb09f1cb4ee9a6fd0c2" title="AuScheduleNext – forcefully schedule to idle thread.">AuScheduleNext()</a> (used to yield after WaitPeriod) always parks as LEFT_IN_KERNEL, mirroring AuHandleSleepThreads which likewise wakes sleepers out of that state &ndash; the cooperative resume path in AuScheduleThread restores them correctly. </p>
+<p>AuEDFHandleReleases &ndash; wake EDF threads whose release arrived Called once per timer tick from AuScheduleThread. Accepts BLOCKED and LEFT_IN_KERNEL: <a class="el" href="sched__common_8h.html#ae996da84e66e4fb09f1cb4ee9a6fd0c2" title="AuScheduleNext – forcefully schedule to idle thread.">AuScheduleNext()</a> (used to yield after WaitPeriod) always parks as LEFT_IN_KERNEL, mirroring AuHandleSleepThreads which likewise wakes sleepers out of that state &ndash; the cooperative resume path in AuScheduleThread restores them correctly. </p>
 
 </div>
 </div>
-<a id="a4c6de1ef1b4aeb6a8ad7b0907021e060" name="a4c6de1ef1b4aeb6a8ad7b0907021e060"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4c6de1ef1b4aeb6a8ad7b0907021e060">&#9670;&#160;</a></span>AuEDFPickNext()</h2>
+<a id="ae30c6f56c0b31dca37692bb2b49a061b" name="ae30c6f56c0b31dca37692bb2b49a061b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae30c6f56c0b31dca37692bb2b49a061b">&#9670;&#160;</a></span>AuEDFPickNext()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">AA64Thread * AuEDFPickNext </td>
+          <td class="memname"><a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> * AuEDFPickNext </td>
           <td>(</td>
           <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -219,8 +211,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a49d888667c6965295e440226703e0b06" name="a49d888667c6965295e440226703e0b06"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a49d888667c6965295e440226703e0b06">&#9670;&#160;</a></span>AuEDFRemove()</h2>
+<a id="a6f74c14d8d6f87e9047f12973329878b" name="a6f74c14d8d6f87e9047f12973329878b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f74c14d8d6f87e9047f12973329878b">&#9670;&#160;</a></span>AuEDFRemove()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -228,7 +220,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="memname">void AuEDFRemove </td>
           <td>(</td>
-          <td class="paramtype">AA64Thread *</td>          <td class="paramname"><span class="paramname"><em>thread</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *</td>          <td class="paramname"><span class="paramname"><em>thread</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -255,8 +247,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="af8240d38d0d2bf07c67101ff73262da7" name="af8240d38d0d2bf07c67101ff73262da7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af8240d38d0d2bf07c67101ff73262da7">&#9670;&#160;</a></span>AuEDFSetParams()</h2>
+<a id="a52f1752ed9418ebca370479159b87dbf" name="a52f1752ed9418ebca370479159b87dbf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52f1752ed9418ebca370479159b87dbf">&#9670;&#160;</a></span>AuEDFSetParams()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -264,7 +256,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> AuEDFSetParams </td>
           <td>(</td>
-          <td class="paramtype">AA64Thread *</td>          <td class="paramname"><span class="paramname"><em>thread</em></span>, </td>
+          <td class="paramtype"><a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *</td>          <td class="paramname"><span class="paramname"><em>thread</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -292,8 +284,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a7d142b1fc8101d0b1fbc600380996b21" name="a7d142b1fc8101d0b1fbc600380996b21"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7d142b1fc8101d0b1fbc600380996b21">&#9670;&#160;</a></span>AuEDFWaitPeriod()</h2>
+<a id="a02e595db188c1d3009b48f2e6ea32c7b" name="a02e595db188c1d3009b48f2e6ea32c7b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02e595db188c1d3009b48f2e6ea32c7b">&#9670;&#160;</a></span>AuEDFWaitPeriod()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -301,7 +293,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="memname">void AuEDFWaitPeriod </td>
           <td>(</td>
-          <td class="paramtype">AA64Thread *</td>          <td class="paramname"><span class="paramname"><em>thread</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a> *</td>          <td class="paramname"><span class="paramname"><em>thread</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -312,8 +304,8 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variable Documentation</h2>
-<a id="addd60bd817905b251137134d154b8863" name="addd60bd817905b251137134d154b8863"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#addd60bd817905b251137134d154b8863">&#9670;&#160;</a></span>_idle_thr</h2>
+<a id="a17eea560fddae8bf6f47fd121c684cb9" name="a17eea560fddae8bf6f47fd121c684cb9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17eea560fddae8bf6f47fd121c684cb9">&#9670;&#160;</a></span>_idle_thr</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -322,7 +314,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">AA64Thread* _idle_thr</td>
+          <td class="memname"><a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a>* _idle_thr</td>
         </tr>
       </table>
   </td>
@@ -334,8 +326,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a0e572d8a9e21280c6e0b54b43ec7123f" name="a0e572d8a9e21280c6e0b54b43ec7123f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0e572d8a9e21280c6e0b54b43ec7123f">&#9670;&#160;</a></span>blocked_thr_head</h2>
+<a id="ac09e476e3bd979fb0bd1e576b6812773" name="ac09e476e3bd979fb0bd1e576b6812773"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac09e476e3bd979fb0bd1e576b6812773">&#9670;&#160;</a></span>blocked_thr_head</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -344,7 +336,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">AA64Thread* blocked_thr_head</td>
+          <td class="memname"><a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a>* blocked_thr_head</td>
         </tr>
       </table>
   </td>
@@ -356,8 +348,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a332987b4e319816120998a11a994ab6a" name="a332987b4e319816120998a11a994ab6a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a332987b4e319816120998a11a994ab6a">&#9670;&#160;</a></span>thread_list_head</h2>
+<a id="adf99f20feda8be5ad8c52921df199cd8" name="adf99f20feda8be5ad8c52921df199cd8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adf99f20feda8be5ad8c52921df199cd8">&#9670;&#160;</a></span>thread_list_head</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -366,7 +358,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">AA64Thread* thread_list_head</td>
+          <td class="memname"><a class="el" href="x86__64__sched_8h.html#a1f1fc5c493317b7cd383a4e491027911">AuThread</a>* thread_list_head</td>
         </tr>
       </table>
   </td>

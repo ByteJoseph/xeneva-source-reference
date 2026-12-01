@@ -129,5 +129,8 @@ var searchData=
   ['overflow_5fx_126',['OVERFLOW_X',['../propstrings_8h.html#a0f8bb753b17a1d46d5cc1aa61c823d75a3bfe8a9942d2847ce9e95fa25ec6741d',1,'propstrings.h']]],
   ['overflow_5fy_127',['OVERFLOW_Y',['../propstrings_8h.html#a0f8bb753b17a1d46d5cc1aa61c823d75a679c68f63c10a1df634c2c894ac16ac0',1,'propstrings.h']]],
   ['overline_128',['OVERLINE',['../propstrings_8h.html#a0f8bb753b17a1d46d5cc1aa61c823d75a343eede66390815c490b3abe327fbdf7',1,'propstrings.h']]],
-  ['overwritedataerase_129',['OverwriteDataErase',['../TcgStorageOpal_8h.html#a8eb8f235ad5881c7488a338759c55d52ade38451877d48a44e75b3ca03131f287',1,'TcgStorageOpal.h']]]
+  ['overwritedataerase_129',['OverwriteDataErase',['../TcgStorageOpal_8h.html#a8eb8f235ad5881c7488a338759c55d52ade38451877d48a44e75b3ca03131f287',1,'TcgStorageOpal.h']]],
+  ['ox_5ffree_130',['OX_FREE',['../Process_2maibrad_2main_8cpp.html#a0b1e46b1957e4486173409490ba09544a23a522963cc54b749ab6d7da36fb56f5',1,'main.cpp']]],
+  ['ox_5fsending_131',['OX_SENDING',['../Process_2maibrad_2main_8cpp.html#a0b1e46b1957e4486173409490ba09544a551adba67d7a9b133716681f552c1b92',1,'main.cpp']]],
+  ['ox_5fwait_5fresult_132',['OX_WAIT_RESULT',['../Process_2maibrad_2main_8cpp.html#a0b1e46b1957e4486173409490ba09544a510453f6908d34e22bc40945752bde31',1,'main.cpp']]]
 ];

@@ -3,6 +3,8 @@ var struct__lbprotocol__ =
     [ "device_tree_base", "struct__lbprotocol__.html#af3919886e946eec8a7bf460989b42a65", null ],
     [ "device_tree_end", "struct__lbprotocol__.html#a26c8355bf3ad92da1ede89b7a3c967dc", null ],
     [ "device_tree_sz", "struct__lbprotocol__.html#a588a6bc23838e09fbb60c66e36aad3b1", null ],
+    [ "diag_strip", "struct__lbprotocol__.html#a4d1a7b5b772198b46f199ecd32a3c683", null ],
+    [ "diagStrip", "struct__lbprotocol__.html#a12a713110fbf2dc16e5c807de5d09d0f", null ],
     [ "initrd_end", "struct__lbprotocol__.html#a4018393632b62ccc7029ae0122c7f573", null ],
     [ "initrd_start", "struct__lbprotocol__.html#a92b2b908d20724c172b62ca6b96c147f", null ],
     [ "littleBootEnd", "struct__lbprotocol__.html#aa6ede0c16a781cda884d5061e97ed42b", null ],

@@ -102,8 +102,8 @@ Public Attributes</h2></td></tr>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>struct <a class="el" href="structdrm__i915__gem__caching.html">drm_i915_gem_caching</a> - Set or get the caching for given object handle.</p>
 <p>Allow userspace to control the GTT caching bits for a given object when the object is later mapped through the ppGTT(or GGTT on older platforms lacking
-ppGTT support, or if the object is used for scanout). <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that this might require unbinding the object from the GTT first, if its current caching value doesn't match.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that this all changes on discrete platforms, starting from DG1, the set/get caching is no longer supported, and is now rejected. Instead the CPU caching attributes(WB vs WC) will become an immutable creation time property for the object, along with the GTT caching level. For now we don't expose any new uAPI for this, instead on DG1 this is all implicit, although this largely shouldn't matter since DG1 is coherent by default(without any way of
+ppGTT support, or if the object is used for scanout). Note that this might require unbinding the object from the GTT first, if its current caching value doesn't match.</p>
+<p>Note that this all changes on discrete platforms, starting from DG1, the set/get caching is no longer supported, and is now rejected. Instead the CPU caching attributes(WB vs WC) will become an immutable creation time property for the object, along with the GTT caching level. For now we don't expose any new uAPI for this, instead on DG1 this is all implicit, although this largely shouldn't matter since DG1 is coherent by default(without any way of
 controlling it).</p>
 <p>Implicit caching rules, starting from DG1: </p><pre class="fragment">- If any of the object placements (see &amp;drm_i915_gem_create_ext_memory_regions)
   contain I915_MEMORY_CLASS_DEVICE then the object will be allocated and
@@ -111,7 +111,7 @@ controlling it).</p>
 
 - Everything else is always allocated and mapped as write-back, with the
   guarantee that everything is also coherent with the GPU.
-</pre><p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that this is likely to change in the future again, where we might need more flexibility on future devices, so making this all explicit as part of a new &amp;<a class="el" href="structdrm__i915__gem__create__ext.html">drm_i915_gem_create_ext</a> extension is probable.</p>
+</pre><p>Note that this is likely to change in the future again, where we might need more flexibility on future devices, so making this all explicit as part of a new &amp;<a class="el" href="structdrm__i915__gem__create__ext.html">drm_i915_gem_create_ext</a> extension is probable.</p>
 <p>Side note: Part of the reason for this is that changing the at-allocation-time CPU caching attributes for the pages might be required(and is expensive) if we need to then CPU map the pages later with different caching attributes. This inconsistent caching behaviour, while supported on x86, is not universally supported on other architectures. So for simplicity we opt for setting everything at creation time, whilst also making it immutable, on discrete platforms. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a0a339a30c01f374b40e09356067372ab" name="a0a339a30c01f374b40e09356067372ab"></a>

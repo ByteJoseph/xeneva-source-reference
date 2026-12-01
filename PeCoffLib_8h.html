@@ -456,7 +456,7 @@ Functions</h2></td></tr>
 <p>Loads a PE/COFF image into memory.</p>
 <p>Loads the PE/COFF image accessed through the ImageRead service of ImageContext into the buffer specified by the ImageAddress and ImageSize fields of ImageContext. The caller must allocate the load buffer and fill in the ImageAddress and ImageSize fields prior to calling this function. The EntryPoint, FixupDataSize, CodeView, PdbPointer and HiiResourceData fields of ImageContext are computed. The ImageRead, Handle, PeCoffHeaderOffset, IsTeImage, Machine, ImageType, ImageAddress, ImageSize, DestinationAddress, RelocationsStripped, SectionAlignment, SizeOfHeaders, and DebugDirectoryEntryRva fields of the ImageContext structure must be valid prior to invoking this service.</p>
 <p>If ImageContext is NULL, then <a class="el" href="DebugLib_8h.html#a76b4aae2259415ea4b7e2c9b34ede0bb">ASSERT()</a>.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that if the platform does not maintain coherency between the instruction cache(s) and the data cache(s) in hardware, then the caller is responsible for performing cache maintenance operations prior to transferring control to a PE/COFF image that is loaded using this library.</p>
+<p>Note that if the platform does not maintain coherency between the instruction cache(s) and the data cache(s) in hardware, then the caller is responsible for performing cache maintenance operations prior to transferring control to a PE/COFF image that is loaded using this library.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">ImageContext</td><td>The pointer to the image context structure that describes the PE/COFF image that is being loaded.</td></tr>
@@ -493,7 +493,7 @@ Functions</h2></td></tr>
 <p>If the DestinationAddress field of ImageContext is 0, then use the ImageAddress field of ImageContext as the relocation base address. Otherwise, use the DestinationAddress field of ImageContext as the relocation base address. The caller must allocate the relocation fixup log buffer and fill in the FixupData field of ImageContext prior to calling this function.</p>
 <p>The ImageRead, Handle, PeCoffHeaderOffset, IsTeImage, Machine, ImageType, ImageAddress, ImageSize, DestinationAddress, RelocationsStripped, SectionAlignment, SizeOfHeaders, DebugDirectoryEntryRva, EntryPoint, FixupDataSize, CodeView, PdbPointer, and FixupData of the ImageContext structure must be valid prior to invoking this service.</p>
 <p>If ImageContext is NULL, then <a class="el" href="DebugLib_8h.html#a76b4aae2259415ea4b7e2c9b34ede0bb">ASSERT()</a>.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that if the platform does not maintain coherency between the instruction cache(s) and the data cache(s) in hardware, then the caller is responsible for performing cache maintenance operations prior to transferring control to a PE/COFF image that is loaded using this library.</p>
+<p>Note that if the platform does not maintain coherency between the instruction cache(s) and the data cache(s) in hardware, then the caller is responsible for performing cache maintenance operations prior to transferring control to a PE/COFF image that is loaded using this library.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">ImageContext</td><td>The pointer to the image context structure that describes the PE/COFF image that is being relocated.</td></tr>
@@ -541,7 +541,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Reapply fixups on a fixed up PE32/PE32+ image to allow virtual calling at EFI runtime.</p>
 <p>This function reapplies relocation fixups to the PE/COFF image specified by ImageBase and ImageSize so the image will execute correctly when the PE/COFF image is mapped to the address specified by VirtualImageBase. RelocationData must be identical to the FiuxupData buffer from the <a class="el" href="structPE__COFF__LOADER__IMAGE__CONTEXT.html">PE_COFF_LOADER_IMAGE_CONTEXT</a> structure after this PE/COFF image was relocated with <a class="el" href="#a2a50888c6100c2d1374d71668a59303f">PeCoffLoaderRelocateImage()</a>.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that if the platform does not maintain coherency between the instruction cache(s) and the data cache(s) in hardware, then the caller is responsible for performing cache maintenance operations prior to transferring control to a PE/COFF image that is loaded using this library.</p>
+<p>Note that if the platform does not maintain coherency between the instruction cache(s) and the data cache(s) in hardware, then the caller is responsible for performing cache maintenance operations prior to transferring control to a PE/COFF image that is loaded using this library.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">ImageBase</td><td>The base address of a PE/COFF image that has been loaded and relocated into system memory. </td></tr>

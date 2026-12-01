@@ -39,6 +39,7 @@ var iocodes_8h =
     [ "SOCK_ROUTE_TABLE_GETENTRY", "iocodes_8h.html#a6c90ba7f9531a843acd6c73839d99e57", null ],
     [ "SOCK_ROUTE_TABLE_GETNUMENTRY", "iocodes_8h.html#a81fbd7bc111296c144823ce3e4cd3727", null ],
     [ "SOUND_GET_CARD_LIST", "iocodes_8h.html#a6af2c56afeed75c90fbc621144b2320e", null ],
+    [ "SOUND_GET_CARD_STATS", "iocodes_8h.html#a017832eb3cdddc8b51e68cd342937179", null ],
     [ "SOUND_GET_CARD_TOTALNUM", "iocodes_8h.html#a3e876c174f1c945dc5e828b272911041", null ],
     [ "SOUND_GET_VOLUME", "iocodes_8h.html#af7e4377e195d2c89c5c976069d4bc0ee", null ],
     [ "SOUND_MUTE_DISABLE", "iocodes_8h.html#a7d2b3d1fd90b57bb64d598194faca62e", null ],

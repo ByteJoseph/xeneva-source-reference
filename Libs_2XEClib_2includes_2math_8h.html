@@ -136,6 +136,12 @@ Macros</h2></td></tr>
 <tr class="memitem:a631ff334c4a1a6db2e8a7ff4acbe48a5" id="r_a631ff334c4a1a6db2e8a7ff4acbe48a5"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a631ff334c4a1a6db2e8a7ff4acbe48a5">M_2_SQRTPI</a>&#160;&#160;&#160;1.12837916709551257390</td></tr>
 <tr class="memitem:a66b3ab30f1332874326ed93969e496e0" id="r_a66b3ab30f1332874326ed93969e496e0"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a66b3ab30f1332874326ed93969e496e0">M_SQRT2</a>&#160;&#160;&#160;1.41421356237309504880</td></tr>
 <tr class="memitem:acdbb2c2f9429f08916f03c8786d2d2d7" id="r_acdbb2c2f9429f08916f03c8786d2d2d7"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acdbb2c2f9429f08916f03c8786d2d2d7">M_SQRT1_2</a>&#160;&#160;&#160;0.70710678118654752440</td></tr>
+<tr class="memitem:af2164b2db92d8a0ed3838ad5c28db971" id="r_af2164b2db92d8a0ed3838ad5c28db971"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af2164b2db92d8a0ed3838ad5c28db971">HUGE_VAL</a>&#160;&#160;&#160;(__builtin_huge_val())</td></tr>
+<tr class="memitem:acd69981d54c27fe0ff514645dbfc6359" id="r_acd69981d54c27fe0ff514645dbfc6359"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acd69981d54c27fe0ff514645dbfc6359">HUGE_VALF</a>&#160;&#160;&#160;(__builtin_huge_valf())</td></tr>
+<tr class="memitem:a956e2723d559858d08644ac99146e910" id="r_a956e2723d559858d08644ac99146e910"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a956e2723d559858d08644ac99146e910">INFINITY</a>&#160;&#160;&#160;(__builtin_inff())</td></tr>
+<tr class="memitem:a8abfcc76130f3f991d124dd22d7e69bc" id="r_a8abfcc76130f3f991d124dd22d7e69bc"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8abfcc76130f3f991d124dd22d7e69bc">NAN</a>&#160;&#160;&#160;(__builtin_nanf(&quot;&quot;))</td></tr>
+<tr class="memitem:a9ec0e31304d15c42262b2c4a3b58443c" id="r_a9ec0e31304d15c42262b2c4a3b58443c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ec0e31304d15c42262b2c4a3b58443c">FP_ILOGB0</a>&#160;&#160;&#160;(-1 - 0x7fffffff)</td></tr>
+<tr class="memitem:a01e2e5be97c739a5bdcbc619b44f9742" id="r_a01e2e5be97c739a5bdcbc619b44f9742"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a01e2e5be97c739a5bdcbc619b44f9742">FP_ILOGBNAN</a>&#160;&#160;&#160;(-1 - 0x7fffffff)</td></tr>
 <tr class="memitem:a93b9af3c2f68cd381faaa18f031566dc" id="r_a93b9af3c2f68cd381faaa18f031566dc"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a93b9af3c2f68cd381faaa18f031566dc">EXTRACT_WORDS</a>(hi,  lo,  <a class="el" href="libunicode_8c.html#a2530554172d8629149ec56816eeaa947">d</a>)</td></tr>
 <tr class="memitem:a28e217eb1bf68bac582e26a8fe15ba39" id="r_a28e217eb1bf68bac582e26a8fe15ba39"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a28e217eb1bf68bac582e26a8fe15ba39">GET_HIGH_WORD</a>(hi,  <a class="el" href="libunicode_8c.html#a2530554172d8629149ec56816eeaa947">d</a>)</td></tr>
 <tr class="memitem:ab423bfd971e82c9491f8c5b66299f263" id="r_ab423bfd971e82c9491f8c5b66299f263"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab423bfd971e82c9491f8c5b66299f263">GET_LOW_WORD</a>(lo,  <a class="el" href="libunicode_8c.html#a2530554172d8629149ec56816eeaa947">d</a>)</td></tr>
@@ -144,11 +150,18 @@ Macros</h2></td></tr>
 <tr class="memitem:ae6cba77ff554dcebf47b2c9eb3e5469b" id="r_ae6cba77ff554dcebf47b2c9eb3e5469b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae6cba77ff554dcebf47b2c9eb3e5469b">SET_LOW_WORD</a>(<a class="el" href="libunicode_8c.html#a2530554172d8629149ec56816eeaa947">d</a>,  lo)</td></tr>
 <tr class="memitem:a8aa6378858ffd9b920b5568294638e6b" id="r_a8aa6378858ffd9b920b5568294638e6b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8aa6378858ffd9b920b5568294638e6b">GET_FLOAT_WORD</a>(w,  <a class="el" href="libunicode_8c.html#a2530554172d8629149ec56816eeaa947">d</a>)</td></tr>
 <tr class="memitem:a57c8f059842a997737fd40f0ba01abd0" id="r_a57c8f059842a997737fd40f0ba01abd0"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57c8f059842a997737fd40f0ba01abd0">SET_FLOAT_WORD</a>(<a class="el" href="libunicode_8c.html#a2530554172d8629149ec56816eeaa947">d</a>,  w)</td></tr>
+<tr class="memitem:aa63ffa98f213f62e536b073c28cb3cd8" id="r_aa63ffa98f213f62e536b073c28cb3cd8"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa63ffa98f213f62e536b073c28cb3cd8">signbit</a>(x)</td></tr>
 <tr class="memitem:a256d70a32c03904ce13c999c1e9dc35d" id="r_a256d70a32c03904ce13c999c1e9dc35d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a256d70a32c03904ce13c999c1e9dc35d">isfinite</a>(x)</td></tr>
 <tr class="memitem:ad83f5949c4b5d810225b9a834840bac9" id="r_ad83f5949c4b5d810225b9a834840bac9"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad83f5949c4b5d810225b9a834840bac9">isnormal</a>(x)</td></tr>
 <tr class="memitem:a2e1baae9134e580910322362dc23290e" id="r_a2e1baae9134e580910322362dc23290e"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2e1baae9134e580910322362dc23290e">isnan</a>(x)</td></tr>
 <tr class="memitem:a2a266c767456556e5c0da234b602b18b" id="r_a2a266c767456556e5c0da234b602b18b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2a266c767456556e5c0da234b602b18b">isinf</a>(x)</td></tr>
 <tr class="memitem:a003d28c39236773bfde0407e18bdefb8" id="r_a003d28c39236773bfde0407e18bdefb8"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a003d28c39236773bfde0407e18bdefb8">FORCE_EVAL</a>(x)</td></tr>
+<tr class="memitem:af0568270e817a68b8fb9eb78ba5fe6b7" id="r_af0568270e817a68b8fb9eb78ba5fe6b7"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af0568270e817a68b8fb9eb78ba5fe6b7">signgam</a>&#160;&#160;&#160;<a class="el" href="#afe39ae78dedc848472528f0c9a10d683">__signgam</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+Typedefs</h2></td></tr>
+<tr class="memitem:ac340fde9f4743ef7a9398b79d7bea8bd" id="r_ac340fde9f4743ef7a9398b79d7bea8bd"><td class="memItemLeft" align="right" valign="top">typedef double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac340fde9f4743ef7a9398b79d7bea8bd">double_t</a></td></tr>
+<tr class="memitem:a3ded656bbe9849ad9fa2b28530390f0a" id="r_a3ded656bbe9849ad9fa2b28530390f0a"><td class="memItemLeft" align="right" valign="top">typedef float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3ded656bbe9849ad9fa2b28530390f0a">float_t</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -164,32 +177,123 @@ Enumerations</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a669684921ba4f288ac22009237aa5de1" id="r_a669684921ba4f288ac22009237aa5de1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a669684921ba4f288ac22009237aa5de1">fpclassify</a> (double x)</td></tr>
-<tr class="memitem:ad3eb2aa004d423ac64bd6aff217a05c5" id="r_ad3eb2aa004d423ac64bd6aff217a05c5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad3eb2aa004d423ac64bd6aff217a05c5">ceil</a> (double)</td></tr>
-<tr class="memitem:aee894d266f673ead2fbca22148fdde61" id="r_aee894d266f673ead2fbca22148fdde61"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aee894d266f673ead2fbca22148fdde61">ceilf</a> (float x)</td></tr>
-<tr class="memitem:a659a3f167e654869d438aae1d3b2947b" id="r_a659a3f167e654869d438aae1d3b2947b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a659a3f167e654869d438aae1d3b2947b">cos</a> (double)</td></tr>
-<tr class="memitem:aef24f069cd47cda9904093e9c3a8d666" id="r_aef24f069cd47cda9904093e9c3a8d666"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef24f069cd47cda9904093e9c3a8d666">acosf</a> (float x)</td></tr>
-<tr class="memitem:aeee6d36cbb33974bfce12a5a2181e889" id="r_aeee6d36cbb33974bfce12a5a2181e889"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeee6d36cbb33974bfce12a5a2181e889">cosf</a> (float)</td></tr>
+<tr class="memitem:a669684921ba4f288ac22009237aa5de1" id="r_a669684921ba4f288ac22009237aa5de1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a669684921ba4f288ac22009237aa5de1">fpclassify</a> (double x)</td></tr>
 <tr class="memitem:a61268f4fe1b9893f08a93c0ade5d2853" id="r_a61268f4fe1b9893f08a93c0ade5d2853"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a61268f4fe1b9893f08a93c0ade5d2853">fabs</a> (double)</td></tr>
 <tr class="memitem:a66ae57a21653675db6756e99cd42b9ff" id="r_a66ae57a21653675db6756e99cd42b9ff"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a66ae57a21653675db6756e99cd42b9ff">fabsf</a> (float)</td></tr>
 <tr class="memitem:a4d64fbfd3e54c4b69484061dd7f9a1d0" id="r_a4d64fbfd3e54c4b69484061dd7f9a1d0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4d64fbfd3e54c4b69484061dd7f9a1d0">floor</a> (double)</td></tr>
 <tr class="memitem:a7d3630c851132d142d74dadd05899ea6" id="r_a7d3630c851132d142d74dadd05899ea6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7d3630c851132d142d74dadd05899ea6">floorf</a> (float)</td></tr>
+<tr class="memitem:ad3eb2aa004d423ac64bd6aff217a05c5" id="r_ad3eb2aa004d423ac64bd6aff217a05c5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad3eb2aa004d423ac64bd6aff217a05c5">ceil</a> (double)</td></tr>
+<tr class="memitem:a68edf22cea0b3fcfce95fee0ea5bd670" id="r_a68edf22cea0b3fcfce95fee0ea5bd670"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a68edf22cea0b3fcfce95fee0ea5bd670">ceilf</a> (float)</td></tr>
+<tr class="memitem:af88419219405fda3cb4a4c7b519465ff" id="r_af88419219405fda3cb4a4c7b519465ff"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af88419219405fda3cb4a4c7b519465ff">trunc</a> (double)</td></tr>
+<tr class="memitem:a32d5a9f98b103fd6a094a910e6566686" id="r_a32d5a9f98b103fd6a094a910e6566686"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a32d5a9f98b103fd6a094a910e6566686">truncf</a> (float)</td></tr>
+<tr class="memitem:a1ad2dcd2b648896be107387ad428e439" id="r_a1ad2dcd2b648896be107387ad428e439"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1ad2dcd2b648896be107387ad428e439">round</a> (double)</td></tr>
+<tr class="memitem:a88bd524c26fd8f52b643492c241077de" id="r_a88bd524c26fd8f52b643492c241077de"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a88bd524c26fd8f52b643492c241077de">roundf</a> (float)</td></tr>
+<tr class="memitem:abc5dbc52a0ba2c86de7a667a5e37cc2a" id="r_abc5dbc52a0ba2c86de7a667a5e37cc2a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc5dbc52a0ba2c86de7a667a5e37cc2a">rint</a> (double)</td></tr>
+<tr class="memitem:abaf4d5161d8267cee24fe817c04a4b20" id="r_abaf4d5161d8267cee24fe817c04a4b20"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abaf4d5161d8267cee24fe817c04a4b20">nearbyint</a> (double)</td></tr>
+<tr class="memitem:a1077917aae31731b4eb16724fbbc5942" id="r_a1077917aae31731b4eb16724fbbc5942"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1077917aae31731b4eb16724fbbc5942">lround</a> (double)</td></tr>
+<tr class="memitem:a98e261fac58b249fb26fe2873a3eefe4" id="r_a98e261fac58b249fb26fe2873a3eefe4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> long long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98e261fac58b249fb26fe2873a3eefe4">llround</a> (double)</td></tr>
+<tr class="memitem:af3123b5e86ce5a1bff4dcb7d56b43439" id="r_af3123b5e86ce5a1bff4dcb7d56b43439"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af3123b5e86ce5a1bff4dcb7d56b43439">copysign</a> (double, double)</td></tr>
+<tr class="memitem:a2e204dc91e1684b1d2a2df17524db068" id="r_a2e204dc91e1684b1d2a2df17524db068"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2e204dc91e1684b1d2a2df17524db068">copysignf</a> (float, float)</td></tr>
 <tr class="memitem:a6caf7f8e0700612852552249081828b1" id="r_a6caf7f8e0700612852552249081828b1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6caf7f8e0700612852552249081828b1">fmod</a> (double, double)</td></tr>
-<tr class="memitem:a9a97513e6469bdcd83a77e5ecda47348" id="r_a9a97513e6469bdcd83a77e5ecda47348"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9a97513e6469bdcd83a77e5ecda47348">modf</a> (double, double *)</td></tr>
 <tr class="memitem:ae29cee741cbe73626610d26e5ecbbbf0" id="r_ae29cee741cbe73626610d26e5ecbbbf0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae29cee741cbe73626610d26e5ecbbbf0">fmodf</a> (float x, float y)</td></tr>
+<tr class="memitem:a9a97513e6469bdcd83a77e5ecda47348" id="r_a9a97513e6469bdcd83a77e5ecda47348"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9a97513e6469bdcd83a77e5ecda47348">modf</a> (double, double *)</td></tr>
+<tr class="memitem:a77f2e3da448c8f5ed18129d51da32eed" id="r_a77f2e3da448c8f5ed18129d51da32eed"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a77f2e3da448c8f5ed18129d51da32eed">modff</a> (float, float *)</td></tr>
+<tr class="memitem:a0be643ca71ab88d890a953f6aae14fb8" id="r_a0be643ca71ab88d890a953f6aae14fb8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0be643ca71ab88d890a953f6aae14fb8">frexp</a> (double x, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *<a class="el" href="#a91b2d17f9a3801d752e0cc02350ae9f2">exp</a>)</td></tr>
+<tr class="memitem:aa09efdc30d7200945f75385cec290cb7" id="r_aa09efdc30d7200945f75385cec290cb7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa09efdc30d7200945f75385cec290cb7">frexpf</a> (float x, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *<a class="el" href="#a91b2d17f9a3801d752e0cc02350ae9f2">exp</a>)</td></tr>
+<tr class="memitem:a49f7e00d803d4fee3c8a2cb6b0537404" id="r_a49f7e00d803d4fee3c8a2cb6b0537404"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a49f7e00d803d4fee3c8a2cb6b0537404">ldexp</a> (double x, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="#a91b2d17f9a3801d752e0cc02350ae9f2">exp</a>)</td></tr>
+<tr class="memitem:a68acfd4ffce4650f490dfb78f2534039" id="r_a68acfd4ffce4650f490dfb78f2534039"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a68acfd4ffce4650f490dfb78f2534039">ldexpf</a> (float x, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="#a91b2d17f9a3801d752e0cc02350ae9f2">exp</a>)</td></tr>
+<tr class="memitem:abf8fa06aea14ccbc662e0acfaba2e6f0" id="r_abf8fa06aea14ccbc662e0acfaba2e6f0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf8fa06aea14ccbc662e0acfaba2e6f0">scalbn</a> (double x, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="#a91b2d17f9a3801d752e0cc02350ae9f2">exp</a>)</td></tr>
+<tr class="memitem:a7c687da9e2c14c6d486a51ba95cd3c28" id="r_a7c687da9e2c14c6d486a51ba95cd3c28"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c687da9e2c14c6d486a51ba95cd3c28">scalbnf</a> (float x, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="#a91b2d17f9a3801d752e0cc02350ae9f2">exp</a>)</td></tr>
+<tr class="memitem:a91b2d17f9a3801d752e0cc02350ae9f2" id="r_a91b2d17f9a3801d752e0cc02350ae9f2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91b2d17f9a3801d752e0cc02350ae9f2">exp</a> (double)</td></tr>
+<tr class="memitem:a676f1eac6fe9e275ee724afcbb2ee7fa" id="r_a676f1eac6fe9e275ee724afcbb2ee7fa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a676f1eac6fe9e275ee724afcbb2ee7fa">expf</a> (float)</td></tr>
+<tr class="memitem:a0d36d7ba9191244aea23fedb88c65a52" id="r_a0d36d7ba9191244aea23fedb88c65a52"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0d36d7ba9191244aea23fedb88c65a52">exp2</a> (double)</td></tr>
+<tr class="memitem:a7146c64d88a67f733c4206c6efb51bf4" id="r_a7146c64d88a67f733c4206c6efb51bf4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7146c64d88a67f733c4206c6efb51bf4">exp2f</a> (float)</td></tr>
+<tr class="memitem:ae0a9d7ee5cb3f86e5b05197c09535fea" id="r_ae0a9d7ee5cb3f86e5b05197c09535fea"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0a9d7ee5cb3f86e5b05197c09535fea">log</a> (double)</td></tr>
+<tr class="memitem:a66f23650414f3fffe952f13f5a61633a" id="r_a66f23650414f3fffe952f13f5a61633a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a66f23650414f3fffe952f13f5a61633a">logf</a> (float)</td></tr>
+<tr class="memitem:a1d0899651f358303b33dfa3f6a834dc2" id="r_a1d0899651f358303b33dfa3f6a834dc2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1d0899651f358303b33dfa3f6a834dc2">log2</a> (double)</td></tr>
+<tr class="memitem:a8e6a0290b86d6f4c98d7fc42815b9d52" id="r_a8e6a0290b86d6f4c98d7fc42815b9d52"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8e6a0290b86d6f4c98d7fc42815b9d52">log2f</a> (float)</td></tr>
+<tr class="memitem:a900ce1cd1741f09a8b0d9c5a6dca94f7" id="r_a900ce1cd1741f09a8b0d9c5a6dca94f7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a900ce1cd1741f09a8b0d9c5a6dca94f7">log10</a> (double)</td></tr>
+<tr class="memitem:a9dd1f2a34cccd920b7eac7de8898dfab" id="r_a9dd1f2a34cccd920b7eac7de8898dfab"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9dd1f2a34cccd920b7eac7de8898dfab">log10f</a> (float)</td></tr>
 <tr class="memitem:a11c4c8d16cd38bde168f28ec437979df" id="r_a11c4c8d16cd38bde168f28ec437979df"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a11c4c8d16cd38bde168f28ec437979df">pow</a> (double, double)</td></tr>
-<tr class="memitem:a891cf1842f72ccf3623af99fd5c538a8" id="r_a891cf1842f72ccf3623af99fd5c538a8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a891cf1842f72ccf3623af99fd5c538a8">sin</a> (double)</td></tr>
-<tr class="memitem:ae349b1c2ed08858db90a9f99758f4051" id="r_ae349b1c2ed08858db90a9f99758f4051"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae349b1c2ed08858db90a9f99758f4051">sinf</a> (float)</td></tr>
+<tr class="memitem:a9ec1bc74e8cdc95fe94382527c352a72" id="r_a9ec1bc74e8cdc95fe94382527c352a72"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ec1bc74e8cdc95fe94382527c352a72">powf</a> (float, float)</td></tr>
 <tr class="memitem:a1a890777a67be6503cf5ff7fb6a904c2" id="r_a1a890777a67be6503cf5ff7fb6a904c2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1a890777a67be6503cf5ff7fb6a904c2">sqrt</a> (double)</td></tr>
 <tr class="memitem:a9fe8e8b13d961cf1929a10247ef577e7" id="r_a9fe8e8b13d961cf1929a10247ef577e7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9fe8e8b13d961cf1929a10247ef577e7">sqrtf</a> (float x)</td></tr>
+<tr class="memitem:ae5645bee49f35f5cb18d68295a4a03ce" id="r_ae5645bee49f35f5cb18d68295a4a03ce"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae5645bee49f35f5cb18d68295a4a03ce">cbrt</a> (double)</td></tr>
+<tr class="memitem:af654bbfa853562c41324e88003a89e65" id="r_af654bbfa853562c41324e88003a89e65"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af654bbfa853562c41324e88003a89e65">cbrtf</a> (float)</td></tr>
+<tr class="memitem:a7b15e9178d685135196927228814c8de" id="r_a7b15e9178d685135196927228814c8de"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7b15e9178d685135196927228814c8de">hypot</a> (double, double)</td></tr>
+<tr class="memitem:abd2ff9347b2ceb9fdf1ead72bf29afc6" id="r_abd2ff9347b2ceb9fdf1ead72bf29afc6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abd2ff9347b2ceb9fdf1ead72bf29afc6">hypotf</a> (float, float)</td></tr>
+<tr class="memitem:a3a9874409ad9b54e8134cfff5cc5ae32" id="r_a3a9874409ad9b54e8134cfff5cc5ae32"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3a9874409ad9b54e8134cfff5cc5ae32">expm1</a> (double)</td></tr>
+<tr class="memitem:a5b3f9a960487debe5604ed5a05f32374" id="r_a5b3f9a960487debe5604ed5a05f32374"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5b3f9a960487debe5604ed5a05f32374">expm1f</a> (float)</td></tr>
+<tr class="memitem:aa26879c665894f5db6dbc97042b0501e" id="r_aa26879c665894f5db6dbc97042b0501e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa26879c665894f5db6dbc97042b0501e">log1p</a> (double)</td></tr>
+<tr class="memitem:adf465b212a897b15f3187cb8b8acbc6c" id="r_adf465b212a897b15f3187cb8b8acbc6c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adf465b212a897b15f3187cb8b8acbc6c">log1pf</a> (float)</td></tr>
+<tr class="memitem:a210bf2ceea5bd9c0e9a8f01ec958f480" id="r_a210bf2ceea5bd9c0e9a8f01ec958f480"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a210bf2ceea5bd9c0e9a8f01ec958f480">sinh</a> (double)</td></tr>
+<tr class="memitem:a6dcc4c32f9339a6c319d14451813f4ba" id="r_a6dcc4c32f9339a6c319d14451813f4ba"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6dcc4c32f9339a6c319d14451813f4ba">sinhf</a> (float)</td></tr>
+<tr class="memitem:a7a652bfd057b834fb3baa82538771428" id="r_a7a652bfd057b834fb3baa82538771428"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7a652bfd057b834fb3baa82538771428">cosh</a> (double)</td></tr>
+<tr class="memitem:abc94dc893ae8f13397d7ff96d7794374" id="r_abc94dc893ae8f13397d7ff96d7794374"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc94dc893ae8f13397d7ff96d7794374">coshf</a> (float)</td></tr>
+<tr class="memitem:a9b8e34731565c629a884a04cd648aa05" id="r_a9b8e34731565c629a884a04cd648aa05"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b8e34731565c629a884a04cd648aa05">tanh</a> (double)</td></tr>
+<tr class="memitem:a1b81311cbc889e0710010f6ca225d59f" id="r_a1b81311cbc889e0710010f6ca225d59f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1b81311cbc889e0710010f6ca225d59f">tanhf</a> (float)</td></tr>
+<tr class="memitem:ad564ba7abdfe1494f99e6d30774e0dde" id="r_ad564ba7abdfe1494f99e6d30774e0dde"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad564ba7abdfe1494f99e6d30774e0dde">asinh</a> (double)</td></tr>
+<tr class="memitem:ac203675280811ab8a2109b611587a4e3" id="r_ac203675280811ab8a2109b611587a4e3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac203675280811ab8a2109b611587a4e3">asinhf</a> (float)</td></tr>
+<tr class="memitem:a93b471e59d093d2d00ae9c8cf0e812cc" id="r_a93b471e59d093d2d00ae9c8cf0e812cc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a93b471e59d093d2d00ae9c8cf0e812cc">acosh</a> (double)</td></tr>
+<tr class="memitem:ab7d43bed5010008b8138815c3f003e0a" id="r_ab7d43bed5010008b8138815c3f003e0a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab7d43bed5010008b8138815c3f003e0a">acoshf</a> (float)</td></tr>
+<tr class="memitem:a220b1a9dbf5c42ccc84b7103ca671ad5" id="r_a220b1a9dbf5c42ccc84b7103ca671ad5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a220b1a9dbf5c42ccc84b7103ca671ad5">atanh</a> (double)</td></tr>
+<tr class="memitem:ab70eddeccb8134c9443366f2581489df" id="r_ab70eddeccb8134c9443366f2581489df"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab70eddeccb8134c9443366f2581489df">atanhf</a> (float)</td></tr>
+<tr class="memitem:aa4721e477e09ac4e7f2f76738bae9885" id="r_aa4721e477e09ac4e7f2f76738bae9885"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa4721e477e09ac4e7f2f76738bae9885">erf</a> (double)</td></tr>
+<tr class="memitem:a195b923988553cc42a1d0d3670d58193" id="r_a195b923988553cc42a1d0d3670d58193"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a195b923988553cc42a1d0d3670d58193">erff</a> (float)</td></tr>
+<tr class="memitem:a848e4cd3b552dde50e82ae010252c7bc" id="r_a848e4cd3b552dde50e82ae010252c7bc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a848e4cd3b552dde50e82ae010252c7bc">erfc</a> (double)</td></tr>
+<tr class="memitem:a80845f68e9b7340901de6153374fcee5" id="r_a80845f68e9b7340901de6153374fcee5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a80845f68e9b7340901de6153374fcee5">erfcf</a> (float)</td></tr>
+<tr class="memitem:a18792612f3ce3a816c3d40817a9cb98e" id="r_a18792612f3ce3a816c3d40817a9cb98e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a18792612f3ce3a816c3d40817a9cb98e">tgamma</a> (double)</td></tr>
+<tr class="memitem:a31b8d7805d0209d167b60a460e5abcc4" id="r_a31b8d7805d0209d167b60a460e5abcc4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a31b8d7805d0209d167b60a460e5abcc4">tgammaf</a> (float)</td></tr>
+<tr class="memitem:a642ced2546cb3af9aabc7b85bb54d9f1" id="r_a642ced2546cb3af9aabc7b85bb54d9f1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a642ced2546cb3af9aabc7b85bb54d9f1">lgamma</a> (double)</td></tr>
+<tr class="memitem:adc57c0147d8c96e7538e333b7a0dc582" id="r_adc57c0147d8c96e7538e333b7a0dc582"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adc57c0147d8c96e7538e333b7a0dc582">lgammaf</a> (float)</td></tr>
+<tr class="memitem:a3b4a860cdecba340770345d5d7c1fab3" id="r_a3b4a860cdecba340770345d5d7c1fab3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3b4a860cdecba340770345d5d7c1fab3">lgamma_r</a> (double, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *)</td></tr>
+<tr class="memitem:a3d177ce6aa1c57c4c75786115002895a" id="r_a3d177ce6aa1c57c4c75786115002895a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d177ce6aa1c57c4c75786115002895a">lgammaf_r</a> (float, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *)</td></tr>
+<tr class="memitem:aa6de8357f550b035206099256184857e" id="r_aa6de8357f550b035206099256184857e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa6de8357f550b035206099256184857e">remainder</a> (double, double)</td></tr>
+<tr class="memitem:ac46ee5f98d04128fb13feddd1666accd" id="r_ac46ee5f98d04128fb13feddd1666accd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac46ee5f98d04128fb13feddd1666accd">remainderf</a> (float, float)</td></tr>
+<tr class="memitem:a59ccbd02dc8a330916d792cd792e0674" id="r_a59ccbd02dc8a330916d792cd792e0674"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a59ccbd02dc8a330916d792cd792e0674">remquo</a> (double, double, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *)</td></tr>
+<tr class="memitem:a3c4318a87df1704af3ba14ecd6dd835a" id="r_a3c4318a87df1704af3ba14ecd6dd835a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3c4318a87df1704af3ba14ecd6dd835a">remquof</a> (float, float, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *)</td></tr>
+<tr class="memitem:ad2ca1575288ead107fe0df0f484bf3c0" id="r_ad2ca1575288ead107fe0df0f484bf3c0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad2ca1575288ead107fe0df0f484bf3c0">nextafter</a> (double, double)</td></tr>
+<tr class="memitem:ae90fc1f7db474441107ee3eb20b1f283" id="r_ae90fc1f7db474441107ee3eb20b1f283"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae90fc1f7db474441107ee3eb20b1f283">nextafterf</a> (float, float)</td></tr>
+<tr class="memitem:ab1bc78b810fa88d27d2a55c5b40a96da" id="r_ab1bc78b810fa88d27d2a55c5b40a96da"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab1bc78b810fa88d27d2a55c5b40a96da">fma</a> (double, double, double)</td></tr>
+<tr class="memitem:ae98eef8f4153bece8ae856ae11edce56" id="r_ae98eef8f4153bece8ae856ae11edce56"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae98eef8f4153bece8ae856ae11edce56">fmaf</a> (float, float, float)</td></tr>
+<tr class="memitem:afdf772d0af7693fa634aaccad17d9399" id="r_afdf772d0af7693fa634aaccad17d9399"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afdf772d0af7693fa634aaccad17d9399">logb</a> (double)</td></tr>
+<tr class="memitem:a0d071db2bf39bae2fe6687d015815ccc" id="r_a0d071db2bf39bae2fe6687d015815ccc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0d071db2bf39bae2fe6687d015815ccc">logbf</a> (float)</td></tr>
+<tr class="memitem:a5137de09eea029257248a205f5a13b10" id="r_a5137de09eea029257248a205f5a13b10"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5137de09eea029257248a205f5a13b10">ilogb</a> (double)</td></tr>
+<tr class="memitem:a157a4c473248cdf031625436c284945b" id="r_a157a4c473248cdf031625436c284945b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a157a4c473248cdf031625436c284945b">ilogbf</a> (float)</td></tr>
+<tr class="memitem:a39f2e30ad71bee57e41b56e19c30385e" id="r_a39f2e30ad71bee57e41b56e19c30385e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a39f2e30ad71bee57e41b56e19c30385e">lrint</a> (double)</td></tr>
+<tr class="memitem:a52226d86671f162436edde2e311416e8" id="r_a52226d86671f162436edde2e311416e8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> long long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a52226d86671f162436edde2e311416e8">llrint</a> (double)</td></tr>
+<tr class="memitem:aac34db8b616339d381cb3ab47bea6d64" id="r_aac34db8b616339d381cb3ab47bea6d64"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac34db8b616339d381cb3ab47bea6d64">lrintf</a> (float)</td></tr>
+<tr class="memitem:a9262596e06f1e70b7ce106a580e1d124" id="r_a9262596e06f1e70b7ce106a580e1d124"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> long long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9262596e06f1e70b7ce106a580e1d124">llrintf</a> (float)</td></tr>
+<tr class="memitem:a47635a5e96ad0dc3bd46ac5e1e9ebe8c" id="r_a47635a5e96ad0dc3bd46ac5e1e9ebe8c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a47635a5e96ad0dc3bd46ac5e1e9ebe8c">lroundf</a> (float)</td></tr>
+<tr class="memitem:a2fbcb6a2dd057b42b9e686ee303e4616" id="r_a2fbcb6a2dd057b42b9e686ee303e4616"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> long long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2fbcb6a2dd057b42b9e686ee303e4616">llroundf</a> (float)</td></tr>
+<tr class="memitem:ad086511008a90f4089e64f243e562116" id="r_ad086511008a90f4089e64f243e562116"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad086511008a90f4089e64f243e562116">scalbln</a> (double, long)</td></tr>
+<tr class="memitem:a57c5a477e2dbfee3f96b89826210d7b4" id="r_a57c5a477e2dbfee3f96b89826210d7b4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57c5a477e2dbfee3f96b89826210d7b4">scalblnf</a> (float, long)</td></tr>
+<tr class="memitem:a4d7b48492352f881e24ef9d93f448065" id="r_a4d7b48492352f881e24ef9d93f448065"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4d7b48492352f881e24ef9d93f448065">nan</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *)</td></tr>
+<tr class="memitem:a91721029dcd60c1e96a8c271239c1b9d" id="r_a91721029dcd60c1e96a8c271239c1b9d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91721029dcd60c1e96a8c271239c1b9d">nanf</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *)</td></tr>
+<tr class="memitem:a891cf1842f72ccf3623af99fd5c538a8" id="r_a891cf1842f72ccf3623af99fd5c538a8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a891cf1842f72ccf3623af99fd5c538a8">sin</a> (double)</td></tr>
+<tr class="memitem:ae349b1c2ed08858db90a9f99758f4051" id="r_ae349b1c2ed08858db90a9f99758f4051"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae349b1c2ed08858db90a9f99758f4051">sinf</a> (float)</td></tr>
+<tr class="memitem:a659a3f167e654869d438aae1d3b2947b" id="r_a659a3f167e654869d438aae1d3b2947b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a659a3f167e654869d438aae1d3b2947b">cos</a> (double)</td></tr>
+<tr class="memitem:aeee6d36cbb33974bfce12a5a2181e889" id="r_aeee6d36cbb33974bfce12a5a2181e889"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeee6d36cbb33974bfce12a5a2181e889">cosf</a> (float)</td></tr>
 <tr class="memitem:a3bd540d6f63d87986722af072edeef16" id="r_a3bd540d6f63d87986722af072edeef16"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3bd540d6f63d87986722af072edeef16">tan</a> (double)</td></tr>
 <tr class="memitem:ab5e3c90333dbcdc1c2a3a9ec0d8ee7cc" id="r_ab5e3c90333dbcdc1c2a3a9ec0d8ee7cc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab5e3c90333dbcdc1c2a3a9ec0d8ee7cc">tanf</a> (float)</td></tr>
+<tr class="memitem:a2bd40f0a90162fa620ee0517e6a055c4" id="r_a2bd40f0a90162fa620ee0517e6a055c4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2bd40f0a90162fa620ee0517e6a055c4">asin</a> (double)</td></tr>
+<tr class="memitem:a84fa6ff89cd5956fa397ba87beebbe73" id="r_a84fa6ff89cd5956fa397ba87beebbe73"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a84fa6ff89cd5956fa397ba87beebbe73">asinf</a> (float x)</td></tr>
+<tr class="memitem:af0c6c062038453f870d4869249c45466" id="r_af0c6c062038453f870d4869249c45466"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af0c6c062038453f870d4869249c45466">acos</a> (double)</td></tr>
+<tr class="memitem:aef24f069cd47cda9904093e9c3a8d666" id="r_aef24f069cd47cda9904093e9c3a8d666"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef24f069cd47cda9904093e9c3a8d666">acosf</a> (float x)</td></tr>
+<tr class="memitem:ac9244c15a7a307fc478e449d1fe39a29" id="r_ac9244c15a7a307fc478e449d1fe39a29"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac9244c15a7a307fc478e449d1fe39a29">atan</a> (double)</td></tr>
 <tr class="memitem:a9bb77c7bc67a1a9298267198f978848b" id="r_a9bb77c7bc67a1a9298267198f978848b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9bb77c7bc67a1a9298267198f978848b">atanf</a> (float x)</td></tr>
+<tr class="memitem:aca2cc9660216cc909d45d9cf4057a036" id="r_aca2cc9660216cc909d45d9cf4057a036"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aca2cc9660216cc909d45d9cf4057a036">atan2</a> (double y, double x)</td></tr>
 <tr class="memitem:a7176627ab129298d41524f12f48ca287" id="r_a7176627ab129298d41524f12f48ca287"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7176627ab129298d41524f12f48ca287">atan2f</a> (float y, float x)</td></tr>
-<tr class="memitem:a0be643ca71ab88d890a953f6aae14fb8" id="r_a0be643ca71ab88d890a953f6aae14fb8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0be643ca71ab88d890a953f6aae14fb8">frexp</a> (double x, int *<a class="el" href="audioCtrl_8cpp.html#a9b5b75b78eff58c7f376e3ce51e9fdfd">exp</a>)</td></tr>
-<tr class="memitem:ad52f1453fd91980d0ca8614c6068b167" id="r_ad52f1453fd91980d0ca8614c6068b167"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad52f1453fd91980d0ca8614c6068b167">roundf</a> (float x)</td></tr>
+<tr class="memitem:a631c8c99913e31bb721fccf51f4de272" id="r_a631c8c99913e31bb721fccf51f4de272"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a631c8c99913e31bb721fccf51f4de272">fmax</a> (double, double)</td></tr>
 <tr class="memitem:a72f04fb192c852ca3d6e6fee5a82fe78" id="r_a72f04fb192c852ca3d6e6fee5a82fe78"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a72f04fb192c852ca3d6e6fee5a82fe78">fmaxf</a> (float <a class="el" href="Process_2NetSurf_2main_8cpp.html#a81e02a278aaeae99b5dbef355ee6dd2f">a</a>, float <a class="el" href="Process_2NetSurf_2main_8cpp.html#a9dc54a811b75d3d05d3deff10980ca7e">b</a>)</td></tr>
+<tr class="memitem:ab668671721d6679e3510a54c444566be" id="r_ab668671721d6679e3510a54c444566be"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab668671721d6679e3510a54c444566be">fmin</a> (double, double)</td></tr>
 <tr class="memitem:a71f50a541e679e4fcc800239015b807d" id="r_a71f50a541e679e4fcc800239015b807d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a71f50a541e679e4fcc800239015b807d">fminf</a> (float <a class="el" href="Process_2NetSurf_2main_8cpp.html#a81e02a278aaeae99b5dbef355ee6dd2f">a</a>, float <a class="el" href="Process_2NetSurf_2main_8cpp.html#a9dc54a811b75d3d05d3deff10980ca7e">b</a>)</td></tr>
+<tr class="memitem:a2c464250dea537da8d949f96fe56603f" id="r_a2c464250dea537da8d949f96fe56603f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2c464250dea537da8d949f96fe56603f">fdim</a> (double, double)</td></tr>
+<tr class="memitem:a4b0206cae998b68894cb3b5fb80c4f8b" id="r_a4b0206cae998b68894cb3b5fb80c4f8b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4b0206cae998b68894cb3b5fb80c4f8b">fdimf</a> (float, float)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:afe39ae78dedc848472528f0c9a10d683" id="r_afe39ae78dedc848472528f0c9a10d683"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe39ae78dedc848472528f0c9a10d683">__signgam</a></td></tr>
 </table>
 <a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
 <a id="a93b9af3c2f68cd381faaa18f031566dc" name="a93b9af3c2f68cd381faaa18f031566dc"></a>
@@ -249,6 +353,34 @@ Functions</h2></td></tr>
 <div class="line">            fp_force_evall(x);                                                                     \</div>
 <div class="line">    } <span class="keywordflow">while</span> (0)</div>
 </div><!-- fragment -->
+</div>
+</div>
+<a id="a9ec0e31304d15c42262b2c4a3b58443c" name="a9ec0e31304d15c42262b2c4a3b58443c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ec0e31304d15c42262b2c4a3b58443c">&#9670;&#160;</a></span>FP_ILOGB0</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define FP_ILOGB0&#160;&#160;&#160;(-1 - 0x7fffffff)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a01e2e5be97c739a5bdcbc619b44f9742" name="a01e2e5be97c739a5bdcbc619b44f9742"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a01e2e5be97c739a5bdcbc619b44f9742">&#9670;&#160;</a></span>FP_ILOGBNAN</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define FP_ILOGBNAN&#160;&#160;&#160;(-1 - 0x7fffffff)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
 </div>
 </div>
 <a id="a8aa6378858ffd9b920b5568294638e6b" name="a8aa6378858ffd9b920b5568294638e6b"></a>
@@ -323,6 +455,48 @@ Functions</h2></td></tr>
 </div><!-- fragment -->
 </div>
 </div>
+<a id="af2164b2db92d8a0ed3838ad5c28db971" name="af2164b2db92d8a0ed3838ad5c28db971"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2164b2db92d8a0ed3838ad5c28db971">&#9670;&#160;</a></span>HUGE_VAL</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define HUGE_VAL&#160;&#160;&#160;(__builtin_huge_val())</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="acd69981d54c27fe0ff514645dbfc6359" name="acd69981d54c27fe0ff514645dbfc6359"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acd69981d54c27fe0ff514645dbfc6359">&#9670;&#160;</a></span>HUGE_VALF</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define HUGE_VALF&#160;&#160;&#160;(__builtin_huge_valf())</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a956e2723d559858d08644ac99146e910" name="a956e2723d559858d08644ac99146e910"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a956e2723d559858d08644ac99146e910">&#9670;&#160;</a></span>INFINITY</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define INFINITY&#160;&#160;&#160;(__builtin_inff())</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="aafc8dd1911616bc53eff89bcf08806c9" name="aafc8dd1911616bc53eff89bcf08806c9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aafc8dd1911616bc53eff89bcf08806c9">&#9670;&#160;</a></span>INSERT_WORDS</h2>
 
@@ -366,10 +540,10 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">((<a class="code hl_define" href="Ports_2quickjs_2port_2math_8h.html#a6dad1ca35286e31c328c2b1f51f330c2">fpclassify</a>(x) != <a class="code hl_define" href="Ports_2quickjs_2port_2math_8h.html#a1d481cc6e6a8ff729147ed46e61a4c9f">FP_NAN</a> &amp;&amp; <a class="code hl_define" href="Ports_2quickjs_2port_2math_8h.html#a6dad1ca35286e31c328c2b1f51f330c2">fpclassify</a>(x) != <a class="code hl_define" href="Ports_2quickjs_2port_2math_8h.html#a4f64bcc64f8b84dd9daf5a4e56abf0ca">FP_INFINITE</a>))</div>
-<div class="ttc" id="aPorts_2quickjs_2port_2math_8h_html_a1d481cc6e6a8ff729147ed46e61a4c9f"><div class="ttname"><a href="Ports_2quickjs_2port_2math_8h.html#a1d481cc6e6a8ff729147ed46e61a4c9f">FP_NAN</a></div><div class="ttdeci">#define FP_NAN</div><div class="ttdef"><b>Definition</b> math.h:133</div></div>
-<div class="ttc" id="aPorts_2quickjs_2port_2math_8h_html_a4f64bcc64f8b84dd9daf5a4e56abf0ca"><div class="ttname"><a href="Ports_2quickjs_2port_2math_8h.html#a4f64bcc64f8b84dd9daf5a4e56abf0ca">FP_INFINITE</a></div><div class="ttdeci">#define FP_INFINITE</div><div class="ttdef"><b>Definition</b> math.h:134</div></div>
-<div class="ttc" id="aPorts_2quickjs_2port_2math_8h_html_a6dad1ca35286e31c328c2b1f51f330c2"><div class="ttname"><a href="Ports_2quickjs_2port_2math_8h.html#a6dad1ca35286e31c328c2b1f51f330c2">fpclassify</a></div><div class="ttdeci">#define fpclassify(x)</div><div class="ttdef"><b>Definition</b> math.h:139</div></div>
+<b>Value:</b><div class="fragment"><div class="line">((<a class="code hl_function" href="#a669684921ba4f288ac22009237aa5de1">fpclassify</a>(x) != <a class="code hl_enumvalue" href="#aca94ddef8dca5e7d3cf0f872f18a7feeaff1107a29907172e6c476d5326e147a6">FP_NAN</a> &amp;&amp; <a class="code hl_function" href="#a669684921ba4f288ac22009237aa5de1">fpclassify</a>(x) != <a class="code hl_enumvalue" href="#aca94ddef8dca5e7d3cf0f872f18a7feea2d50fd0ef055c39214989c005fdab26c">FP_INFINITE</a>))</div>
+<div class="ttc" id="aLibs_2XEClib_2includes_2math_8h_html_a669684921ba4f288ac22009237aa5de1"><div class="ttname"><a href="#a669684921ba4f288ac22009237aa5de1">fpclassify</a></div><div class="ttdeci">XE_LIB int fpclassify(double x)</div><div class="ttdef"><b>Definition</b> math.cpp:52</div></div>
+<div class="ttc" id="aLibs_2XEClib_2includes_2math_8h_html_aca94ddef8dca5e7d3cf0f872f18a7feea2d50fd0ef055c39214989c005fdab26c"><div class="ttname"><a href="#aca94ddef8dca5e7d3cf0f872f18a7feea2d50fd0ef055c39214989c005fdab26c">FP_INFINITE</a></div><div class="ttdeci">@ FP_INFINITE</div><div class="ttdef"><b>Definition</b> math.h:143</div></div>
+<div class="ttc" id="aLibs_2XEClib_2includes_2math_8h_html_aca94ddef8dca5e7d3cf0f872f18a7feeaff1107a29907172e6c476d5326e147a6"><div class="ttname"><a href="#aca94ddef8dca5e7d3cf0f872f18a7feeaff1107a29907172e6c476d5326e147a6">FP_NAN</a></div><div class="ttdeci">@ FP_NAN</div><div class="ttdef"><b>Definition</b> math.h:143</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -387,7 +561,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">(<a class="code hl_define" href="Ports_2quickjs_2port_2math_8h.html#a6dad1ca35286e31c328c2b1f51f330c2">fpclassify</a>(x) == <a class="code hl_define" href="Ports_2quickjs_2port_2math_8h.html#a4f64bcc64f8b84dd9daf5a4e56abf0ca">FP_INFINITE</a>)</div>
+<b>Value:</b><div class="fragment"><div class="line">(<a class="code hl_function" href="#a669684921ba4f288ac22009237aa5de1">fpclassify</a>(x) == <a class="code hl_enumvalue" href="#aca94ddef8dca5e7d3cf0f872f18a7feea2d50fd0ef055c39214989c005fdab26c">FP_INFINITE</a>)</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -405,7 +579,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">(<a class="code hl_define" href="Ports_2quickjs_2port_2math_8h.html#a6dad1ca35286e31c328c2b1f51f330c2">fpclassify</a>(x) == <a class="code hl_define" href="Ports_2quickjs_2port_2math_8h.html#a1d481cc6e6a8ff729147ed46e61a4c9f">FP_NAN</a>)</div>
+<b>Value:</b><div class="fragment"><div class="line">(<a class="code hl_function" href="#a669684921ba4f288ac22009237aa5de1">fpclassify</a>(x) == <a class="code hl_enumvalue" href="#aca94ddef8dca5e7d3cf0f872f18a7feeaff1107a29907172e6c476d5326e147a6">FP_NAN</a>)</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -423,8 +597,8 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">(<a class="code hl_define" href="Ports_2quickjs_2port_2math_8h.html#a6dad1ca35286e31c328c2b1f51f330c2">fpclassify</a>(x) == <a class="code hl_define" href="Ports_2quickjs_2port_2math_8h.html#ab9e29bb9e853934c4ba647c840b7e5de">FP_NORMAL</a>)</div>
-<div class="ttc" id="aPorts_2quickjs_2port_2math_8h_html_ab9e29bb9e853934c4ba647c840b7e5de"><div class="ttname"><a href="Ports_2quickjs_2port_2math_8h.html#ab9e29bb9e853934c4ba647c840b7e5de">FP_NORMAL</a></div><div class="ttdeci">#define FP_NORMAL</div><div class="ttdef"><b>Definition</b> math.h:137</div></div>
+<b>Value:</b><div class="fragment"><div class="line">(<a class="code hl_function" href="#a669684921ba4f288ac22009237aa5de1">fpclassify</a>(x) == <a class="code hl_enumvalue" href="#aca94ddef8dca5e7d3cf0f872f18a7feea65f19f94b26a363d4043d07636b4dcb3">FP_NORMAL</a>)</div>
+<div class="ttc" id="aLibs_2XEClib_2includes_2math_8h_html_aca94ddef8dca5e7d3cf0f872f18a7feea65f19f94b26a363d4043d07636b4dcb3"><div class="ttname"><a href="#aca94ddef8dca5e7d3cf0f872f18a7feea65f19f94b26a363d4043d07636b4dcb3">FP_NORMAL</a></div><div class="ttdeci">@ FP_NORMAL</div><div class="ttdef"><b>Definition</b> math.h:143</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -481,14 +655,6 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>BSD 2-Clause License</p>
-<p>Copyright (c) 2022-2023, Manas Kamal Choudhury All rights reserved.</p>
-<p>Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:</p>
-<ol type="1">
-<li>Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.</li>
-<li>Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.</li>
-</ol>
-<p>THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. </p>
 
 </div>
 </div>
@@ -618,6 +784,20 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a8abfcc76130f3f991d124dd22d7e69bc" name="a8abfcc76130f3f991d124dd22d7e69bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8abfcc76130f3f991d124dd22d7e69bc">&#9670;&#160;</a></span>NAN</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NAN&#160;&#160;&#160;(__builtin_nanf(&quot;&quot;))</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a57c8f059842a997737fd40f0ba01abd0" name="a57c8f059842a997737fd40f0ba01abd0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a57c8f059842a997737fd40f0ba01abd0">&#9670;&#160;</a></span>SET_FLOAT_WORD</h2>
 
@@ -661,7 +841,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line"><a class="code hl_define" href="#aafc8dd1911616bc53eff89bcf08806c9">INSERT_WORDS</a>(<a class="code hl_define" href="libunicode_8c.html#a2530554172d8629149ec56816eeaa947">d</a>, hi, (<a class="code hl_typedef" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>)asuint64(<a class="code hl_define" href="libunicode_8c.html#a2530554172d8629149ec56816eeaa947">d</a>))</div>
-<div class="ttc" id="aLibs_2XEClib_2includes_2math_8h_html_aafc8dd1911616bc53eff89bcf08806c9"><div class="ttname"><a href="#aafc8dd1911616bc53eff89bcf08806c9">INSERT_WORDS</a></div><div class="ttdeci">#define INSERT_WORDS(d, hi, lo)</div><div class="ttdef"><b>Definition</b> math.h:111</div></div>
+<div class="ttc" id="aLibs_2XEClib_2includes_2math_8h_html_aafc8dd1911616bc53eff89bcf08806c9"><div class="ttname"><a href="#aafc8dd1911616bc53eff89bcf08806c9">INSERT_WORDS</a></div><div class="ttdeci">#define INSERT_WORDS(d, hi, lo)</div><div class="ttdef"><b>Definition</b> math.h:122</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -687,6 +867,75 @@ Functions</h2></td></tr>
 </div><!-- fragment -->
 </div>
 </div>
+<a id="aa63ffa98f213f62e536b073c28cb3cd8" name="aa63ffa98f213f62e536b073c28cb3cd8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa63ffa98f213f62e536b073c28cb3cd8">&#9670;&#160;</a></span>signbit</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define signbit</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Value:</b><div class="fragment"><div class="line">((asuint64((<span class="keywordtype">double</span>)(x)) &gt;&gt; 63) != 0)</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="af0568270e817a68b8fb9eb78ba5fe6b7" name="af0568270e817a68b8fb9eb78ba5fe6b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af0568270e817a68b8fb9eb78ba5fe6b7">&#9670;&#160;</a></span>signgam</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define signgam&#160;&#160;&#160;<a class="el" href="#afe39ae78dedc848472528f0c9a10d683">__signgam</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
+<a id="ac340fde9f4743ef7a9398b79d7bea8bd" name="ac340fde9f4743ef7a9398b79d7bea8bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac340fde9f4743ef7a9398b79d7bea8bd">&#9670;&#160;</a></span>double_t</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef double <a class="el" href="#ac340fde9f4743ef7a9398b79d7bea8bd">double_t</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>BSD 2-Clause License</p>
+<p>Copyright (c) 2022-2023, Manas Kamal Choudhury All rights reserved.</p>
+<p>Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:</p>
+<ol type="1">
+<li>Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.</li>
+<li>Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.</li>
+</ol>
+<p>THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. </p>
+
+</div>
+</div>
+<a id="a3ded656bbe9849ad9fa2b28530390f0a" name="a3ded656bbe9849ad9fa2b28530390f0a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ded656bbe9849ad9fa2b28530390f0a">&#9670;&#160;</a></span>float_t</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef float <a class="el" href="#a3ded656bbe9849ad9fa2b28530390f0a">float_t</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
 <a id="aca94ddef8dca5e7d3cf0f872f18a7fee" name="aca94ddef8dca5e7d3cf0f872f18a7fee"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aca94ddef8dca5e7d3cf0f872f18a7fee">&#9670;&#160;</a></span>anonymous enum</h2>
@@ -710,6 +959,23 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="af0c6c062038453f870d4869249c45466" name="af0c6c062038453f870d4869249c45466"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af0c6c062038453f870d4869249c45466">&#9670;&#160;</a></span>acos()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double acos </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="aef24f069cd47cda9904093e9c3a8d666" name="aef24f069cd47cda9904093e9c3a8d666"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aef24f069cd47cda9904093e9c3a8d666">&#9670;&#160;</a></span>acosf()</h2>
 
@@ -721,6 +987,146 @@ Functions</h2></td></tr>
           <td>(</td>
           <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a93b471e59d093d2d00ae9c8cf0e812cc" name="a93b471e59d093d2d00ae9c8cf0e812cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a93b471e59d093d2d00ae9c8cf0e812cc">&#9670;&#160;</a></span>acosh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double acosh </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab7d43bed5010008b8138815c3f003e0a" name="ab7d43bed5010008b8138815c3f003e0a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab7d43bed5010008b8138815c3f003e0a">&#9670;&#160;</a></span>acoshf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float acoshf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2bd40f0a90162fa620ee0517e6a055c4" name="a2bd40f0a90162fa620ee0517e6a055c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2bd40f0a90162fa620ee0517e6a055c4">&#9670;&#160;</a></span>asin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double asin </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a84fa6ff89cd5956fa397ba87beebbe73" name="a84fa6ff89cd5956fa397ba87beebbe73"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a84fa6ff89cd5956fa397ba87beebbe73">&#9670;&#160;</a></span>asinf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float asinf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad564ba7abdfe1494f99e6d30774e0dde" name="ad564ba7abdfe1494f99e6d30774e0dde"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad564ba7abdfe1494f99e6d30774e0dde">&#9670;&#160;</a></span>asinh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double asinh </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac203675280811ab8a2109b611587a4e3" name="ac203675280811ab8a2109b611587a4e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac203675280811ab8a2109b611587a4e3">&#9670;&#160;</a></span>asinhf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float asinhf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac9244c15a7a307fc478e449d1fe39a29" name="ac9244c15a7a307fc478e449d1fe39a29"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9244c15a7a307fc478e449d1fe39a29">&#9670;&#160;</a></span>atan()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double atan </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aca2cc9660216cc909d45d9cf4057a036" name="aca2cc9660216cc909d45d9cf4057a036"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca2cc9660216cc909d45d9cf4057a036">&#9670;&#160;</a></span>atan2()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double atan2 </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -765,6 +1171,74 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a220b1a9dbf5c42ccc84b7103ca671ad5" name="a220b1a9dbf5c42ccc84b7103ca671ad5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a220b1a9dbf5c42ccc84b7103ca671ad5">&#9670;&#160;</a></span>atanh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double atanh </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab70eddeccb8134c9443366f2581489df" name="ab70eddeccb8134c9443366f2581489df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab70eddeccb8134c9443366f2581489df">&#9670;&#160;</a></span>atanhf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float atanhf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae5645bee49f35f5cb18d68295a4a03ce" name="ae5645bee49f35f5cb18d68295a4a03ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5645bee49f35f5cb18d68295a4a03ce">&#9670;&#160;</a></span>cbrt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double cbrt </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af654bbfa853562c41324e88003a89e65" name="af654bbfa853562c41324e88003a89e65"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af654bbfa853562c41324e88003a89e65">&#9670;&#160;</a></span>cbrtf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float cbrtf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ad3eb2aa004d423ac64bd6aff217a05c5" name="ad3eb2aa004d423ac64bd6aff217a05c5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad3eb2aa004d423ac64bd6aff217a05c5">&#9670;&#160;</a></span>ceil()</h2>
 
@@ -774,7 +1248,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double ceil </td>
           <td>(</td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>d</em></span></td><td>)</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -782,8 +1256,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="aee894d266f673ead2fbca22148fdde61" name="aee894d266f673ead2fbca22148fdde61"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aee894d266f673ead2fbca22148fdde61">&#9670;&#160;</a></span>ceilf()</h2>
+<a id="a68edf22cea0b3fcfce95fee0ea5bd670" name="a68edf22cea0b3fcfce95fee0ea5bd670"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a68edf22cea0b3fcfce95fee0ea5bd670">&#9670;&#160;</a></span>ceilf()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -799,6 +1273,48 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="af3123b5e86ce5a1bff4dcb7d56b43439" name="af3123b5e86ce5a1bff4dcb7d56b43439"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af3123b5e86ce5a1bff4dcb7d56b43439">&#9670;&#160;</a></span>copysign()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double copysign </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>y</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2e204dc91e1684b1d2a2df17524db068" name="a2e204dc91e1684b1d2a2df17524db068"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e204dc91e1684b1d2a2df17524db068">&#9670;&#160;</a></span>copysignf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float copysignf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>y</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a659a3f167e654869d438aae1d3b2947b" name="a659a3f167e654869d438aae1d3b2947b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a659a3f167e654869d438aae1d3b2947b">&#9670;&#160;</a></span>cos()</h2>
 
@@ -808,7 +1324,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double cos </td>
           <td>(</td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>radians</em></span></td><td>)</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -825,7 +1341,211 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float cosf </td>
           <td>(</td>
-          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radians</em></span></td><td>)</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7a652bfd057b834fb3baa82538771428" name="a7a652bfd057b834fb3baa82538771428"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a652bfd057b834fb3baa82538771428">&#9670;&#160;</a></span>cosh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double cosh </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abc94dc893ae8f13397d7ff96d7794374" name="abc94dc893ae8f13397d7ff96d7794374"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc94dc893ae8f13397d7ff96d7794374">&#9670;&#160;</a></span>coshf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float coshf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa4721e477e09ac4e7f2f76738bae9885" name="aa4721e477e09ac4e7f2f76738bae9885"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4721e477e09ac4e7f2f76738bae9885">&#9670;&#160;</a></span>erf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double erf </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a848e4cd3b552dde50e82ae010252c7bc" name="a848e4cd3b552dde50e82ae010252c7bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a848e4cd3b552dde50e82ae010252c7bc">&#9670;&#160;</a></span>erfc()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double erfc </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a80845f68e9b7340901de6153374fcee5" name="a80845f68e9b7340901de6153374fcee5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80845f68e9b7340901de6153374fcee5">&#9670;&#160;</a></span>erfcf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float erfcf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a195b923988553cc42a1d0d3670d58193" name="a195b923988553cc42a1d0d3670d58193"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a195b923988553cc42a1d0d3670d58193">&#9670;&#160;</a></span>erff()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float erff </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a91b2d17f9a3801d752e0cc02350ae9f2" name="a91b2d17f9a3801d752e0cc02350ae9f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91b2d17f9a3801d752e0cc02350ae9f2">&#9670;&#160;</a></span>exp()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double exp </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0d36d7ba9191244aea23fedb88c65a52" name="a0d36d7ba9191244aea23fedb88c65a52"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d36d7ba9191244aea23fedb88c65a52">&#9670;&#160;</a></span>exp2()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double exp2 </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7146c64d88a67f733c4206c6efb51bf4" name="a7146c64d88a67f733c4206c6efb51bf4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7146c64d88a67f733c4206c6efb51bf4">&#9670;&#160;</a></span>exp2f()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float exp2f </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a676f1eac6fe9e275ee724afcbb2ee7fa" name="a676f1eac6fe9e275ee724afcbb2ee7fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a676f1eac6fe9e275ee724afcbb2ee7fa">&#9670;&#160;</a></span>expf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float expf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3a9874409ad9b54e8134cfff5cc5ae32" name="a3a9874409ad9b54e8134cfff5cc5ae32"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a9874409ad9b54e8134cfff5cc5ae32">&#9670;&#160;</a></span>expm1()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double expm1 </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5b3f9a960487debe5604ed5a05f32374" name="a5b3f9a960487debe5604ed5a05f32374"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b3f9a960487debe5604ed5a05f32374">&#9670;&#160;</a></span>expm1f()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float expm1f </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -867,6 +1587,48 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a2c464250dea537da8d949f96fe56603f" name="a2c464250dea537da8d949f96fe56603f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c464250dea537da8d949f96fe56603f">&#9670;&#160;</a></span>fdim()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double fdim </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>y</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4b0206cae998b68894cb3b5fb80c4f8b" name="a4b0206cae998b68894cb3b5fb80c4f8b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b0206cae998b68894cb3b5fb80c4f8b">&#9670;&#160;</a></span>fdimf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float fdimf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>y</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a4d64fbfd3e54c4b69484061dd7f9a1d0" name="a4d64fbfd3e54c4b69484061dd7f9a1d0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4d64fbfd3e54c4b69484061dd7f9a1d0">&#9670;&#160;</a></span>floor()</h2>
 
@@ -876,7 +1638,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double floor </td>
           <td>(</td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>d</em></span></td><td>)</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -893,8 +1655,81 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float floorf </td>
           <td>(</td>
-          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>d</em></span></td><td>)</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab1bc78b810fa88d27d2a55c5b40a96da" name="ab1bc78b810fa88d27d2a55c5b40a96da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1bc78b810fa88d27d2a55c5b40a96da">&#9670;&#160;</a></span>fma()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double fma </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>z</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae98eef8f4153bece8ae856ae11edce56" name="ae98eef8f4153bece8ae856ae11edce56"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae98eef8f4153bece8ae856ae11edce56">&#9670;&#160;</a></span>fmaf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float fmaf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>z</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a631c8c99913e31bb721fccf51f4de272" name="a631c8c99913e31bb721fccf51f4de272"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a631c8c99913e31bb721fccf51f4de272">&#9670;&#160;</a></span>fmax()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double fmax </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>y</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -916,6 +1751,27 @@ Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab668671721d6679e3510a54c444566be" name="ab668671721d6679e3510a54c444566be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab668671721d6679e3510a54c444566be">&#9670;&#160;</a></span>fmin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double fmin </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>y</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -992,7 +1848,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> int fpclassify </td>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> fpclassify </td>
           <td>(</td>
           <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
@@ -1016,7 +1872,528 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>exp</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>exp</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa09efdc30d7200945f75385cec290cb7" name="aa09efdc30d7200945f75385cec290cb7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa09efdc30d7200945f75385cec290cb7">&#9670;&#160;</a></span>frexpf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float frexpf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>exp</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7b15e9178d685135196927228814c8de" name="a7b15e9178d685135196927228814c8de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b15e9178d685135196927228814c8de">&#9670;&#160;</a></span>hypot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double hypot </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>y</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abd2ff9347b2ceb9fdf1ead72bf29afc6" name="abd2ff9347b2ceb9fdf1ead72bf29afc6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd2ff9347b2ceb9fdf1ead72bf29afc6">&#9670;&#160;</a></span>hypotf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float hypotf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>y</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5137de09eea029257248a205f5a13b10" name="a5137de09eea029257248a205f5a13b10"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5137de09eea029257248a205f5a13b10">&#9670;&#160;</a></span>ilogb()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> ilogb </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a157a4c473248cdf031625436c284945b" name="a157a4c473248cdf031625436c284945b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a157a4c473248cdf031625436c284945b">&#9670;&#160;</a></span>ilogbf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> ilogbf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a49f7e00d803d4fee3c8a2cb6b0537404" name="a49f7e00d803d4fee3c8a2cb6b0537404"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49f7e00d803d4fee3c8a2cb6b0537404">&#9670;&#160;</a></span>ldexp()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double ldexp </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>exp</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a68acfd4ffce4650f490dfb78f2534039" name="a68acfd4ffce4650f490dfb78f2534039"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a68acfd4ffce4650f490dfb78f2534039">&#9670;&#160;</a></span>ldexpf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float ldexpf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>exp</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a642ced2546cb3af9aabc7b85bb54d9f1" name="a642ced2546cb3af9aabc7b85bb54d9f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a642ced2546cb3af9aabc7b85bb54d9f1">&#9670;&#160;</a></span>lgamma()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double lgamma </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3b4a860cdecba340770345d5d7c1fab3" name="a3b4a860cdecba340770345d5d7c1fab3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b4a860cdecba340770345d5d7c1fab3">&#9670;&#160;</a></span>lgamma_r()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double lgamma_r </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>sign</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="adc57c0147d8c96e7538e333b7a0dc582" name="adc57c0147d8c96e7538e333b7a0dc582"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adc57c0147d8c96e7538e333b7a0dc582">&#9670;&#160;</a></span>lgammaf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float lgammaf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3d177ce6aa1c57c4c75786115002895a" name="a3d177ce6aa1c57c4c75786115002895a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d177ce6aa1c57c4c75786115002895a">&#9670;&#160;</a></span>lgammaf_r()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float lgammaf_r </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>sign</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a52226d86671f162436edde2e311416e8" name="a52226d86671f162436edde2e311416e8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52226d86671f162436edde2e311416e8">&#9670;&#160;</a></span>llrint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> long long llrint </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9262596e06f1e70b7ce106a580e1d124" name="a9262596e06f1e70b7ce106a580e1d124"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9262596e06f1e70b7ce106a580e1d124">&#9670;&#160;</a></span>llrintf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> long long llrintf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a98e261fac58b249fb26fe2873a3eefe4" name="a98e261fac58b249fb26fe2873a3eefe4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a98e261fac58b249fb26fe2873a3eefe4">&#9670;&#160;</a></span>llround()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> long long llround </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2fbcb6a2dd057b42b9e686ee303e4616" name="a2fbcb6a2dd057b42b9e686ee303e4616"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fbcb6a2dd057b42b9e686ee303e4616">&#9670;&#160;</a></span>llroundf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> long long llroundf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae0a9d7ee5cb3f86e5b05197c09535fea" name="ae0a9d7ee5cb3f86e5b05197c09535fea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0a9d7ee5cb3f86e5b05197c09535fea">&#9670;&#160;</a></span>log()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double log </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a900ce1cd1741f09a8b0d9c5a6dca94f7" name="a900ce1cd1741f09a8b0d9c5a6dca94f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a900ce1cd1741f09a8b0d9c5a6dca94f7">&#9670;&#160;</a></span>log10()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double log10 </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9dd1f2a34cccd920b7eac7de8898dfab" name="a9dd1f2a34cccd920b7eac7de8898dfab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9dd1f2a34cccd920b7eac7de8898dfab">&#9670;&#160;</a></span>log10f()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float log10f </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa26879c665894f5db6dbc97042b0501e" name="aa26879c665894f5db6dbc97042b0501e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa26879c665894f5db6dbc97042b0501e">&#9670;&#160;</a></span>log1p()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double log1p </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="adf465b212a897b15f3187cb8b8acbc6c" name="adf465b212a897b15f3187cb8b8acbc6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adf465b212a897b15f3187cb8b8acbc6c">&#9670;&#160;</a></span>log1pf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float log1pf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1d0899651f358303b33dfa3f6a834dc2" name="a1d0899651f358303b33dfa3f6a834dc2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d0899651f358303b33dfa3f6a834dc2">&#9670;&#160;</a></span>log2()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double log2 </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8e6a0290b86d6f4c98d7fc42815b9d52" name="a8e6a0290b86d6f4c98d7fc42815b9d52"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e6a0290b86d6f4c98d7fc42815b9d52">&#9670;&#160;</a></span>log2f()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float log2f </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afdf772d0af7693fa634aaccad17d9399" name="afdf772d0af7693fa634aaccad17d9399"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afdf772d0af7693fa634aaccad17d9399">&#9670;&#160;</a></span>logb()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double logb </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0d071db2bf39bae2fe6687d015815ccc" name="a0d071db2bf39bae2fe6687d015815ccc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d071db2bf39bae2fe6687d015815ccc">&#9670;&#160;</a></span>logbf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float logbf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a66f23650414f3fffe952f13f5a61633a" name="a66f23650414f3fffe952f13f5a61633a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a66f23650414f3fffe952f13f5a61633a">&#9670;&#160;</a></span>logf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float logf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a39f2e30ad71bee57e41b56e19c30385e" name="a39f2e30ad71bee57e41b56e19c30385e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a39f2e30ad71bee57e41b56e19c30385e">&#9670;&#160;</a></span>lrint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> long lrint </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aac34db8b616339d381cb3ab47bea6d64" name="aac34db8b616339d381cb3ab47bea6d64"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac34db8b616339d381cb3ab47bea6d64">&#9670;&#160;</a></span>lrintf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> long lrintf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1077917aae31731b4eb16724fbbc5942" name="a1077917aae31731b4eb16724fbbc5942"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1077917aae31731b4eb16724fbbc5942">&#9670;&#160;</a></span>lround()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> long lround </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a47635a5e96ad0dc3bd46ac5e1e9ebe8c" name="a47635a5e96ad0dc3bd46ac5e1e9ebe8c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47635a5e96ad0dc3bd46ac5e1e9ebe8c">&#9670;&#160;</a></span>lroundf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> long lroundf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1037,7 +2414,121 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>pint</em></span>&#160;)</td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>iptr</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a77f2e3da448c8f5ed18129d51da32eed" name="a77f2e3da448c8f5ed18129d51da32eed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a77f2e3da448c8f5ed18129d51da32eed">&#9670;&#160;</a></span>modff()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float modff </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float *</td>          <td class="paramname"><span class="paramname"><em>iptr</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4d7b48492352f881e24ef9d93f448065" name="a4d7b48492352f881e24ef9d93f448065"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d7b48492352f881e24ef9d93f448065">&#9670;&#160;</a></span>nan()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double nan </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *</td>          <td class="paramname"><span class="paramname"><em>s</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a91721029dcd60c1e96a8c271239c1b9d" name="a91721029dcd60c1e96a8c271239c1b9d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91721029dcd60c1e96a8c271239c1b9d">&#9670;&#160;</a></span>nanf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float nanf </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *</td>          <td class="paramname"><span class="paramname"><em>s</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abaf4d5161d8267cee24fe817c04a4b20" name="abaf4d5161d8267cee24fe817c04a4b20"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abaf4d5161d8267cee24fe817c04a4b20">&#9670;&#160;</a></span>nearbyint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double nearbyint </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad2ca1575288ead107fe0df0f484bf3c0" name="ad2ca1575288ead107fe0df0f484bf3c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2ca1575288ead107fe0df0f484bf3c0">&#9670;&#160;</a></span>nextafter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double nextafter </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>y</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae90fc1f7db474441107ee3eb20b1f283" name="ae90fc1f7db474441107ee3eb20b1f283"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae90fc1f7db474441107ee3eb20b1f283">&#9670;&#160;</a></span>nextafterf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float nextafterf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>y</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1065,8 +2556,157 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ad52f1453fd91980d0ca8614c6068b167" name="ad52f1453fd91980d0ca8614c6068b167"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad52f1453fd91980d0ca8614c6068b167">&#9670;&#160;</a></span>roundf()</h2>
+<a id="a9ec1bc74e8cdc95fe94382527c352a72" name="a9ec1bc74e8cdc95fe94382527c352a72"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ec1bc74e8cdc95fe94382527c352a72">&#9670;&#160;</a></span>powf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float powf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>y</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa6de8357f550b035206099256184857e" name="aa6de8357f550b035206099256184857e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6de8357f550b035206099256184857e">&#9670;&#160;</a></span>remainder()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double remainder </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>y</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac46ee5f98d04128fb13feddd1666accd" name="ac46ee5f98d04128fb13feddd1666accd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac46ee5f98d04128fb13feddd1666accd">&#9670;&#160;</a></span>remainderf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float remainderf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>y</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a59ccbd02dc8a330916d792cd792e0674" name="a59ccbd02dc8a330916d792cd792e0674"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59ccbd02dc8a330916d792cd792e0674">&#9670;&#160;</a></span>remquo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double remquo </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>quo</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3c4318a87df1704af3ba14ecd6dd835a" name="a3c4318a87df1704af3ba14ecd6dd835a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c4318a87df1704af3ba14ecd6dd835a">&#9670;&#160;</a></span>remquof()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float remquof </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>quo</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abc5dbc52a0ba2c86de7a667a5e37cc2a" name="abc5dbc52a0ba2c86de7a667a5e37cc2a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc5dbc52a0ba2c86de7a667a5e37cc2a">&#9670;&#160;</a></span>rint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double rint </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1ad2dcd2b648896be107387ad428e439" name="a1ad2dcd2b648896be107387ad428e439"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ad2dcd2b648896be107387ad428e439">&#9670;&#160;</a></span>round()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double round </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a88bd524c26fd8f52b643492c241077de" name="a88bd524c26fd8f52b643492c241077de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88bd524c26fd8f52b643492c241077de">&#9670;&#160;</a></span>roundf()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1082,6 +2722,90 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="ad086511008a90f4089e64f243e562116" name="ad086511008a90f4089e64f243e562116"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad086511008a90f4089e64f243e562116">&#9670;&#160;</a></span>scalbln()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double scalbln </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>n</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a57c5a477e2dbfee3f96b89826210d7b4" name="a57c5a477e2dbfee3f96b89826210d7b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57c5a477e2dbfee3f96b89826210d7b4">&#9670;&#160;</a></span>scalblnf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float scalblnf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>n</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abf8fa06aea14ccbc662e0acfaba2e6f0" name="abf8fa06aea14ccbc662e0acfaba2e6f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf8fa06aea14ccbc662e0acfaba2e6f0">&#9670;&#160;</a></span>scalbn()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double scalbn </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>exp</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7c687da9e2c14c6d486a51ba95cd3c28" name="a7c687da9e2c14c6d486a51ba95cd3c28"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c687da9e2c14c6d486a51ba95cd3c28">&#9670;&#160;</a></span>scalbnf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float scalbnf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>exp</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a891cf1842f72ccf3623af99fd5c538a8" name="a891cf1842f72ccf3623af99fd5c538a8"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a891cf1842f72ccf3623af99fd5c538a8">&#9670;&#160;</a></span>sin()</h2>
 
@@ -1091,7 +2815,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double sin </td>
           <td>(</td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>radians</em></span></td><td>)</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -1108,7 +2832,41 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float sinf </td>
           <td>(</td>
-          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radians</em></span></td><td>)</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a210bf2ceea5bd9c0e9a8f01ec958f480" name="a210bf2ceea5bd9c0e9a8f01ec958f480"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a210bf2ceea5bd9c0e9a8f01ec958f480">&#9670;&#160;</a></span>sinh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double sinh </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6dcc4c32f9339a6c319d14451813f4ba" name="a6dcc4c32f9339a6c319d14451813f4ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6dcc4c32f9339a6c319d14451813f4ba">&#9670;&#160;</a></span>sinhf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float sinhf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -1125,7 +2883,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double sqrt </td>
           <td>(</td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>y</em></span></td><td>)</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -1159,7 +2917,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double tan </td>
           <td>(</td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>radians</em></span></td><td>)</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -1176,10 +2934,135 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float tanf </td>
           <td>(</td>
-          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radians</em></span></td><td>)</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9b8e34731565c629a884a04cd648aa05" name="a9b8e34731565c629a884a04cd648aa05"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b8e34731565c629a884a04cd648aa05">&#9670;&#160;</a></span>tanh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double tanh </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1b81311cbc889e0710010f6ca225d59f" name="a1b81311cbc889e0710010f6ca225d59f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b81311cbc889e0710010f6ca225d59f">&#9670;&#160;</a></span>tanhf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float tanhf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a18792612f3ce3a816c3d40817a9cb98e" name="a18792612f3ce3a816c3d40817a9cb98e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18792612f3ce3a816c3d40817a9cb98e">&#9670;&#160;</a></span>tgamma()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double tgamma </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a31b8d7805d0209d167b60a460e5abcc4" name="a31b8d7805d0209d167b60a460e5abcc4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a31b8d7805d0209d167b60a460e5abcc4">&#9670;&#160;</a></span>tgammaf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float tgammaf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af88419219405fda3cb4a4c7b519465ff" name="af88419219405fda3cb4a4c7b519465ff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af88419219405fda3cb4a4c7b519465ff">&#9670;&#160;</a></span>trunc()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> double trunc </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a32d5a9f98b103fd6a094a910e6566686" name="a32d5a9f98b103fd6a094a910e6566686"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a32d5a9f98b103fd6a094a910e6566686">&#9670;&#160;</a></span>truncf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="__xeneva_8h.html#a3640283d666d4a8b25a736424ee25866">XE_LIB</a> float truncf </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variable Documentation</h2>
+<a id="afe39ae78dedc848472528f0c9a10d683" name="afe39ae78dedc848472528f0c9a10d683"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe39ae78dedc848472528f0c9a10d683">&#9670;&#160;</a></span>__signgam</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> __signgam</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 </div>

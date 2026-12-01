@@ -13,11 +13,13 @@ var timer_8c =
     [ "AuroraTimerCancel", "timer_8c.html#a72d7c4bcac1b2aa323e3d804065a4c92", null ],
     [ "AuroraTimerInitialize", "timer_8c.html#a301796ffe1bb2bafdf21ddb177898455", null ],
     [ "AuroraTimerIsActive", "timer_8c.html#a1c5a57ee8e9292695d5fb176c8dfe991", null ],
+    [ "AuroraTimerRunExpired", "timer_8c.html#ae41fc20c07467fc369111288f35832af", null ],
     [ "AuroraTimerStart", "timer_8c.html#a6e7e5d8a0fecb9973f29195603e76957", null ],
     [ "AuroraTimerStartPeriodic", "timer_8c.html#a0be591aad1761fdbe698959640b7334e", null ],
     [ "AuroraTimerTick", "timer_8c.html#a1ec22b0cfccdfc5017c9f23c84c64fb5", null ],
+    [ "AuroraTimerUpdateClock", "timer_8c.html#af80aa0fcf02caf00b6615bc3cbeb4c6b", null ],
     [ "AuSetWalltime", "timer_8c.html#ae63730d50f8aab1f9b59edfeb914a50b", null ],
-    [ "AuTimerCalculateAlarm", "timer_8c.html#a9b261e5d0c6f39c6aa0f620ae4abd862", null ],
-    [ "AuTimerGetITimer", "timer_8c.html#a4b5ced1faf5bdbe8f756f7d1e780881f", null ],
-    [ "AuTimerSetITimer", "timer_8c.html#abcbbe0975e16fa890df6ee6e463e6155", null ]
+    [ "AuTimerCalculateAlarm", "timer_8c.html#a13fd69aede73dbdc6b27d224fc33be44", null ],
+    [ "AuTimerGetITimer", "timer_8c.html#affd302eaa74416d420d6cd30ec1b49a0", null ],
+    [ "AuTimerSetITimer", "timer_8c.html#aa85373385f6ba32adc972d46690c3619", null ]
 ];

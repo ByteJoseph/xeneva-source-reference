@@ -16,6 +16,7 @@ var postbox_8h =
     [ "AuPostBOXGetNode", "postbox_8h.html#abbaafaf8b5c5a60fc0cb6beae02bd840", null ],
     [ "PostBoxCreate", "postbox_8h.html#a142d36188cbbae11ecb6c0da656bb2a3", null ],
     [ "PostBoxDestroyByID", "postbox_8h.html#a225984811baa705f2ba384ec57cfd03b", null ],
+    [ "PostBoxGetEvent", "postbox_8h.html#a430c176bef4f14f6f1ece6d5162d36a1", null ],
     [ "PostBoxIOControl", "postbox_8h.html#a335239715ced641b831b264326fadac8", null ],
     [ "PostBoxPutEvent", "postbox_8h.html#a96c77b2b5df235431472fd56b822ce20", null ]
 ];

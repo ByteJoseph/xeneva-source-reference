@@ -19,7 +19,7 @@ var timer_8h =
     [ "AuroraTimerStartPeriodic", "timer_8h.html#a6fb1658887e8bbcdca2ca536899b9351", null ],
     [ "AuroraTimerTick", "timer_8h.html#a1ec22b0cfccdfc5017c9f23c84c64fb5", null ],
     [ "AuSetWalltime", "timer_8h.html#ae63730d50f8aab1f9b59edfeb914a50b", null ],
-    [ "AuTimerCalculateAlarm", "timer_8h.html#a9b261e5d0c6f39c6aa0f620ae4abd862", null ],
-    [ "AuTimerGetITimer", "timer_8h.html#a4b5ced1faf5bdbe8f756f7d1e780881f", null ],
-    [ "AuTimerSetITimer", "timer_8h.html#abcbbe0975e16fa890df6ee6e463e6155", null ]
+    [ "AuTimerCalculateAlarm", "timer_8h.html#a13fd69aede73dbdc6b27d224fc33be44", null ],
+    [ "AuTimerGetITimer", "timer_8h.html#affd302eaa74416d420d6cd30ec1b49a0", null ],
+    [ "AuTimerSetITimer", "timer_8h.html#aa85373385f6ba32adc972d46690c3619", null ]
 ];

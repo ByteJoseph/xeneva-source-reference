@@ -105,7 +105,7 @@ Public Attributes</h2></td></tr>
 <div class="textblock"><p>DOC: GuC HWCONFIG blob uAPI</p>
 <p>The GuC produces a blob with information about the current device. i915 reads this blob from GuC and makes it available via this uAPI.</p>
 <p>The format and meaning of the blob content are documented in the Programmer's Reference Manual. struct <a class="el" href="structdrm__i915__gem__create__ext.html">drm_i915_gem_create_ext</a> - Existing gem_create behaviour, with added extension support using struct <a class="el" href="structi915__user__extension.html">i915_user_extension</a>.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that new buffer flags should be added here, at least for the stuff that is immutable. Previously we would have two ioctls, one to create the object with gem_create, and another to apply various parameters, however this creates some ambiguity for the params which are considered immutable. Also in general we're phasing out the various SET/GET ioctls. </p>
+<p>Note that new buffer flags should be added here, at least for the stuff that is immutable. Previously we would have two ioctls, one to create the object with gem_create, and another to apply various parameters, however this creates some ambiguity for the params which are considered immutable. Also in general we're phasing out the various SET/GET ioctls. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a4f0f5961e039a1a0b327797cdcf3b5fe" name="a4f0f5961e039a1a0b327797cdcf3b5fe"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4f0f5961e039a1a0b327797cdcf3b5fe">&#9670;&#160;</a></span>extensions</h2>

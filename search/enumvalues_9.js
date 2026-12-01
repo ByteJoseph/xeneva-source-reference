@@ -477,5 +477,8 @@ var searchData=
   ['it_5fyellowcard_474',['it_yellowcard',['../doomdef_8h.html#a8968c90be988b4c72e99a83d6165414ba251c3c9badea908a00e4a9177424ec37',1,'doomdef.h']]],
   ['it_5fyellowskull_475',['it_yellowskull',['../doomdef_8h.html#a8968c90be988b4c72e99a83d6165414ba224a27666081b2bffe4e9a5e19b40af2',1,'doomdef.h']]],
   ['italic_476',['ITALIC',['../propstrings_8h.html#a0f8bb753b17a1d46d5cc1aa61c823d75ac1005585401f6364dc82967ecf313617',1,'propstrings.h']]],
-  ['ivory_477',['IVORY',['../propstrings_8h.html#a0f8bb753b17a1d46d5cc1aa61c823d75a5d562a1f26aed56f175e1360346599e4',1,'propstrings.h']]]
+  ['ivory_477',['IVORY',['../propstrings_8h.html#a0f8bb753b17a1d46d5cc1aa61c823d75a5d562a1f26aed56f175e1360346599e4',1,'propstrings.h']]],
+  ['ix_5fbegun_478',['IX_BEGUN',['../Process_2maibrad_2main_8cpp.html#a9a6c2f1cf232810f24e5433594aa4b20ab896f6ccc5f47f3a64ecf8f1df3a8a49',1,'main.cpp']]],
+  ['ix_5ffilling_479',['IX_FILLING',['../Process_2maibrad_2main_8cpp.html#a9a6c2f1cf232810f24e5433594aa4b20a9d9e26777633d53a2efe000140704b61',1,'main.cpp']]],
+  ['ix_5ffree_480',['IX_FREE',['../Process_2maibrad_2main_8cpp.html#a9a6c2f1cf232810f24e5433594aa4b20ae387aaeaab9a81916686d96cc07bfb11',1,'main.cpp']]]
 ];

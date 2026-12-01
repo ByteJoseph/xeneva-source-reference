@@ -92,17 +92,20 @@ $(function(){initNavTree('rpi3bp__gpio_8h.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &lt;stdint.h&gt;</code><br />
+<code>#include &lt;stdbool.h&gt;</code><br />
 <code>#include &lt;aurora.h&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for rpi3bp_gpio.h:</div>
 <div class="dyncontent">
 <div class="center"><img src="rpi3bp__gpio_8h__incl.png" border="0" usemap="#aXenevaOS_2BaseHdr_2Board_2RPI3bp_2rpi3bp__gpio_8h" loading="lazy" alt=""/></div>
 <map name="aXenevaOS_2BaseHdr_2Board_2RPI3bp_2rpi3bp__gpio_8h" id="aXenevaOS_2BaseHdr_2Board_2RPI3bp_2rpi3bp__gpio_8h">
-<area shape="rect" title=" " alt="" coords="5,5,195,50"/>
-<area shape="rect" title=" " alt="" coords="17,98,87,126"/>
-<area shape="poly" title=" " alt="" coords="90,49,70,86,65,83,85,52"/>
-<area shape="rect" title=" " alt="" coords="112,98,187,126"/>
-<area shape="poly" title=" " alt="" coords="114,48,136,85,131,84,112,53"/>
+<area shape="rect" title=" " alt="" coords="46,5,235,50"/>
+<area shape="rect" title=" " alt="" coords="5,98,76,126"/>
+<area shape="poly" title=" " alt="" coords="117,49,70,90,67,86,112,51"/>
+<area shape="rect" title=" " alt="" coords="100,98,181,126"/>
+<area shape="poly" title=" " alt="" coords="142,48,143,84,138,81,139,52"/>
+<area shape="rect" title=" " alt="" coords="206,98,281,126"/>
+<area shape="poly" title=" " alt="" coords="168,48,217,88,212,88,167,53"/>
 </map>
 </div>
 </div><div class="textblock"><div class="dynheader">
@@ -110,57 +113,217 @@ This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
 <div class="center"><img src="rpi3bp__gpio_8h__dep__incl.png" border="0" usemap="#aXenevaOS_2BaseHdr_2Board_2RPI3bp_2rpi3bp__gpio_8hdep" loading="lazy" alt=""/></div>
 <map name="aXenevaOS_2BaseHdr_2Board_2RPI3bp_2rpi3bp__gpio_8hdep" id="aXenevaOS_2BaseHdr_2Board_2RPI3bp_2rpi3bp__gpio_8hdep">
-<area shape="rect" title=" " alt="" coords="96,5,286,50"/>
-<area shape="rect" href="rpi3bp_8c.html" title=" " alt="" coords="5,98,174,143"/>
-<area shape="poly" title=" " alt="" coords="158,59,115,100,112,95,153,61"/>
-<area shape="rect" href="rpi3bpSPI_8c.html" title=" " alt="" coords="198,98,386,143"/>
-<area shape="poly" title=" " alt="" coords="227,58,271,98,265,97,225,63"/>
+<area shape="rect" title=" " alt="" coords="811,5,1000,50"/>
+<area shape="rect" href="rpi__bt_8cpp.html" title=" " alt="" coords="5,98,163,143"/>
+<area shape="poly" title=" " alt="" coords="792,35,513,59,344,77,175,101,164,103,162,97,174,95,343,72,513,54,798,34"/>
+<area shape="rect" href="rpi__audio_8cpp.html" title=" " alt="" coords="187,98,370,143"/>
+<area shape="poly" title=" " alt="" coords="792,42,603,68,383,101,371,103,370,97,382,95,602,63,798,41"/>
+<area shape="rect" href="rpi3bp_8c.html" title=" " alt="" coords="394,98,563,143"/>
+<area shape="poly" title=" " alt="" coords="798,51,575,101,564,103,563,98,574,95,793,52"/>
+<area shape="rect" href="rpi3bpGPIO_8c.html" title=" " alt="" coords="586,98,787,143"/>
+<area shape="poly" title=" " alt="" coords="842,56,740,100,738,95,837,57"/>
+<area shape="rect" href="rpi3bpSPI_8c.html" title=" " alt="" coords="811,98,1000,143"/>
+<area shape="poly" title=" " alt="" coords="907,64,907,100,903,96,903,67"/>
+<area shape="rect" href="rpi3bpXPT2046_8c.html" title=" " alt="" coords="1023,98,1249,143"/>
+<area shape="poly" title=" " alt="" coords="975,53,1083,98,1078,97,974,59"/>
+<area shape="rect" href="rpi3sdhci_8c.html" title=" " alt="" coords="1272,98,1458,143"/>
+<area shape="poly" title=" " alt="" coords="1015,47,1262,95,1274,100,1269,100,1261,101,1015,53"/>
+<area shape="rect" href="rpi3sdhost_8c.html" title=" " alt="" coords="1482,98,1678,143"/>
+<area shape="poly" title=" " alt="" coords="1016,38,1227,62,1471,95,1484,100,1479,100,1470,101,1227,67,1015,43"/>
+<area shape="rect" href="rpi__ili9486_8c.html" title=" " alt="" coords="1702,98,1898,143"/>
+<area shape="poly" title=" " alt="" coords="1016,33,1320,55,1505,73,1690,95,1704,100,1699,100,1689,101,1504,78,1320,60,1016,38"/>
 </map>
 </div>
 </div>
 <p><a href="rpi3bp__gpio_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
+Macros</h2></td></tr>
+<tr class="memitem:a860b22d236d1ec991203899ec1ea3923" id="r_a860b22d236d1ec991203899ec1ea3923"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a860b22d236d1ec991203899ec1ea3923">RPI_GPIO_PIN_COUNT</a>&#160;&#160;&#160;54</td></tr>
+<tr class="memitem:aea1241ac50d22b02f3988582ca5dfd0b" id="r_aea1241ac50d22b02f3988582ca5dfd0b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aea1241ac50d22b02f3988582ca5dfd0b">RPI_GPIO_FUNC_INPUT</a>&#160;&#160;&#160;0</td></tr>
+<tr class="memitem:a44e78ee1fef839ed6b31de53beaaef63" id="r_a44e78ee1fef839ed6b31de53beaaef63"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a44e78ee1fef839ed6b31de53beaaef63">RPI_GPIO_FUNC_OUTPUT</a>&#160;&#160;&#160;1</td></tr>
+<tr class="memitem:aa793df597f11341b1d75c585a6c129af" id="r_aa793df597f11341b1d75c585a6c129af"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa793df597f11341b1d75c585a6c129af">RPI_GPIO_FUNC_ALT0</a>&#160;&#160;&#160;4</td></tr>
+<tr class="memitem:a8c6348b159347f81d923fa0b25506e3f" id="r_a8c6348b159347f81d923fa0b25506e3f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8c6348b159347f81d923fa0b25506e3f">RPI_GPIO_FUNC_ALT1</a>&#160;&#160;&#160;5</td></tr>
+<tr class="memitem:aafbc61229252a15e853a44c6b1f5234b" id="r_aafbc61229252a15e853a44c6b1f5234b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aafbc61229252a15e853a44c6b1f5234b">RPI_GPIO_FUNC_ALT2</a>&#160;&#160;&#160;6</td></tr>
+<tr class="memitem:a3712d4b198d9d4844e0331191d0fc0f6" id="r_a3712d4b198d9d4844e0331191d0fc0f6"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3712d4b198d9d4844e0331191d0fc0f6">RPI_GPIO_FUNC_ALT3</a>&#160;&#160;&#160;7</td></tr>
+<tr class="memitem:ad38fd07f8e7c2b18c3c59355d546bef2" id="r_ad38fd07f8e7c2b18c3c59355d546bef2"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad38fd07f8e7c2b18c3c59355d546bef2">RPI_GPIO_FUNC_ALT4</a>&#160;&#160;&#160;3</td></tr>
+<tr class="memitem:ae6bfa341f2a1c74233fe1a5f98325b11" id="r_ae6bfa341f2a1c74233fe1a5f98325b11"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae6bfa341f2a1c74233fe1a5f98325b11">RPI_GPIO_FUNC_ALT5</a>&#160;&#160;&#160;2</td></tr>
+<tr class="memitem:a70ec4ed87ce43a52a1d58725630b1d8c" id="r_a70ec4ed87ce43a52a1d58725630b1d8c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a70ec4ed87ce43a52a1d58725630b1d8c">RPI_GPIO_PULL_NONE</a>&#160;&#160;&#160;0</td></tr>
+<tr class="memitem:a87d508505c157c6f29f46f4e73aa4d24" id="r_a87d508505c157c6f29f46f4e73aa4d24"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a87d508505c157c6f29f46f4e73aa4d24">RPI_GPIO_PULL_DOWN</a>&#160;&#160;&#160;1</td></tr>
+<tr class="memitem:a78fe4c8debedfc27be0af79b058d891f" id="r_a78fe4c8debedfc27be0af79b058d891f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a78fe4c8debedfc27be0af79b058d891f">RPI_GPIO_PULL_UP</a>&#160;&#160;&#160;2</td></tr>
+<tr class="memitem:a7ca48a8f2a065e6298efc65edff75a9d" id="r_a7ca48a8f2a065e6298efc65edff75a9d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ca48a8f2a065e6298efc65edff75a9d">RPI_GPIO_BANK0_IRQ</a>&#160;&#160;&#160;49</td></tr>
+<tr class="memitem:a2691f0a7c5f4c2472c7d418ec26e01fc" id="r_a2691f0a7c5f4c2472c7d418ec26e01fc"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2691f0a7c5f4c2472c7d418ec26e01fc">RPI_GPIO_BANK1_IRQ</a>&#160;&#160;&#160;50</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a0551ba8cd608d07e989d90e1ad28d8a3" id="r_a0551ba8cd608d07e989d90e1ad28d8a3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0551ba8cd608d07e989d90e1ad28d8a3">AuRPI3BPGpioMap</a> ()</td></tr>
-<tr class="memitem:a204e83c9c8070032f98c67b7dc4f2887" id="r_a204e83c9c8070032f98c67b7dc4f2887"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a204e83c9c8070032f98c67b7dc4f2887">AuRPIGPIOSetFunction</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin, <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> function)</td></tr>
-<tr class="memitem:a5274a195c1ae040dafeee92dcbfbc5ec" id="r_a5274a195c1ae040dafeee92dcbfbc5ec"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5274a195c1ae040dafeee92dcbfbc5ec">AuRPIGPIOSet</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin)</td></tr>
-<tr class="memitem:a903a608ed8bb5c684a5f418c20245c3c" id="r_a903a608ed8bb5c684a5f418c20245c3c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a903a608ed8bb5c684a5f418c20245c3c">AuRPIGPIOClear</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin)</td></tr>
-<tr class="memitem:a71321b46d6ff9a963bbff58eaa9083fc" id="r_a71321b46d6ff9a963bbff58eaa9083fc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a71321b46d6ff9a963bbff58eaa9083fc">AuRPIGPIOPullUpsDown</a> ()</td></tr>
-<tr class="memitem:a88ff4483785619749bdc81827a24e7eb" id="r_a88ff4483785619749bdc81827a24e7eb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a88ff4483785619749bdc81827a24e7eb">AuRPIGPIOPullUP</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin)</td></tr>
-<tr class="memitem:a80017c27216904cbe0554624cb974031" id="r_a80017c27216904cbe0554624cb974031"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a80017c27216904cbe0554624cb974031">AuRPIGPIOEnableInterrupt</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin)</td></tr>
-<tr class="memitem:ae9384f37cc05082a06a7597d2d3cbc93" id="r_ae9384f37cc05082a06a7597d2d3cbc93"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae9384f37cc05082a06a7597d2d3cbc93">AuRPIGPIOCheckInterrupt</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin)</td></tr>
-<tr class="memitem:ac024066d2b7b1778e61176a120892cbd" id="r_ac024066d2b7b1778e61176a120892cbd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac024066d2b7b1778e61176a120892cbd">AuRPIGPIOGetEvents</a> ()</td></tr>
-<tr class="memitem:a44e9ba600a8561f54aeb98c5968ee010" id="r_a44e9ba600a8561f54aeb98c5968ee010"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a44e9ba600a8561f54aeb98c5968ee010">AuRPIGPIOClearEvent</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin)</td></tr>
-<tr class="memitem:a61a2e94a70730faadf829dcb168054ea" id="r_a61a2e94a70730faadf829dcb168054ea"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a61a2e94a70730faadf829dcb168054ea">AuRPIGPIOPinLevelLow</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin)</td></tr>
-<tr class="memitem:ac6a6547b1ec5b08f71e598b30861df15" id="r_ac6a6547b1ec5b08f71e598b30861df15"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac6a6547b1ec5b08f71e598b30861df15">AuRPIGPIODisableInterrupt</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin)</td></tr>
-<tr class="memitem:a4028ab6e2e5ea9a08b175c8c3248b3fc" id="r_a4028ab6e2e5ea9a08b175c8c3248b3fc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4028ab6e2e5ea9a08b175c8c3248b3fc">AuRPIGPIOWrite</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin, <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> value)</td></tr>
+<tr class="memitem:a373c48c9d046952cf1f5378344b7c834" id="r_a373c48c9d046952cf1f5378344b7c834"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a373c48c9d046952cf1f5378344b7c834">AuRPI3BPGpioMap</a> ()</td></tr>
+<tr class="memitem:a994702451b66778a10847dd44ef08b35" id="r_a994702451b66778a10847dd44ef08b35"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a994702451b66778a10847dd44ef08b35">AuRPIGPIOSetFunction</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin, <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> function)</td></tr>
+<tr class="memitem:a22337ff093ca76c7daa0bb3ecf96193f" id="r_a22337ff093ca76c7daa0bb3ecf96193f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22337ff093ca76c7daa0bb3ecf96193f">AuRPIGPIOSet</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin)</td></tr>
+<tr class="memitem:a19a574b7568e96838e729b7bee50f549" id="r_a19a574b7568e96838e729b7bee50f549"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a19a574b7568e96838e729b7bee50f549">AuRPIGPIOClear</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin)</td></tr>
+<tr class="memitem:aad577a9aa2cfcb260bb745b099aebd21" id="r_aad577a9aa2cfcb260bb745b099aebd21"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aad577a9aa2cfcb260bb745b099aebd21">AuRPIGPIOWrite</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin, <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> value)</td></tr>
+<tr class="memitem:a3497261ea7c7054c020e41c76452f4de" id="r_a3497261ea7c7054c020e41c76452f4de"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3497261ea7c7054c020e41c76452f4de">AuRPIGPIOSetPull</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin, <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> <a class="el" href="treebuilder_8c.html#a2aa8bc6e431cc1e0cc602ac69a419095">mode</a>)</td></tr>
+<tr class="memitem:aad8eaf4f3e558fe7cda42257fd1c370c" id="r_aad8eaf4f3e558fe7cda42257fd1c370c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aad8eaf4f3e558fe7cda42257fd1c370c">AuRPIGPIOPullUP</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin)</td></tr>
+<tr class="memitem:a3b736b54976667d42f9ffbaaac9cf3ec" id="r_a3b736b54976667d42f9ffbaaac9cf3ec"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3b736b54976667d42f9ffbaaac9cf3ec">AuRPIGPIOPinLevelLow</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin)</td></tr>
+<tr class="memitem:ae7124e18cddd9841fc5a1c04b65f7e96" id="r_ae7124e18cddd9841fc5a1c04b65f7e96"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae7124e18cddd9841fc5a1c04b65f7e96">AuRPIGPIOEnableInterrupt</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin)</td></tr>
+<tr class="memitem:a26bd3389069a4bf1e0682a68a700ad2b" id="r_a26bd3389069a4bf1e0682a68a700ad2b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a26bd3389069a4bf1e0682a68a700ad2b">AuRPIGPIODisableInterrupt</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin)</td></tr>
+<tr class="memitem:a57f8941a53919ed87addd92d3c0e40e4" id="r_a57f8941a53919ed87addd92d3c0e40e4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57f8941a53919ed87addd92d3c0e40e4">AuRPIGPIOCheckInterrupt</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin)</td></tr>
+<tr class="memitem:a780aef56a57e7f0f5de5cb400eccddd1" id="r_a780aef56a57e7f0f5de5cb400eccddd1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a780aef56a57e7f0f5de5cb400eccddd1">AuRPIGPIOGetEvents</a> ()</td></tr>
+<tr class="memitem:a50440c461fda3323f24320fb3cb08f81" id="r_a50440c461fda3323f24320fb3cb08f81"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a50440c461fda3323f24320fb3cb08f81">AuRPIGPIOClearEvent</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> pin)</td></tr>
 </table>
-<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
-<a id="a0551ba8cd608d07e989d90e1ad28d8a3" name="a0551ba8cd608d07e989d90e1ad28d8a3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0551ba8cd608d07e989d90e1ad28d8a3">&#9670;&#160;</a></span>AuRPI3BPGpioMap()</h2>
+<a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
+<a id="a7ca48a8f2a065e6298efc65edff75a9d" name="a7ca48a8f2a065e6298efc65edff75a9d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ca48a8f2a065e6298efc65edff75a9d">&#9670;&#160;</a></span>RPI_GPIO_BANK0_IRQ</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void AuRPI3BPGpioMap </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
+          <td class="memname">#define RPI_GPIO_BANK0_IRQ&#160;&#160;&#160;49</td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
-  </tr>
-</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2691f0a7c5f4c2472c7d418ec26e01fc" name="a2691f0a7c5f4c2472c7d418ec26e01fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2691f0a7c5f4c2472c7d418ec26e01fc">&#9670;&#160;</a></span>RPI_GPIO_BANK1_IRQ</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define RPI_GPIO_BANK1_IRQ&#160;&#160;&#160;50</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa793df597f11341b1d75c585a6c129af" name="aa793df597f11341b1d75c585a6c129af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa793df597f11341b1d75c585a6c129af">&#9670;&#160;</a></span>RPI_GPIO_FUNC_ALT0</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define RPI_GPIO_FUNC_ALT0&#160;&#160;&#160;4</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8c6348b159347f81d923fa0b25506e3f" name="a8c6348b159347f81d923fa0b25506e3f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c6348b159347f81d923fa0b25506e3f">&#9670;&#160;</a></span>RPI_GPIO_FUNC_ALT1</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define RPI_GPIO_FUNC_ALT1&#160;&#160;&#160;5</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aafbc61229252a15e853a44c6b1f5234b" name="aafbc61229252a15e853a44c6b1f5234b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aafbc61229252a15e853a44c6b1f5234b">&#9670;&#160;</a></span>RPI_GPIO_FUNC_ALT2</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define RPI_GPIO_FUNC_ALT2&#160;&#160;&#160;6</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3712d4b198d9d4844e0331191d0fc0f6" name="a3712d4b198d9d4844e0331191d0fc0f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3712d4b198d9d4844e0331191d0fc0f6">&#9670;&#160;</a></span>RPI_GPIO_FUNC_ALT3</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define RPI_GPIO_FUNC_ALT3&#160;&#160;&#160;7</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad38fd07f8e7c2b18c3c59355d546bef2" name="ad38fd07f8e7c2b18c3c59355d546bef2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad38fd07f8e7c2b18c3c59355d546bef2">&#9670;&#160;</a></span>RPI_GPIO_FUNC_ALT4</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define RPI_GPIO_FUNC_ALT4&#160;&#160;&#160;3</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae6bfa341f2a1c74233fe1a5f98325b11" name="ae6bfa341f2a1c74233fe1a5f98325b11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6bfa341f2a1c74233fe1a5f98325b11">&#9670;&#160;</a></span>RPI_GPIO_FUNC_ALT5</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define RPI_GPIO_FUNC_ALT5&#160;&#160;&#160;2</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aea1241ac50d22b02f3988582ca5dfd0b" name="aea1241ac50d22b02f3988582ca5dfd0b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea1241ac50d22b02f3988582ca5dfd0b">&#9670;&#160;</a></span>RPI_GPIO_FUNC_INPUT</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define RPI_GPIO_FUNC_INPUT&#160;&#160;&#160;0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a44e78ee1fef839ed6b31de53beaaef63" name="a44e78ee1fef839ed6b31de53beaaef63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a44e78ee1fef839ed6b31de53beaaef63">&#9670;&#160;</a></span>RPI_GPIO_FUNC_OUTPUT</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define RPI_GPIO_FUNC_OUTPUT&#160;&#160;&#160;1</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a860b22d236d1ec991203899ec1ea3923" name="a860b22d236d1ec991203899ec1ea3923"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a860b22d236d1ec991203899ec1ea3923">&#9670;&#160;</a></span>RPI_GPIO_PIN_COUNT</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define RPI_GPIO_PIN_COUNT&#160;&#160;&#160;54</td>
+        </tr>
+      </table>
 </div><div class="memdoc">
 <p>BSD 2-Clause License</p>
-<p>Copyright (c) 2022-2025, Manas Kamal Choudhury All rights reserved.</p>
+<p>Copyright (c) 2022-2026, Manas Kamal Choudhury All rights reserved.</p>
 <p>Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:</p>
 <ol type="1">
 <li>Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.</li>
@@ -170,267 +333,227 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ae9384f37cc05082a06a7597d2d3cbc93" name="ae9384f37cc05082a06a7597d2d3cbc93"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae9384f37cc05082a06a7597d2d3cbc93">&#9670;&#160;</a></span>AuRPIGPIOCheckInterrupt()</h2>
+<a id="a87d508505c157c6f29f46f4e73aa4d24" name="a87d508505c157c6f29f46f4e73aa4d24"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a87d508505c157c6f29f46f4e73aa4d24">&#9670;&#160;</a></span>RPI_GPIO_PULL_DOWN</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> AuRPIGPIOCheckInterrupt </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>pin</em></span></td><td>)</td>
-          <td></td>
+          <td class="memname">#define RPI_GPIO_PULL_DOWN&#160;&#160;&#160;1</td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a903a608ed8bb5c684a5f418c20245c3c" name="a903a608ed8bb5c684a5f418c20245c3c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a903a608ed8bb5c684a5f418c20245c3c">&#9670;&#160;</a></span>AuRPIGPIOClear()</h2>
+<a id="a70ec4ed87ce43a52a1d58725630b1d8c" name="a70ec4ed87ce43a52a1d58725630b1d8c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a70ec4ed87ce43a52a1d58725630b1d8c">&#9670;&#160;</a></span>RPI_GPIO_PULL_NONE</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void AuRPIGPIOClear </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>pin</em></span></td><td>)</td>
-          <td></td>
+          <td class="memname">#define RPI_GPIO_PULL_NONE&#160;&#160;&#160;0</td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a44e9ba600a8561f54aeb98c5968ee010" name="a44e9ba600a8561f54aeb98c5968ee010"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a44e9ba600a8561f54aeb98c5968ee010">&#9670;&#160;</a></span>AuRPIGPIOClearEvent()</h2>
+<a id="a78fe4c8debedfc27be0af79b058d891f" name="a78fe4c8debedfc27be0af79b058d891f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a78fe4c8debedfc27be0af79b058d891f">&#9670;&#160;</a></span>RPI_GPIO_PULL_UP</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void AuRPIGPIOClearEvent </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>pin</em></span></td><td>)</td>
-          <td></td>
+          <td class="memname">#define RPI_GPIO_PULL_UP&#160;&#160;&#160;2</td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="ac6a6547b1ec5b08f71e598b30861df15" name="ac6a6547b1ec5b08f71e598b30861df15"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac6a6547b1ec5b08f71e598b30861df15">&#9670;&#160;</a></span>AuRPIGPIODisableInterrupt()</h2>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a373c48c9d046952cf1f5378344b7c834" name="a373c48c9d046952cf1f5378344b7c834"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a373c48c9d046952cf1f5378344b7c834">&#9670;&#160;</a></span>AuRPI3BPGpioMap()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void AuRPIGPIODisableInterrupt </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>pin</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a80017c27216904cbe0554624cb974031" name="a80017c27216904cbe0554624cb974031"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a80017c27216904cbe0554624cb974031">&#9670;&#160;</a></span>AuRPIGPIOEnableInterrupt()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void AuRPIGPIOEnableInterrupt </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>pin</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ac024066d2b7b1778e61176a120892cbd" name="ac024066d2b7b1778e61176a120892cbd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac024066d2b7b1778e61176a120892cbd">&#9670;&#160;</a></span>AuRPIGPIOGetEvents()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> AuRPIGPIOGetEvents </td>
+          <td class="memname"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void AuRPI3BPGpioMap </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a61a2e94a70730faadf829dcb168054ea" name="a61a2e94a70730faadf829dcb168054ea"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a61a2e94a70730faadf829dcb168054ea">&#9670;&#160;</a></span>AuRPIGPIOPinLevelLow()</h2>
+<a id="a57f8941a53919ed87addd92d3c0e40e4" name="a57f8941a53919ed87addd92d3c0e40e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57f8941a53919ed87addd92d3c0e40e4">&#9670;&#160;</a></span>AuRPIGPIOCheckInterrupt()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> AuRPIGPIOPinLevelLow </td>
+          <td class="memname"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> AuRPIGPIOCheckInterrupt </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>pin</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a88ff4483785619749bdc81827a24e7eb" name="a88ff4483785619749bdc81827a24e7eb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a88ff4483785619749bdc81827a24e7eb">&#9670;&#160;</a></span>AuRPIGPIOPullUP()</h2>
+<a id="a19a574b7568e96838e729b7bee50f549" name="a19a574b7568e96838e729b7bee50f549"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a19a574b7568e96838e729b7bee50f549">&#9670;&#160;</a></span>AuRPIGPIOClear()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void AuRPIGPIOPullUP </td>
+          <td class="memname"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void AuRPIGPIOClear </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>pin</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a71321b46d6ff9a963bbff58eaa9083fc" name="a71321b46d6ff9a963bbff58eaa9083fc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a71321b46d6ff9a963bbff58eaa9083fc">&#9670;&#160;</a></span>AuRPIGPIOPullUpsDown()</h2>
+<a id="a50440c461fda3323f24320fb3cb08f81" name="a50440c461fda3323f24320fb3cb08f81"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a50440c461fda3323f24320fb3cb08f81">&#9670;&#160;</a></span>AuRPIGPIOClearEvent()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void AuRPIGPIOPullUpsDown </td>
+          <td class="memname"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void AuRPIGPIOClearEvent </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>pin</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a26bd3389069a4bf1e0682a68a700ad2b" name="a26bd3389069a4bf1e0682a68a700ad2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a26bd3389069a4bf1e0682a68a700ad2b">&#9670;&#160;</a></span>AuRPIGPIODisableInterrupt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void AuRPIGPIODisableInterrupt </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>pin</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae7124e18cddd9841fc5a1c04b65f7e96" name="ae7124e18cddd9841fc5a1c04b65f7e96"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7124e18cddd9841fc5a1c04b65f7e96">&#9670;&#160;</a></span>AuRPIGPIOEnableInterrupt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void AuRPIGPIOEnableInterrupt </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>pin</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a780aef56a57e7f0f5de5cb400eccddd1" name="a780aef56a57e7f0f5de5cb400eccddd1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a780aef56a57e7f0f5de5cb400eccddd1">&#9670;&#160;</a></span>AuRPIGPIOGetEvents()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> AuRPIGPIOGetEvents </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a5274a195c1ae040dafeee92dcbfbc5ec" name="a5274a195c1ae040dafeee92dcbfbc5ec"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5274a195c1ae040dafeee92dcbfbc5ec">&#9670;&#160;</a></span>AuRPIGPIOSet()</h2>
+<a id="a3b736b54976667d42f9ffbaaac9cf3ec" name="a3b736b54976667d42f9ffbaaac9cf3ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b736b54976667d42f9ffbaaac9cf3ec">&#9670;&#160;</a></span>AuRPIGPIOPinLevelLow()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void AuRPIGPIOSet </td>
+          <td class="memname"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> AuRPIGPIOPinLevelLow </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>pin</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a204e83c9c8070032f98c67b7dc4f2887" name="a204e83c9c8070032f98c67b7dc4f2887"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a204e83c9c8070032f98c67b7dc4f2887">&#9670;&#160;</a></span>AuRPIGPIOSetFunction()</h2>
+<a id="aad8eaf4f3e558fe7cda42257fd1c370c" name="aad8eaf4f3e558fe7cda42257fd1c370c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aad8eaf4f3e558fe7cda42257fd1c370c">&#9670;&#160;</a></span>AuRPIGPIOPullUP()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void AuRPIGPIOSetFunction </td>
+          <td class="memname"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void AuRPIGPIOPullUP </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>pin</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a22337ff093ca76c7daa0bb3ecf96193f" name="a22337ff093ca76c7daa0bb3ecf96193f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a22337ff093ca76c7daa0bb3ecf96193f">&#9670;&#160;</a></span>AuRPIGPIOSet()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void AuRPIGPIOSet </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>pin</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a994702451b66778a10847dd44ef08b35" name="a994702451b66778a10847dd44ef08b35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a994702451b66778a10847dd44ef08b35">&#9670;&#160;</a></span>AuRPIGPIOSetFunction()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void AuRPIGPIOSetFunction </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>pin</em></span>, </td>
         </tr>
@@ -440,26 +563,39 @@ Functions</h2></td></tr>
           <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>function</em></span>&#160;)</td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a4028ab6e2e5ea9a08b175c8c3248b3fc" name="a4028ab6e2e5ea9a08b175c8c3248b3fc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4028ab6e2e5ea9a08b175c8c3248b3fc">&#9670;&#160;</a></span>AuRPIGPIOWrite()</h2>
+<a id="a3497261ea7c7054c020e41c76452f4de" name="a3497261ea7c7054c020e41c76452f4de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3497261ea7c7054c020e41c76452f4de">&#9670;&#160;</a></span>AuRPIGPIOSetPull()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void AuRPIGPIOWrite </td>
+          <td class="memname"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void AuRPIGPIOSetPull </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>pin</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>mode</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aad577a9aa2cfcb260bb745b099aebd21" name="aad577a9aa2cfcb260bb745b099aebd21"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aad577a9aa2cfcb260bb745b099aebd21">&#9670;&#160;</a></span>AuRPIGPIOWrite()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void AuRPIGPIOWrite </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>pin</em></span>, </td>
         </tr>
@@ -469,11 +605,6 @@ Functions</h2></td></tr>
           <td class="paramtype"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a></td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>

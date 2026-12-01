@@ -1,5 +1,6 @@
 var Drivers_2Net_2wifi_2crypto_8h =
 [
+    [ "WIFI_WRAP_MAX_BLOCKS", "Drivers_2Net_2wifi_2crypto_8h.html#a8764637058d8262a4fa37db3fe8b8aec", null ],
     [ "wifi_aes_encrypt", "Drivers_2Net_2wifi_2crypto_8h.html#a155b652e54cced4d2fc98c31d615ee51", null ],
     [ "wifi_aes_unwrap", "Drivers_2Net_2wifi_2crypto_8h.html#a0e6fc934c3ee985d26b9450c9f466242", null ],
     [ "wifi_aes_wrap", "Drivers_2Net_2wifi_2crypto_8h.html#a6fffb000647aef022f5397337f7ef763", null ],

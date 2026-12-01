@@ -11,6 +11,7 @@ var compose3d_8h =
     [ "Deodhai3DScreenToWindow", "compose3d_8h.html#a6c4c910d8709aadc2e3a991360cba1c3", null ],
     [ "Deodhai3DSetCamera", "compose3d_8h.html#a2bd562ea4015ff7ac3f22f7f4af56e91", null ],
     [ "Deodhai3DSetEnabled", "compose3d_8h.html#a7ed1f8e373169b0abf512f68cd38b21c", null ],
+    [ "Deodhai3DSetWallpaper", "compose3d_8h.html#a507e19f18eedec2b569ea774a3be9286", null ],
     [ "Deodhai3DToggle", "compose3d_8h.html#a94b8b6fc09c82a885e9a06b43ec5b369", null ],
     [ "Deodhai3DWindowBringToFront", "compose3d_8h.html#a58dd26b4df11bfc73c96284edfd55483", null ],
     [ "Deodhai3DWindowGetPosition", "compose3d_8h.html#a54aa2efcfd2420b5da8d7642d3b20fc7", null ],

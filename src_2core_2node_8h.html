@@ -757,9 +757,9 @@ Functions</h2></td></tr>
 <p>Cloning an Attr directly, as opposed to cloning as part of an Element, returns a specified attribute. Cloning an Attr always clones its children, since they represent its value, no matter whether this is a deep clone or not.</p>
 <p>Cloning an EntityReference automatically constructs its subtree if a corresponding Entity is available, no matter whether this is a deep clone or not.</p>
 <p>Cloning any other type of node simply returns a copy.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that cloning an immutable subtree results in a mutable copy, but the children of an EntityReference clone are readonly. In addition, clones of unspecified Attr nodes are specified.</p>
+<p>Note that cloning an immutable subtree results in a mutable copy, but the children of an EntityReference clone are readonly. In addition, clones of unspecified Attr nodes are specified.</p>
 <dl class="todo"><dt><b><a class="el" href="todo.html#_todo000059">Todo</a></b></dt><dd>work out what happens when cloning Document, DocumentType, Entity and Notation nodes.</dd></dl>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a>: we adopt a OO paradigm, this clone_node just provide a basic operation of clone. Special clones like Attr/EntitiReference stated above should provide their overload of this interface in their implementation file. </p>
+<p>Note: we adopt a OO paradigm, this clone_node just provide a basic operation of clone. Special clones like Attr/EntitiReference stated above should provide their overload of this interface in their implementation file. </p>
 
 </div>
 </div>

@@ -268,9 +268,10 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    ({                  \</div>
 <div class="line">    RB_CLEAR_NODE(&amp;(lnode)-&gt;<a class="code hl_variable" href="kthread_8h.html#af3fd9d829538e36331bf4a6fe7e6b7bc">node</a>);                  \</div>
-<div class="line">    (lnode)-&gt;prev = (lnode)-&gt;next = <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;               \</div>
+<div class="line">    (lnode)-&gt;<a class="code hl_variable" href="uac_8cpp.html#a04651e019765a296fe31ca9f786f4a67">prev</a> = (lnode)-&gt;next = <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;               \</div>
 <div class="line">})</div>
 <div class="ttc" id="aactypes_8h_html_a070d2ce7b6bb7e5c05602aa8c308d0c4"><div class="ttname"><a href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a></div><div class="ttdeci">#define NULL</div><div class="ttdef"><b>Definition</b> actypes.h:561</div></div>
+<div class="ttc" id="auac_8cpp_html_a04651e019765a296fe31ca9f786f4a67"><div class="ttname"><a href="uac_8cpp.html#a04651e019765a296fe31ca9f786f4a67">prev</a></div><div class="ttdeci">int32_t prev[2]</div><div class="ttdef"><b>Definition</b> uac.cpp:162</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -518,7 +519,7 @@ Functions</h2></td></tr>
 <p>@pos: the 'type *' to use as a loop cursor. <br  />
 : another 'type *' to use as temporary storage @root: '<a class="el" href="structrb__root.html">rb_root</a> *' of the rbtree. @field: the name of the <a class="el" href="structrb__node.html">rb_node</a> field within 'type'.</p>
 <p><a class="el" href="#afc2e62d7e0ce24f2591e102c311c4a3a">rbtree_postorder_for_each_entry_safe()</a> provides a similar guarantee as <a class="el" href="BaseHdr_2linux_2list_8h.html#ac3f72d6bd5144c7970824813810d2da1">list_for_each_entry_safe()</a> and allows the iteration to continue independent of changes to @pos by the body of the loop.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a>, however, that it cannot handle other modifications that re-order the rbtree it is iterating over. This includes calling <a class="el" href="#a9018e2db66ec88ea4a879015ff6fb214">rb_erase()</a> on @pos, as <a class="el" href="#a9018e2db66ec88ea4a879015ff6fb214">rb_erase()</a> may rebalance the tree, causing us to miss some nodes. </p>
+<p>Note, however, that it cannot handle other modifications that re-order the rbtree it is iterating over. This includes calling <a class="el" href="#a9018e2db66ec88ea4a879015ff6fb214">rb_erase()</a> on @pos, as <a class="el" href="#a9018e2db66ec88ea4a879015ff6fb214">rb_erase()</a> may rebalance the tree, causing us to miss some nodes. </p>
 
 </div>
 </div>

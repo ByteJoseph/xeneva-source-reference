@@ -21,6 +21,7 @@ var structacpiFadt =
     [ "genEvent1BlockLen", "structacpiFadt.html#a8fc3cf13fc8d2d8e6b8e68e6ffa558b4", null ],
     [ "header", "structacpiFadt.html#a7f1528d19c0f4c072aa49d249220435d", null ],
     [ "intMode", "structacpiFadt.html#a33e72c1d19c1367208f3736153e54c46", null ],
+    [ "monthAlarm", "structacpiFadt.html#afaf6c43b7b889188fc38ff2d633fcae6", null ],
     [ "pm1aCtrlBlock", "structacpiFadt.html#ade55e53bbb5fd86bf79532d65768084f", null ],
     [ "pm1aEventBlock", "structacpiFadt.html#abd11efef326439271596a3997b182212", null ],
     [ "pm1bCtrlBlock", "structacpiFadt.html#a099f5bc2fccdd83b139d27d82486aa52", null ],

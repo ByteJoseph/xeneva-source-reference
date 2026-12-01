@@ -92,6 +92,7 @@ $(function(){initNavTree('resize_8cpp.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="resize_8h_source.html">resize.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="maximize_8h_source.html">maximize.h</a>&quot;</code><br />
 <code>#include &lt;string.h&gt;</code><br />
 <code>#include &lt;<a class="el" href="__kefile_8h_source.html">sys/_kefile.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="__ketime_8h_source.html">sys/_ketime.h</a>&gt;</code><br />
@@ -100,47 +101,51 @@ Include dependency graph for resize.cpp:</div>
 <div class="dyncontent">
 <div class="center"><img src="resize_8cpp__incl.png" border="0" usemap="#aXenevaOS_2Process_2DeodhaiXR_2resize_8cpp" loading="lazy" alt=""/></div>
 <map name="aXenevaOS_2Process_2DeodhaiXR_2resize_8cpp" id="aXenevaOS_2Process_2DeodhaiXR_2resize_8cpp">
-<area shape="rect" title=" " alt="" coords="379,5,579,50"/>
-<area shape="rect" href="resize_8h.html" title=" " alt="" coords="192,98,264,126"/>
-<area shape="poly" title=" " alt="" coords="410,52,281,96,278,92,414,49"/>
-<area shape="rect" title=" " alt="" coords="541,98,611,126"/>
-<area shape="poly" title=" " alt="" coords="505,48,552,88,546,88,504,53"/>
-<area shape="rect" href="__kefile_8h.html" title=" " alt="" coords="534,249,635,277"/>
-<area shape="poly" title=" " alt="" coords="490,48,575,235,569,235,487,53"/>
-<area shape="rect" href="__ketime_8h.html" title=" " alt="" coords="398,249,509,277"/>
-<area shape="poly" title=" " alt="" coords="478,49,459,235,454,233,475,52"/>
-<area shape="rect" href="Process_2DeodhaiXR_2window_8h.html" title=" " alt="" coords="187,174,269,201"/>
-<area shape="poly" title=" " alt="" coords="229,124,231,159,226,157,227,129"/>
+<area shape="rect" title=" " alt="" coords="339,5,539,50"/>
+<area shape="rect" href="resize_8h.html" title=" " alt="" coords="187,98,259,126"/>
+<area shape="poly" title=" " alt="" coords="380,52,273,94,270,90,383,49"/>
+<area shape="rect" href="maximize_8h.html" title=" " alt="" coords="287,98,385,126"/>
+<area shape="poly" title=" " alt="" coords="410,52,366,90,363,86,414,49"/>
+<area shape="rect" title=" " alt="" coords="526,98,597,126"/>
+<area shape="poly" title=" " alt="" coords="471,48,532,89,526,89,471,53"/>
+<area shape="rect" href="__kefile_8h.html" title=" " alt="" coords="535,249,636,277"/>
+<area shape="poly" title=" " alt="" coords="454,48,572,236,567,236,451,53"/>
+<area shape="rect" href="__ketime_8h.html" title=" " alt="" coords="399,249,510,277"/>
+<area shape="poly" title=" " alt="" coords="442,48,455,235,450,233,439,53"/>
+<area shape="rect" href="Process_2DeodhaiXR_2window_8h.html" title=" " alt="" coords="182,174,264,201"/>
+<area shape="poly" title=" " alt="" coords="224,124,225,159,220,157,222,129"/>
 <area shape="rect" href="__keipcpostbox_8h.html" title=" " alt="" coords="5,174,158,201"/>
-<area shape="poly" title=" " alt="" coords="200,128,123,169,119,165,203,124"/>
-<area shape="rect" title=" " alt="" coords="240,325,310,353"/>
-<area shape="poly" title=" " alt="" coords="233,199,256,276,267,311,262,310,251,278,231,204"/>
-<area shape="rect" href="Libs_2Chitralekha_2widgets_2list_8h.html" title=" " alt="" coords="266,249,374,277"/>
-<area shape="poly" title=" " alt="" coords="245,199,295,239,290,240,245,205"/>
-<area shape="rect" href="deodxr_8h.html" title=" " alt="" coords="114,249,191,277"/>
-<area shape="poly" title=" " alt="" coords="213,204,178,240,174,237,216,200"/>
-<area shape="poly" title=" " alt="" coords="314,276,293,313,289,310,310,279"/>
-<area shape="rect" href="__xeneva_8h.html" title=" " alt="" coords="410,325,497,353"/>
-<area shape="poly" title=" " alt="" coords="344,275,420,317,414,318,344,280"/>
-<area shape="rect" href="Libs_2XEClib_2includes_2stdint_8h.html" title=" " alt="" coords="418,401,489,428"/>
-<area shape="poly" title=" " alt="" coords="455,351,456,386,451,383,452,355"/>
-<area shape="rect" href="size__t_8h.html" title=" " alt="" coords="418,476,489,504"/>
-<area shape="poly" title=" " alt="" coords="455,427,456,462,451,459,452,431"/>
-<area shape="poly" title=" " alt="" coords="174,275,243,316,238,318,174,280"/>
-<area shape="poly" title=" " alt="" coords="81,199,87,238,93,258,104,275,130,297,161,313,194,324,227,332,222,334,192,329,159,318,127,302,99,279,88,260,81,239,80,205"/>
-<area shape="poly" title=" " alt="" coords="531,278,326,328,325,323,535,275"/>
-<area shape="poly" title=" " alt="" coords="563,276,491,320,489,315,558,279"/>
-<area shape="rect" title=" " alt="" coords="536,325,632,353"/>
-<area shape="poly" title=" " alt="" coords="586,275,586,311,582,308,583,280"/>
-<area shape="poly" title=" " alt="" coords="419,279,322,321,320,316,424,276"/>
-<area shape="poly" title=" " alt="" coords="455,275,456,311,451,308,452,280"/>
+<area shape="poly" title=" " alt="" coords="196,128,122,168,118,164,199,124"/>
+<area shape="rect" title=" " alt="" coords="242,325,313,353"/>
+<area shape="poly" title=" " alt="" coords="197,204,180,219,161,237,151,256,151,266,154,276,169,293,187,306,230,326,225,328,184,311,165,297,150,278,145,267,146,255,157,233,176,215,201,200"/>
+<area shape="rect" href="Libs_2Chitralekha_2widgets_2list_8h.html" title=" " alt="" coords="165,249,273,277"/>
+<area shape="poly" title=" " alt="" coords="223,199,223,234,218,233,221,204"/>
+<area shape="rect" href="deodxr_8h.html" title=" " alt="" coords="298,249,375,277"/>
+<area shape="poly" title=" " alt="" coords="243,199,306,240,301,241,243,205"/>
+<area shape="poly" title=" " alt="" coords="230,275,260,313,255,313,229,280"/>
+<area shape="rect" href="__xeneva_8h.html" title=" " alt="" coords="411,325,498,353"/>
+<area shape="poly" title=" " alt="" coords="261,275,401,319,396,321,261,280"/>
+<area shape="rect" href="Libs_2XEClib_2includes_2stdint_8h.html" title=" " alt="" coords="420,401,490,428"/>
+<area shape="poly" title=" " alt="" coords="457,351,457,386,453,383,453,355"/>
+<area shape="rect" href="size__t_8h.html" title=" " alt="" coords="419,476,490,504"/>
+<area shape="poly" title=" " alt="" coords="457,427,457,462,453,459,453,431"/>
+<area shape="poly" title=" " alt="" coords="328,276,299,315,296,311,324,279"/>
+<area shape="poly" title=" " alt="" coords="88,199,111,237,127,257,145,275,186,301,230,322,225,323,183,306,141,279,123,261,107,240,88,205"/>
+<area shape="poly" title=" " alt="" coords="314,128,257,167,254,163,318,124"/>
+<area shape="poly" title=" " alt="" coords="338,124,339,234,334,233,335,128"/>
+<area shape="poly" title=" " alt="" coords="532,278,328,328,327,323,537,275"/>
+<area shape="poly" title=" " alt="" coords="565,276,492,320,490,315,560,279"/>
+<area shape="rect" title=" " alt="" coords="538,325,633,353"/>
+<area shape="poly" title=" " alt="" coords="587,275,588,311,583,308,584,280"/>
+<area shape="poly" title=" " alt="" coords="421,279,324,321,322,316,425,276"/>
+<area shape="poly" title=" " alt="" coords="456,275,457,311,453,308,453,280"/>
 </map>
 </div>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a1571ea724163af32f13475e7912dde79" id="r_a1571ea724163af32f13475e7912dde79"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1571ea724163af32f13475e7912dde79">DeodhaiBeginResize</a> (<a class="el" href="Process_2Deodhai_2window_8h.html#a8992679d9f1b8c5d1cd6a3f8979e0573">Window</a> *<a class="el" href="namdapha_8cpp.html#a60284ea0d2e293995badb97f5cf80c2d">win</a>, int <a class="el" href="audmain_8cpp.html#ad50bc1a7e7284c3b15a678e8deadf743">postbox</a>, int x, int y, int width, int height)</td></tr>
-<tr class="memitem:afdbf6b6b5df39ec94c22fa45c6200daf" id="r_afdbf6b6b5df39ec94c22fa45c6200daf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afdbf6b6b5df39ec94c22fa45c6200daf">DeodhaiHandleResizeReply</a> (<a class="el" href="Process_2Deodhai_2window_8h.html#a8992679d9f1b8c5d1cd6a3f8979e0573">Window</a> *<a class="el" href="namdapha_8cpp.html#a60284ea0d2e293995badb97f5cf80c2d">win</a>, int <a class="el" href="audmain_8cpp.html#ad50bc1a7e7284c3b15a678e8deadf743">postbox</a>, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="postbox_8h.html#ac84a77c618106d5d8e95f2a83a55b2d9">PostEvent</a> *event)</td></tr>
+<tr class="memitem:a1571ea724163af32f13475e7912dde79" id="r_a1571ea724163af32f13475e7912dde79"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1571ea724163af32f13475e7912dde79">DeodhaiBeginResize</a> (<a class="el" href="Process_2Deodhai_2window_8h.html#a8992679d9f1b8c5d1cd6a3f8979e0573">Window</a> *<a class="el" href="namdapha_8cpp.html#a60284ea0d2e293995badb97f5cf80c2d">win</a>, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="audmain_8cpp.html#ad50bc1a7e7284c3b15a678e8deadf743">postbox</a>, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> x, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> y, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> width, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> height)</td></tr>
+<tr class="memitem:afdbf6b6b5df39ec94c22fa45c6200daf" id="r_afdbf6b6b5df39ec94c22fa45c6200daf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afdbf6b6b5df39ec94c22fa45c6200daf">DeodhaiHandleResizeReply</a> (<a class="el" href="Process_2Deodhai_2window_8h.html#a8992679d9f1b8c5d1cd6a3f8979e0573">Window</a> *<a class="el" href="namdapha_8cpp.html#a60284ea0d2e293995badb97f5cf80c2d">win</a>, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="audmain_8cpp.html#ad50bc1a7e7284c3b15a678e8deadf743">postbox</a>, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="postbox_8h.html#ac84a77c618106d5d8e95f2a83a55b2d9">PostEvent</a> *event)</td></tr>
 <tr class="memitem:a0f3bb96ec732a325163f7028c7c77b4f" id="r_a0f3bb96ec732a325163f7028c7c77b4f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f3bb96ec732a325163f7028c7c77b4f">DeodhaiPollResize</a> (<a class="el" href="Process_2Deodhai_2window_8h.html#a8992679d9f1b8c5d1cd6a3f8979e0573">Window</a> *<a class="el" href="namdapha_8cpp.html#a60284ea0d2e293995badb97f5cf80c2d">win</a>)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
@@ -158,27 +163,27 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>postbox</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>postbox</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>width</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>width</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>height</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>height</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -199,7 +204,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>postbox</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>postbox</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>

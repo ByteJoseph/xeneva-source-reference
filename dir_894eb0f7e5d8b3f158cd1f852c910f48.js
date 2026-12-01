@@ -5,7 +5,7 @@ var dir_894eb0f7e5d8b3f158cd1f852c910f48 =
     [ "aacdec.c", "aacdec_8c.html", "aacdec_8c" ],
     [ "aacdec.h", "aacdec_8h.html", "aacdec_8h" ],
     [ "aactabs.c", "aactabs_8c.html", "aactabs_8c" ],
-    [ "assembly.h", "assembly_8h.html", "assembly_8h" ],
+    [ "assembly.h", "Process_2VideoPlayer_2libhelix-aac_2assembly_8h.html", "Process_2VideoPlayer_2libhelix-aac_2assembly_8h" ],
     [ "bitstream.c", "bitstream_8c.html", "bitstream_8c" ],
     [ "bitstream.h", "bitstream_8h.html", "bitstream_8h" ],
     [ "buffers.c", "buffers_8c.html", "buffers_8c" ],

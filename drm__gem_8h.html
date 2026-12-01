@@ -307,8 +307,8 @@ Enumerations</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-member-group" class="groupheader"><a id="member-group" name="member-group"></a>
 : name for the generated structure</h2></td></tr>
 <tr><td class="ititle" colspan="2"><p><a class="el" href="#a7f49255d0130883d2e72c8744101ac27">DEFINE_DRM_GEM_FOPS()</a> - macro to generate file operations for GEM drivers</p>
-<p>This macro autogenerates a suitable &amp;struct <a class="el" href="structfile__operations.html">file_operations</a> for GEM based drivers, which can be assigned to &amp;<a class="el" href="structdrm__driver.html#a8611487c6a71c5eae02d4fdc0ef048ab">drm_driver.fops</a>. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that this structure cannot be shared between drivers, because it contains a reference to the current module using THIS_MODULE.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that the declaration is already marked as static - if you need a non-static version of this you're probably doing it wrong and will break the THIS_MODULE reference by accident. </p>
+<p>This macro autogenerates a suitable &amp;struct <a class="el" href="structfile__operations.html">file_operations</a> for GEM based drivers, which can be assigned to &amp;<a class="el" href="structdrm__driver.html#a8611487c6a71c5eae02d4fdc0ef048ab">drm_driver.fops</a>. Note that this structure cannot be shared between drivers, because it contains a reference to the current module using THIS_MODULE.</p>
+<p>Note that the declaration is already marked as static - if you need a non-static version of this you're probably doing it wrong and will break the THIS_MODULE reference by accident. </p>
 </td></tr>
 <tr class="memitem:a7f49255d0130883d2e72c8744101ac27" id="r_a7f49255d0130883d2e72c8744101ac27"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7f49255d0130883d2e72c8744101ac27">DEFINE_DRM_GEM_FOPS</a>(<a class="el" href="drm__crtc_8h.html#aed88e009d7772dfc9026cb1f5492b458">name</a>)</td></tr>
 <tr class="memitem:adfc06365a0a8ece011b1938a3b4af2e6" id="r_adfc06365a0a8ece011b1938a3b4af2e6"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adfc06365a0a8ece011b1938a3b4af2e6">drm_gem_get_unmapped_area</a>&#160;&#160;&#160;<a class="el" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a></td></tr>
@@ -317,37 +317,37 @@ Enumerations</h2></td></tr>
 <tr class="memitem:a8d0c5e6ccce37aae7479f2358c8a7bc2" id="r_a8d0c5e6ccce37aae7479f2358c8a7bc2"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d0c5e6ccce37aae7479f2358c8a7bc2">drm_gem_for_each_gpuvm_bo_safe</a>(entry__,  next__,  obj__)</td></tr>
 <tr class="memitem:ad0d6377e41bd0ac058b59751d3f233ad" id="r_ad0d6377e41bd0ac058b59751d3f233ad"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad0d6377e41bd0ac058b59751d3f233ad">drm_gem_object_release</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj)</td></tr>
 <tr class="memitem:a3bd81ab91faf5ef26e34fe9b488a1ac8" id="r_a3bd81ab91faf5ef26e34fe9b488a1ac8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3bd81ab91faf5ef26e34fe9b488a1ac8">drm_gem_object_free</a> (struct <a class="el" href="structkref.html">kref</a> *<a class="el" href="structkref.html">kref</a>)</td></tr>
-<tr class="memitem:a023e54aa00e8895d2507e9d145fecad5" id="r_a023e54aa00e8895d2507e9d145fecad5"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a023e54aa00e8895d2507e9d145fecad5">drm_gem_object_init</a> (struct <a class="el" href="structdrm__device.html">drm_device</a> *<a class="el" href="drm__print_8h.html#a1572ef5e3355461e391f0d510070cd36">dev</a>, struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="drm__bridge_8h.html#a854352f53b148adc24983a58a1866d66">size</a>)</td></tr>
-<tr class="memitem:aa636609d866f6ec9b86ad6ff933cd21b" id="r_aa636609d866f6ec9b86ad6ff933cd21b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa636609d866f6ec9b86ad6ff933cd21b">drm_gem_private_object_init</a> (struct <a class="el" href="structdrm__device.html">drm_device</a> *<a class="el" href="drm__print_8h.html#a1572ef5e3355461e391f0d510070cd36">dev</a>, struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="drm__bridge_8h.html#a854352f53b148adc24983a58a1866d66">size</a>)</td></tr>
+<tr class="memitem:a023e54aa00e8895d2507e9d145fecad5" id="r_a023e54aa00e8895d2507e9d145fecad5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a023e54aa00e8895d2507e9d145fecad5">drm_gem_object_init</a> (struct <a class="el" href="structdrm__device.html">drm_device</a> *<a class="el" href="drm__print_8h.html#a1572ef5e3355461e391f0d510070cd36">dev</a>, struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a>)</td></tr>
+<tr class="memitem:aa636609d866f6ec9b86ad6ff933cd21b" id="r_aa636609d866f6ec9b86ad6ff933cd21b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa636609d866f6ec9b86ad6ff933cd21b">drm_gem_private_object_init</a> (struct <a class="el" href="structdrm__device.html">drm_device</a> *<a class="el" href="drm__print_8h.html#a1572ef5e3355461e391f0d510070cd36">dev</a>, struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a>)</td></tr>
 <tr class="memitem:a4bd343846d1fab30237c2f87c2214676" id="r_a4bd343846d1fab30237c2f87c2214676"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4bd343846d1fab30237c2f87c2214676">drm_gem_private_object_fini</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj)</td></tr>
 <tr class="memitem:a5031016c354c78c1a2276397c9a263aa" id="r_a5031016c354c78c1a2276397c9a263aa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5031016c354c78c1a2276397c9a263aa">drm_gem_vm_open</a> (struct <a class="el" href="structvm__area__struct.html">vm_area_struct</a> *vma)</td></tr>
 <tr class="memitem:ae2fdd1ce4816a382f0f9bd0c9980a5e3" id="r_ae2fdd1ce4816a382f0f9bd0c9980a5e3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae2fdd1ce4816a382f0f9bd0c9980a5e3">drm_gem_vm_close</a> (struct <a class="el" href="structvm__area__struct.html">vm_area_struct</a> *vma)</td></tr>
-<tr class="memitem:a72937bc76a4a3248f7edf7dc0bdc1d00" id="r_a72937bc76a4a3248f7edf7dc0bdc1d00"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a72937bc76a4a3248f7edf7dc0bdc1d00">drm_gem_mmap_obj</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj, unsigned long obj_size, struct <a class="el" href="structvm__area__struct.html">vm_area_struct</a> *vma)</td></tr>
-<tr class="memitem:a46e7bfe3724782f6feb54c143b3cfa0b" id="r_a46e7bfe3724782f6feb54c143b3cfa0b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a46e7bfe3724782f6feb54c143b3cfa0b">drm_gem_mmap</a> (struct <a class="el" href="structfile.html">file</a> *filp, struct <a class="el" href="structvm__area__struct.html">vm_area_struct</a> *vma)</td></tr>
+<tr class="memitem:a72937bc76a4a3248f7edf7dc0bdc1d00" id="r_a72937bc76a4a3248f7edf7dc0bdc1d00"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a72937bc76a4a3248f7edf7dc0bdc1d00">drm_gem_mmap_obj</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj, unsigned long obj_size, struct <a class="el" href="structvm__area__struct.html">vm_area_struct</a> *vma)</td></tr>
+<tr class="memitem:a46e7bfe3724782f6feb54c143b3cfa0b" id="r_a46e7bfe3724782f6feb54c143b3cfa0b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a46e7bfe3724782f6feb54c143b3cfa0b">drm_gem_mmap</a> (struct <a class="el" href="structfile.html">file</a> *filp, struct <a class="el" href="structvm__area__struct.html">vm_area_struct</a> *vma)</td></tr>
 <tr class="memitem:a3ab4b8e29e96cd8405bee413aa3350b3" id="r_a3ab4b8e29e96cd8405bee413aa3350b3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3ab4b8e29e96cd8405bee413aa3350b3">__attribute__</a> ((nonnull)) static inline void __drm_gem_object_put(struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj)</td></tr>
-<tr class="memitem:a4a2e584bda8a1bae6c87714bd34e5691" id="r_a4a2e584bda8a1bae6c87714bd34e5691"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4a2e584bda8a1bae6c87714bd34e5691">drm_gem_handle_create</a> (struct <a class="el" href="structdrm__file.html">drm_file</a> *file_priv, struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj, <a class="el" href="linux_2kernel_8h.html#afaa62991928fb9fb18ff0db62a040aba">u32</a> *handlep)</td></tr>
-<tr class="memitem:a196e5c989f22423860fd44027ecabb83" id="r_a196e5c989f22423860fd44027ecabb83"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a196e5c989f22423860fd44027ecabb83">drm_gem_handle_delete</a> (struct <a class="el" href="structdrm__file.html">drm_file</a> *filp, <a class="el" href="linux_2kernel_8h.html#afaa62991928fb9fb18ff0db62a040aba">u32</a> handle)</td></tr>
+<tr class="memitem:a4a2e584bda8a1bae6c87714bd34e5691" id="r_a4a2e584bda8a1bae6c87714bd34e5691"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4a2e584bda8a1bae6c87714bd34e5691">drm_gem_handle_create</a> (struct <a class="el" href="structdrm__file.html">drm_file</a> *file_priv, struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj, <a class="el" href="linux_2kernel_8h.html#afaa62991928fb9fb18ff0db62a040aba">u32</a> *handlep)</td></tr>
+<tr class="memitem:a196e5c989f22423860fd44027ecabb83" id="r_a196e5c989f22423860fd44027ecabb83"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a196e5c989f22423860fd44027ecabb83">drm_gem_handle_delete</a> (struct <a class="el" href="structdrm__file.html">drm_file</a> *filp, <a class="el" href="linux_2kernel_8h.html#afaa62991928fb9fb18ff0db62a040aba">u32</a> handle)</td></tr>
 <tr class="memitem:a07c5458dbe55682e29cc66491c4f98ee" id="r_a07c5458dbe55682e29cc66491c4f98ee"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a07c5458dbe55682e29cc66491c4f98ee">drm_gem_free_mmap_offset</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj)</td></tr>
-<tr class="memitem:a9167b8e3a39b2f4d49f7136c08ed1001" id="r_a9167b8e3a39b2f4d49f7136c08ed1001"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9167b8e3a39b2f4d49f7136c08ed1001">drm_gem_create_mmap_offset</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj)</td></tr>
-<tr class="memitem:a69b031d41566554155471c177dfed258" id="r_a69b031d41566554155471c177dfed258"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a69b031d41566554155471c177dfed258">drm_gem_create_mmap_offset_size</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="drm__bridge_8h.html#a854352f53b148adc24983a58a1866d66">size</a>)</td></tr>
+<tr class="memitem:a9167b8e3a39b2f4d49f7136c08ed1001" id="r_a9167b8e3a39b2f4d49f7136c08ed1001"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9167b8e3a39b2f4d49f7136c08ed1001">drm_gem_create_mmap_offset</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj)</td></tr>
+<tr class="memitem:a69b031d41566554155471c177dfed258" id="r_a69b031d41566554155471c177dfed258"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a69b031d41566554155471c177dfed258">drm_gem_create_mmap_offset_size</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a>)</td></tr>
 <tr class="memitem:a8d235be520a7bee55cadf9430986ad99" id="r_a8d235be520a7bee55cadf9430986ad99"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structpage.html">page</a> **&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d235be520a7bee55cadf9430986ad99">drm_gem_get_pages</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj)</td></tr>
 <tr class="memitem:abe2440941fa4c061f97c140b8ca5c417" id="r_abe2440941fa4c061f97c140b8ca5c417"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abe2440941fa4c061f97c140b8ca5c417">drm_gem_put_pages</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj, struct <a class="el" href="structpage.html">page</a> **<a class="el" href="audrv_8c.html#a68500bf3713e530f85d34c2ce24997d8">pages</a>, <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> <a class="el" href="term_8cpp.html#ad25edacba00e4d0666a9959053b7cc10">dirty</a>, <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> accessed)</td></tr>
 <tr class="memitem:aa9991f75bff0fbb0ab9a593b83098166" id="r_aa9991f75bff0fbb0ab9a593b83098166"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa9991f75bff0fbb0ab9a593b83098166">drm_gem_lock</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj)</td></tr>
 <tr class="memitem:ad934026fd09289d2030e0e1d802832c7" id="r_ad934026fd09289d2030e0e1d802832c7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad934026fd09289d2030e0e1d802832c7">drm_gem_unlock</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj)</td></tr>
-<tr class="memitem:a3646b1e22fa99e8c4f2bc0da324d8064" id="r_a3646b1e22fa99e8c4f2bc0da324d8064"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3646b1e22fa99e8c4f2bc0da324d8064">drm_gem_vmap</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj, struct <a class="el" href="structiosys__map.html">iosys_map</a> *<a class="el" href="d__mode_8c.html#a028acbb9d5be8bed26805090dee0f3f5">map</a>)</td></tr>
+<tr class="memitem:a3646b1e22fa99e8c4f2bc0da324d8064" id="r_a3646b1e22fa99e8c4f2bc0da324d8064"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3646b1e22fa99e8c4f2bc0da324d8064">drm_gem_vmap</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj, struct <a class="el" href="structiosys__map.html">iosys_map</a> *<a class="el" href="d__mode_8c.html#a028acbb9d5be8bed26805090dee0f3f5">map</a>)</td></tr>
 <tr class="memitem:a6777fd4f1910d37fcb1da5b4cb0c178f" id="r_a6777fd4f1910d37fcb1da5b4cb0c178f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6777fd4f1910d37fcb1da5b4cb0c178f">drm_gem_vunmap</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj, struct <a class="el" href="structiosys__map.html">iosys_map</a> *<a class="el" href="d__mode_8c.html#a028acbb9d5be8bed26805090dee0f3f5">map</a>)</td></tr>
-<tr class="memitem:a2f5abdd8768bfe71a64af78c478c6689" id="r_a2f5abdd8768bfe71a64af78c478c6689"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f5abdd8768bfe71a64af78c478c6689">drm_gem_objects_lookup</a> (struct <a class="el" href="structdrm__file.html">drm_file</a> *filp, void <a class="el" href="compiler_8h.html#ace6f17999da4ea3b93c4227beafcab95">__user</a> *bo_handles, int count, struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> ***objs_out)</td></tr>
+<tr class="memitem:a2f5abdd8768bfe71a64af78c478c6689" id="r_a2f5abdd8768bfe71a64af78c478c6689"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f5abdd8768bfe71a64af78c478c6689">drm_gem_objects_lookup</a> (struct <a class="el" href="structdrm__file.html">drm_file</a> *filp, void <a class="el" href="compiler_8h.html#ace6f17999da4ea3b93c4227beafcab95">__user</a> *bo_handles, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>, struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> ***objs_out)</td></tr>
 <tr class="memitem:af90f232392e89f940c6beceec44178b0" id="r_af90f232392e89f940c6beceec44178b0"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af90f232392e89f940c6beceec44178b0">drm_gem_object_lookup</a> (struct <a class="el" href="structdrm__file.html">drm_file</a> *filp, <a class="el" href="linux_2kernel_8h.html#afaa62991928fb9fb18ff0db62a040aba">u32</a> handle)</td></tr>
 <tr class="memitem:a236fed5ceba74763ad39ecf740b7a1b8" id="r_a236fed5ceba74763ad39ecf740b7a1b8"><td class="memItemLeft" align="right" valign="top">long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a236fed5ceba74763ad39ecf740b7a1b8">drm_gem_dma_resv_wait</a> (struct <a class="el" href="structdrm__file.html">drm_file</a> *filep, <a class="el" href="linux_2kernel_8h.html#afaa62991928fb9fb18ff0db62a040aba">u32</a> handle, <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> wait_all, unsigned long timeout)</td></tr>
-<tr class="memitem:a1676905ff3215300b195283e64dd4042" id="r_a1676905ff3215300b195283e64dd4042"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1676905ff3215300b195283e64dd4042">drm_gem_lock_reservations</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> **objs, int count, struct ww_acquire_ctx *acquire_ctx)</td></tr>
-<tr class="memitem:a88ae2a008019e2cc346a05425206fdf8" id="r_a88ae2a008019e2cc346a05425206fdf8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a88ae2a008019e2cc346a05425206fdf8">drm_gem_unlock_reservations</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> **objs, int count, struct ww_acquire_ctx *acquire_ctx)</td></tr>
-<tr class="memitem:a70ab4b9b987533d572417516ecae403f" id="r_a70ab4b9b987533d572417516ecae403f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a70ab4b9b987533d572417516ecae403f">drm_gem_dumb_map_offset</a> (struct <a class="el" href="structdrm__file.html">drm_file</a> *<a class="el" href="structfile.html">file</a>, struct <a class="el" href="structdrm__device.html">drm_device</a> *<a class="el" href="drm__print_8h.html#a1572ef5e3355461e391f0d510070cd36">dev</a>, <a class="el" href="linux_2kernel_8h.html#afaa62991928fb9fb18ff0db62a040aba">u32</a> handle, <a class="el" href="linux_2kernel_8h.html#a3f7e2bcbb0b4c338f3c4f6c937cd4234">u64</a> *<a class="el" href="drm__bridge_8h.html#ad5b30797981ed10bc3571a689a73eeac">offset</a>)</td></tr>
+<tr class="memitem:a1676905ff3215300b195283e64dd4042" id="r_a1676905ff3215300b195283e64dd4042"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1676905ff3215300b195283e64dd4042">drm_gem_lock_reservations</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> **objs, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>, struct ww_acquire_ctx *acquire_ctx)</td></tr>
+<tr class="memitem:a88ae2a008019e2cc346a05425206fdf8" id="r_a88ae2a008019e2cc346a05425206fdf8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a88ae2a008019e2cc346a05425206fdf8">drm_gem_unlock_reservations</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> **objs, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>, struct ww_acquire_ctx *acquire_ctx)</td></tr>
+<tr class="memitem:a70ab4b9b987533d572417516ecae403f" id="r_a70ab4b9b987533d572417516ecae403f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a70ab4b9b987533d572417516ecae403f">drm_gem_dumb_map_offset</a> (struct <a class="el" href="structdrm__file.html">drm_file</a> *<a class="el" href="structfile.html">file</a>, struct <a class="el" href="structdrm__device.html">drm_device</a> *<a class="el" href="drm__print_8h.html#a1572ef5e3355461e391f0d510070cd36">dev</a>, <a class="el" href="linux_2kernel_8h.html#afaa62991928fb9fb18ff0db62a040aba">u32</a> handle, <a class="el" href="linux_2kernel_8h.html#a3f7e2bcbb0b4c338f3c4f6c937cd4234">u64</a> *<a class="el" href="drm__bridge_8h.html#ad5b30797981ed10bc3571a689a73eeac">offset</a>)</td></tr>
 <tr class="memitem:a39d1885a72ea2d16fb16e7976a86241d" id="r_a39d1885a72ea2d16fb16e7976a86241d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a39d1885a72ea2d16fb16e7976a86241d">drm_gem_lru_init</a> (struct <a class="el" href="structdrm__gem__lru.html">drm_gem_lru</a> *lru)</td></tr>
 <tr class="memitem:af2f53923361abe8f923feff838addf12" id="r_af2f53923361abe8f923feff838addf12"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af2f53923361abe8f923feff838addf12">drm_gem_lru_remove</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj)</td></tr>
 <tr class="memitem:a9c9b91bc3067edd07909701678d36f1c" id="r_a9c9b91bc3067edd07909701678d36f1c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c9b91bc3067edd07909701678d36f1c">drm_gem_lru_move_tail_locked</a> (struct <a class="el" href="structdrm__gem__lru.html">drm_gem_lru</a> *lru, struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj)</td></tr>
 <tr class="memitem:ab9cc0ae699e6054c3b287beee5868f54" id="r_ab9cc0ae699e6054c3b287beee5868f54"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab9cc0ae699e6054c3b287beee5868f54">drm_gem_lru_move_tail</a> (struct <a class="el" href="structdrm__gem__lru.html">drm_gem_lru</a> *lru, struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj)</td></tr>
-<tr class="memitem:a84580364f125c540f9767f611e0353b7" id="r_a84580364f125c540f9767f611e0353b7"><td class="memItemLeft" align="right" valign="top">unsigned long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a84580364f125c540f9767f611e0353b7">drm_gem_lru_scan</a> (struct <a class="el" href="structdrm__device.html">drm_device</a> *<a class="el" href="drm__print_8h.html#a1572ef5e3355461e391f0d510070cd36">dev</a>, struct <a class="el" href="structdrm__gem__lru.html">drm_gem_lru</a> *lru, unsigned int nr_to_scan, unsigned long *remaining, <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>(*shrink)(struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj, struct ww_acquire_ctx *ticket), struct ww_acquire_ctx *ticket)</td></tr>
-<tr class="memitem:a3d5fde31de242dbad13d320c6b9d1ddc" id="r_a3d5fde31de242dbad13d320c6b9d1ddc"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d5fde31de242dbad13d320c6b9d1ddc">drm_gem_evict_locked</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj)</td></tr>
+<tr class="memitem:a84580364f125c540f9767f611e0353b7" id="r_a84580364f125c540f9767f611e0353b7"><td class="memItemLeft" align="right" valign="top">unsigned long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a84580364f125c540f9767f611e0353b7">drm_gem_lru_scan</a> (struct <a class="el" href="structdrm__device.html">drm_device</a> *<a class="el" href="drm__print_8h.html#a1572ef5e3355461e391f0d510070cd36">dev</a>, struct <a class="el" href="structdrm__gem__lru.html">drm_gem_lru</a> *lru, unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> nr_to_scan, unsigned long *remaining, <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>(*shrink)(struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj, struct ww_acquire_ctx *ticket), struct ww_acquire_ctx *ticket)</td></tr>
+<tr class="memitem:a3d5fde31de242dbad13d320c6b9d1ddc" id="r_a3d5fde31de242dbad13d320c6b9d1ddc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d5fde31de242dbad13d320c6b9d1ddc">drm_gem_evict_locked</a> (struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *obj)</td></tr>
 </table>
 <a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
 <a id="a7f49255d0130883d2e72c8744101ac27" name="a7f49255d0130883d2e72c8744101ac27"></a>
@@ -430,7 +430,7 @@ Enumerations</h2></td></tr>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    <a class="code hl_define" href="BaseHdr_2linux_2list_8h.html#a9b782fefb5ab71ce9762182e45a615e1">list_for_each_entry</a>(entry__, &amp;(obj__)-&gt;gpuva.list, <a class="code hl_variable" href="Process_2monitor_2main_8cpp.html#a67027eed2bf6d1d5e1650c8ce28bf115">list</a>.entry.gem)</div>
 <div class="ttc" id="aBaseHdr_2linux_2list_8h_html_a9b782fefb5ab71ce9762182e45a615e1"><div class="ttname"><a href="BaseHdr_2linux_2list_8h.html#a9b782fefb5ab71ce9762182e45a615e1">list_for_each_entry</a></div><div class="ttdeci">#define list_for_each_entry(pos, head, member)</div><div class="ttdef"><b>Definition</b> list.h:66</div></div>
-<div class="ttc" id="aProcess_2monitor_2main_8cpp_html_a67027eed2bf6d1d5e1650c8ce28bf115"><div class="ttname"><a href="Process_2monitor_2main_8cpp.html#a67027eed2bf6d1d5e1650c8ce28bf115">list</a></div><div class="ttdeci">XEProcessList * list</div><div class="ttdef"><b>Definition</b> main.cpp:27</div></div>
+<div class="ttc" id="aProcess_2monitor_2main_8cpp_html_a67027eed2bf6d1d5e1650c8ce28bf115"><div class="ttname"><a href="Process_2monitor_2main_8cpp.html#a67027eed2bf6d1d5e1650c8ce28bf115">list</a></div><div class="ttdeci">XEProcessList * list</div><div class="ttdef"><b>Definition</b> main.cpp:41</div></div>
 </div><!-- fragment --><p><a class="el" href="#aadced66adafdda003a7994bad0fde2af">drm_gem_for_each_gpuvm_bo()</a> - iterator to walk over a list of &amp;<a class="el" href="structdrm__gpuvm__bo.html">drm_gpuvm_bo</a> @entry__: &amp;<a class="el" href="structdrm__gpuvm__bo.html">drm_gpuvm_bo</a> structure to assign to in each iteration step @obj__: the &amp;<a class="el" href="structdrm__gem__object.html">drm_gem_object</a> the &amp;<a class="el" href="structdrm__gpuvm__bo.html">drm_gpuvm_bo</a> to walk are associated with</p>
 <p>This iterator walks over all &amp;<a class="el" href="structdrm__gpuvm__bo.html">drm_gpuvm_bo</a> structures associated with the &amp;<a class="el" href="structdrm__gem__object.html">drm_gem_object</a>. </p>
 
@@ -515,7 +515,7 @@ Enumerations</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>enum <a class="el" href="#aea2054e9ca043f705345cf5a8f3cfebd">drm_gem_object_status</a> - bitmask of object state for fdinfo reporting @DRM_GEM_OBJECT_RESIDENT: object is resident in memory (ie. not unpinned) @DRM_GEM_OBJECT_PURGEABLE: object marked as purgeable by userspace @DRM_GEM_OBJECT_ACTIVE: object is currently used by an active submission</p>
-<p>Bitmask of status used for fdinfo memory stats, see &amp;<a class="el" href="structdrm__gem__object__funcs.html#a6953f1d136c4716b3d7d66ce03a53c70">drm_gem_object_funcs.status</a> and <a class="el" href="drm__file_8h.html#ae906a0ae71cee84880f899bdc2844647">drm_show_fdinfo()</a>. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that an object can report DRM_GEM_OBJECT_PURGEABLE and be active or not resident, in which case <a class="el" href="drm__file_8h.html#ae906a0ae71cee84880f899bdc2844647">drm_show_fdinfo()</a> will not account for it as purgeable. So drivers do not need to check if the buffer is idle and resident to return this bit, i.e. userspace can mark a buffer as purgeable even while it is still busy on the GPU. It will not get reported in the puregeable stats until it becomes idle. The status gem object func does not need to consider this. </p>
+<p>Bitmask of status used for fdinfo memory stats, see &amp;<a class="el" href="structdrm__gem__object__funcs.html#a6953f1d136c4716b3d7d66ce03a53c70">drm_gem_object_funcs.status</a> and <a class="el" href="drm__file_8h.html#ae906a0ae71cee84880f899bdc2844647">drm_show_fdinfo()</a>. Note that an object can report DRM_GEM_OBJECT_PURGEABLE and be active or not resident, in which case <a class="el" href="drm__file_8h.html#ae906a0ae71cee84880f899bdc2844647">drm_show_fdinfo()</a> will not account for it as purgeable. So drivers do not need to check if the buffer is idle and resident to return this bit, i.e. userspace can mark a buffer as purgeable even while it is still busy on the GPU. It will not get reported in the puregeable stats until it becomes idle. The status gem object func does not need to consider this. </p>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aea2054e9ca043f705345cf5a8f3cfebdaacc7f2efdda59d7a171ba2a9cb7c0728" name="aea2054e9ca043f705345cf5a8f3cfebdaacc7f2efdda59d7a171ba2a9cb7c0728"></a>DRM_GEM_OBJECT_RESIDENT&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aea2054e9ca043f705345cf5a8f3cfebdaf2d7163c1b4ba431bca35c3ad75a775e" name="aea2054e9ca043f705345cf5a8f3cfebdaf2d7163c1b4ba431bca35c3ad75a775e"></a>DRM_GEM_OBJECT_PURGEABLE&#160;</td><td class="fielddoc"></td></tr>
@@ -549,7 +549,7 @@ Enumerations</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int drm_gem_create_mmap_offset </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> drm_gem_create_mmap_offset </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *</td>          <td class="paramname"><span class="paramname"><em>obj</em></span></td><td>)</td>
           <td></td>
@@ -566,7 +566,7 @@ Enumerations</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int drm_gem_create_mmap_offset_size </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> drm_gem_create_mmap_offset_size </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *</td>          <td class="paramname"><span class="paramname"><em>obj</em></span>, </td>
         </tr>
@@ -618,7 +618,7 @@ Enumerations</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int drm_gem_dumb_map_offset </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> drm_gem_dumb_map_offset </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structdrm__file.html">drm_file</a> *</td>          <td class="paramname"><span class="paramname"><em>file</em></span>, </td>
         </tr>
@@ -649,7 +649,7 @@ Enumerations</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int drm_gem_evict_locked </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> drm_gem_evict_locked </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *</td>          <td class="paramname"><span class="paramname"><em>obj</em></span></td><td>)</td>
           <td></td>
@@ -700,7 +700,7 @@ Enumerations</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int drm_gem_handle_create </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> drm_gem_handle_create </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structdrm__file.html">drm_file</a> *</td>          <td class="paramname"><span class="paramname"><em>file_priv</em></span>, </td>
         </tr>
@@ -726,7 +726,7 @@ Enumerations</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int drm_gem_handle_delete </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> drm_gem_handle_delete </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structdrm__file.html">drm_file</a> *</td>          <td class="paramname"><span class="paramname"><em>filp</em></span>, </td>
         </tr>
@@ -764,14 +764,14 @@ Enumerations</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int drm_gem_lock_reservations </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> drm_gem_lock_reservations </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> **</td>          <td class="paramname"><span class="paramname"><em>objs</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>count</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>count</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -878,7 +878,7 @@ Enumerations</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">unsigned int</td>          <td class="paramname"><span class="paramname"><em>nr_to_scan</em></span>, </td>
+          <td class="paramtype">unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>nr_to_scan</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -907,7 +907,7 @@ Enumerations</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int drm_gem_mmap </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> drm_gem_mmap </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structfile.html">file</a> *</td>          <td class="paramname"><span class="paramname"><em>filp</em></span>, </td>
         </tr>
@@ -928,7 +928,7 @@ Enumerations</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int drm_gem_mmap_obj </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> drm_gem_mmap_obj </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *</td>          <td class="paramname"><span class="paramname"><em>obj</em></span>, </td>
         </tr>
@@ -971,7 +971,7 @@ Enumerations</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int drm_gem_object_init </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> drm_gem_object_init </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structdrm__device.html">drm_device</a> *</td>          <td class="paramname"><span class="paramname"><em>dev</em></span>, </td>
         </tr>
@@ -1035,7 +1035,7 @@ Enumerations</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int drm_gem_objects_lookup </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> drm_gem_objects_lookup </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structdrm__file.html">drm_file</a> *</td>          <td class="paramname"><span class="paramname"><em>filp</em></span>, </td>
         </tr>
@@ -1047,7 +1047,7 @@ Enumerations</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>count</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>count</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -1164,7 +1164,7 @@ Enumerations</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>count</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>count</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -1217,7 +1217,7 @@ Enumerations</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int drm_gem_vmap </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> drm_gem_vmap </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structdrm__gem__object.html">drm_gem_object</a> *</td>          <td class="paramname"><span class="paramname"><em>obj</em></span>, </td>
         </tr>

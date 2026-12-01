@@ -203,7 +203,7 @@ Macros</h2></td></tr>
 <tr class="memitem:a34f8495d108ee75f1586941ddb6d8eb4" id="r_a34f8495d108ee75f1586941ddb6d8eb4"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a34f8495d108ee75f1586941ddb6d8eb4">MAX_NUM_PCE_ADIF</a>&#160;&#160;&#160;16</td></tr>
 <tr class="memitem:a45ced41b13e0156f702fa5f0aed3fd17" id="r_a45ced41b13e0156f702fa5f0aed3fd17"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a45ced41b13e0156f702fa5f0aed3fd17">MAX_WIN_GROUPS</a>&#160;&#160;&#160;8</td></tr>
 <tr class="memitem:ac0d40295f0fdf88e21988f120b23f4e9" id="r_ac0d40295f0fdf88e21988f120b23f4e9"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac0d40295f0fdf88e21988f120b23f4e9">MAX_SFB_SHORT</a>&#160;&#160;&#160;15</td></tr>
-<tr class="memitem:a81eb493f1a9285de5a96492d463eae63" id="r_a81eb493f1a9285de5a96492d463eae63"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a81eb493f1a9285de5a96492d463eae63">MAX_SF_BANDS</a>&#160;&#160;&#160;(<a class="el" href="#ac0d40295f0fdf88e21988f120b23f4e9">MAX_SFB_SHORT</a>*<a class="el" href="#a45ced41b13e0156f702fa5f0aed3fd17">MAX_WIN_GROUPS</a>)  /* worst case = 15 sfb's * 8 windows for short block */</td></tr>
+<tr class="memitem:a81eb493f1a9285de5a96492d463eae63" id="r_a81eb493f1a9285de5a96492d463eae63"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a81eb493f1a9285de5a96492d463eae63">MAX_SF_BANDS</a>&#160;&#160;&#160;(<a class="el" href="#ac0d40295f0fdf88e21988f120b23f4e9">MAX_SFB_SHORT</a>*<a class="el" href="#a45ced41b13e0156f702fa5f0aed3fd17">MAX_WIN_GROUPS</a>)  /* worst case = 15 sfb'<a class="el" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a> * 8 windows for short block */</td></tr>
 <tr class="memitem:a817829831a794d270dfa575e730c9a1d" id="r_a817829831a794d270dfa575e730c9a1d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a817829831a794d270dfa575e730c9a1d">MAX_MS_MASK_BYTES</a>&#160;&#160;&#160;((<a class="el" href="#a81eb493f1a9285de5a96492d463eae63">MAX_SF_BANDS</a> + 7) &gt;&gt; 3)</td></tr>
 <tr class="memitem:a25fdf106a66690d368e246d6f4841f8f" id="r_a25fdf106a66690d368e246d6f4841f8f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a25fdf106a66690d368e246d6f4841f8f">MAX_PRED_SFB</a>&#160;&#160;&#160;41</td></tr>
 <tr class="memitem:a127dba723bc2c5495993afe92ae8abab" id="r_a127dba723bc2c5495993afe92ae8abab"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a127dba723bc2c5495993afe92ae8abab">MAX_TNS_FILTERS</a>&#160;&#160;&#160;8</td></tr>
@@ -251,48 +251,48 @@ Enumerations</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:ac55662d781e9f311c4ba13a7353ae401" id="r_ac55662d781e9f311c4ba13a7353ae401"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac55662d781e9f311c4ba13a7353ae401">AllocateBuffers</a> (void)</td></tr>
-<tr class="memitem:afb6be3de4702e380f03a12655872c33e" id="r_afb6be3de4702e380f03a12655872c33e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afb6be3de4702e380f03a12655872c33e">AllocateBuffersPre</a> (void **space, int *<a class="el" href="initial_8c.html#a7360b55975153b822efc5217b7734e6a">len</a>)</td></tr>
+<tr class="memitem:afb6be3de4702e380f03a12655872c33e" id="r_afb6be3de4702e380f03a12655872c33e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afb6be3de4702e380f03a12655872c33e">AllocateBuffersPre</a> (void **space, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *<a class="el" href="initial_8c.html#a7360b55975153b822efc5217b7734e6a">len</a>)</td></tr>
 <tr class="memitem:af495f44831164d1dcaeb9484ca5a8755" id="r_af495f44831164d1dcaeb9484ca5a8755"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af495f44831164d1dcaeb9484ca5a8755">FreeBuffers</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo)</td></tr>
-<tr class="memitem:a099402ff816dbd5ce221211b7d95fa53" id="r_a099402ff816dbd5ce221211b7d95fa53"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a099402ff816dbd5ce221211b7d95fa53">ClearBuffer</a> (void *buf, int nBytes)</td></tr>
-<tr class="memitem:a83397f9163b79421de730b484cf1fd39" id="r_a83397f9163b79421de730b484cf1fd39"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a83397f9163b79421de730b484cf1fd39">UnpackADTSHeader</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, unsigned char **buf, int *bitOffset, int *bitsAvail)</td></tr>
-<tr class="memitem:aef63090aa5a474023a6cb837d673064c" id="r_aef63090aa5a474023a6cb837d673064c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef63090aa5a474023a6cb837d673064c">GetADTSChannelMapping</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, unsigned char *buf, int bitOffset, int bitsAvail)</td></tr>
-<tr class="memitem:ac1551d4511cd04119be36ac10f35cd03" id="r_ac1551d4511cd04119be36ac10f35cd03"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac1551d4511cd04119be36ac10f35cd03">UnpackADIFHeader</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, unsigned char **buf, int *bitOffset, int *bitsAvail)</td></tr>
-<tr class="memitem:a3fa0b0da414a5da5dc40daa8bde5ab1a" id="r_a3fa0b0da414a5da5dc40daa8bde5ab1a"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3fa0b0da414a5da5dc40daa8bde5ab1a">SetRawBlockParams</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, int copyLast, int nChans, int sampRate, int profile)</td></tr>
-<tr class="memitem:ad068de3a27bcd8e8cf75348bc2ceb237" id="r_ad068de3a27bcd8e8cf75348bc2ceb237"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad068de3a27bcd8e8cf75348bc2ceb237">PrepareRawBlock</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo)</td></tr>
-<tr class="memitem:a6491e1ce13acae72c20ec99de1bc6d6f" id="r_a6491e1ce13acae72c20ec99de1bc6d6f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6491e1ce13acae72c20ec99de1bc6d6f">FlushCodec</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo)</td></tr>
-<tr class="memitem:a3cb98dccdfd23f4b00cbf8a560c03973" id="r_a3cb98dccdfd23f4b00cbf8a560c03973"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3cb98dccdfd23f4b00cbf8a560c03973">DecodeNextElement</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, unsigned char **buf, int *bitOffset, int *bitsAvail)</td></tr>
-<tr class="memitem:aa3750ba2d2ac517d5ac03771049422a1" id="r_aa3750ba2d2ac517d5ac03771049422a1"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3750ba2d2ac517d5ac03771049422a1">DecodeNoiselessData</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, unsigned char **buf, int *bitOffset, int *bitsAvail, int ch)</td></tr>
-<tr class="memitem:a2317f7419270e9f4f1928fdbdcb2c12a" id="r_a2317f7419270e9f4f1928fdbdcb2c12a"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2317f7419270e9f4f1928fdbdcb2c12a">Dequantize</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, int ch)</td></tr>
-<tr class="memitem:ac11a164ff87204c99fcbb36fdf26c36d" id="r_ac11a164ff87204c99fcbb36fdf26c36d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac11a164ff87204c99fcbb36fdf26c36d">StereoProcess</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo)</td></tr>
-<tr class="memitem:a515cc586e7813441c799376a2255b82c" id="r_a515cc586e7813441c799376a2255b82c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a515cc586e7813441c799376a2255b82c">DeinterleaveShortBlocks</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, int ch)</td></tr>
-<tr class="memitem:ac88bd1ee82a1c1e36e8091721b204994" id="r_ac88bd1ee82a1c1e36e8091721b204994"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac88bd1ee82a1c1e36e8091721b204994">PNS</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, int ch)</td></tr>
-<tr class="memitem:af31b0dc4e9e5f1d259c72f7413bd93ed" id="r_af31b0dc4e9e5f1d259c72f7413bd93ed"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af31b0dc4e9e5f1d259c72f7413bd93ed">TNSFilter</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, int ch)</td></tr>
-<tr class="memitem:a589a69c4641a7ed70514630e926568b8" id="r_a589a69c4641a7ed70514630e926568b8"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a589a69c4641a7ed70514630e926568b8">IMDCT</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, int ch, int chBase, short *outbuf)</td></tr>
-<tr class="memitem:a4c49f64e53bbefaa03bbe750e2f99fba" id="r_a4c49f64e53bbefaa03bbe750e2f99fba"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4c49f64e53bbefaa03bbe750e2f99fba">InitSBR</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo)</td></tr>
-<tr class="memitem:a248fd7427fee8633d9e8e4a693c6048a" id="r_a248fd7427fee8633d9e8e4a693c6048a"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a248fd7427fee8633d9e8e4a693c6048a">InitSBRPre</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, void **ptr, int *sz)</td></tr>
+<tr class="memitem:a099402ff816dbd5ce221211b7d95fa53" id="r_a099402ff816dbd5ce221211b7d95fa53"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a099402ff816dbd5ce221211b7d95fa53">ClearBuffer</a> (void *buf, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> nBytes)</td></tr>
+<tr class="memitem:a83397f9163b79421de730b484cf1fd39" id="r_a83397f9163b79421de730b484cf1fd39"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a83397f9163b79421de730b484cf1fd39">UnpackADTSHeader</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, unsigned char **buf, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *bitOffset, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *bitsAvail)</td></tr>
+<tr class="memitem:aef63090aa5a474023a6cb837d673064c" id="r_aef63090aa5a474023a6cb837d673064c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef63090aa5a474023a6cb837d673064c">GetADTSChannelMapping</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, unsigned char *buf, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> bitOffset, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> bitsAvail)</td></tr>
+<tr class="memitem:ac1551d4511cd04119be36ac10f35cd03" id="r_ac1551d4511cd04119be36ac10f35cd03"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac1551d4511cd04119be36ac10f35cd03">UnpackADIFHeader</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, unsigned char **buf, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *bitOffset, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *bitsAvail)</td></tr>
+<tr class="memitem:a3fa0b0da414a5da5dc40daa8bde5ab1a" id="r_a3fa0b0da414a5da5dc40daa8bde5ab1a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3fa0b0da414a5da5dc40daa8bde5ab1a">SetRawBlockParams</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> copyLast, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> nChans, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> sampRate, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> profile)</td></tr>
+<tr class="memitem:ad068de3a27bcd8e8cf75348bc2ceb237" id="r_ad068de3a27bcd8e8cf75348bc2ceb237"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad068de3a27bcd8e8cf75348bc2ceb237">PrepareRawBlock</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo)</td></tr>
+<tr class="memitem:a6491e1ce13acae72c20ec99de1bc6d6f" id="r_a6491e1ce13acae72c20ec99de1bc6d6f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6491e1ce13acae72c20ec99de1bc6d6f">FlushCodec</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo)</td></tr>
+<tr class="memitem:a3cb98dccdfd23f4b00cbf8a560c03973" id="r_a3cb98dccdfd23f4b00cbf8a560c03973"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3cb98dccdfd23f4b00cbf8a560c03973">DecodeNextElement</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, unsigned char **buf, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *bitOffset, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *bitsAvail)</td></tr>
+<tr class="memitem:aa3750ba2d2ac517d5ac03771049422a1" id="r_aa3750ba2d2ac517d5ac03771049422a1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3750ba2d2ac517d5ac03771049422a1">DecodeNoiselessData</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, unsigned char **buf, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *bitOffset, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *bitsAvail, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> ch)</td></tr>
+<tr class="memitem:a2317f7419270e9f4f1928fdbdcb2c12a" id="r_a2317f7419270e9f4f1928fdbdcb2c12a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2317f7419270e9f4f1928fdbdcb2c12a">Dequantize</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> ch)</td></tr>
+<tr class="memitem:ac11a164ff87204c99fcbb36fdf26c36d" id="r_ac11a164ff87204c99fcbb36fdf26c36d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac11a164ff87204c99fcbb36fdf26c36d">StereoProcess</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo)</td></tr>
+<tr class="memitem:a515cc586e7813441c799376a2255b82c" id="r_a515cc586e7813441c799376a2255b82c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a515cc586e7813441c799376a2255b82c">DeinterleaveShortBlocks</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> ch)</td></tr>
+<tr class="memitem:ac88bd1ee82a1c1e36e8091721b204994" id="r_ac88bd1ee82a1c1e36e8091721b204994"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac88bd1ee82a1c1e36e8091721b204994">PNS</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> ch)</td></tr>
+<tr class="memitem:af31b0dc4e9e5f1d259c72f7413bd93ed" id="r_af31b0dc4e9e5f1d259c72f7413bd93ed"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af31b0dc4e9e5f1d259c72f7413bd93ed">TNSFilter</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> ch)</td></tr>
+<tr class="memitem:a589a69c4641a7ed70514630e926568b8" id="r_a589a69c4641a7ed70514630e926568b8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a589a69c4641a7ed70514630e926568b8">IMDCT</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> ch, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> chBase, short *outbuf)</td></tr>
+<tr class="memitem:a4c49f64e53bbefaa03bbe750e2f99fba" id="r_a4c49f64e53bbefaa03bbe750e2f99fba"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4c49f64e53bbefaa03bbe750e2f99fba">InitSBR</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo)</td></tr>
+<tr class="memitem:a248fd7427fee8633d9e8e4a693c6048a" id="r_a248fd7427fee8633d9e8e4a693c6048a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a248fd7427fee8633d9e8e4a693c6048a">InitSBRPre</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, void **ptr, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *sz)</td></tr>
 <tr class="memitem:abc449699e986970146e6be35269373e5" id="r_abc449699e986970146e6be35269373e5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc449699e986970146e6be35269373e5">FreeSBR</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo)</td></tr>
-<tr class="memitem:a2ff7984e36035dc716859d7ed33b82bd" id="r_a2ff7984e36035dc716859d7ed33b82bd"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2ff7984e36035dc716859d7ed33b82bd">DecodeSBRBitstream</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, int chBase)</td></tr>
-<tr class="memitem:a7d0fd9d70ed9a48566385264bdea80e7" id="r_a7d0fd9d70ed9a48566385264bdea80e7"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7d0fd9d70ed9a48566385264bdea80e7">DecodeSBRData</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, int chBase, short *outbuf)</td></tr>
-<tr class="memitem:ad51d3a23b49e07bbc9b8c204830b5275" id="r_ad51d3a23b49e07bbc9b8c204830b5275"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad51d3a23b49e07bbc9b8c204830b5275">FlushCodecSBR</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo)</td></tr>
+<tr class="memitem:a2ff7984e36035dc716859d7ed33b82bd" id="r_a2ff7984e36035dc716859d7ed33b82bd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2ff7984e36035dc716859d7ed33b82bd">DecodeSBRBitstream</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> chBase)</td></tr>
+<tr class="memitem:a7d0fd9d70ed9a48566385264bdea80e7" id="r_a7d0fd9d70ed9a48566385264bdea80e7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7d0fd9d70ed9a48566385264bdea80e7">DecodeSBRData</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> chBase, short *outbuf)</td></tr>
+<tr class="memitem:ad51d3a23b49e07bbc9b8c204830b5275" id="r_ad51d3a23b49e07bbc9b8c204830b5275"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad51d3a23b49e07bbc9b8c204830b5275">FlushCodecSBR</a> (<a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *aacDecInfo)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:a75988690effd544465405189667eecfa" id="r_a75988690effd544465405189667eecfa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75988690effd544465405189667eecfa">sampRateTab</a> [<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td></tr>
-<tr class="memitem:a385a3464a81517de83896d6232270870" id="r_a385a3464a81517de83896d6232270870"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a385a3464a81517de83896d6232270870">predSFBMax</a> [<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td></tr>
-<tr class="memitem:a756364e5187a1141c4ff6996c21f0907" id="r_a756364e5187a1141c4ff6996c21f0907"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a756364e5187a1141c4ff6996c21f0907">channelMapTab</a> [<a class="el" href="#acd5f7ef9b8938ea41f6c5fbd7314ed39">NUM_DEF_CHAN_MAPS</a>]</td></tr>
-<tr class="memitem:a8d4c5164d2bacf5ace8e9a1359832e09" id="r_a8d4c5164d2bacf5ace8e9a1359832e09"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d4c5164d2bacf5ace8e9a1359832e09">elementNumChans</a> [<a class="el" href="#aace45ef90989b1c716603f996516f8b7">NUM_ELEMENTS</a>]</td></tr>
-<tr class="memitem:a0fcb97d32e8808fc49e171f7b66a30ce" id="r_a0fcb97d32e8808fc49e171f7b66a30ce"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0fcb97d32e8808fc49e171f7b66a30ce">sfBandTotalShort</a> [<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td></tr>
-<tr class="memitem:ac1436d7ddc97fbeb38d12525bee0908f" id="r_ac1436d7ddc97fbeb38d12525bee0908f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac1436d7ddc97fbeb38d12525bee0908f">sfBandTotalLong</a> [<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td></tr>
-<tr class="memitem:add517127e0949cd1b2d5536389575ec2" id="r_add517127e0949cd1b2d5536389575ec2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#add517127e0949cd1b2d5536389575ec2">sfBandTabShortOffset</a> [<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td></tr>
-<tr class="memitem:a0e9bd7aefc83de50c1325038081b6682" id="r_a0e9bd7aefc83de50c1325038081b6682"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0e9bd7aefc83de50c1325038081b6682">sfBandTabShort</a> [76]</td></tr>
-<tr class="memitem:a2b1ce27044db652da02e6840636290c7" id="r_a2b1ce27044db652da02e6840636290c7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2b1ce27044db652da02e6840636290c7">sfBandTabLongOffset</a> [<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td></tr>
-<tr class="memitem:ad877d60fbba8b091555e45fac75b1d97" id="r_ad877d60fbba8b091555e45fac75b1d97"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad877d60fbba8b091555e45fac75b1d97">sfBandTabLong</a> [325]</td></tr>
-<tr class="memitem:ad52797be0a5053322c70c41a0534c49f" id="r_ad52797be0a5053322c70c41a0534c49f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad52797be0a5053322c70c41a0534c49f">tnsMaxBandsShortOffset</a> [<a class="el" href="aacdec_8h.html#abfe056b5e38e18f10ff1586f47af926e">AAC_NUM_PROFILES</a>]</td></tr>
-<tr class="memitem:a80d68137050558fae83f7c6e562e5bf1" id="r_a80d68137050558fae83f7c6e562e5bf1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a80d68137050558fae83f7c6e562e5bf1">tnsMaxBandsShort</a> [2 *<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td></tr>
-<tr class="memitem:ac02ab5e7be5712ea848c6761f65ba70a" id="r_ac02ab5e7be5712ea848c6761f65ba70a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac02ab5e7be5712ea848c6761f65ba70a">tnsMaxOrderShort</a> [<a class="el" href="aacdec_8h.html#abfe056b5e38e18f10ff1586f47af926e">AAC_NUM_PROFILES</a>]</td></tr>
-<tr class="memitem:a1788a6b75e88eec2331bc752dc0d5d1c" id="r_a1788a6b75e88eec2331bc752dc0d5d1c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1788a6b75e88eec2331bc752dc0d5d1c">tnsMaxBandsLongOffset</a> [<a class="el" href="aacdec_8h.html#abfe056b5e38e18f10ff1586f47af926e">AAC_NUM_PROFILES</a>]</td></tr>
-<tr class="memitem:aebf5e89f936740b853f7762dd014b68a" id="r_aebf5e89f936740b853f7762dd014b68a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aebf5e89f936740b853f7762dd014b68a">tnsMaxBandsLong</a> [2 *<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td></tr>
-<tr class="memitem:ac33e89e79bf2a9638d94217bd77421d5" id="r_ac33e89e79bf2a9638d94217bd77421d5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac33e89e79bf2a9638d94217bd77421d5">tnsMaxOrderLong</a> [<a class="el" href="aacdec_8h.html#abfe056b5e38e18f10ff1586f47af926e">AAC_NUM_PROFILES</a>]</td></tr>
+<tr class="memitem:a75988690effd544465405189667eecfa" id="r_a75988690effd544465405189667eecfa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75988690effd544465405189667eecfa">sampRateTab</a> [<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td></tr>
+<tr class="memitem:a385a3464a81517de83896d6232270870" id="r_a385a3464a81517de83896d6232270870"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a385a3464a81517de83896d6232270870">predSFBMax</a> [<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td></tr>
+<tr class="memitem:a756364e5187a1141c4ff6996c21f0907" id="r_a756364e5187a1141c4ff6996c21f0907"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a756364e5187a1141c4ff6996c21f0907">channelMapTab</a> [<a class="el" href="#acd5f7ef9b8938ea41f6c5fbd7314ed39">NUM_DEF_CHAN_MAPS</a>]</td></tr>
+<tr class="memitem:a8d4c5164d2bacf5ace8e9a1359832e09" id="r_a8d4c5164d2bacf5ace8e9a1359832e09"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d4c5164d2bacf5ace8e9a1359832e09">elementNumChans</a> [<a class="el" href="#aace45ef90989b1c716603f996516f8b7">NUM_ELEMENTS</a>]</td></tr>
+<tr class="memitem:a0fcb97d32e8808fc49e171f7b66a30ce" id="r_a0fcb97d32e8808fc49e171f7b66a30ce"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0fcb97d32e8808fc49e171f7b66a30ce">sfBandTotalShort</a> [<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td></tr>
+<tr class="memitem:ac1436d7ddc97fbeb38d12525bee0908f" id="r_ac1436d7ddc97fbeb38d12525bee0908f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac1436d7ddc97fbeb38d12525bee0908f">sfBandTotalLong</a> [<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td></tr>
+<tr class="memitem:add517127e0949cd1b2d5536389575ec2" id="r_add517127e0949cd1b2d5536389575ec2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#add517127e0949cd1b2d5536389575ec2">sfBandTabShortOffset</a> [<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td></tr>
+<tr class="memitem:a0e9bd7aefc83de50c1325038081b6682" id="r_a0e9bd7aefc83de50c1325038081b6682"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0e9bd7aefc83de50c1325038081b6682">sfBandTabShort</a> [76]</td></tr>
+<tr class="memitem:a2b1ce27044db652da02e6840636290c7" id="r_a2b1ce27044db652da02e6840636290c7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2b1ce27044db652da02e6840636290c7">sfBandTabLongOffset</a> [<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td></tr>
+<tr class="memitem:ad877d60fbba8b091555e45fac75b1d97" id="r_ad877d60fbba8b091555e45fac75b1d97"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad877d60fbba8b091555e45fac75b1d97">sfBandTabLong</a> [325]</td></tr>
+<tr class="memitem:ad52797be0a5053322c70c41a0534c49f" id="r_ad52797be0a5053322c70c41a0534c49f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad52797be0a5053322c70c41a0534c49f">tnsMaxBandsShortOffset</a> [<a class="el" href="aacdec_8h.html#abfe056b5e38e18f10ff1586f47af926e">AAC_NUM_PROFILES</a>]</td></tr>
+<tr class="memitem:a80d68137050558fae83f7c6e562e5bf1" id="r_a80d68137050558fae83f7c6e562e5bf1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a80d68137050558fae83f7c6e562e5bf1">tnsMaxBandsShort</a> [2 *<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td></tr>
+<tr class="memitem:ac02ab5e7be5712ea848c6761f65ba70a" id="r_ac02ab5e7be5712ea848c6761f65ba70a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac02ab5e7be5712ea848c6761f65ba70a">tnsMaxOrderShort</a> [<a class="el" href="aacdec_8h.html#abfe056b5e38e18f10ff1586f47af926e">AAC_NUM_PROFILES</a>]</td></tr>
+<tr class="memitem:a1788a6b75e88eec2331bc752dc0d5d1c" id="r_a1788a6b75e88eec2331bc752dc0d5d1c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1788a6b75e88eec2331bc752dc0d5d1c">tnsMaxBandsLongOffset</a> [<a class="el" href="aacdec_8h.html#abfe056b5e38e18f10ff1586f47af926e">AAC_NUM_PROFILES</a>]</td></tr>
+<tr class="memitem:aebf5e89f936740b853f7762dd014b68a" id="r_aebf5e89f936740b853f7762dd014b68a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aebf5e89f936740b853f7762dd014b68a">tnsMaxBandsLong</a> [2 *<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td></tr>
+<tr class="memitem:ac33e89e79bf2a9638d94217bd77421d5" id="r_ac33e89e79bf2a9638d94217bd77421d5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac33e89e79bf2a9638d94217bd77421d5">tnsMaxOrderLong</a> [<a class="el" href="aacdec_8h.html#abfe056b5e38e18f10ff1586f47af926e">AAC_NUM_PROFILES</a>]</td></tr>
 </table>
 <a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
 <a id="af9b2e20b35dd84090132acb0a97637e7" name="af9b2e20b35dd84090132acb0a97637e7"></a>
@@ -507,7 +507,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define MAX_SF_BANDS&#160;&#160;&#160;(<a class="el" href="#ac0d40295f0fdf88e21988f120b23f4e9">MAX_SFB_SHORT</a>*<a class="el" href="#a45ced41b13e0156f702fa5f0aed3fd17">MAX_WIN_GROUPS</a>)  /* worst case = 15 sfb's * 8 windows for short block */</td>
+          <td class="memname">#define MAX_SF_BANDS&#160;&#160;&#160;(<a class="el" href="#ac0d40295f0fdf88e21988f120b23f4e9">MAX_SFB_SHORT</a>*<a class="el" href="#a45ced41b13e0156f702fa5f0aed3fd17">MAX_WIN_GROUPS</a>)  /* worst case = 15 sfb'<a class="el" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a> * 8 windows for short block */</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -803,7 +803,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -824,7 +824,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>nBytes</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>nBytes</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -838,7 +838,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int DecodeNextElement </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> DecodeNextElement </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *</td>          <td class="paramname"><span class="paramname"><em>aacDecInfo</em></span>, </td>
         </tr>
@@ -850,12 +850,12 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>bitOffset</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>bitOffset</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>bitsAvail</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>bitsAvail</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -869,7 +869,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int DecodeNoiselessData </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> DecodeNoiselessData </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *</td>          <td class="paramname"><span class="paramname"><em>aacDecInfo</em></span>, </td>
         </tr>
@@ -881,17 +881,17 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>bitOffset</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>bitOffset</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>bitsAvail</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>bitsAvail</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>ch</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>ch</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -905,14 +905,14 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int DecodeSBRBitstream </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> DecodeSBRBitstream </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *</td>          <td class="paramname"><span class="paramname"><em>aacDecInfo</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>chBase</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>chBase</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -926,14 +926,14 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int DecodeSBRData </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> DecodeSBRData </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *</td>          <td class="paramname"><span class="paramname"><em>aacDecInfo</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>chBase</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>chBase</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -952,14 +952,14 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int DeinterleaveShortBlocks </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> DeinterleaveShortBlocks </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *</td>          <td class="paramname"><span class="paramname"><em>aacDecInfo</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>ch</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>ch</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -973,14 +973,14 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int Dequantize </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> Dequantize </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *</td>          <td class="paramname"><span class="paramname"><em>aacDecInfo</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>ch</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>ch</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -994,7 +994,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int FlushCodec </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> FlushCodec </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *</td>          <td class="paramname"><span class="paramname"><em>aacDecInfo</em></span></td><td>)</td>
           <td></td>
@@ -1011,7 +1011,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int FlushCodecSBR </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> FlushCodecSBR </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *</td>          <td class="paramname"><span class="paramname"><em>aacDecInfo</em></span></td><td>)</td>
           <td></td>
@@ -1062,7 +1062,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int GetADTSChannelMapping </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> GetADTSChannelMapping </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *</td>          <td class="paramname"><span class="paramname"><em>aacDecInfo</em></span>, </td>
         </tr>
@@ -1074,12 +1074,12 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>bitOffset</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>bitOffset</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>bitsAvail</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>bitsAvail</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1093,19 +1093,19 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int IMDCT </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> IMDCT </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *</td>          <td class="paramname"><span class="paramname"><em>aacDecInfo</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>ch</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>ch</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>chBase</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>chBase</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -1124,7 +1124,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int InitSBR </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> InitSBR </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *</td>          <td class="paramname"><span class="paramname"><em>aacDecInfo</em></span></td><td>)</td>
           <td></td>
@@ -1141,7 +1141,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int InitSBRPre </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> InitSBRPre </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *</td>          <td class="paramname"><span class="paramname"><em>aacDecInfo</em></span>, </td>
         </tr>
@@ -1153,7 +1153,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>sz</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>sz</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1167,14 +1167,14 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int PNS </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> PNS </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *</td>          <td class="paramname"><span class="paramname"><em>aacDecInfo</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>ch</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>ch</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1188,7 +1188,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int PrepareRawBlock </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> PrepareRawBlock </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *</td>          <td class="paramname"><span class="paramname"><em>aacDecInfo</em></span></td><td>)</td>
           <td></td>
@@ -1205,29 +1205,29 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int SetRawBlockParams </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> SetRawBlockParams </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *</td>          <td class="paramname"><span class="paramname"><em>aacDecInfo</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>copyLast</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>copyLast</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>nChans</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>nChans</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>sampRate</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>sampRate</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>profile</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>profile</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1241,7 +1241,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int StereoProcess </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> StereoProcess </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *</td>          <td class="paramname"><span class="paramname"><em>aacDecInfo</em></span></td><td>)</td>
           <td></td>
@@ -1258,14 +1258,14 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int TNSFilter </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> TNSFilter </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *</td>          <td class="paramname"><span class="paramname"><em>aacDecInfo</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>ch</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>ch</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1279,7 +1279,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int UnpackADIFHeader </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> UnpackADIFHeader </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *</td>          <td class="paramname"><span class="paramname"><em>aacDecInfo</em></span>, </td>
         </tr>
@@ -1291,12 +1291,12 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>bitOffset</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>bitOffset</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>bitsAvail</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>bitsAvail</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1310,7 +1310,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int UnpackADTSHeader </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> UnpackADTSHeader </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#aac2e9a0c7dce9dbe97f55a63e7cb7280">AACDecInfo</a> *</td>          <td class="paramname"><span class="paramname"><em>aacDecInfo</em></span>, </td>
         </tr>
@@ -1322,12 +1322,12 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>bitOffset</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>bitOffset</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>bitsAvail</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>bitsAvail</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1345,7 +1345,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int channelMapTab[<a class="el" href="#acd5f7ef9b8938ea41f6c5fbd7314ed39">NUM_DEF_CHAN_MAPS</a>]</td>
+          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> channelMapTab[<a class="el" href="#acd5f7ef9b8938ea41f6c5fbd7314ed39">NUM_DEF_CHAN_MAPS</a>]</td>
         </tr>
       </table>
   </td>
@@ -1367,7 +1367,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int elementNumChans[<a class="el" href="#aace45ef90989b1c716603f996516f8b7">NUM_ELEMENTS</a>]</td>
+          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> elementNumChans[<a class="el" href="#aace45ef90989b1c716603f996516f8b7">NUM_ELEMENTS</a>]</td>
         </tr>
       </table>
   </td>
@@ -1389,7 +1389,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int predSFBMax[<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td>
+          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> predSFBMax[<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td>
         </tr>
       </table>
   </td>
@@ -1411,7 +1411,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int sampRateTab[<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td>
+          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> sampRateTab[<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td>
         </tr>
       </table>
   </td>
@@ -1433,7 +1433,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int sfBandTabLong[325]</td>
+          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> sfBandTabLong[325]</td>
         </tr>
       </table>
   </td>
@@ -1455,7 +1455,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int sfBandTabLongOffset[<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td>
+          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> sfBandTabLongOffset[<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td>
         </tr>
       </table>
   </td>
@@ -1477,7 +1477,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int sfBandTabShort[76]</td>
+          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> sfBandTabShort[76]</td>
         </tr>
       </table>
   </td>
@@ -1499,7 +1499,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int sfBandTabShortOffset[<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td>
+          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> sfBandTabShortOffset[<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td>
         </tr>
       </table>
   </td>
@@ -1521,7 +1521,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned int sfBandTotalLong[<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td>
+          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> sfBandTotalLong[<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td>
         </tr>
       </table>
   </td>
@@ -1543,7 +1543,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned int sfBandTotalShort[<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td>
+          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> sfBandTotalShort[<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td>
         </tr>
       </table>
   </td>
@@ -1565,7 +1565,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned int tnsMaxBandsLong[2 *<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td>
+          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> tnsMaxBandsLong[2 *<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td>
         </tr>
       </table>
   </td>
@@ -1587,7 +1587,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int tnsMaxBandsLongOffset[<a class="el" href="aacdec_8h.html#abfe056b5e38e18f10ff1586f47af926e">AAC_NUM_PROFILES</a>]</td>
+          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> tnsMaxBandsLongOffset[<a class="el" href="aacdec_8h.html#abfe056b5e38e18f10ff1586f47af926e">AAC_NUM_PROFILES</a>]</td>
         </tr>
       </table>
   </td>
@@ -1609,7 +1609,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned int tnsMaxBandsShort[2 *<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td>
+          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> tnsMaxBandsShort[2 *<a class="el" href="#a8d20ebaed37d00a3661d553294cc3230">NUM_SAMPLE_RATES</a>]</td>
         </tr>
       </table>
   </td>
@@ -1631,7 +1631,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> int tnsMaxBandsShortOffset[<a class="el" href="aacdec_8h.html#abfe056b5e38e18f10ff1586f47af926e">AAC_NUM_PROFILES</a>]</td>
+          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> tnsMaxBandsShortOffset[<a class="el" href="aacdec_8h.html#abfe056b5e38e18f10ff1586f47af926e">AAC_NUM_PROFILES</a>]</td>
         </tr>
       </table>
   </td>
@@ -1653,7 +1653,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned int tnsMaxOrderLong[<a class="el" href="aacdec_8h.html#abfe056b5e38e18f10ff1586f47af926e">AAC_NUM_PROFILES</a>]</td>
+          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> tnsMaxOrderLong[<a class="el" href="aacdec_8h.html#abfe056b5e38e18f10ff1586f47af926e">AAC_NUM_PROFILES</a>]</td>
         </tr>
       </table>
   </td>
@@ -1675,7 +1675,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned int tnsMaxOrderShort[<a class="el" href="aacdec_8h.html#abfe056b5e38e18f10ff1586f47af926e">AAC_NUM_PROFILES</a>]</td>
+          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> tnsMaxOrderShort[<a class="el" href="aacdec_8h.html#abfe056b5e38e18f10ff1586f47af926e">AAC_NUM_PROFILES</a>]</td>
         </tr>
       </table>
   </td>

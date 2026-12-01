@@ -367,7 +367,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 <p>Returns the information about the specified IDE channel.</p>
 <p>This function can be used to obtain information about a particular IDE channel. The driver entity uses this information during the enumeration process.</p>
-<p>If Enabled is set to FALSE, the driver entity will not scan the channel. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that it will not prevent an operating system driver from scanning the channel.</p>
+<p>If Enabled is set to FALSE, the driver entity will not scan the channel. Note that it will not prevent an operating system driver from scanning the channel.</p>
 <p>For most of today's controllers, MaxDevices will either be 1 or 2. For SATA controllers, this value will always be 1. SATA configurations can contain SATA port multipliers. SATA port multipliers behave like SATA bridges and can support up to 16 devices on the other side. If a SATA port out of the IDE controller is connected to a port multiplier, MaxDevices will be set to the number of SATA devices that the port multiplier supports. Because today's port multipliers support up to fifteen SATA devices, this number can be as large as fifteen. The IDE bus driver is required to scan for the presence of port multipliers behind an SATA controller and enumerate up to MaxDevices number of devices behind the port multiplier.</p>
 <p>In this context, the devices behind a port multiplier constitute a channel.</p>
 <dl class="params"><dt>Parameters</dt><dd>

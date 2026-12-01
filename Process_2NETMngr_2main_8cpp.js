@@ -1,6 +1,9 @@
 var Process_2NETMngr_2main_8cpp =
 [
     [ "DHCP_MAGIC", "Process_2NETMngr_2main_8cpp.html#aae5b18f76291d28bc22d9f24bcc1a68d", null ],
+    [ "DHCP_MAX_SENDS", "Process_2NETMngr_2main_8cpp.html#a4c96fd221d9b88177d70f8046bf6c9e2", null ],
+    [ "DHCP_OPT_LEN", "Process_2NETMngr_2main_8cpp.html#a770d3d63fab4f4fe5f53c678f23a1ba5", null ],
+    [ "DHCP_RESEND_POLLS", "Process_2NETMngr_2main_8cpp.html#ab379ecc838f6cd64bb34a2e0701e480c", null ],
     [ "htonl", "Process_2NETMngr_2main_8cpp.html#a4102d3671919f5dfdf48f4359a242158", null ],
     [ "htons", "Process_2NETMngr_2main_8cpp.html#abbfae56c72d87f485e44c4de84812cd3", null ],
     [ "IPV4_PROT_UDP", "Process_2NETMngr_2main_8cpp.html#acdbb801651502ce92150ec41dac43eae", null ],

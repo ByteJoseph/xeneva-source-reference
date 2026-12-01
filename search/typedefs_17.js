@@ -20,6 +20,11 @@ var searchData=
   ['woff_5ftable_17',['WOFF_Table',['../tttypes_8h.html#ab98ded8549fb113503e693c88e05d4fb',1,'tttypes.h']]],
   ['woff_5ftablerec_18',['WOFF_TableRec',['../tttypes_8h.html#a36f25e0d0af7f5f243c95b3c78613970',1,'tttypes.h']]],
   ['work_5ffunc_5ft_19',['work_func_t',['../workqueue_8h.html#ab08f604c0ddafd5ea2fc022d06c4d897',1,'workqueue.h']]],
-  ['write_5fcallback_20',['write_callback',['../vfs_8h.html#a143fb678361b72730df096665594d945',1,'vfs.h']]],
-  ['wt_21',['WT',['../Kernel_2string_8cpp.html#ab5f46f82733fff33982297f87fb6cc03',1,'string.cpp']]]
+  ['workerarg_20',['WorkerArg',['../model_8c.html#aeb2b6f7a72e30c3e7207d26a8fb90d26',1,'model.c']]],
+  ['write_5fcallback_21',['write_callback',['../vfs_8h.html#a143fb678361b72730df096665594d945',1,'vfs.h']]],
+  ['wstoreinfo_22',['WStoreInfo',['../wstore__ioctl_8h.html#ac3a1e1a89805eb2c2e8f06c1c53421ee',1,'wstore_ioctl.h']]],
+  ['wstorerange_23',['WStoreRange',['../wstore__ioctl_8h.html#ade96aa49ca1e3ee83d5c5876dcc01308',1,'wstore_ioctl.h']]],
+  ['wstorereadreq_24',['WStoreReadReq',['../wstore__ioctl_8h.html#acc22638f0dd417b3c1e4ec347dc336fb',1,'wstore_ioctl.h']]],
+  ['wstorestats_25',['WStoreStats',['../wstore__ioctl_8h.html#af62d376541585b1dc796d61be6c2f27f',1,'wstore_ioctl.h']]],
+  ['wt_26',['WT',['../Kernel_2string_8cpp.html#ab5f46f82733fff33982297f87fb6cc03',1,'string.cpp']]]
 ];

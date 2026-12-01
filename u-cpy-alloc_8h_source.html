@@ -117,12 +117,12 @@ $(function(){initNavTree('u-cpy-alloc_8h_source.html','',''); });
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="comment">   License and of the GNU General Public License along with this</span></div>
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="comment">   program.  If not, see &lt;https://www.gnu.org/licenses/&gt;.  */</span></div>
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="preprocessor">#include &lt;<a class="code" href="stdlib_8h.html">stdlib.h</a>&gt;</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="preprocessor">#include &lt;stdlib.h&gt;</span></div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#include &lt;string.h&gt;</span></div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a> *</div>
 <div class="foldopen" id="foldopen00031" data-start="{" data-end="}">
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="u-cpy-alloc_8h.html#a87a7d293378f5678ca576d47722279aa">   31</a></span><a class="code hl_define" href="u32-normalize_8c.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> (<span class="keyword">const</span> <a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a> *s, <span class="keywordtype">size_t</span> n)</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="u-cpy-alloc_8h.html#a87a7d293378f5678ca576d47722279aa">   31</a></span><a class="code hl_define" href="u32-normalize_8c.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> (<span class="keyword">const</span> <a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a> *<a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a>, <span class="keywordtype">size_t</span> n)</div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>{</div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>  <a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a> *dest;</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
@@ -133,19 +133,19 @@ $(function(){initNavTree('u-cpy-alloc_8h_source.html','',''); });
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>      <a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a> *destptr = dest;</div>
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>      <span class="keywordflow">for</span> (; n &gt; 0; n--)</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>        *destptr++ = *s++;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>        *destptr++ = *<a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a>++;</div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="preprocessor">#else</span></div>
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>      <span class="keywordflow">if</span> (n &gt; 0)</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        <a class="code hl_function" href="kernel__exports_8c.html#adc3b1e0cfaf8284eaf41e372a25b255f">memcpy</a> ((<span class="keywordtype">char</span> *) dest, (<span class="keyword">const</span> <span class="keywordtype">char</span> *) s, n * <span class="keyword">sizeof</span> (<a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a>));</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        <a class="code hl_define" href="atomic_8c.html#a30c75e139b07107ef1c8d3f8490aee7d">memcpy</a> ((<span class="keywordtype">char</span> *) dest, (<span class="keyword">const</span> <span class="keywordtype">char</span> *) <a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a>, n * <span class="keyword">sizeof</span> (<a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a>));</div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    }</div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>  <span class="keywordflow">return</span> dest;</div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>}</div>
 </div>
 <div class="ttc" id="aactypes_8h_html_a070d2ce7b6bb7e5c05602aa8c308d0c4"><div class="ttname"><a href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a></div><div class="ttdeci">#define NULL</div><div class="ttdef"><b>Definition</b> actypes.h:561</div></div>
-<div class="ttc" id="akernel__exports_8c_html_adc3b1e0cfaf8284eaf41e372a25b255f"><div class="ttname"><a href="kernel__exports_8c.html#adc3b1e0cfaf8284eaf41e372a25b255f">memcpy</a></div><div class="ttdeci">void memcpy(void)</div></div>
+<div class="ttc" id="aatomic_8c_html_a30c75e139b07107ef1c8d3f8490aee7d"><div class="ttname"><a href="atomic_8c.html#a30c75e139b07107ef1c8d3f8490aee7d">memcpy</a></div><div class="ttdeci">#define memcpy</div><div class="ttdef"><b>Definition</b> atomic.c:33</div></div>
+<div class="ttc" id="ahb-wasm-api_8h_html_acd57c8d8c362b440883cc0892afc7199"><div class="ttname"><a href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a></div><div class="ttdeci">codepoint_t char * s</div><div class="ttdef"><b>Definition</b> hb-wasm-api.h:236</div></div>
 <div class="ttc" id="aquickjs_8c_html_a6bb12c9cae32ecd32a4584a86c4c6c99"><div class="ttname"><a href="quickjs_8c.html#a6bb12c9cae32ecd32a4584a86c4c6c99">malloc</a></div><div class="ttdeci">#define malloc(s)</div><div class="ttdef"><b>Definition</b> quickjs.c:2290</div></div>
-<div class="ttc" id="astdlib_8h_html"><div class="ttname"><a href="stdlib_8h.html">stdlib.h</a></div></div>
 <div class="ttc" id="au32-normalize_8c_html_a0079cc4909964ed0d782c06b1753ce14"><div class="ttname"><a href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a></div><div class="ttdeci">#define UNIT</div><div class="ttdef"><b>Definition</b> u32-normalize.c:34</div></div>
 <div class="ttc" id="au32-normalize_8c_html_a587e21dda1f72be700a6206023ad681b"><div class="ttname"><a href="u32-normalize_8c.html#a587e21dda1f72be700a6206023ad681b">FUNC</a></div><div class="ttdeci">#define FUNC</div><div class="ttdef"><b>Definition</b> u32-normalize.c:33</div></div>
 </div><!-- fragment --></div><!-- contents -->

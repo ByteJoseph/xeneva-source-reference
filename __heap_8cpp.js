@@ -47,7 +47,6 @@ var __heap_8cpp =
     [ "DEFAULT_GRANULARITY", "__heap_8cpp.html#a0919191b14359403f853f75c6fcb5879", null ],
     [ "DEFAULT_MMAP_THRESHOLD", "__heap_8cpp.html#a3d78f5f17cc66ad4b567a39a55bb4837", null ],
     [ "DEFAULT_TRIM_THRESHOLD", "__heap_8cpp.html#aed027da2fe85e7618851151184d04f49", null ],
-    [ "DESTROY_LOCK", "__heap_8cpp.html#ad563b1bdfea9e5d9d07bfb15c132d74c", null ],
     [ "DESTROY_LOCK", "__heap_8cpp.html#ac41d18dbddf54fe8d6a921dec4523b46", null ],
     [ "DIRECT_MMAP_DEFAULT", "__heap_8cpp.html#ae2c771d260e4c8cc3a781e60de5cced7", null ],
     [ "disable_contiguous", "__heap_8cpp.html#a1c844cd4da4c0805c2b2e8424513f1fd", null ],
@@ -82,7 +81,6 @@ var __heap_8cpp =
     [ "HAVE_MREMAP", "__heap_8cpp.html#ae00328d24548f35323b479879c8dc6d8", null ],
     [ "HAVE_MREMAP", "__heap_8cpp.html#a4a3ec5cb9c1f5dc2638cb96342dc3d51", null ],
     [ "idx2bit", "__heap_8cpp.html#aef388580685989725034bdcb7c5543bf", null ],
-    [ "INITIAL_LOCK", "__heap_8cpp.html#a9872855f97c5458542d7accbb3838b13", null ],
     [ "INITIAL_LOCK", "__heap_8cpp.html#a91c701aa5f47a3078e77df34f88e7980", null ],
     [ "INSECURE", "__heap_8cpp.html#ad21df8408a63deff2676218cfd5ebb1f", null ],
     [ "insert_chunk", "__heap_8cpp.html#aec697f44cce422498bc01b7c19114b5a", null ],
@@ -235,7 +233,6 @@ var __heap_8cpp =
     [ "USE_MMAP_BIT", "__heap_8cpp.html#a6792a808878980b064a53729e42a1b55", null ],
     [ "use_noncontiguous", "__heap_8cpp.html#a6cbe613595e5001cbb1b85de17ce1c27", null ],
     [ "USE_NONCONTIGUOUS_BIT", "__heap_8cpp.html#ac7f41c328146bb45481fe3e0c20787d4", null ],
-    [ "USE_SPIN_LOCKS", "__heap_8cpp.html#a2272cf5f1db0ea5dd0e89d1a3c5028f0", null ],
     [ "XE_DLMALLOC_SEGWIRE", "__heap_8cpp.html#a2d7d8859bf911bc83c5881f7adbd55ad", null ],
     [ "HANDLE", "__heap_8cpp.html#aa8c0374618b33785ccb02f74bcfebc46", null ],
     [ "mchunkptr", "__heap_8cpp.html#aab2c188a259d6c4bd443ed712a92714c", null ],
@@ -276,6 +273,6 @@ var __heap_8cpp =
     [ "realloc", "__heap_8cpp.html#a2687b573e99c7a20888c35f0b669284a", null ],
     [ "xe_free_page", "__heap_8cpp.html#aa1448967c725d4b6fbc9b4481c2c107d", null ],
     [ "xe_heap_check", "__heap_8cpp.html#a6e1f30a8e0d51e8f87f076525360d4f9", null ],
-    [ "xe_request_page", "__heap_8cpp.html#ad7ac989a1249c4d94709a950152862d4", null ],
+    [ "xe_request_page", "__heap_8cpp.html#a65d642348783df2fd3f46a789f7aa3ce", null ],
     [ "g_heap_guard", "__heap_8cpp.html#acdd17cebb5edcd78610067e47e756e60", null ]
 ];

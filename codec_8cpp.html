@@ -91,210 +91,202 @@ $(function(){initNavTree('codec_8cpp.html','',''); });
   <div class="headertitle"><div class="title">codec.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="Drivers_2Sound_2IntelHDA_2codec_8h_source.html">codec.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="ihda_8h_source.html">ihda.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="widget_8h_source.html">widget.h</a>&quot;</code><br />
-<code>#include &lt;stdio.h&gt;</code><br />
-<code>#include &quot;<a class="el" href="sigmatel_8h_source.html">sigmatel.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="ihda_8h_source.html">ihda.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="Drivers_2Sound_2IntelHDA_2codec_8h_source.html">codec.h</a>&quot;</code><br />
+<code>#include &lt;<a class="el" href="uart_8h_source.html">Drivers/uart.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="aucon_8h_source.html">aucon.h</a>&gt;</code><br />
+<code>#include &lt;string.h&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for codec.cpp:</div>
 <div class="dyncontent">
 <div class="center"><img src="codec_8cpp__incl.png" border="0" usemap="#aXenevaOS_2Drivers_2Sound_2IntelHDA_2codec_8cpp" loading="lazy" alt=""/></div>
 <map name="aXenevaOS_2Drivers_2Sound_2IntelHDA_2codec_8cpp" id="aXenevaOS_2Drivers_2Sound_2IntelHDA_2codec_8cpp">
-<area shape="rect" title=" " alt="" coords="299,5,482,50"/>
-<area shape="rect" href="Drivers_2Sound_2IntelHDA_2codec_8h.html" title=" " alt="" coords="478,174,549,201"/>
-<area shape="poly" title=" " alt="" coords="477,48,512,68,539,97,545,113,545,130,532,162,529,159,539,129,540,114,535,99,509,72,476,53"/>
-<area shape="rect" href="ihda_8h.html" title=" " alt="" coords="209,98,270,126"/>
-<area shape="poly" title=" " alt="" coords="348,52,278,93,276,88,353,49"/>
-<area shape="rect" href="widget_8h.html" title=" " alt="" coords="277,174,354,201"/>
-<area shape="poly" title=" " alt="" coords="370,49,351,74,336,99,325,129,320,160,316,157,320,128,331,97,347,71,366,52"/>
-<area shape="rect" title=" " alt="" coords="459,98,524,126"/>
-<area shape="poly" title=" " alt="" coords="418,48,466,88,461,88,417,53"/>
-<area shape="rect" href="sigmatel_8h.html" title=" " alt="" coords="345,98,436,126"/>
-<area shape="poly" title=" " alt="" coords="392,48,393,84,388,81,389,53"/>
-<area shape="rect" title=" " alt="" coords="298,249,368,277"/>
-<area shape="poly" title=" " alt="" coords="484,201,380,246,378,241,478,202"/>
-<area shape="poly" title=" " alt="" coords="243,124,251,161,267,200,284,220,303,240,298,239,280,224,263,203,246,162,240,128"/>
-<area shape="rect" href="Hal_2serial_8h.html" title=" " alt="" coords="107,174,202,201"/>
-<area shape="poly" title=" " alt="" coords="227,125,183,165,180,161,222,128"/>
-<area shape="poly" title=" " alt="" coords="254,124,294,163,289,163,253,129"/>
-<area shape="poly" title=" " alt="" coords="187,199,290,242,285,244,186,204"/>
-<area shape="rect" title=" " alt="" coords="5,249,80,277"/>
-<area shape="poly" title=" " alt="" coords="137,201,76,243,73,239,132,202"/>
-<area shape="rect" title=" " alt="" coords="103,249,174,277"/>
-<area shape="poly" title=" " alt="" coords="154,200,147,236,142,233,150,204"/>
-<area shape="rect" title=" " alt="" coords="198,249,274,277"/>
-<area shape="poly" title=" " alt="" coords="170,199,213,239,208,239,168,204"/>
-<area shape="poly" title=" " alt="" coords="321,200,329,235,324,233,317,204"/>
-<area shape="poly" title=" " alt="" coords="390,124,382,161,369,202,351,238,347,234,364,200,377,160,386,128"/>
+<area shape="rect" title=" " alt="" coords="198,5,381,50"/>
+<area shape="rect" href="ihda_8h.html" title=" " alt="" coords="5,258,67,286"/>
+<area shape="poly" title=" " alt="" coords="257,53,202,100,121,180,59,248,55,245,117,176,198,96,261,49"/>
+<area shape="rect" href="Drivers_2Sound_2IntelHDA_2codec_8h.html" title=" " alt="" coords="91,258,162,286"/>
+<area shape="poly" title=" " alt="" coords="264,53,225,100,176,177,141,245,136,243,171,175,221,96,267,49"/>
+<area shape="rect" href="uart_8h.html" title=" " alt="" coords="234,98,344,126"/>
+<area shape="poly" title=" " alt="" coords="290,48,292,83,287,81,288,53"/>
+<area shape="rect" href="aucon_8h.html" title=" " alt="" coords="369,98,442,126"/>
+<area shape="poly" title=" " alt="" coords="320,48,377,88,371,89,320,53"/>
+<area shape="rect" title=" " alt="" coords="466,98,536,126"/>
+<area shape="poly" title=" " alt="" coords="346,48,456,91,451,93,346,53"/>
+<area shape="rect" title=" " alt="" coords="128,342,198,370"/>
+<area shape="poly" title=" " alt="" coords="57,284,132,332,127,335,56,289"/>
+<area shape="poly" title=" " alt="" coords="134,284,154,328,148,327,131,288"/>
+<area shape="poly" title=" " alt="" coords="269,128,250,149,228,175,207,214,190,256,170,328,166,326,185,254,202,212,223,172,246,145,273,124"/>
+<area shape="rect" href="aa64hcode_8h.html" title=" " alt="" coords="237,174,342,201"/>
+<area shape="poly" title=" " alt="" coords="291,124,292,159,287,157,288,129"/>
+<area shape="rect" title=" " alt="" coords="365,174,440,201"/>
+<area shape="poly" title=" " alt="" coords="310,124,373,165,367,165,309,129"/>
+<area shape="rect" href="imx8mp_8h.html" title=" " alt="" coords="465,174,652,201"/>
+<area shape="poly" title=" " alt="" coords="338,124,499,168,494,170,337,129"/>
+<area shape="rect" href="imx8mp__uart_8h.html" title=" " alt="" coords="355,249,530,294"/>
+<area shape="poly" title=" " alt="" coords="542,201,487,242,485,238,538,203"/>
+<area shape="poly" title=" " alt="" coords="371,295,214,342,212,337,366,295"/>
+<area shape="rect" href="BaseHdr_2aurora_8h.html" title=" " alt="" coords="677,174,752,201"/>
+<area shape="poly" title=" " alt="" coords="442,120,455,123,664,172,659,174,454,128,442,125"/>
+<area shape="rect" href="BaseHdr_2stdint_8h.html" title=" " alt="" coords="680,258,750,286"/>
+<area shape="poly" title=" " alt="" coords="716,200,717,244,713,241,713,204"/>
 </map>
 </div>
 </div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:_5Fhda_5Fnode_5F" id="r__5Fhda_5Fnode_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__hda__node__.html">_hda_node_</a></td></tr>
+<tr class="memitem:_5Fhda_5Fpath_5F" id="r__5Fhda_5Fpath_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__hda__path__.html">_hda_path_</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
+Macros</h2></td></tr>
+<tr class="memitem:a1a0964ad3e9c0beed309708b30e4aca6" id="r_a1a0964ad3e9c0beed309708b30e4aca6"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1a0964ad3e9c0beed309708b30e4aca6">HDA_MAX_NODES</a>&#160;&#160;&#160;128</td></tr>
+<tr class="memitem:a649f128889327e12e076cf784418ff13" id="r_a649f128889327e12e076cf784418ff13"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a649f128889327e12e076cf784418ff13">HDA_MAX_CONN</a>&#160;&#160;&#160;32</td></tr>
+<tr class="memitem:a2ed4f2a38b6e89333e9027a2edb60c94" id="r_a2ed4f2a38b6e89333e9027a2edb60c94"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2ed4f2a38b6e89333e9027a2edb60c94">HDA_MAX_DEPTH</a>&#160;&#160;&#160;6</td></tr>
+<tr class="memitem:a283cf498091fd87bb50fdcb2ecebd8b4" id="r_a283cf498091fd87bb50fdcb2ecebd8b4"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a283cf498091fd87bb50fdcb2ecebd8b4">HDA_MAX_OUTPUTS</a>&#160;&#160;&#160;4</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+Typedefs</h2></td></tr>
+<tr class="memitem:a1fd7142676443a6310ee408dd93f60b7" id="r_a1fd7142676443a6310ee408dd93f60b7"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__hda__node__.html">_hda_node_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1fd7142676443a6310ee408dd93f60b7">HDANode</a></td></tr>
+<tr class="memitem:a24c6e01a3cd85db23150eb5fad1bd2c0" id="r_a24c6e01a3cd85db23150eb5fad1bd2c0"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__hda__path__.html">_hda_path_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a24c6e01a3cd85db23150eb5fad1bd2c0">HDAPath</a></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a7dd9914c217f7f017351d668d38f4127" id="r_a7dd9914c217f7f017351d668d38f4127"><td class="memItemLeft" align="right" valign="top"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7dd9914c217f7f017351d668d38f4127">HDACodecQuery</a> (int codec, int nid, <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> payload)</td></tr>
-<tr class="memitem:a589dff04d6b43894af78b0675fba8ad2" id="r_a589dff04d6b43894af78b0675fba8ad2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a589dff04d6b43894af78b0675fba8ad2">HDAGetPCMRates</a> (int codec, int nid)</td></tr>
-<tr class="memitem:aa6226f5865536c3447d5fdb033a6780a" id="r_aa6226f5865536c3447d5fdb033a6780a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa6226f5865536c3447d5fdb033a6780a">HDAGetSupportedStreamFormat</a> (int codec, int nid)</td></tr>
-<tr class="memitem:a651fdecf996312394a2f365e37de7be7" id="r_a651fdecf996312394a2f365e37de7be7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a651fdecf996312394a2f365e37de7be7">HDAEnableUnsol</a> (int codec, int nid)</td></tr>
-<tr class="memitem:a346ab4586e42abaf74b1054b63dca409" id="r_a346ab4586e42abaf74b1054b63dca409"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a346ab4586e42abaf74b1054b63dca409">HDAGetUnsolNode</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> resp)</td></tr>
-<tr class="memitem:aa193cfa390f00ac034371bbb3065d7a2" id="r_aa193cfa390f00ac034371bbb3065d7a2"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa193cfa390f00ac034371bbb3065d7a2">HDACodecEnumerateWidgets</a> (int codec)</td></tr>
-<tr class="memitem:aae483a159e86f4f519c813083a7f166f" id="r_aae483a159e86f4f519c813083a7f166f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aae483a159e86f4f519c813083a7f166f">HDACodecInitOutputConv</a> (int codec, int nid, <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> deinit)</td></tr>
+<tr class="memitem:a1df6f987c3f460878bdefbb2010164bf" id="r_a1df6f987c3f460878bdefbb2010164bf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1df6f987c3f460878bdefbb2010164bf">HDACodecInitialise</a> (<a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> cad)</td></tr>
+<tr class="memdesc:a1df6f987c3f460878bdefbb2010164bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">HDACodecInitialise &ndash; find the audio function group of the codec at <span class="tt">cad</span>, every analog output pin with something attached, and a path from each to a DAC; power, route and unmute the paths and put the DACs on the playback stream.  <br /></td></tr>
+<tr class="memitem:afb9ba630befdea987ad7648e1e1e3680" id="r_afb9ba630befdea987ad7648e1e1e3680"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afb9ba630befdea987ad7648e1e1e3680">HDACodecSetVolume</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> percent)</td></tr>
+<tr class="memdesc:afb9ba630befdea987ad7648e1e1e3680"><td class="mdescLeft">&#160;</td><td class="mdescRight">HDACodecSetVolume &ndash; output volume of every path, 0..100.  <br /></td></tr>
 </table>
-<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
-<a id="aa193cfa390f00ac034371bbb3065d7a2" name="aa193cfa390f00ac034371bbb3065d7a2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa193cfa390f00ac034371bbb3065d7a2">&#9670;&#160;</a></span>HDACodecEnumerateWidgets()</h2>
+<a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
+<a id="a649f128889327e12e076cf784418ff13" name="a649f128889327e12e076cf784418ff13"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a649f128889327e12e076cf784418ff13">&#9670;&#160;</a></span>HDA_MAX_CONN</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int HDACodecEnumerateWidgets </td>
-          <td>(</td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>codec</em></span></td><td>)</td>
-          <td></td>
+          <td class="memname">#define HDA_MAX_CONN&#160;&#160;&#160;32</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="aae483a159e86f4f519c813083a7f166f" name="aae483a159e86f4f519c813083a7f166f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aae483a159e86f4f519c813083a7f166f">&#9670;&#160;</a></span>HDACodecInitOutputConv()</h2>
+<a id="a2ed4f2a38b6e89333e9027a2edb60c94" name="a2ed4f2a38b6e89333e9027a2edb60c94"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ed4f2a38b6e89333e9027a2edb60c94">&#9670;&#160;</a></span>HDA_MAX_DEPTH</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void HDACodecInitOutputConv </td>
-          <td>(</td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>codec</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>nid</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a></td>          <td class="paramname"><span class="paramname"><em>deinit</em></span>&#160;)</td>
+          <td class="memname">#define HDA_MAX_DEPTH&#160;&#160;&#160;6</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a7dd9914c217f7f017351d668d38f4127" name="a7dd9914c217f7f017351d668d38f4127"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7dd9914c217f7f017351d668d38f4127">&#9670;&#160;</a></span>HDACodecQuery()</h2>
+<a id="a1a0964ad3e9c0beed309708b30e4aca6" name="a1a0964ad3e9c0beed309708b30e4aca6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a0964ad3e9c0beed309708b30e4aca6">&#9670;&#160;</a></span>HDA_MAX_NODES</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> HDACodecQuery </td>
-          <td>(</td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>codec</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>nid</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a></td>          <td class="paramname"><span class="paramname"><em>payload</em></span>&#160;)</td>
+          <td class="memname">#define HDA_MAX_NODES&#160;&#160;&#160;128</td>
         </tr>
       </table>
 </div><div class="memdoc">
 <p>BSD 2-Clause License</p>
-<p>Copyright (c) 2022-2023, Manas Kamal Choudhury All rights reserved.</p>
+<p>Copyright (c) 2022-2026, Manas Kamal Choudhury All rights reserved.</p>
 <p>Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:</p>
 <ol type="1">
 <li>Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.</li>
 <li>Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.</li>
 </ol>
-<p>THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. HDACodecQuery &ndash; one time function for sending command and reading response </p>
+<p>THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. </p>
 
 </div>
 </div>
-<a id="a651fdecf996312394a2f365e37de7be7" name="a651fdecf996312394a2f365e37de7be7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a651fdecf996312394a2f365e37de7be7">&#9670;&#160;</a></span>HDAEnableUnsol()</h2>
+<a id="a283cf498091fd87bb50fdcb2ecebd8b4" name="a283cf498091fd87bb50fdcb2ecebd8b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a283cf498091fd87bb50fdcb2ecebd8b4">&#9670;&#160;</a></span>HDA_MAX_OUTPUTS</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void HDAEnableUnsol </td>
-          <td>(</td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>codec</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>nid</em></span>&#160;)</td>
+          <td class="memname">#define HDA_MAX_OUTPUTS&#160;&#160;&#160;4</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a589dff04d6b43894af78b0675fba8ad2" name="a589dff04d6b43894af78b0675fba8ad2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a589dff04d6b43894af78b0675fba8ad2">&#9670;&#160;</a></span>HDAGetPCMRates()</h2>
+<a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
+<a id="a1fd7142676443a6310ee408dd93f60b7" name="a1fd7142676443a6310ee408dd93f60b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1fd7142676443a6310ee408dd93f60b7">&#9670;&#160;</a></span>HDANode</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> HDAGetPCMRates </td>
-          <td>(</td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>codec</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>nid</em></span>&#160;)</td>
+          <td class="memname">typedef struct <a class="el" href="struct__hda__node__.html">_hda_node_</a> <a class="el" href="#a1fd7142676443a6310ee408dd93f60b7">HDANode</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="aa6226f5865536c3447d5fdb033a6780a" name="aa6226f5865536c3447d5fdb033a6780a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa6226f5865536c3447d5fdb033a6780a">&#9670;&#160;</a></span>HDAGetSupportedStreamFormat()</h2>
+<a id="a24c6e01a3cd85db23150eb5fad1bd2c0" name="a24c6e01a3cd85db23150eb5fad1bd2c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24c6e01a3cd85db23150eb5fad1bd2c0">&#9670;&#160;</a></span>HDAPath</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> HDAGetSupportedStreamFormat </td>
-          <td>(</td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>codec</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>nid</em></span>&#160;)</td>
+          <td class="memname">typedef struct <a class="el" href="struct__hda__path__.html">_hda_path_</a> <a class="el" href="#a24c6e01a3cd85db23150eb5fad1bd2c0">HDAPath</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a346ab4586e42abaf74b1054b63dca409" name="a346ab4586e42abaf74b1054b63dca409"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a346ab4586e42abaf74b1054b63dca409">&#9670;&#160;</a></span>HDAGetUnsolNode()</h2>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a1df6f987c3f460878bdefbb2010164bf" name="a1df6f987c3f460878bdefbb2010164bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1df6f987c3f460878bdefbb2010164bf">&#9670;&#160;</a></span>HDACodecInitialise()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int HDAGetUnsolNode </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> HDACodecInitialise </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a></td>          <td class="paramname"><span class="paramname"><em>resp</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>cad</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>HDACodecInitialise &ndash; find the audio function group of the codec at <span class="tt">cad</span>, every analog output pin with something attached, and a path from each to a DAC; power, route and unmute the paths and put the DACs on the playback stream. </p>
+<dl class="section return"><dt>Returns</dt><dd>the number of output paths set up </dd></dl>
+
+</div>
+</div>
+<a id="afb9ba630befdea987ad7648e1e1e3680" name="afb9ba630befdea987ad7648e1e1e3680"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb9ba630befdea987ad7648e1e1e3680">&#9670;&#160;</a></span>HDACodecSetVolume()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void HDACodecSetVolume </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>percent</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>HDACodecSetVolume &ndash; output volume of every path, 0..100. </p>
 
 </div>
 </div>

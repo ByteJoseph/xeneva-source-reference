@@ -5,6 +5,7 @@ var struct__ChSharedWin__ =
     [ "dirty", "struct__ChSharedWin__.html#a5c2075b53b2ba0cec7abfdf8233ce966", null ],
     [ "height", "struct__ChSharedWin__.html#a8d09b6b5840b2cfaf9515eb6da788bff", null ],
     [ "hide", "struct__ChSharedWin__.html#abad564daa600cc217d9646dc7963fd7f", null ],
+    [ "maximized", "struct__ChSharedWin__.html#adc8f37e7850cadf8fa8f161e938921bf", null ],
     [ "rect", "struct__ChSharedWin__.html#aa303d1f73a648e7684b1391e22562243", null ],
     [ "rect_count", "struct__ChSharedWin__.html#ab16208c88743293862b94e394ef9aa57", null ],
     [ "updateEntireWindow", "struct__ChSharedWin__.html#afd66e40e3c66a78f279136c041a023ec", null ],

@@ -112,7 +112,7 @@ $(function(){initNavTree('log2_8h_source.html','',''); });
 <div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment"> */</span></div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="preprocessor">#ifndef CONFIG_ARCH_HAS_ILOG2_U32</span></div>
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">static</span> <a class="code hl_define" href="compiler__attributes_8h.html#a6034e8cd4bcd5bacfd060abd01bbd8a8">__always_inline</a> <a class="code hl_variable" href="Drivers_2virtio_8h.html#a365bc6597c468d27187e185278cedbf5">__attribute__</a>((<span class="keyword">const</span>))</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>int __ilog2_u32(<a class="code hl_typedef" href="linux_2kernel_8h.html#afaa62991928fb9fb18ff0db62a040aba">u32</a> n)</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><a class="code hl_variable" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> __ilog2_u32(<a class="code hl_typedef" href="linux_2kernel_8h.html#afaa62991928fb9fb18ff0db62a040aba">u32</a> n)</div>
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>{</div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="keywordflow">return</span> fls(n) - 1;</div>
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>}</div>
@@ -120,7 +120,7 @@ $(function(){initNavTree('log2_8h_source.html','',''); });
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#ifndef CONFIG_ARCH_HAS_ILOG2_U64</span></div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="keyword">static</span> <a class="code hl_define" href="compiler__attributes_8h.html#a6034e8cd4bcd5bacfd060abd01bbd8a8">__always_inline</a> <a class="code hl_variable" href="Drivers_2virtio_8h.html#a365bc6597c468d27187e185278cedbf5">__attribute__</a>((<span class="keyword">const</span>))</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>int __ilog2_u64(<a class="code hl_typedef" href="linux_2kernel_8h.html#a3f7e2bcbb0b4c338f3c4f6c937cd4234">u64</a> n)</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><a class="code hl_variable" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> __ilog2_u64(<a class="code hl_typedef" href="linux_2kernel_8h.html#a3f7e2bcbb0b4c338f3c4f6c937cd4234">u64</a> n)</div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>{</div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keywordflow">return</span> fls64(n) - 1;</div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>}</div>
@@ -264,7 +264,7 @@ $(function(){initNavTree('log2_8h_source.html','',''); });
 </div>
 <div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span> </div>
 <div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span><span class="keyword">static</span> <span class="keyword">inline</span> <a class="code hl_variable" href="Drivers_2virtio_8h.html#a365bc6597c468d27187e185278cedbf5">__attribute__</a>((<span class="keyword">const</span>))</div>
-<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>int __bits_per(<span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> n)</div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span><a class="code hl_variable" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> __bits_per(<span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> n)</div>
 <div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>{</div>
 <div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>    <span class="keywordflow">if</span> (n &lt; 2)</div>
 <div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>        <span class="keywordflow">return</span> 1;</div>
@@ -297,6 +297,7 @@ $(function(){initNavTree('log2_8h_source.html','',''); });
 <div class="ttc" id="abitops_8h_html"><div class="ttname"><a href="bitops_8h.html">bitops.h</a></div></div>
 <div class="ttc" id="acompiler__attributes_8h_html_a6034e8cd4bcd5bacfd060abd01bbd8a8"><div class="ttname"><a href="compiler__attributes_8h.html#a6034e8cd4bcd5bacfd060abd01bbd8a8">__always_inline</a></div><div class="ttdeci">#define __always_inline</div><div class="ttdef"><b>Definition</b> compiler_attributes.h:55</div></div>
 <div class="ttc" id="acompiler__attributes_8h_html_abea77661c5bf0bc3e4cf992f84a42c5b"><div class="ttname"><a href="compiler__attributes_8h.html#abea77661c5bf0bc3e4cf992f84a42c5b">__attribute_const__</a></div><div class="ttdeci">#define __attribute_const__</div><div class="ttdef"><b>Definition</b> compiler_attributes.h:83</div></div>
+<div class="ttc" id="ahb-wasm-api_8h_html_ae5ddf38bc47713b2bcad41253d69d372"><div class="ttname"><a href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></div><div class="ttdeci">unsigned int</div><div class="ttdef"><b>Definition</b> hb-wasm-api.h:182</div></div>
 <div class="ttc" id="alinux_2kernel_8h_html_a3f7e2bcbb0b4c338f3c4f6c937cd4234"><div class="ttname"><a href="linux_2kernel_8h.html#a3f7e2bcbb0b4c338f3c4f6c937cd4234">u64</a></div><div class="ttdeci">uint64_t u64</div><div class="ttdef"><b>Definition</b> kernel.h:17</div></div>
 <div class="ttc" id="alinux_2kernel_8h_html_afaa62991928fb9fb18ff0db62a040aba"><div class="ttname"><a href="linux_2kernel_8h.html#afaa62991928fb9fb18ff0db62a040aba">u32</a></div><div class="ttdeci">uint32_t u32</div><div class="ttdef"><b>Definition</b> kernel.h:16</div></div>
 <div class="ttc" id="alog2_8h_html_a2696c6303d4c53b65a3a7f7ff771d5eb"><div class="ttname"><a href="log2_8h.html#a2696c6303d4c53b65a3a7f7ff771d5eb">ilog2</a></div><div class="ttdeci">#define ilog2(n)</div><div class="ttdef"><b>Definition</b> log2.h:156</div></div>

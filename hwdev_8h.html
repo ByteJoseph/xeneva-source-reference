@@ -394,7 +394,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Shared kernel/user ABI for /dev/hwdev &ndash; hardware access for user-space drivers.</p>
-<p>Model: a process in the MISC_DAEMONS group (or root) opens /dev/hwdev and asks for a PCI function with HWDEV_IOC_PCI_OPEN. On success it gets back a NEW file descriptor, a capability for exactly that one device. Every further operation (config access, BAR mapping, DMA buffers) is an ioctl on that descriptor, and everything it grants is bounded by the device:</p>
+<p><a class="el" href="structModel.html">Model</a>: a process in the MISC_DAEMONS group (or root) opens /dev/hwdev and asks for a PCI function with HWDEV_IOC_PCI_OPEN. On success it gets back a NEW file descriptor, a capability for exactly that one device. Every further operation (config access, BAR mapping, DMA buffers) is an ioctl on that descriptor, and everything it grants is bounded by the device:</p>
 <ul>
 <li>config writes are limited to the command register and capability space, never the BARs, so a driver cannot re-point a device at kernel memory;</li>
 <li>BAR mappings must lie inside a BAR of that device;</li>

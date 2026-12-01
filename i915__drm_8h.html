@@ -4161,7 +4161,7 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Request a privileged ("secure") batch buffer. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> only available for DRM_ROOT_ONLY | DRM_MASTER processes. </p>
+<p>Request a privileged ("secure") batch buffer. Note only available for DRM_ROOT_ONLY | DRM_MASTER processes. </p>
 
 </div>
 </div>
@@ -4248,10 +4248,10 @@ Variables</h2></td></tr>
 <p>@flags: Optional flags.</p>
 <p>Supported values:</p>
 <p>I915_GEM_CREATE_EXT_FLAG_NEEDS_CPU_ACCESS - <a class="el" href="x86__64__signal_8h.html#a69e651d927feda4a552d9d73ee50c2ce">Signal</a> to the kernel that the object will need to be accessed via the CPU.</p>
-<p>Only valid when placing objects in I915_MEMORY_CLASS_DEVICE, and only strictly required on configurations where some subset of the device memory is directly visible/mappable through the CPU (which we also call small BAR), like on some DG2+ systems. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that this is quite undesirable, but due to various factors like the client CPU, BIOS etc it's something we can expect to see in the wild. See &amp;<a class="el" href="structdrm__i915__memory__region__info.html#a2af65945276b2cf894a3718695ee22de">drm_i915_memory_region_info.probed_cpu_visible_size</a> for how to determine if this system applies.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that one of the placements MUST be I915_MEMORY_CLASS_SYSTEM, to ensure the kernel can always spill the allocation to system memory, if the object can't be allocated in the mappable part of I915_MEMORY_CLASS_DEVICE.</p>
+<p>Only valid when placing objects in I915_MEMORY_CLASS_DEVICE, and only strictly required on configurations where some subset of the device memory is directly visible/mappable through the CPU (which we also call small BAR), like on some DG2+ systems. Note that this is quite undesirable, but due to various factors like the client CPU, BIOS etc it's something we can expect to see in the wild. See &amp;<a class="el" href="structdrm__i915__memory__region__info.html#a2af65945276b2cf894a3718695ee22de">drm_i915_memory_region_info.probed_cpu_visible_size</a> for how to determine if this system applies.</p>
+<p>Note that one of the placements MUST be I915_MEMORY_CLASS_SYSTEM, to ensure the kernel can always spill the allocation to system memory, if the object can't be allocated in the mappable part of I915_MEMORY_CLASS_DEVICE.</p>
 <p>Also note that since the kernel only supports flat-CCS on objects that can <em>only</em> be placed in I915_MEMORY_CLASS_DEVICE, we therefore don't support I915_GEM_CREATE_EXT_FLAG_NEEDS_CPU_ACCESS together with flat-CCS.</p>
-<p>Without this hint, the kernel will assume that non-mappable I915_MEMORY_CLASS_DEVICE is preferred for this object. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that the kernel can still migrate the object to the mappable part, as a last resort, if userspace ever CPU faults this object, but this might be expensive, and so ideally should be avoided.</p>
+<p>Without this hint, the kernel will assume that non-mappable I915_MEMORY_CLASS_DEVICE is preferred for this object. Note that the kernel can still migrate the object to the mappable part, as a last resort, if userspace ever CPU faults this object, but this might be expensive, and so ideally should be avoided.</p>
 <p>On older kernels which lack the relevant small-bar uAPI support (see also &amp;<a class="el" href="structdrm__i915__memory__region__info.html#a2af65945276b2cf894a3718695ee22de">drm_i915_memory_region_info.probed_cpu_visible_size</a>), usage of the flag will result in an error, but it should NEVER be possible to end up with a small BAR configuration, assuming we can also successfully load the i915 kernel module. In such cases the entire I915_MEMORY_CLASS_DEVICE region will be CPU accessible, and as such there are zero restrictions on where the object can be placed. </p>
 
 </div>
@@ -4391,7 +4391,7 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Sampler cache, used by texture engine </p>
+<p><a class="el" href="structSampler.html">Sampler</a> cache, used by texture engine </p>
 
 </div>
 </div>
@@ -6869,7 +6869,7 @@ Variables</h2></td></tr>
 <p>This parameter's value is a pointer to a struct <a class="el" href="structdrm__i915__gem__context__param__sseu.html">drm_i915_gem_context_param_sseu</a>.</p>
 <p>This property is available in perf revision 4. </p>
 </td></tr>
-<tr><td class="fieldname"><a id="a6cd3b5cba7efaa7722a4b7b7cd97179ea5748f4541cb77885ca5a099f83bc99bf" name="a6cd3b5cba7efaa7722a4b7b7cd97179ea5748f4541cb77885ca5a099f83bc99bf"></a>DRM_I915_PERF_PROP_POLL_OA_PERIOD&#160;</td><td class="fielddoc"><p>This optional parameter specifies the timer interval in nanoseconds at which the i915 driver will check the OA buffer for available data. Minimum allowed value is 100 microseconds. A default value is used by the driver if this parameter is not specified. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that larger timer values will reduce cpu consumption during OA perf captures. However, excessively large values would potentially result in OA buffer overwrites as captures reach end of the OA buffer.</p>
+<tr><td class="fieldname"><a id="a6cd3b5cba7efaa7722a4b7b7cd97179ea5748f4541cb77885ca5a099f83bc99bf" name="a6cd3b5cba7efaa7722a4b7b7cd97179ea5748f4541cb77885ca5a099f83bc99bf"></a>DRM_I915_PERF_PROP_POLL_OA_PERIOD&#160;</td><td class="fielddoc"><p>This optional parameter specifies the timer interval in nanoseconds at which the i915 driver will check the OA buffer for available data. Minimum allowed value is 100 microseconds. A default value is used by the driver if this parameter is not specified. Note that larger timer values will reduce cpu consumption during OA perf captures. However, excessively large values would potentially result in OA buffer overwrites as captures reach end of the OA buffer.</p>
 <p>This property is available in perf revision 5. </p>
 </td></tr>
 <tr><td class="fieldname"><a id="a6cd3b5cba7efaa7722a4b7b7cd97179eaa99a035e45a68bc40b14a1ac26bcb004" name="a6cd3b5cba7efaa7722a4b7b7cd97179eaa99a035e45a68bc40b14a1ac26bcb004"></a>DRM_I915_PERF_PROP_OA_ENGINE_CLASS&#160;</td><td class="fielddoc"><p>Multiple engines may be mapped to the same OA unit. The OA unit is identified by class:instance of any engine mapped to it.</p>

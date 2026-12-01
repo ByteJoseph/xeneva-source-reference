@@ -339,25 +339,25 @@ Typedefs</h2></td></tr>
 Functions</h2></td></tr>
 <tr class="memitem:a70dbec5e03601bf437ec488f2645743b" id="r_a70dbec5e03601bf437ec488f2645743b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a70dbec5e03601bf437ec488f2645743b">mbedtls_ctr_drbg_init</a> (<a class="el" href="structmbedtls__ctr__drbg__context.html">mbedtls_ctr_drbg_context</a> *ctx)</td></tr>
 <tr class="memdesc:a70dbec5e03601bf437ec488f2645743b"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function initializes the CTR_DRBG context, and prepares it for <a class="el" href="#ad93d675f998550b4478c1fe6f4f34ebc" title="This function seeds and sets up the CTR_DRBG entropy source for future reseeds.">mbedtls_ctr_drbg_seed()</a> or <a class="el" href="#a1ea42b9eb6f6b33c82359f4c0a57ca43" title="This function resets CTR_DRBG context to the state immediately after initial call of mbedtls_ctr_drbg...">mbedtls_ctr_drbg_free()</a>.  <br /></td></tr>
-<tr class="memitem:ad93d675f998550b4478c1fe6f4f34ebc" id="r_ad93d675f998550b4478c1fe6f4f34ebc"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad93d675f998550b4478c1fe6f4f34ebc">mbedtls_ctr_drbg_seed</a> (<a class="el" href="structmbedtls__ctr__drbg__context.html">mbedtls_ctr_drbg_context</a> *ctx, int(*f_entropy)(void *, unsigned char *, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a>), void *p_entropy, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned char *custom, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="initial_8c.html#a7360b55975153b822efc5217b7734e6a">len</a>)</td></tr>
+<tr class="memitem:ad93d675f998550b4478c1fe6f4f34ebc" id="r_ad93d675f998550b4478c1fe6f4f34ebc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad93d675f998550b4478c1fe6f4f34ebc">mbedtls_ctr_drbg_seed</a> (<a class="el" href="structmbedtls__ctr__drbg__context.html">mbedtls_ctr_drbg_context</a> *ctx, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*f_entropy)(void *, unsigned char *, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a>), void *p_entropy, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned char *custom, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="initial_8c.html#a7360b55975153b822efc5217b7734e6a">len</a>)</td></tr>
 <tr class="memdesc:ad93d675f998550b4478c1fe6f4f34ebc"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function seeds and sets up the CTR_DRBG entropy source for future reseeds.  <br /></td></tr>
 <tr class="memitem:a1ea42b9eb6f6b33c82359f4c0a57ca43" id="r_a1ea42b9eb6f6b33c82359f4c0a57ca43"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1ea42b9eb6f6b33c82359f4c0a57ca43">mbedtls_ctr_drbg_free</a> (<a class="el" href="structmbedtls__ctr__drbg__context.html">mbedtls_ctr_drbg_context</a> *ctx)</td></tr>
 <tr class="memdesc:a1ea42b9eb6f6b33c82359f4c0a57ca43"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function resets CTR_DRBG context to the state immediately after initial call of <a class="el" href="#a70dbec5e03601bf437ec488f2645743b" title="This function initializes the CTR_DRBG context, and prepares it for mbedtls_ctr_drbg_seed() or mbedtl...">mbedtls_ctr_drbg_init()</a>.  <br /></td></tr>
-<tr class="memitem:ae9871c5ba6b2fa5189423ef7cbe2078b" id="r_ae9871c5ba6b2fa5189423ef7cbe2078b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae9871c5ba6b2fa5189423ef7cbe2078b">mbedtls_ctr_drbg_set_prediction_resistance</a> (<a class="el" href="structmbedtls__ctr__drbg__context.html">mbedtls_ctr_drbg_context</a> *ctx, int resistance)</td></tr>
+<tr class="memitem:ae9871c5ba6b2fa5189423ef7cbe2078b" id="r_ae9871c5ba6b2fa5189423ef7cbe2078b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae9871c5ba6b2fa5189423ef7cbe2078b">mbedtls_ctr_drbg_set_prediction_resistance</a> (<a class="el" href="structmbedtls__ctr__drbg__context.html">mbedtls_ctr_drbg_context</a> *ctx, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> resistance)</td></tr>
 <tr class="memdesc:ae9871c5ba6b2fa5189423ef7cbe2078b"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function turns prediction resistance on or off. The default value is off.  <br /></td></tr>
 <tr class="memitem:af33ced4a1fc79c6abbc1cb2b17f14549" id="r_af33ced4a1fc79c6abbc1cb2b17f14549"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af33ced4a1fc79c6abbc1cb2b17f14549">mbedtls_ctr_drbg_set_entropy_len</a> (<a class="el" href="structmbedtls__ctr__drbg__context.html">mbedtls_ctr_drbg_context</a> *ctx, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="initial_8c.html#a7360b55975153b822efc5217b7734e6a">len</a>)</td></tr>
 <tr class="memdesc:af33ced4a1fc79c6abbc1cb2b17f14549"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function sets the amount of entropy grabbed on each seed or reseed.  <br /></td></tr>
-<tr class="memitem:a132667adb6ff7e8044e731283d67d1c0" id="r_a132667adb6ff7e8044e731283d67d1c0"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a132667adb6ff7e8044e731283d67d1c0">mbedtls_ctr_drbg_set_nonce_len</a> (<a class="el" href="structmbedtls__ctr__drbg__context.html">mbedtls_ctr_drbg_context</a> *ctx, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="initial_8c.html#a7360b55975153b822efc5217b7734e6a">len</a>)</td></tr>
+<tr class="memitem:a132667adb6ff7e8044e731283d67d1c0" id="r_a132667adb6ff7e8044e731283d67d1c0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a132667adb6ff7e8044e731283d67d1c0">mbedtls_ctr_drbg_set_nonce_len</a> (<a class="el" href="structmbedtls__ctr__drbg__context.html">mbedtls_ctr_drbg_context</a> *ctx, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="initial_8c.html#a7360b55975153b822efc5217b7734e6a">len</a>)</td></tr>
 <tr class="memdesc:a132667adb6ff7e8044e731283d67d1c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function sets the amount of entropy grabbed as a nonce for the initial seeding.  <br /></td></tr>
-<tr class="memitem:aefd5f442f96682f0cef0152866e4e46e" id="r_aefd5f442f96682f0cef0152866e4e46e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aefd5f442f96682f0cef0152866e4e46e">mbedtls_ctr_drbg_set_reseed_interval</a> (<a class="el" href="structmbedtls__ctr__drbg__context.html">mbedtls_ctr_drbg_context</a> *ctx, int interval)</td></tr>
+<tr class="memitem:aefd5f442f96682f0cef0152866e4e46e" id="r_aefd5f442f96682f0cef0152866e4e46e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aefd5f442f96682f0cef0152866e4e46e">mbedtls_ctr_drbg_set_reseed_interval</a> (<a class="el" href="structmbedtls__ctr__drbg__context.html">mbedtls_ctr_drbg_context</a> *ctx, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> interval)</td></tr>
 <tr class="memdesc:aefd5f442f96682f0cef0152866e4e46e"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function sets the reseed interval.  <br /></td></tr>
-<tr class="memitem:a495e3c86df7fc166454d0e85262e40a6" id="r_a495e3c86df7fc166454d0e85262e40a6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a495e3c86df7fc166454d0e85262e40a6">mbedtls_ctr_drbg_reseed</a> (<a class="el" href="structmbedtls__ctr__drbg__context.html">mbedtls_ctr_drbg_context</a> *ctx, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned char *additional, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="initial_8c.html#a7360b55975153b822efc5217b7734e6a">len</a>)</td></tr>
+<tr class="memitem:a495e3c86df7fc166454d0e85262e40a6" id="r_a495e3c86df7fc166454d0e85262e40a6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a495e3c86df7fc166454d0e85262e40a6">mbedtls_ctr_drbg_reseed</a> (<a class="el" href="structmbedtls__ctr__drbg__context.html">mbedtls_ctr_drbg_context</a> *ctx, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned char *additional, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="initial_8c.html#a7360b55975153b822efc5217b7734e6a">len</a>)</td></tr>
 <tr class="memdesc:a495e3c86df7fc166454d0e85262e40a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function reseeds the CTR_DRBG context, that is extracts data from the entropy source.  <br /></td></tr>
-<tr class="memitem:a9c356646a4a6833d31ae21440c6441da" id="r_a9c356646a4a6833d31ae21440c6441da"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c356646a4a6833d31ae21440c6441da">mbedtls_ctr_drbg_update</a> (<a class="el" href="structmbedtls__ctr__drbg__context.html">mbedtls_ctr_drbg_context</a> *ctx, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned char *additional, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> add_len)</td></tr>
+<tr class="memitem:a9c356646a4a6833d31ae21440c6441da" id="r_a9c356646a4a6833d31ae21440c6441da"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c356646a4a6833d31ae21440c6441da">mbedtls_ctr_drbg_update</a> (<a class="el" href="structmbedtls__ctr__drbg__context.html">mbedtls_ctr_drbg_context</a> *ctx, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned char *additional, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> add_len)</td></tr>
 <tr class="memdesc:a9c356646a4a6833d31ae21440c6441da"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function updates the state of the CTR_DRBG context.  <br /></td></tr>
-<tr class="memitem:a18161010cbcf33f6930fa8fdc035e74d" id="r_a18161010cbcf33f6930fa8fdc035e74d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a18161010cbcf33f6930fa8fdc035e74d">mbedtls_ctr_drbg_random_with_add</a> (void *p_rng, unsigned char *output, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> output_len, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned char *additional, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> add_len)</td></tr>
+<tr class="memitem:a18161010cbcf33f6930fa8fdc035e74d" id="r_a18161010cbcf33f6930fa8fdc035e74d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a18161010cbcf33f6930fa8fdc035e74d">mbedtls_ctr_drbg_random_with_add</a> (void *p_rng, unsigned char *output, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> output_len, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned char *additional, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> add_len)</td></tr>
 <tr class="memdesc:a18161010cbcf33f6930fa8fdc035e74d"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function updates a CTR_DRBG instance with additional data and uses it to generate random data.  <br /></td></tr>
-<tr class="memitem:af6e4dd295ae790a33128562dd01c79ab" id="r_af6e4dd295ae790a33128562dd01c79ab"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af6e4dd295ae790a33128562dd01c79ab">mbedtls_ctr_drbg_random</a> (void *p_rng, unsigned char *output, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> output_len)</td></tr>
+<tr class="memitem:af6e4dd295ae790a33128562dd01c79ab" id="r_af6e4dd295ae790a33128562dd01c79ab"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af6e4dd295ae790a33128562dd01c79ab">mbedtls_ctr_drbg_random</a> (void *p_rng, unsigned char *output, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> output_len)</td></tr>
 <tr class="memdesc:af6e4dd295ae790a33128562dd01c79ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function uses CTR_DRBG to generate random data.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
@@ -714,7 +714,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int mbedtls_ctr_drbg_random </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> mbedtls_ctr_drbg_random </td>
           <td>(</td>
           <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>p_rng</em></span>, </td>
         </tr>
@@ -753,7 +753,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int mbedtls_ctr_drbg_random_with_add </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> mbedtls_ctr_drbg_random_with_add </td>
           <td>(</td>
           <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>p_rng</em></span>, </td>
         </tr>
@@ -806,7 +806,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int mbedtls_ctr_drbg_reseed </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> mbedtls_ctr_drbg_reseed </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structmbedtls__ctr__drbg__context.html">mbedtls_ctr_drbg_context</a> *</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
         </tr>
@@ -846,14 +846,14 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int mbedtls_ctr_drbg_seed </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> mbedtls_ctr_drbg_seed </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structmbedtls__ctr__drbg__context.html">mbedtls_ctr_drbg_context</a> *</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int(*</td>          <td class="paramname"><span class="paramname"><em>f_entropy&#160;</em></span>)(void *, unsigned char *, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a>), </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*</td>          <td class="paramname"><span class="paramname"><em>f_entropy&#160;</em></span>)(void *, unsigned char *, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a>), </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -960,7 +960,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int mbedtls_ctr_drbg_set_nonce_len </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> mbedtls_ctr_drbg_set_nonce_len </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structmbedtls__ctr__drbg__context.html">mbedtls_ctr_drbg_context</a> *</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
         </tr>
@@ -1003,7 +1003,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>resistance</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>resistance</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1034,7 +1034,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>interval</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>interval</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1059,7 +1059,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int mbedtls_ctr_drbg_update </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> mbedtls_ctr_drbg_update </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structmbedtls__ctr__drbg__context.html">mbedtls_ctr_drbg_context</a> *</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
         </tr>

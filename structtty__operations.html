@@ -195,40 +195,40 @@ Collaboration diagram for tty_operations:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a997eb27162e9b3148cc03494d9b268e5" id="r_a997eb27162e9b3148cc03494d9b268e5"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structtty__struct.html">tty_struct</a> *(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a997eb27162e9b3148cc03494d9b268e5">lookup</a> )(struct <a class="el" href="structtty__driver.html">tty_driver</a> *driver, struct <a class="el" href="structfile.html">file</a> *filp, int idx)</td></tr>
-<tr class="memitem:a7a0af16f7cbfb7ba099be64e458b6010" id="r_a7a0af16f7cbfb7ba099be64e458b6010"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7a0af16f7cbfb7ba099be64e458b6010">install</a> )(struct <a class="el" href="structtty__driver.html">tty_driver</a> *driver, struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td></tr>
+<tr class="memitem:a997eb27162e9b3148cc03494d9b268e5" id="r_a997eb27162e9b3148cc03494d9b268e5"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structtty__struct.html">tty_struct</a> *(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a997eb27162e9b3148cc03494d9b268e5">lookup</a> )(struct <a class="el" href="structtty__driver.html">tty_driver</a> *driver, struct <a class="el" href="structfile.html">file</a> *filp, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> idx)</td></tr>
+<tr class="memitem:a7a0af16f7cbfb7ba099be64e458b6010" id="r_a7a0af16f7cbfb7ba099be64e458b6010"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7a0af16f7cbfb7ba099be64e458b6010">install</a> )(struct <a class="el" href="structtty__driver.html">tty_driver</a> *driver, struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td></tr>
 <tr class="memitem:a59377e9e94381645e7609ca657f82ea6" id="r_a59377e9e94381645e7609ca657f82ea6"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a59377e9e94381645e7609ca657f82ea6">remove</a> )(struct <a class="el" href="structtty__driver.html">tty_driver</a> *driver, struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td></tr>
-<tr class="memitem:a7c71fec5c97c091a5a1b378fb1331709" id="r_a7c71fec5c97c091a5a1b378fb1331709"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c71fec5c97c091a5a1b378fb1331709">open</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structfile.html">file</a> *filp)</td></tr>
+<tr class="memitem:a7c71fec5c97c091a5a1b378fb1331709" id="r_a7c71fec5c97c091a5a1b378fb1331709"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c71fec5c97c091a5a1b378fb1331709">open</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structfile.html">file</a> *filp)</td></tr>
 <tr class="memitem:a5d07f8e8d89b8b910c86aa2c731cf732" id="r_a5d07f8e8d89b8b910c86aa2c731cf732"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5d07f8e8d89b8b910c86aa2c731cf732">close</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structfile.html">file</a> *filp)</td></tr>
 <tr class="memitem:ac7665fb78eaefd77a33219d0006935db" id="r_ac7665fb78eaefd77a33219d0006935db"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac7665fb78eaefd77a33219d0006935db">shutdown</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td></tr>
 <tr class="memitem:a2376677d4a3658e4ca51a598b3791238" id="r_a2376677d4a3658e4ca51a598b3791238"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2376677d4a3658e4ca51a598b3791238">cleanup</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td></tr>
-<tr class="memitem:a379a6d7a0b95de8ed53b73787320b95a" id="r_a379a6d7a0b95de8ed53b73787320b95a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stddef_8h.html#aa9e017f700fef59e03bf6d5bc2e59a7e">ssize_t</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a379a6d7a0b95de8ed53b73787320b95a">write</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="linux_2kernel_8h.html#a92c50087ca0e64fa93fc59402c55f8ca">u8</a> *buf, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> count)</td></tr>
-<tr class="memitem:af64a966d768b949b5a8c6c55d2711aee" id="r_af64a966d768b949b5a8c6c55d2711aee"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af64a966d768b949b5a8c6c55d2711aee">put_char</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, <a class="el" href="linux_2kernel_8h.html#a92c50087ca0e64fa93fc59402c55f8ca">u8</a> ch)</td></tr>
+<tr class="memitem:a379a6d7a0b95de8ed53b73787320b95a" id="r_a379a6d7a0b95de8ed53b73787320b95a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stddef_8h.html#aa9e017f700fef59e03bf6d5bc2e59a7e">ssize_t</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a379a6d7a0b95de8ed53b73787320b95a">write</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="linux_2kernel_8h.html#a92c50087ca0e64fa93fc59402c55f8ca">u8</a> *buf, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>)</td></tr>
+<tr class="memitem:af64a966d768b949b5a8c6c55d2711aee" id="r_af64a966d768b949b5a8c6c55d2711aee"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af64a966d768b949b5a8c6c55d2711aee">put_char</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, <a class="el" href="linux_2kernel_8h.html#a92c50087ca0e64fa93fc59402c55f8ca">u8</a> ch)</td></tr>
 <tr class="memitem:a195a74a6a83277b59e99b3ace13f70ad" id="r_a195a74a6a83277b59e99b3ace13f70ad"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a195a74a6a83277b59e99b3ace13f70ad">flush_chars</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td></tr>
-<tr class="memitem:a13ab2cc074533c596df332e2c56d8b92" id="r_a13ab2cc074533c596df332e2c56d8b92"><td class="memItemLeft" align="right" valign="top">unsigned int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a13ab2cc074533c596df332e2c56d8b92">write_room</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td></tr>
-<tr class="memitem:aec5699db2425233d8f4f86c3d61430b1" id="r_aec5699db2425233d8f4f86c3d61430b1"><td class="memItemLeft" align="right" valign="top">unsigned int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aec5699db2425233d8f4f86c3d61430b1">chars_in_buffer</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td></tr>
-<tr class="memitem:a9f9c120db7f3b9928f9d0119181dc046" id="r_a9f9c120db7f3b9928f9d0119181dc046"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9f9c120db7f3b9928f9d0119181dc046">ioctl</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, unsigned int cmd, unsigned long <a class="el" href="unionarg.html">arg</a>)</td></tr>
-<tr class="memitem:a520bb600a2d8930163ce5734d55db248" id="r_a520bb600a2d8930163ce5734d55db248"><td class="memItemLeft" align="right" valign="top">long(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a520bb600a2d8930163ce5734d55db248">compat_ioctl</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, unsigned int cmd, unsigned long <a class="el" href="unionarg.html">arg</a>)</td></tr>
+<tr class="memitem:a13ab2cc074533c596df332e2c56d8b92" id="r_a13ab2cc074533c596df332e2c56d8b92"><td class="memItemLeft" align="right" valign="top">unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a13ab2cc074533c596df332e2c56d8b92">write_room</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td></tr>
+<tr class="memitem:aec5699db2425233d8f4f86c3d61430b1" id="r_aec5699db2425233d8f4f86c3d61430b1"><td class="memItemLeft" align="right" valign="top">unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aec5699db2425233d8f4f86c3d61430b1">chars_in_buffer</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td></tr>
+<tr class="memitem:a9f9c120db7f3b9928f9d0119181dc046" id="r_a9f9c120db7f3b9928f9d0119181dc046"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9f9c120db7f3b9928f9d0119181dc046">ioctl</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> cmd, unsigned long <a class="el" href="unionarg.html">arg</a>)</td></tr>
+<tr class="memitem:a520bb600a2d8930163ce5734d55db248" id="r_a520bb600a2d8930163ce5734d55db248"><td class="memItemLeft" align="right" valign="top">long(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a520bb600a2d8930163ce5734d55db248">compat_ioctl</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> cmd, unsigned long <a class="el" href="unionarg.html">arg</a>)</td></tr>
 <tr class="memitem:a1e9ddb932eab3029d3c75c78a7d2bb9c" id="r_a1e9ddb932eab3029d3c75c78a7d2bb9c"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e9ddb932eab3029d3c75c78a7d2bb9c">set_termios</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> struct <a class="el" href="structktermios.html">ktermios</a> *old)</td></tr>
 <tr class="memitem:a176770af0eec8cc5ef6c288b2abedaa2" id="r_a176770af0eec8cc5ef6c288b2abedaa2"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a176770af0eec8cc5ef6c288b2abedaa2">throttle</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td></tr>
 <tr class="memitem:a5b1a4c3eb2067a89a9828acf2b81d8a2" id="r_a5b1a4c3eb2067a89a9828acf2b81d8a2"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5b1a4c3eb2067a89a9828acf2b81d8a2">unthrottle</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td></tr>
 <tr class="memitem:a1d661494a512d841ff4b065a3baa2b6e" id="r_a1d661494a512d841ff4b065a3baa2b6e"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1d661494a512d841ff4b065a3baa2b6e">stop</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td></tr>
 <tr class="memitem:a367cc56108f97e9e08f498fd177f0402" id="r_a367cc56108f97e9e08f498fd177f0402"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a367cc56108f97e9e08f498fd177f0402">start</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td></tr>
 <tr class="memitem:a041ae0caed9f09e04ca7ee378f2751a9" id="r_a041ae0caed9f09e04ca7ee378f2751a9"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a041ae0caed9f09e04ca7ee378f2751a9">hangup</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td></tr>
-<tr class="memitem:a75059eee5bb5eb49576624d8b20c72b6" id="r_a75059eee5bb5eb49576624d8b20c72b6"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75059eee5bb5eb49576624d8b20c72b6">break_ctl</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, int <a class="el" href="tokeniser_8c.html#a3be516b3475c638cf5ceeab7b83aecb2">state</a>)</td></tr>
+<tr class="memitem:a75059eee5bb5eb49576624d8b20c72b6" id="r_a75059eee5bb5eb49576624d8b20c72b6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75059eee5bb5eb49576624d8b20c72b6">break_ctl</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="tokeniser_8c.html#a3be516b3475c638cf5ceeab7b83aecb2">state</a>)</td></tr>
 <tr class="memitem:ac646c34b5f0919f82008d7b56b0d6835" id="r_ac646c34b5f0919f82008d7b56b0d6835"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac646c34b5f0919f82008d7b56b0d6835">flush_buffer</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td></tr>
-<tr class="memitem:a26bd1ad11a5bba926895fc222067355e" id="r_a26bd1ad11a5bba926895fc222067355e"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a26bd1ad11a5bba926895fc222067355e">ldisc_ok</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, int ldisc)</td></tr>
+<tr class="memitem:a26bd1ad11a5bba926895fc222067355e" id="r_a26bd1ad11a5bba926895fc222067355e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a26bd1ad11a5bba926895fc222067355e">ldisc_ok</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> ldisc)</td></tr>
 <tr class="memitem:a344d7b1a1db2bee3e0f2ce2bfb6f5df9" id="r_a344d7b1a1db2bee3e0f2ce2bfb6f5df9"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a344d7b1a1db2bee3e0f2ce2bfb6f5df9">set_ldisc</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td></tr>
-<tr class="memitem:afae0ff03a293ac792aa9e4457183452a" id="r_afae0ff03a293ac792aa9e4457183452a"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afae0ff03a293ac792aa9e4457183452a">wait_until_sent</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, int timeout)</td></tr>
+<tr class="memitem:afae0ff03a293ac792aa9e4457183452a" id="r_afae0ff03a293ac792aa9e4457183452a"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afae0ff03a293ac792aa9e4457183452a">wait_until_sent</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> timeout)</td></tr>
 <tr class="memitem:ae31f3495011bcb27f300c9833bfe4a13" id="r_ae31f3495011bcb27f300c9833bfe4a13"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae31f3495011bcb27f300c9833bfe4a13">send_xchar</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, <a class="el" href="linux_2kernel_8h.html#a92c50087ca0e64fa93fc59402c55f8ca">u8</a> ch)</td></tr>
-<tr class="memitem:aa16277a4fa176e3ef543899367c64d0b" id="r_aa16277a4fa176e3ef543899367c64d0b"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa16277a4fa176e3ef543899367c64d0b">tiocmget</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td></tr>
-<tr class="memitem:a82a89bcd46a25788351892933436d85c" id="r_a82a89bcd46a25788351892933436d85c"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a82a89bcd46a25788351892933436d85c">tiocmset</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, unsigned int set, unsigned int clear)</td></tr>
-<tr class="memitem:a8256f6bfd30df4f2a615f2b8452b1eaf" id="r_a8256f6bfd30df4f2a615f2b8452b1eaf"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8256f6bfd30df4f2a615f2b8452b1eaf">resize</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structwinsize.html">winsize</a> *ws)</td></tr>
-<tr class="memitem:af30ad768c930058548e1c40ef0663455" id="r_af30ad768c930058548e1c40ef0663455"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af30ad768c930058548e1c40ef0663455">get_icount</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structserial__icounter__struct.html">serial_icounter_struct</a> *icount)</td></tr>
-<tr class="memitem:abdf94bf21b603c3101c5b8fca4e8fd64" id="r_abdf94bf21b603c3101c5b8fca4e8fd64"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abdf94bf21b603c3101c5b8fca4e8fd64">get_serial</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structserial__struct.html">serial_struct</a> *p)</td></tr>
-<tr class="memitem:a2f8424ceeece95027bfa5b412c8e243d" id="r_a2f8424ceeece95027bfa5b412c8e243d"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f8424ceeece95027bfa5b412c8e243d">set_serial</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structserial__struct.html">serial_struct</a> *p)</td></tr>
+<tr class="memitem:aa16277a4fa176e3ef543899367c64d0b" id="r_aa16277a4fa176e3ef543899367c64d0b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa16277a4fa176e3ef543899367c64d0b">tiocmget</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td></tr>
+<tr class="memitem:a82a89bcd46a25788351892933436d85c" id="r_a82a89bcd46a25788351892933436d85c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a82a89bcd46a25788351892933436d85c">tiocmset</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> set, unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> clear)</td></tr>
+<tr class="memitem:a8256f6bfd30df4f2a615f2b8452b1eaf" id="r_a8256f6bfd30df4f2a615f2b8452b1eaf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8256f6bfd30df4f2a615f2b8452b1eaf">resize</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structwinsize.html">winsize</a> *ws)</td></tr>
+<tr class="memitem:af30ad768c930058548e1c40ef0663455" id="r_af30ad768c930058548e1c40ef0663455"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af30ad768c930058548e1c40ef0663455">get_icount</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structserial__icounter__struct.html">serial_icounter_struct</a> *icount)</td></tr>
+<tr class="memitem:abdf94bf21b603c3101c5b8fca4e8fd64" id="r_abdf94bf21b603c3101c5b8fca4e8fd64"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abdf94bf21b603c3101c5b8fca4e8fd64">get_serial</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structserial__struct.html">serial_struct</a> *p)</td></tr>
+<tr class="memitem:a2f8424ceeece95027bfa5b412c8e243d" id="r_a2f8424ceeece95027bfa5b412c8e243d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f8424ceeece95027bfa5b412c8e243d">set_serial</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structserial__struct.html">serial_struct</a> *p)</td></tr>
 <tr class="memitem:afec318aee94f8f1c330e389a6b60be26" id="r_afec318aee94f8f1c330e389a6b60be26"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afec318aee94f8f1c330e389a6b60be26">show_fdinfo</a> )(struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structseq__file.html">seq_file</a> *m)</td></tr>
-<tr class="memitem:ab54ad30abe05dc0eee43909f2ec3b2de" id="r_ab54ad30abe05dc0eee43909f2ec3b2de"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab54ad30abe05dc0eee43909f2ec3b2de">proc_show</a> )(struct <a class="el" href="structseq__file.html">seq_file</a> *m, void *driver)</td></tr>
+<tr class="memitem:ab54ad30abe05dc0eee43909f2ec3b2de" id="r_ab54ad30abe05dc0eee43909f2ec3b2de"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab54ad30abe05dc0eee43909f2ec3b2de">proc_show</a> )(struct <a class="el" href="structseq__file.html">seq_file</a> *m, void *driver)</td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a75059eee5bb5eb49576624d8b20c72b6" name="a75059eee5bb5eb49576624d8b20c72b6"></a>
@@ -238,7 +238,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* tty_operations::break_ctl) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, int <a class="el" href="tokeniser_8c.html#a3be516b3475c638cf5ceeab7b83aecb2">state</a>)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* tty_operations::break_ctl) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="tokeniser_8c.html#a3be516b3475c638cf5ceeab7b83aecb2">state</a>)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -252,7 +252,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">unsigned int(* tty_operations::chars_in_buffer) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td>
+          <td class="memname">unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* tty_operations::chars_in_buffer) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -294,7 +294,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">long(* tty_operations::compat_ioctl) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, unsigned int cmd, unsigned long <a class="el" href="unionarg.html">arg</a>)</td>
+          <td class="memname">long(* tty_operations::compat_ioctl) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> cmd, unsigned long <a class="el" href="unionarg.html">arg</a>)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -336,7 +336,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* tty_operations::get_icount) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structserial__icounter__struct.html">serial_icounter_struct</a> *icount)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* tty_operations::get_icount) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structserial__icounter__struct.html">serial_icounter_struct</a> *icount)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -350,7 +350,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* tty_operations::get_serial) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structserial__struct.html">serial_struct</a> *p)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* tty_operations::get_serial) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structserial__struct.html">serial_struct</a> *p)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -378,7 +378,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* tty_operations::install) (struct <a class="el" href="structtty__driver.html">tty_driver</a> *driver, struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* tty_operations::install) (struct <a class="el" href="structtty__driver.html">tty_driver</a> *driver, struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -392,7 +392,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* tty_operations::ioctl) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, unsigned int cmd, unsigned long <a class="el" href="unionarg.html">arg</a>)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* tty_operations::ioctl) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> cmd, unsigned long <a class="el" href="unionarg.html">arg</a>)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -406,7 +406,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* tty_operations::ldisc_ok) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, int ldisc)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* tty_operations::ldisc_ok) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> ldisc)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -420,7 +420,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">struct <a class="el" href="structtty__struct.html">tty_struct</a> *(* tty_operations::lookup) (struct <a class="el" href="structtty__driver.html">tty_driver</a> *driver, struct <a class="el" href="structfile.html">file</a> *filp, int idx)</td>
+          <td class="memname">struct <a class="el" href="structtty__struct.html">tty_struct</a> *(* tty_operations::lookup) (struct <a class="el" href="structtty__driver.html">tty_driver</a> *driver, struct <a class="el" href="structfile.html">file</a> *filp, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> idx)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -434,7 +434,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* tty_operations::open) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structfile.html">file</a> *filp)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* tty_operations::open) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structfile.html">file</a> *filp)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -448,7 +448,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* tty_operations::proc_show) (struct <a class="el" href="structseq__file.html">seq_file</a> *m, void *driver)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* tty_operations::proc_show) (struct <a class="el" href="structseq__file.html">seq_file</a> *m, void *driver)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -462,7 +462,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* tty_operations::put_char) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, <a class="el" href="linux_2kernel_8h.html#a92c50087ca0e64fa93fc59402c55f8ca">u8</a> ch)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* tty_operations::put_char) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, <a class="el" href="linux_2kernel_8h.html#a92c50087ca0e64fa93fc59402c55f8ca">u8</a> ch)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -490,7 +490,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* tty_operations::resize) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structwinsize.html">winsize</a> *ws)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* tty_operations::resize) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structwinsize.html">winsize</a> *ws)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -532,7 +532,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* tty_operations::set_serial) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structserial__struct.html">serial_struct</a> *p)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* tty_operations::set_serial) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, struct <a class="el" href="structserial__struct.html">serial_struct</a> *p)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -630,7 +630,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* tty_operations::tiocmget) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* tty_operations::tiocmget) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -644,7 +644,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* tty_operations::tiocmset) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, unsigned int set, unsigned int clear)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* tty_operations::tiocmset) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> set, unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> clear)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -672,7 +672,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void(* tty_operations::wait_until_sent) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, int timeout)</td>
+          <td class="memname">void(* tty_operations::wait_until_sent) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> timeout)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -686,7 +686,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="BaseHdr_2stddef_8h.html#aa9e017f700fef59e03bf6d5bc2e59a7e">ssize_t</a>(* tty_operations::write) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="linux_2kernel_8h.html#a92c50087ca0e64fa93fc59402c55f8ca">u8</a> *buf, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> count)</td>
+          <td class="memname"><a class="el" href="BaseHdr_2stddef_8h.html#aa9e017f700fef59e03bf6d5bc2e59a7e">ssize_t</a>(* tty_operations::write) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="linux_2kernel_8h.html#a92c50087ca0e64fa93fc59402c55f8ca">u8</a> *buf, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -700,7 +700,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">unsigned int(* tty_operations::write_room) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td>
+          <td class="memname">unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* tty_operations::write_room) (struct <a class="el" href="structtty__struct.html">tty_struct</a> *tty)</td>
         </tr>
       </table>
 </div><div class="memdoc">

@@ -25,5 +25,9 @@ var searchData=
   ['qaic_5fsem_22',['qaic_sem',['../structqaic__sem.html',1,'']]],
   ['qaic_5fwait_23',['qaic_wait',['../structqaic__wait.html',1,'']]],
   ['qemusc_24',['QemuSc',['../structQemuSc.html',1,'']]],
-  ['queue_25',['Queue',['../structQueue.html',1,'']]]
+  ['qinfo_25',['QInfo',['../structQInfo.html',1,'']]],
+  ['qr_26',['Qr',['../structQr.html',1,'']]],
+  ['qscratch_27',['QScratch',['../structQScratch.html',1,'']]],
+  ['queue_28',['Queue',['../structQueue.html',1,'']]],
+  ['qvec_29',['QVec',['../structQVec.html',1,'']]]
 ];

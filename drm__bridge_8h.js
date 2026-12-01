@@ -53,5 +53,5 @@ var drm__bridge_8h =
     [ "drm_bridge_unplug", "drm__bridge_8h.html#af7712cacdbca2181289f015c7f3a610e", null ],
     [ "funcs", "drm__bridge_8h.html#ad05099cee0769bde80a77a1671090442", null ],
     [ "offset", "drm__bridge_8h.html#ad5b30797981ed10bc3571a689a73eeac", null ],
-    [ "size", "drm__bridge_8h.html#a854352f53b148adc24983a58a1866d66", null ]
+    [ "size", "drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0", null ]
 ];

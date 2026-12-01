@@ -94,100 +94,99 @@ $(function(){initNavTree('Common_8hpp_source.html','',''); });
 <a href="Common_8hpp.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef __COMMON_HPP__</span></div>
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define __COMMON_HPP__</span></div>
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;type_traits&gt;</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;cstddef&gt;</span></div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#ifdef _MSC_VER</span></div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">    #include &lt;<a class="code" href="UefiBaseType_8h.html">Uefi/UefiBaseType.h</a>&gt;</span></div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#elif __GNUC__</span></div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">    #include &lt;efi/efi.h&gt;</span></div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment">// We need UINT64 handling because of use cases</span></div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment">// like EFI_PHYSICAL_ADDRESS</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;cstddef&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#ifdef _MSC_VER</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">    #include &lt;<a class="code" href="UefiBaseType_8h.html">Uefi/UefiBaseType.h</a>&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#elif __GNUC__</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">    #include &lt;efi/efi.h&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="comment">// BaseHdr/stdint.h (the clang build) already defines raw_diff, raw_offset</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment">// and mem_after for C++; MSVC builds get them here.</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#ifndef RAW_OFFSET</span></div>
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment">// Helper trait: true if T is pointer or uint64_t </span></div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="foldopen" id="foldopen00018" data-start="{" data-end="};">
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="structis__ptr__or__uint64.html">   18</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structis__ptr__or__uint64.html">is_ptr_or_uint64</a> : std::disjunction&lt;</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    std::is_pointer&lt;T&gt;,</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    std::is_same&lt;UINT64, std::remove_cv_t&lt;T&gt;&gt;</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>&gt; {};</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment">// We need UINT64 handling because of use cases</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="comment">// like EFI_PHYSICAL_ADDRESS. The helpers below take pointers (data or</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment">// function) and integer addresses alike; a tiny local trait keeps them</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment">// free of the C++ library (the clang build is freestanding).</span></div>
+<div class="foldopen" id="foldopen00020" data-start="{" data-end="}">
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="namespacexe__detail.html">   20</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacexe__detail.html">xe_detail</a> {</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="structxe__detail_1_1is__ptr.html#a6a480a3e6fe1cfc638ba7c30a450513c">   21</a></span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt; <span class="keyword">struct </span><a class="code hl_struct" href="structxe__detail_1_1is__ptr.html">is_ptr</a> { <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_variable" href="structxe__detail_1_1is__ptr.html#a6a480a3e6fe1cfc638ba7c30a450513c">value</a> = <span class="keyword">false</span>; };</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="structxe__detail_1_1is__ptr_3_01T_01_5_01_4.html#ae96f4e3ac16ff8f8be974b3b9559aa1a">   22</a></span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt; <span class="keyword">struct </span><a class="code hl_struct" href="structxe__detail_1_1is__ptr.html">is_ptr</a>&lt;<a class="code hl_define" href="exp_8c.html#a0acb682b8260ab1c60b918599864e2e5">T</a>*&gt; { <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_variable" href="structxe__detail_1_1is__ptr_3_01T_01_5_01_4.html#ae96f4e3ac16ff8f8be974b3b9559aa1a">value</a> = <span class="keyword">true</span>; };</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="structxe__detail_1_1is__ptr_3_01T_01_5const_01_4.html#acb2f0fb3e2075b6a45a8bc437b4d8e94">   23</a></span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt; <span class="keyword">struct </span><a class="code hl_struct" href="structxe__detail_1_1is__ptr.html">is_ptr</a>&lt;<a class="code hl_define" href="exp_8c.html#a0acb682b8260ab1c60b918599864e2e5">T</a>* <span class="keyword">const</span>&gt; { <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_variable" href="structxe__detail_1_1is__ptr_3_01T_01_5const_01_4.html#acb2f0fb3e2075b6a45a8bc437b4d8e94">value</a> = <span class="keyword">true</span>; };</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="structxe__detail_1_1is__ptr_3_01T_01_5volatile_01_4.html#ac4ec73922cad5cef716defb5a15d2a15">   24</a></span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt; <span class="keyword">struct </span><a class="code hl_struct" href="structxe__detail_1_1is__ptr.html">is_ptr</a>&lt;<a class="code hl_define" href="exp_8c.html#a0acb682b8260ab1c60b918599864e2e5">T</a>* <span class="keyword">volatile</span>&gt; { <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_variable" href="structxe__detail_1_1is__ptr_3_01T_01_5volatile_01_4.html#ac4ec73922cad5cef716defb5a15d2a15">value</a> = <span class="keyword">true</span>; };</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>}</div>
 </div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="comment">// raw_diff for pointers and uint64_t </span></div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T,</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>          std::enable_if_t&lt;is_ptr_or_uint64&lt;T&gt;::value, <span class="keywordtype">int</span>&gt; = 0&gt;</div>
-<div class="foldopen" id="foldopen00026" data-start="{" data-end="}">
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="Common_8hpp.html#a5090086ffa24ab438ead43b7c685ab96">   26</a></span>std::ptrdiff_t <a class="code hl_function" href="Common_8hpp.html#a5090086ffa24ab438ead43b7c685ab96">raw_diff</a>(T p1, T p2)</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>{</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (std::is_pointer&lt;T&gt;::value)</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    {</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>        <span class="keywordflow">return</span> <span class="keyword">reinterpret_cast&lt;</span>std::byte*<span class="keyword">&gt;</span>(p1) - <span class="keyword">reinterpret_cast&lt;</span>std::byte*<span class="keyword">&gt;</span>(p2);</div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    }</div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keywordflow">else</span></div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    {</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="comment">// raw_diff for pointers and uint64_t</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="foldopen" id="foldopen00029" data-start="{" data-end="}">
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="Common_8hpp.html#a16c5eb549ce00d351c9de8482613192e">   29</a></span>std::ptrdiff_t <a class="code hl_function" href="Common_8hpp.html#a16c5eb549ce00d351c9de8482613192e">raw_diff</a>(<a class="code hl_define" href="exp_8c.html#a0acb682b8260ab1c60b918599864e2e5">T</a> p1, <a class="code hl_define" href="exp_8c.html#a0acb682b8260ab1c60b918599864e2e5">T</a> p2)</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>{</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (<a class="code hl_variable" href="structxe__detail_1_1is__ptr.html#a6a480a3e6fe1cfc638ba7c30a450513c">xe_detail::is_ptr&lt;T&gt;::value</a>)</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        <span class="keywordflow">return</span> <span class="keyword">reinterpret_cast&lt;</span><span class="keyword">const </span><span class="keywordtype">unsigned</span> <span class="keywordtype">char</span>*<span class="keyword">&gt;</span>(p1) - <span class="keyword">reinterpret_cast&lt;</span><span class="keyword">const </span><span class="keywordtype">unsigned</span> <span class="keywordtype">char</span>*<span class="keyword">&gt;</span>(p2);</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>std::ptrdiff_t<span class="keyword">&gt;</span>(p1 - p2);</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    }</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>}</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>}</div>
 </div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="comment">// raw_offset: add byte offset to pointer or integer address</span></div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> <a class="code hl_define" href="libunicode_8c.html#affc9cbf86b78292bdb405361761c47f5">U</a>,</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>          std::enable_if_t&lt;is_ptr_or_uint64&lt;T&gt;::value &amp;&amp; <a class="code hl_struct" href="structis__ptr__or__uint64.html">is_ptr_or_uint64&lt;U&gt;::value</a>, <span class="keywordtype">int</span>&gt; = 0&gt;</div>
-<div class="foldopen" id="foldopen00041" data-start="{" data-end="}">
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="Common_8hpp.html#a9cc90ef3841de8ae7b15096c54ac25ab">   41</a></span>T <a class="code hl_function" href="Common_8hpp.html#a9cc90ef3841de8ae7b15096c54ac25ab">raw_offset</a>(<a class="code hl_define" href="libunicode_8c.html#affc9cbf86b78292bdb405361761c47f5">U</a> p1, std::ptrdiff_t <a class="code hl_variable" href="drm__bridge_8h.html#ad5b30797981ed10bc3571a689a73eeac">offset</a>)</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>{</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (std::is_pointer&lt;T&gt;::value)</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    {</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        <span class="keywordflow">return</span> <span class="keyword">reinterpret_cast&lt;</span>T<span class="keyword">&gt;</span>(</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>            <span class="keyword">reinterpret_cast&lt;</span>std::byte*<span class="keyword">&gt;</span>(p1) + <a class="code hl_variable" href="drm__bridge_8h.html#ad5b30797981ed10bc3571a689a73eeac">offset</a></div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        );</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    }</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keywordflow">else</span></div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    {</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>T<span class="keyword">&gt;</span>(p1 + <a class="code hl_variable" href="drm__bridge_8h.html#ad5b30797981ed10bc3571a689a73eeac">offset</a>);</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    }</div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>}</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="comment">// raw_offset: add byte offset to pointer or integer address</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> U&gt;</div>
+<div class="foldopen" id="foldopen00039" data-start="{" data-end="}">
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="Common_8hpp.html#a08d13ff977da31c39b3b390223f3434f">   39</a></span><a class="code hl_define" href="exp_8c.html#a0acb682b8260ab1c60b918599864e2e5">T</a> <a class="code hl_function" href="Common_8hpp.html#a08d13ff977da31c39b3b390223f3434f">raw_offset</a>(<a class="code hl_define" href="libunicode_8c.html#affc9cbf86b78292bdb405361761c47f5">U</a> p1, std::ptrdiff_t <a class="code hl_variable" href="drm__bridge_8h.html#ad5b30797981ed10bc3571a689a73eeac">offset</a>)</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>{</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <a class="code hl_typedef" href="BaseHdr_2stdint_8h.html#a728e973c799f206f0151c8a3bd1e5699">uintptr_t</a> <a class="code hl_variable" href="i915__drm_8h.html#affb2b44d51b78eb04cb5f01829db0281">base</a>;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (<a class="code hl_variable" href="structxe__detail_1_1is__ptr.html#a6a480a3e6fe1cfc638ba7c30a450513c">xe_detail::is_ptr&lt;U&gt;::value</a>)</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        <a class="code hl_variable" href="i915__drm_8h.html#affb2b44d51b78eb04cb5f01829db0281">base</a> = <span class="keyword">reinterpret_cast&lt;</span><a class="code hl_typedef" href="BaseHdr_2stdint_8h.html#a728e973c799f206f0151c8a3bd1e5699">uintptr_t</a><span class="keyword">&gt;</span>(p1);</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        <a class="code hl_variable" href="i915__drm_8h.html#affb2b44d51b78eb04cb5f01829db0281">base</a> = <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="BaseHdr_2stdint_8h.html#a728e973c799f206f0151c8a3bd1e5699">uintptr_t</a><span class="keyword">&gt;</span>(p1);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (<a class="code hl_variable" href="structxe__detail_1_1is__ptr.html#a6a480a3e6fe1cfc638ba7c30a450513c">xe_detail::is_ptr&lt;T&gt;::value</a>)</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        <span class="keywordflow">return</span> <span class="keyword">reinterpret_cast&lt;</span><a class="code hl_define" href="exp_8c.html#a0acb682b8260ab1c60b918599864e2e5">T</a><span class="keyword">&gt;</span>(<a class="code hl_variable" href="i915__drm_8h.html#affb2b44d51b78eb04cb5f01829db0281">base</a> + <a class="code hl_variable" href="drm__bridge_8h.html#ad5b30797981ed10bc3571a689a73eeac">offset</a>);</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>        <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span><a class="code hl_define" href="exp_8c.html#a0acb682b8260ab1c60b918599864e2e5">T</a><span class="keyword">&gt;</span>(<a class="code hl_variable" href="i915__drm_8h.html#affb2b44d51b78eb04cb5f01829db0281">base</a> + <a class="code hl_variable" href="drm__bridge_8h.html#ad5b30797981ed10bc3571a689a73eeac">offset</a>);</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>}</div>
 </div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="comment">// mem_after: get next element</span></div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T,</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>          std::enable_if_t&lt;is_ptr_or_uint64&lt;T&gt;::value, <span class="keywordtype">int</span>&gt; = 0&gt;</div>
-<div class="foldopen" id="foldopen00058" data-start="{" data-end="}">
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="Common_8hpp.html#ad691cdcaaaaa607bebe3166a93b3fe88">   58</a></span>T <a class="code hl_function" href="Common_8hpp.html#ad691cdcaaaaa607bebe3166a93b3fe88">mem_after</a>(T p1)</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>{</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (std::is_pointer&lt;T&gt;::value)</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    {</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        <span class="keywordflow">return</span> p1 + 1;</div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    }</div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <span class="keywordflow">else</span></div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    {</div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>        <span class="keywordflow">return</span> p1 + 1;</div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    }</div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>}</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="comment">// mem_after: get next element</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="foldopen" id="foldopen00054" data-start="{" data-end="}">
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="Common_8hpp.html#a3faff06c6aeb2999933da9ff23eebbd1">   54</a></span><a class="code hl_define" href="exp_8c.html#a0acb682b8260ab1c60b918599864e2e5">T</a> <a class="code hl_function" href="Common_8hpp.html#a3faff06c6aeb2999933da9ff23eebbd1">mem_after</a>(<a class="code hl_define" href="exp_8c.html#a0acb682b8260ab1c60b918599864e2e5">T</a> p1)</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>{</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <span class="keywordflow">return</span> p1 + 1;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>}</div>
 </div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><span class="comment">// Macros for the same</span></div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno"><a class="line" href="Common_8hpp.html#a2cb84a209e2d8810399a21ccb3ca5fd1">   71</a></span><span class="preprocessor">#define RAW_OFFSET(type, x, offset)  (type)((size_t)x + offset)</span></div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="Common_8hpp.html#af67f286327c180a552853335544c2dc7">   72</a></span><span class="preprocessor">#define RAW_DIFF(p1,p2) ((intptr_t)p1 - (intptr_t)p2)</span></div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno"><a class="line" href="Common_8hpp.html#abeabeb9b7b657cffae07737d12442b2f">   73</a></span><span class="preprocessor">#define MEM_AFTER(type, p) ((type)(&amp;(p)[1]))</span></div>
-<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
-<div class="foldopen" id="foldopen00075" data-start="" data-end="">
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno"><a class="line" href="Common_8hpp.html#aff6165db3fa02d1c8646031870230232">   75</a></span><span class="preprocessor">#define DIV_ROUND_UP(x, y) \</span></div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span><span class="preprocessor">    ((x + y - 1) / y)</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="preprocessor">#endif </span><span class="comment">// RAW_OFFSET</span></div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="comment">// Macros for the same</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno"><a class="line" href="Common_8hpp.html#a2cb84a209e2d8810399a21ccb3ca5fd1">   62</a></span><span class="preprocessor">#define RAW_OFFSET(type, x, offset)  (type)((size_t)x + offset)</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="Common_8hpp.html#af67f286327c180a552853335544c2dc7">   63</a></span><span class="preprocessor">#define RAW_DIFF(p1,p2) ((intptr_t)p1 - (intptr_t)p2)</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="Common_8hpp.html#abeabeb9b7b657cffae07737d12442b2f">   64</a></span><span class="preprocessor">#define MEM_AFTER(type, p) ((type)(&amp;(p)[1]))</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span> </div>
+<div class="foldopen" id="foldopen00066" data-start="" data-end="">
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="Common_8hpp.html#aff6165db3fa02d1c8646031870230232">   66</a></span><span class="preprocessor">#define DIV_ROUND_UP(x, y) \</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="preprocessor">    ((x + y - 1) / y)</span></div>
 </div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span> </div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno"><a class="line" href="Common_8hpp.html#a2f62b3cca99dd27d1e326a2cf084beee">   78</a></span><span class="preprocessor">#define ALIGN_UP(x, y) (DIV_ROUND_UP(x,y)*y)</span></div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span> </div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span><span class="preprocessor">#endif </span><span class="comment">// __COMMON_HPP__</span></div>
-<div class="ttc" id="aCommon_8hpp_html_a5090086ffa24ab438ead43b7c685ab96"><div class="ttname"><a href="Common_8hpp.html#a5090086ffa24ab438ead43b7c685ab96">raw_diff</a></div><div class="ttdeci">std::ptrdiff_t raw_diff(T p1, T p2)</div><div class="ttdef"><b>Definition</b> Common.hpp:26</div></div>
-<div class="ttc" id="aCommon_8hpp_html_a9cc90ef3841de8ae7b15096c54ac25ab"><div class="ttname"><a href="Common_8hpp.html#a9cc90ef3841de8ae7b15096c54ac25ab">raw_offset</a></div><div class="ttdeci">T raw_offset(U p1, std::ptrdiff_t offset)</div><div class="ttdef"><b>Definition</b> Common.hpp:41</div></div>
-<div class="ttc" id="aCommon_8hpp_html_ad691cdcaaaaa607bebe3166a93b3fe88"><div class="ttname"><a href="Common_8hpp.html#ad691cdcaaaaa607bebe3166a93b3fe88">mem_after</a></div><div class="ttdeci">T mem_after(T p1)</div><div class="ttdef"><b>Definition</b> Common.hpp:58</div></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span> </div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="Common_8hpp.html#a2f62b3cca99dd27d1e326a2cf084beee">   69</a></span><span class="preprocessor">#define ALIGN_UP(x, y) (DIV_ROUND_UP(x,y)*y)</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span><span class="preprocessor">#endif </span><span class="comment">// __COMMON_HPP__</span></div>
+<div class="ttc" id="aBaseHdr_2stdint_8h_html_a728e973c799f206f0151c8a3bd1e5699"><div class="ttname"><a href="BaseHdr_2stdint_8h.html#a728e973c799f206f0151c8a3bd1e5699">uintptr_t</a></div><div class="ttdeci">unsigned int uintptr_t</div><div class="ttdef"><b>Definition</b> stdint.h:94</div></div>
+<div class="ttc" id="aCommon_8hpp_html_a08d13ff977da31c39b3b390223f3434f"><div class="ttname"><a href="Common_8hpp.html#a08d13ff977da31c39b3b390223f3434f">raw_offset</a></div><div class="ttdeci">T raw_offset(U p1, std::ptrdiff_t offset)</div><div class="ttdef"><b>Definition</b> Common.hpp:39</div></div>
+<div class="ttc" id="aCommon_8hpp_html_a16c5eb549ce00d351c9de8482613192e"><div class="ttname"><a href="Common_8hpp.html#a16c5eb549ce00d351c9de8482613192e">raw_diff</a></div><div class="ttdeci">std::ptrdiff_t raw_diff(T p1, T p2)</div><div class="ttdef"><b>Definition</b> Common.hpp:29</div></div>
+<div class="ttc" id="aCommon_8hpp_html_a3faff06c6aeb2999933da9ff23eebbd1"><div class="ttname"><a href="Common_8hpp.html#a3faff06c6aeb2999933da9ff23eebbd1">mem_after</a></div><div class="ttdeci">T mem_after(T p1)</div><div class="ttdef"><b>Definition</b> Common.hpp:54</div></div>
 <div class="ttc" id="aUefiBaseType_8h_html"><div class="ttname"><a href="UefiBaseType_8h.html">UefiBaseType.h</a></div></div>
 <div class="ttc" id="adrm__bridge_8h_html_ad5b30797981ed10bc3571a689a73eeac"><div class="ttname"><a href="drm__bridge_8h.html#ad5b30797981ed10bc3571a689a73eeac">offset</a></div><div class="ttdeci">size_t size_t offset</div><div class="ttdef"><b>Definition</b> drm_bridge.h:1299</div></div>
+<div class="ttc" id="aexp_8c_html_a0acb682b8260ab1c60b918599864e2e5"><div class="ttname"><a href="exp_8c.html#a0acb682b8260ab1c60b918599864e2e5">T</a></div><div class="ttdeci">#define T</div><div class="ttdef"><b>Definition</b> exp.c:18</div></div>
+<div class="ttc" id="ai915__drm_8h_html_affb2b44d51b78eb04cb5f01829db0281"><div class="ttname"><a href="i915__drm_8h.html#affb2b44d51b78eb04cb5f01829db0281">base</a></div><div class="ttdeci">struct i915_user_extension base</div><div class="ttdef"><b>Definition</b> i915_drm.h:0</div></div>
 <div class="ttc" id="alibunicode_8c_html_affc9cbf86b78292bdb405361761c47f5"><div class="ttname"><a href="libunicode_8c.html#affc9cbf86b78292bdb405361761c47f5">U</a></div><div class="ttdeci">#define U</div><div class="ttdef"><b>Definition</b> libunicode.c:1830</div></div>
-<div class="ttc" id="astructis__ptr__or__uint64_html"><div class="ttname"><a href="structis__ptr__or__uint64.html">is_ptr_or_uint64</a></div><div class="ttdef"><b>Definition</b> Common.hpp:21</div></div>
+<div class="ttc" id="anamespacexe__detail_html"><div class="ttname"><a href="namespacexe__detail.html">xe_detail</a></div><div class="ttdef"><b>Definition</b> Common.hpp:20</div></div>
+<div class="ttc" id="astructxe__detail_1_1is__ptr_3_01T_01_5_01_4_html_ae96f4e3ac16ff8f8be974b3b9559aa1a"><div class="ttname"><a href="structxe__detail_1_1is__ptr_3_01T_01_5_01_4.html#ae96f4e3ac16ff8f8be974b3b9559aa1a">xe_detail::is_ptr&lt; T * &gt;::value</a></div><div class="ttdeci">static constexpr bool value</div><div class="ttdef"><b>Definition</b> Common.hpp:22</div></div>
+<div class="ttc" id="astructxe__detail_1_1is__ptr_3_01T_01_5const_01_4_html_acb2f0fb3e2075b6a45a8bc437b4d8e94"><div class="ttname"><a href="structxe__detail_1_1is__ptr_3_01T_01_5const_01_4.html#acb2f0fb3e2075b6a45a8bc437b4d8e94">xe_detail::is_ptr&lt; T *const &gt;::value</a></div><div class="ttdeci">static constexpr bool value</div><div class="ttdef"><b>Definition</b> Common.hpp:23</div></div>
+<div class="ttc" id="astructxe__detail_1_1is__ptr_3_01T_01_5volatile_01_4_html_ac4ec73922cad5cef716defb5a15d2a15"><div class="ttname"><a href="structxe__detail_1_1is__ptr_3_01T_01_5volatile_01_4.html#ac4ec73922cad5cef716defb5a15d2a15">xe_detail::is_ptr&lt; T *volatile &gt;::value</a></div><div class="ttdeci">static constexpr bool value</div><div class="ttdef"><b>Definition</b> Common.hpp:24</div></div>
+<div class="ttc" id="astructxe__detail_1_1is__ptr_html"><div class="ttname"><a href="structxe__detail_1_1is__ptr.html">xe_detail::is_ptr</a></div><div class="ttdef"><b>Definition</b> Common.hpp:21</div></div>
+<div class="ttc" id="astructxe__detail_1_1is__ptr_html_a6a480a3e6fe1cfc638ba7c30a450513c"><div class="ttname"><a href="structxe__detail_1_1is__ptr.html#a6a480a3e6fe1cfc638ba7c30a450513c">xe_detail::is_ptr::value</a></div><div class="ttdeci">static constexpr bool value</div><div class="ttdef"><b>Definition</b> Common.hpp:21</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

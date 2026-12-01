@@ -92,51 +92,51 @@ $(function(){initNavTree('structpthread__rwlock__t.html','','structpthread__rwlo
 </div><!--header-->
 <div class="contents">
 
-<p><code>#include &lt;<a class="el" href="Libs_2XEClib_2includes_2pthread_8h_source.html">pthread.h</a>&gt;</code></p>
+<p><code>#include &lt;<a class="el" href="pthread_8h_source.html">pthread.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a992f10e8e4acf3c0f34e4ceb0858fd6d" id="r_a992f10e8e4acf3c0f34e4ceb0858fd6d"><td class="memItemLeft" align="right" valign="top">int volatile&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a992f10e8e4acf3c0f34e4ceb0858fd6d">atomic_lock</a></td></tr>
-<tr class="memitem:ab6be524ce233001a3b61e95e7d64f06f" id="r_ab6be524ce233001a3b61e95e7d64f06f"><td class="memItemLeft" align="right" valign="top">int volatile&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab6be524ce233001a3b61e95e7d64f06f">reads</a></td></tr>
-<tr class="memitem:a08f9f3a8a2079fbcc93dc7f1606949aa" id="r_a08f9f3a8a2079fbcc93dc7f1606949aa"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a08f9f3a8a2079fbcc93dc7f1606949aa">writerPid</a></td></tr>
+<tr class="memitem:a8f5f7245cfc7ed307ccc40a4aa95b108" id="r_a8f5f7245cfc7ed307ccc40a4aa95b108"><td class="memItemLeft" align="right" valign="top">volatile <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8f5f7245cfc7ed307ccc40a4aa95b108">state</a></td></tr>
+<tr class="memitem:a3c0f2516132049ff83886fba9ecf8e7a" id="r_a3c0f2516132049ff83886fba9ecf8e7a"><td class="memItemLeft" align="right" valign="top">volatile <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3c0f2516132049ff83886fba9ecf8e7a">writers</a></td></tr>
+<tr class="memitem:a227541b6d189ba08027eaac1d776794e" id="r_a227541b6d189ba08027eaac1d776794e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a227541b6d189ba08027eaac1d776794e">owner</a></td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
-<a id="a992f10e8e4acf3c0f34e4ceb0858fd6d" name="a992f10e8e4acf3c0f34e4ceb0858fd6d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a992f10e8e4acf3c0f34e4ceb0858fd6d">&#9670;&#160;</a></span>atomic_lock</h2>
+<a id="a227541b6d189ba08027eaac1d776794e" name="a227541b6d189ba08027eaac1d776794e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a227541b6d189ba08027eaac1d776794e">&#9670;&#160;</a></span>owner</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int volatile pthread_rwlock_t::atomic_lock</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> pthread_rwlock_t::owner</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="ab6be524ce233001a3b61e95e7d64f06f" name="ab6be524ce233001a3b61e95e7d64f06f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab6be524ce233001a3b61e95e7d64f06f">&#9670;&#160;</a></span>reads</h2>
+<a id="a8f5f7245cfc7ed307ccc40a4aa95b108" name="a8f5f7245cfc7ed307ccc40a4aa95b108"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f5f7245cfc7ed307ccc40a4aa95b108">&#9670;&#160;</a></span>state</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int volatile pthread_rwlock_t::reads</td>
+          <td class="memname">volatile <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> pthread_rwlock_t::state</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a08f9f3a8a2079fbcc93dc7f1606949aa" name="a08f9f3a8a2079fbcc93dc7f1606949aa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a08f9f3a8a2079fbcc93dc7f1606949aa">&#9670;&#160;</a></span>writerPid</h2>
+<a id="a3c0f2516132049ff83886fba9ecf8e7a" name="a3c0f2516132049ff83886fba9ecf8e7a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c0f2516132049ff83886fba9ecf8e7a">&#9670;&#160;</a></span>writers</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int pthread_rwlock_t::writerPid</td>
+          <td class="memname">volatile <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> pthread_rwlock_t::writers</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -144,7 +144,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>XenevaOS/Libs/XEClib/includes/<a class="el" href="Libs_2XEClib_2includes_2pthread_8h_source.html">pthread.h</a></li>
+<li>XenevaOS/Libs/XEClib/includes/<a class="el" href="pthread_8h_source.html">pthread.h</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

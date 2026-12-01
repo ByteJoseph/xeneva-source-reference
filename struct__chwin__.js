@@ -6,6 +6,7 @@ var struct__chwin__ =
     [ "ChCloseWin", "struct__chwin__.html#abe87161dc84067c2cbc39ede519210bf", null ],
     [ "ChWinPaint", "struct__chwin__.html#a623048d1e28430b03d344c603aeff439", null ],
     [ "color", "struct__chwin__.html#a207c238aaa7eab29eb53c46aad37bac6", null ],
+    [ "controlsWidth", "struct__chwin__.html#a220aef6b5277292aeb7e1e58d55a8bd7", null ],
     [ "currentPopupMenu", "struct__chwin__.html#ad5d7eeb0d47e6427b8f8894675fb9311", null ],
     [ "flags", "struct__chwin__.html#ad7311b0159254ea0e172bbdf28c528ec", null ],
     [ "focused", "struct__chwin__.html#a76429ba832f3c2ee700c9fa0632c2ccc", null ],

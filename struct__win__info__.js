@@ -5,6 +5,7 @@ var struct__win__info__ =
     [ "dirty", "struct__win__info__.html#a323803b387de74a7e352648df5f943f1", null ],
     [ "height", "struct__win__info__.html#a10ca433f491d8c360bcb93e874cc451d", null ],
     [ "hide", "struct__win__info__.html#ab0920cc65b614140d000ab94573ea1fc", null ],
+    [ "maximized", "struct__win__info__.html#a22e2911c6a6b838cfa0f1a0e3fc2f675", null ],
     [ "rect", "struct__win__info__.html#ac534fd964c41e5ea2353a87fb28b3710", null ],
     [ "rect_count", "struct__win__info__.html#a251cb3dc761c070d0714b16e40e42e50", null ],
     [ "updateEntireWindow", "struct__win__info__.html#a5a66a8cdec6b810becbe7d54709cdf44", null ],

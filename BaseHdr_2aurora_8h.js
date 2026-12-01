@@ -17,6 +17,7 @@ var BaseHdr_2aurora_8h =
     [ "XENEVA_KERNEL_SMP", "BaseHdr_2aurora_8h.html#aec2a9882439e1cba4a16bb63c595ffcd", null ],
     [ "XENEVA_OS_NAME", "BaseHdr_2aurora_8h.html#a82544100b56fc48ea8220ed2db4d2e24", null ],
     [ "XENEVA_OS_NODENAME", "BaseHdr_2aurora_8h.html#addb703d2238de5700e847fe8a3ae36d8", null ],
+    [ "XENEVA_OS_RELEASE", "BaseHdr_2aurora_8h.html#a6e47a382c053a79a76d90f10cee36045", null ],
     [ "AuLittleBootProtocol", "BaseHdr_2aurora_8h.html#a7f6b8563a974774699338eb2caba4bf8", null ],
     [ "CapRights", "BaseHdr_2aurora_8h.html#add0344b7fed4a4c4d9ff442571c0adb7", null ],
     [ "KERNEL_BOOT_INFO", "BaseHdr_2aurora_8h.html#a886498d078ece21b18b0bf2dad40fccd", null ],

@@ -133,7 +133,7 @@ Macros</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
-<tr class="memitem:a46e7270004e35ad10043866fde7c6ee0" id="r_a46e7270004e35ad10043866fde7c6ee0"><td class="memItemLeft" align="right" valign="top">typedef void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a46e7270004e35ad10043866fde7c6ee0">UnicodeSequencePropCB</a>(void *opaque, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *buf, int <a class="el" href="initial_8c.html#a7360b55975153b822efc5217b7734e6a">len</a>)</td></tr>
+<tr class="memitem:a46e7270004e35ad10043866fde7c6ee0" id="r_a46e7270004e35ad10043866fde7c6ee0"><td class="memItemLeft" align="right" valign="top">typedef void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a46e7270004e35ad10043866fde7c6ee0">UnicodeSequencePropCB</a>(void *opaque, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *buf, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="initial_8c.html#a7360b55975153b822efc5217b7734e6a">len</a>)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -161,26 +161,26 @@ Enumerations</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a43ef0784a8420e4ac6a501235ef6762a" id="r_a43ef0784a8420e4ac6a501235ef6762a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a43ef0784a8420e4ac6a501235ef6762a">cr_init</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr, void *mem_opaque, void *(*realloc_func)(void *opaque, void *ptr, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="drm__bridge_8h.html#a854352f53b148adc24983a58a1866d66">size</a>))</td></tr>
+<tr class="memitem:a43ef0784a8420e4ac6a501235ef6762a" id="r_a43ef0784a8420e4ac6a501235ef6762a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a43ef0784a8420e4ac6a501235ef6762a">cr_init</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr, void *mem_opaque, void *(*realloc_func)(void *opaque, void *ptr, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a>))</td></tr>
 <tr class="memitem:a32dd1af21800853555eaa260ddffeff4" id="r_a32dd1af21800853555eaa260ddffeff4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a32dd1af21800853555eaa260ddffeff4">cr_free</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr)</td></tr>
-<tr class="memitem:a7b73e29a0e2b936a11426d602faac462" id="r_a7b73e29a0e2b936a11426d602faac462"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7b73e29a0e2b936a11426d602faac462">cr_realloc</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr, int <a class="el" href="drm__bridge_8h.html#a854352f53b148adc24983a58a1866d66">size</a>)</td></tr>
-<tr class="memitem:a9bd15878dff9b34a1cbd091f1559b8b5" id="r_a9bd15878dff9b34a1cbd091f1559b8b5"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9bd15878dff9b34a1cbd091f1559b8b5">cr_copy</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="structCharRange.html">CharRange</a> *cr1)</td></tr>
-<tr class="memitem:a34896d0331c7b2845f267f8f6dde6a55" id="r_a34896d0331c7b2845f267f8f6dde6a55"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a34896d0331c7b2845f267f8f6dde6a55">cr_op</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *a_pt, int a_len, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *b_pt, int b_len, int op)</td></tr>
-<tr class="memitem:a76245c31039305bfaeb0d14ea3146075" id="r_a76245c31039305bfaeb0d14ea3146075"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a76245c31039305bfaeb0d14ea3146075">cr_op1</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *b_pt, int b_len, int op)</td></tr>
-<tr class="memitem:af1269fd74e0699bd0e12ac018a078c54" id="r_af1269fd74e0699bd0e12ac018a078c54"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af1269fd74e0699bd0e12ac018a078c54">cr_invert</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr)</td></tr>
-<tr class="memitem:a1b2c855412bd2a71229a18b339e4436d" id="r_a1b2c855412bd2a71229a18b339e4436d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1b2c855412bd2a71229a18b339e4436d">cr_regexp_canonicalize</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr, int is_unicode)</td></tr>
-<tr class="memitem:a7ee223762fdb321ed02008e8a0ecbfd7" id="r_a7ee223762fdb321ed02008e8a0ecbfd7"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ee223762fdb321ed02008e8a0ecbfd7">unicode_normalize</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> **pdst, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *src, int src_len, <a class="el" href="#a54a81b1a632c709f90438053d21d6cdb">UnicodeNormalizationEnum</a> n_type, void *opaque, void *(*realloc_func)(void *opaque, void *ptr, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="drm__bridge_8h.html#a854352f53b148adc24983a58a1866d66">size</a>))</td></tr>
-<tr class="memitem:a3e1a438ec068e224eba119d7d97af95b" id="r_a3e1a438ec068e224eba119d7d97af95b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e1a438ec068e224eba119d7d97af95b">unicode_script</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *script_name, int is_ext)</td></tr>
-<tr class="memitem:ae15ce595055a80c448d0e7ea28a3e2d3" id="r_ae15ce595055a80c448d0e7ea28a3e2d3"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae15ce595055a80c448d0e7ea28a3e2d3">unicode_general_category</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *gc_name)</td></tr>
-<tr class="memitem:a042c7e38726f6727a9826c4dd2c45832" id="r_a042c7e38726f6727a9826c4dd2c45832"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a042c7e38726f6727a9826c4dd2c45832">unicode_prop</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *prop_name)</td></tr>
-<tr class="memitem:a227b6f0d1dbb9065f0d9518f69b7b58f" id="r_a227b6f0d1dbb9065f0d9518f69b7b58f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a227b6f0d1dbb9065f0d9518f69b7b58f">unicode_sequence_prop</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *prop_name, <a class="el" href="#a46e7270004e35ad10043866fde7c6ee0">UnicodeSequencePropCB</a> *cb, void *opaque, <a class="el" href="structCharRange.html">CharRange</a> *cr)</td></tr>
-<tr class="memitem:a3dc90975f96ae247711c79651d0c57f7" id="r_a3dc90975f96ae247711c79651d0c57f7"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3dc90975f96ae247711c79651d0c57f7">lre_case_conv</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *res, <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> c, int conv_type)</td></tr>
-<tr class="memitem:a0476e717f2059df566fd29f922f144aa" id="r_a0476e717f2059df566fd29f922f144aa"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0476e717f2059df566fd29f922f144aa">lre_canonicalize</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> c, int is_unicode)</td></tr>
-<tr class="memitem:a0f8c4c700c4d0868fba3b9b7c7b6c792" id="r_a0f8c4c700c4d0868fba3b9b7c7b6c792"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f8c4c700c4d0868fba3b9b7c7b6c792">lre_is_cased</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> c)</td></tr>
-<tr class="memitem:a4854da3962955830a68d434b8984b876" id="r_a4854da3962955830a68d434b8984b876"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4854da3962955830a68d434b8984b876">lre_is_case_ignorable</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> c)</td></tr>
-<tr class="memitem:aa1ee3b8b8fc1c5502adb8ea2342afe2b" id="r_aa1ee3b8b8fc1c5502adb8ea2342afe2b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa1ee3b8b8fc1c5502adb8ea2342afe2b">lre_is_id_start</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> c)</td></tr>
-<tr class="memitem:a90069f3c2d2f49032081c22abcc30084" id="r_a90069f3c2d2f49032081c22abcc30084"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a90069f3c2d2f49032081c22abcc30084">lre_is_id_continue</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> c)</td></tr>
-<tr class="memitem:a6e4630a7431e6f51ba7015a4f0348dff" id="r_a6e4630a7431e6f51ba7015a4f0348dff"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6e4630a7431e6f51ba7015a4f0348dff">lre_is_space_non_ascii</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> c)</td></tr>
+<tr class="memitem:a7b73e29a0e2b936a11426d602faac462" id="r_a7b73e29a0e2b936a11426d602faac462"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7b73e29a0e2b936a11426d602faac462">cr_realloc</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a>)</td></tr>
+<tr class="memitem:a9bd15878dff9b34a1cbd091f1559b8b5" id="r_a9bd15878dff9b34a1cbd091f1559b8b5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9bd15878dff9b34a1cbd091f1559b8b5">cr_copy</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="structCharRange.html">CharRange</a> *cr1)</td></tr>
+<tr class="memitem:a34896d0331c7b2845f267f8f6dde6a55" id="r_a34896d0331c7b2845f267f8f6dde6a55"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a34896d0331c7b2845f267f8f6dde6a55">cr_op</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *a_pt, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> a_len, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *b_pt, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> b_len, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> op)</td></tr>
+<tr class="memitem:a76245c31039305bfaeb0d14ea3146075" id="r_a76245c31039305bfaeb0d14ea3146075"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a76245c31039305bfaeb0d14ea3146075">cr_op1</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *b_pt, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> b_len, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> op)</td></tr>
+<tr class="memitem:af1269fd74e0699bd0e12ac018a078c54" id="r_af1269fd74e0699bd0e12ac018a078c54"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af1269fd74e0699bd0e12ac018a078c54">cr_invert</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr)</td></tr>
+<tr class="memitem:a1b2c855412bd2a71229a18b339e4436d" id="r_a1b2c855412bd2a71229a18b339e4436d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1b2c855412bd2a71229a18b339e4436d">cr_regexp_canonicalize</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> is_unicode)</td></tr>
+<tr class="memitem:a7ee223762fdb321ed02008e8a0ecbfd7" id="r_a7ee223762fdb321ed02008e8a0ecbfd7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ee223762fdb321ed02008e8a0ecbfd7">unicode_normalize</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> **pdst, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *src, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> src_len, <a class="el" href="#a54a81b1a632c709f90438053d21d6cdb">UnicodeNormalizationEnum</a> n_type, void *opaque, void *(*realloc_func)(void *opaque, void *ptr, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a>))</td></tr>
+<tr class="memitem:a3e1a438ec068e224eba119d7d97af95b" id="r_a3e1a438ec068e224eba119d7d97af95b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e1a438ec068e224eba119d7d97af95b">unicode_script</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *script_name, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> is_ext)</td></tr>
+<tr class="memitem:ae15ce595055a80c448d0e7ea28a3e2d3" id="r_ae15ce595055a80c448d0e7ea28a3e2d3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae15ce595055a80c448d0e7ea28a3e2d3">unicode_general_category</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *gc_name)</td></tr>
+<tr class="memitem:a042c7e38726f6727a9826c4dd2c45832" id="r_a042c7e38726f6727a9826c4dd2c45832"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a042c7e38726f6727a9826c4dd2c45832">unicode_prop</a> (<a class="el" href="structCharRange.html">CharRange</a> *cr, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *prop_name)</td></tr>
+<tr class="memitem:a227b6f0d1dbb9065f0d9518f69b7b58f" id="r_a227b6f0d1dbb9065f0d9518f69b7b58f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a227b6f0d1dbb9065f0d9518f69b7b58f">unicode_sequence_prop</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *prop_name, <a class="el" href="#a46e7270004e35ad10043866fde7c6ee0">UnicodeSequencePropCB</a> *cb, void *opaque, <a class="el" href="structCharRange.html">CharRange</a> *cr)</td></tr>
+<tr class="memitem:a3dc90975f96ae247711c79651d0c57f7" id="r_a3dc90975f96ae247711c79651d0c57f7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3dc90975f96ae247711c79651d0c57f7">lre_case_conv</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *res, <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> c, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> conv_type)</td></tr>
+<tr class="memitem:a0476e717f2059df566fd29f922f144aa" id="r_a0476e717f2059df566fd29f922f144aa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0476e717f2059df566fd29f922f144aa">lre_canonicalize</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> c, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> is_unicode)</td></tr>
+<tr class="memitem:a0f8c4c700c4d0868fba3b9b7c7b6c792" id="r_a0f8c4c700c4d0868fba3b9b7c7b6c792"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f8c4c700c4d0868fba3b9b7c7b6c792">lre_is_cased</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> c)</td></tr>
+<tr class="memitem:a4854da3962955830a68d434b8984b876" id="r_a4854da3962955830a68d434b8984b876"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4854da3962955830a68d434b8984b876">lre_is_case_ignorable</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> c)</td></tr>
+<tr class="memitem:aa1ee3b8b8fc1c5502adb8ea2342afe2b" id="r_aa1ee3b8b8fc1c5502adb8ea2342afe2b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa1ee3b8b8fc1c5502adb8ea2342afe2b">lre_is_id_start</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> c)</td></tr>
+<tr class="memitem:a90069f3c2d2f49032081c22abcc30084" id="r_a90069f3c2d2f49032081c22abcc30084"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a90069f3c2d2f49032081c22abcc30084">lre_is_id_continue</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> c)</td></tr>
+<tr class="memitem:a6e4630a7431e6f51ba7015a4f0348dff" id="r_a6e4630a7431e6f51ba7015a4f0348dff"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6e4630a7431e6f51ba7015a4f0348dff">lre_is_space_non_ascii</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> c)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -265,7 +265,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef void UnicodeSequencePropCB(void *opaque, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *buf, int <a class="el" href="initial_8c.html#a7360b55975153b822efc5217b7734e6a">len</a>)</td>
+          <td class="memname">typedef void UnicodeSequencePropCB(void *opaque, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *buf, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="initial_8c.html#a7360b55975153b822efc5217b7734e6a">len</a>)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -344,7 +344,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int cr_copy </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> cr_copy </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structCharRange.html">CharRange</a> *</td>          <td class="paramname"><span class="paramname"><em>cr</em></span>, </td>
         </tr>
@@ -394,7 +394,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">void *(*</td>          <td class="paramname"><span class="paramname"><em>realloc_func&#160;</em></span>)(void *opaque, void *ptr, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="drm__bridge_8h.html#a854352f53b148adc24983a58a1866d66">size</a>)&#160;)</td>
+          <td class="paramtype">void *(*</td>          <td class="paramname"><span class="paramname"><em>realloc_func&#160;</em></span>)(void *opaque, void *ptr, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a>)&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -408,7 +408,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int cr_invert </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> cr_invert </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structCharRange.html">CharRange</a> *</td>          <td class="paramname"><span class="paramname"><em>cr</em></span></td><td>)</td>
           <td></td>
@@ -425,7 +425,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int cr_op </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> cr_op </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structCharRange.html">CharRange</a> *</td>          <td class="paramname"><span class="paramname"><em>cr</em></span>, </td>
         </tr>
@@ -437,7 +437,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>a_len</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>a_len</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -447,12 +447,12 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>b_len</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>b_len</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>op</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>op</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -466,7 +466,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int cr_op1 </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> cr_op1 </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structCharRange.html">CharRange</a> *</td>          <td class="paramname"><span class="paramname"><em>cr</em></span>, </td>
         </tr>
@@ -478,12 +478,12 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>b_len</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>b_len</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>op</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>op</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -497,14 +497,14 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int cr_realloc </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> cr_realloc </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structCharRange.html">CharRange</a> *</td>          <td class="paramname"><span class="paramname"><em>cr</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>size</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>size</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -518,14 +518,14 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int cr_regexp_canonicalize </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> cr_regexp_canonicalize </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structCharRange.html">CharRange</a> *</td>          <td class="paramname"><span class="paramname"><em>cr</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>is_unicode</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>is_unicode</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -539,14 +539,14 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int lre_canonicalize </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> lre_canonicalize </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a></td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>is_unicode</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>is_unicode</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -560,7 +560,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int lre_case_conv </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> lre_case_conv </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *</td>          <td class="paramname"><span class="paramname"><em>res</em></span>, </td>
         </tr>
@@ -572,7 +572,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>conv_type</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>conv_type</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -586,7 +586,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int lre_is_case_ignorable </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> lre_is_case_ignorable </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a></td>          <td class="paramname"><span class="paramname"><em>c</em></span></td><td>)</td>
           <td></td>
@@ -603,7 +603,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int lre_is_cased </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> lre_is_cased </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a></td>          <td class="paramname"><span class="paramname"><em>c</em></span></td><td>)</td>
           <td></td>
@@ -620,7 +620,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int lre_is_id_continue </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> lre_is_id_continue </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a></td>          <td class="paramname"><span class="paramname"><em>c</em></span></td><td>)</td>
           <td></td>
@@ -637,7 +637,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int lre_is_id_start </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> lre_is_id_start </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a></td>          <td class="paramname"><span class="paramname"><em>c</em></span></td><td>)</td>
           <td></td>
@@ -654,7 +654,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int lre_is_space_non_ascii </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> lre_is_space_non_ascii </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a></td>          <td class="paramname"><span class="paramname"><em>c</em></span></td><td>)</td>
           <td></td>
@@ -671,7 +671,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int unicode_general_category </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> unicode_general_category </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structCharRange.html">CharRange</a> *</td>          <td class="paramname"><span class="paramname"><em>cr</em></span>, </td>
         </tr>
@@ -692,7 +692,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int unicode_normalize </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> unicode_normalize </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> **</td>          <td class="paramname"><span class="paramname"><em>pdst</em></span>, </td>
         </tr>
@@ -704,7 +704,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>src_len</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>src_len</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -719,7 +719,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">void *(*</td>          <td class="paramname"><span class="paramname"><em>realloc_func&#160;</em></span>)(void *opaque, void *ptr, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="drm__bridge_8h.html#a854352f53b148adc24983a58a1866d66">size</a>)&#160;)</td>
+          <td class="paramtype">void *(*</td>          <td class="paramname"><span class="paramname"><em>realloc_func&#160;</em></span>)(void *opaque, void *ptr, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a>)&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -733,7 +733,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int unicode_prop </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> unicode_prop </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structCharRange.html">CharRange</a> *</td>          <td class="paramname"><span class="paramname"><em>cr</em></span>, </td>
         </tr>
@@ -754,7 +754,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int unicode_script </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> unicode_script </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structCharRange.html">CharRange</a> *</td>          <td class="paramname"><span class="paramname"><em>cr</em></span>, </td>
         </tr>
@@ -766,7 +766,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>is_ext</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>is_ext</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -780,7 +780,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int unicode_sequence_prop </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> unicode_sequence_prop </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *</td>          <td class="paramname"><span class="paramname"><em>prop_name</em></span>, </td>
         </tr>

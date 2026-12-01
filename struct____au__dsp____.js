@@ -7,5 +7,6 @@ var struct____au__dsp____ =
     [ "card_name", "struct____au__dsp____.html#aa65d8ebb04faf93c60f2e5be8d771231", null ],
     [ "next", "struct____au__dsp____.html#abf873698ee7c35e5c3de6e79b69a4a78", null ],
     [ "prev", "struct____au__dsp____.html#a4d257031a5de1df4e07ae02dcc828b0c", null ],
-    [ "sleep_time", "struct____au__dsp____.html#aefda42b6cab50800c11dcc06aa913765", null ]
+    [ "sleep_time", "struct____au__dsp____.html#aefda42b6cab50800c11dcc06aa913765", null ],
+    [ "SndThread", "struct____au__dsp____.html#a3acb6272f7ea41c074a025c3676133c8", null ]
 ];

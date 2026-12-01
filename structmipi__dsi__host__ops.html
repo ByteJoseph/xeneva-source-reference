@@ -96,14 +96,14 @@ $(function(){initNavTree('structmipi__dsi__host__ops.html','','structmipi__dsi__
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:af3a1ca4e6680c91eab290917af6a8cfb" id="r_af3a1ca4e6680c91eab290917af6a8cfb"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af3a1ca4e6680c91eab290917af6a8cfb">attach</a> )(struct <a class="el" href="structmipi__dsi__host.html">mipi_dsi_host</a> *host, struct <a class="el" href="structmipi__dsi__device.html">mipi_dsi_device</a> *dsi)</td></tr>
-<tr class="memitem:a22706fc07692730c295ce74aa4367e7b" id="r_a22706fc07692730c295ce74aa4367e7b"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22706fc07692730c295ce74aa4367e7b">detach</a> )(struct <a class="el" href="structmipi__dsi__host.html">mipi_dsi_host</a> *host, struct <a class="el" href="structmipi__dsi__device.html">mipi_dsi_device</a> *dsi)</td></tr>
+<tr class="memitem:af3a1ca4e6680c91eab290917af6a8cfb" id="r_af3a1ca4e6680c91eab290917af6a8cfb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af3a1ca4e6680c91eab290917af6a8cfb">attach</a> )(struct <a class="el" href="structmipi__dsi__host.html">mipi_dsi_host</a> *host, struct <a class="el" href="structmipi__dsi__device.html">mipi_dsi_device</a> *dsi)</td></tr>
+<tr class="memitem:a22706fc07692730c295ce74aa4367e7b" id="r_a22706fc07692730c295ce74aa4367e7b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22706fc07692730c295ce74aa4367e7b">detach</a> )(struct <a class="el" href="structmipi__dsi__host.html">mipi_dsi_host</a> *host, struct <a class="el" href="structmipi__dsi__device.html">mipi_dsi_device</a> *dsi)</td></tr>
 <tr class="memitem:a1676b53e79436683de1be06a3ed5fc6c" id="r_a1676b53e79436683de1be06a3ed5fc6c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stddef_8h.html#aa9e017f700fef59e03bf6d5bc2e59a7e">ssize_t</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1676b53e79436683de1be06a3ed5fc6c">transfer</a> )(struct <a class="el" href="structmipi__dsi__host.html">mipi_dsi_host</a> *host, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> struct <a class="el" href="structmipi__dsi__msg.html">mipi_dsi_msg</a> *msg)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>struct <a class="el" href="structmipi__dsi__host__ops.html">mipi_dsi_host_ops</a> - DSI bus operations @attach: attach DSI device to DSI host @detach: detach DSI device from DSI host @transfer: transmit a DSI packet</p>
 <p>DSI packets transmitted by .<a class="el" href="#a1676b53e79436683de1be06a3ed5fc6c">transfer()</a> are passed in as <a class="el" href="structmipi__dsi__msg.html">mipi_dsi_msg</a> structures. This structure contains information about the type of packet being transmitted as well as the transmit and receive buffers. When an error is encountered during transmission, this function will return a negative error code. On success it shall return the number of bytes transmitted for write packets or the number of bytes received for read packets.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that typically DSI packet transmission is atomic, so the .<a class="el" href="#a1676b53e79436683de1be06a3ed5fc6c">transfer()</a> function will seldomly return anything other than the number of bytes contained in the transmit buffer on success.</p>
+<p>Note that typically DSI packet transmission is atomic, so the .<a class="el" href="#a1676b53e79436683de1be06a3ed5fc6c">transfer()</a> function will seldomly return anything other than the number of bytes contained in the transmit buffer on success.</p>
 <p>Also note that those callbacks can be called no matter the state the host is in. Drivers that need the underlying device to be powered to perform these operations will first need to make sure it's been properly enabled. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="af3a1ca4e6680c91eab290917af6a8cfb" name="af3a1ca4e6680c91eab290917af6a8cfb"></a>
@@ -113,7 +113,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* mipi_dsi_host_ops::attach) (struct <a class="el" href="structmipi__dsi__host.html">mipi_dsi_host</a> *host, struct <a class="el" href="structmipi__dsi__device.html">mipi_dsi_device</a> *dsi)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* mipi_dsi_host_ops::attach) (struct <a class="el" href="structmipi__dsi__host.html">mipi_dsi_host</a> *host, struct <a class="el" href="structmipi__dsi__device.html">mipi_dsi_device</a> *dsi)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -127,7 +127,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* mipi_dsi_host_ops::detach) (struct <a class="el" href="structmipi__dsi__host.html">mipi_dsi_host</a> *host, struct <a class="el" href="structmipi__dsi__device.html">mipi_dsi_device</a> *dsi)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* mipi_dsi_host_ops::detach) (struct <a class="el" href="structmipi__dsi__host.html">mipi_dsi_host</a> *host, struct <a class="el" href="structmipi__dsi__device.html">mipi_dsi_device</a> *dsi)</td>
         </tr>
       </table>
 </div><div class="memdoc">

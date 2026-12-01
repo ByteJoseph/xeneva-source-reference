@@ -418,8 +418,8 @@ Macros</h2></td></tr>
 <tr class="memitem:af2f52099d631f5a2c594f4535f86c015" id="r_af2f52099d631f5a2c594f4535f86c015"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af2f52099d631f5a2c594f4535f86c015">UART_XMIT_SIZE</a>&#160;&#160;&#160;<a class="el" href="BaseHdr_2Mm_2vmmngr_8h.html#a7d467c1d283fdfa1f2081ba1e0d01b6e">PAGE_SIZE</a></td></tr>
 <tr class="memitem:a3cd9b56324055c0f9300cceefee2affd" id="r_a3cd9b56324055c0f9300cceefee2affd"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3cd9b56324055c0f9300cceefee2affd">WAKEUP_CHARS</a>&#160;&#160;&#160;256</td></tr>
 <tr class="memitem:a31c23cba2d7d5f0c40ed067433643578" id="r_a31c23cba2d7d5f0c40ed067433643578"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a31c23cba2d7d5f0c40ed067433643578">__uart_port_tx</a>(uport,  ch,  <a class="el" href="Drivers_2virtio_8h.html#a04a0bd666e371f3fab92b8d0ef5dbdb0">flags</a>,  tx_ready,  put_char,  tx_done,  for_test,  for_post)</td></tr>
-<tr class="memitem:a52c57bbd1f34d7013848f17cb2ae1907" id="r_a52c57bbd1f34d7013848f17cb2ae1907"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a52c57bbd1f34d7013848f17cb2ae1907">uart_port_tx_limited</a>(port,  ch,  count,  tx_ready,  put_char,  tx_done)</td></tr>
-<tr class="memitem:a43395d1141f58dad46ecf503c1cb82e1" id="r_a43395d1141f58dad46ecf503c1cb82e1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a43395d1141f58dad46ecf503c1cb82e1">uart_port_tx_limited_flags</a>(port,  ch,  <a class="el" href="Drivers_2virtio_8h.html#a04a0bd666e371f3fab92b8d0ef5dbdb0">flags</a>,  count,  tx_ready,  put_char,  tx_done)</td></tr>
+<tr class="memitem:a52c57bbd1f34d7013848f17cb2ae1907" id="r_a52c57bbd1f34d7013848f17cb2ae1907"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a52c57bbd1f34d7013848f17cb2ae1907">uart_port_tx_limited</a>(port,  ch,  <a class="el" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>,  tx_ready,  put_char,  tx_done)</td></tr>
+<tr class="memitem:a43395d1141f58dad46ecf503c1cb82e1" id="r_a43395d1141f58dad46ecf503c1cb82e1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a43395d1141f58dad46ecf503c1cb82e1">uart_port_tx_limited_flags</a>(port,  ch,  <a class="el" href="Drivers_2virtio_8h.html#a04a0bd666e371f3fab92b8d0ef5dbdb0">flags</a>,  <a class="el" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>,  tx_ready,  put_char,  tx_done)</td></tr>
 <tr class="memitem:a34281d15e7ebf81e6f5d25852f1edd03" id="r_a34281d15e7ebf81e6f5d25852f1edd03"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a34281d15e7ebf81e6f5d25852f1edd03">uart_port_tx</a>(port,  ch,  tx_ready,  put_char)</td></tr>
 <tr class="memitem:a0b3cdb745f9870937214f97302968c84" id="r_a0b3cdb745f9870937214f97302968c84"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0b3cdb745f9870937214f97302968c84">uart_port_tx_flags</a>(port,  ch,  <a class="el" href="Drivers_2virtio_8h.html#a04a0bd666e371f3fab92b8d0ef5dbdb0">flags</a>,  tx_ready,  put_char)</td></tr>
 <tr class="memitem:a45991f78161fa33a65bee92d3da0270e" id="r_a45991f78161fa33a65bee92d3da0270e"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a45991f78161fa33a65bee92d3da0270e">EARLYCON_USED_OR_UNUSED</a>&#160;&#160;&#160;<a class="el" href="compiler__attributes_8h.html#ab42a43b6291cf51c6c3c85301160c078">__maybe_unused</a></td></tr>
@@ -430,7 +430,7 @@ Macros</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
 <tr class="memitem:a399d5f76c2e7eb400cc763cc2f45282f" id="r_a399d5f76c2e7eb400cc763cc2f45282f"><td class="memItemLeft" align="right" valign="top">typedef <a class="el" href="linux_2kernel_8h.html#a3f7e2bcbb0b4c338f3c4f6c937cd4234">u64</a> <a class="el" href="compiler_8h.html#a0a94220228d52a4743bb8f43501b5e49">__bitwise</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a399d5f76c2e7eb400cc763cc2f45282f">upf_t</a></td></tr>
-<tr class="memitem:a449eea6096d4fd83ebd0a47c2f348055" id="r_a449eea6096d4fd83ebd0a47c2f348055"><td class="memItemLeft" align="right" valign="top">typedef unsigned int <a class="el" href="compiler_8h.html#a0a94220228d52a4743bb8f43501b5e49">__bitwise</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a449eea6096d4fd83ebd0a47c2f348055">upstat_t</a></td></tr>
+<tr class="memitem:a449eea6096d4fd83ebd0a47c2f348055" id="r_a449eea6096d4fd83ebd0a47c2f348055"><td class="memItemLeft" align="right" valign="top">typedef unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="compiler_8h.html#a0a94220228d52a4743bb8f43501b5e49">__bitwise</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a449eea6096d4fd83ebd0a47c2f348055">upstat_t</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -461,30 +461,30 @@ Functions</h2></td></tr>
 <tr class="memitem:af943a1c2ef074c63d7c9d25c45a32ac0" id="r_af943a1c2ef074c63d7c9d25c45a32ac0"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af943a1c2ef074c63d7c9d25c45a32ac0">DEFINE_GUARD</a> (uart_port_lock_irq, struct <a class="el" href="structuart__port.html">uart_port</a> *, uart_port_lock_irq(_T), uart_port_unlock_irq(_T))</td></tr>
 <tr class="memitem:ad2977eb895cb4030dd705155f6231493" id="r_ad2977eb895cb4030dd705155f6231493"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad2977eb895cb4030dd705155f6231493">DEFINE_LOCK_GUARD_1</a> (uart_port_lock_irqsave, struct <a class="el" href="structuart__port.html">uart_port</a>, uart_port_lock_irqsave(_T-&gt;lock, &amp;_T-&gt;<a class="el" href="Drivers_2virtio_8h.html#a04a0bd666e371f3fab92b8d0ef5dbdb0">flags</a>), uart_port_unlock_irqrestore(_T-&gt;lock, _T-&gt;<a class="el" href="Drivers_2virtio_8h.html#a04a0bd666e371f3fab92b8d0ef5dbdb0">flags</a>), unsigned long <a class="el" href="Drivers_2virtio_8h.html#a04a0bd666e371f3fab92b8d0ef5dbdb0">flags</a>)</td></tr>
 <tr class="memitem:a7ef1ad7c2f1bb519ffcbfdcbff5b9296" id="r_a7ef1ad7c2f1bb519ffcbfdcbff5b9296"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ef1ad7c2f1bb519ffcbfdcbff5b9296">uart_write_wakeup</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *port)</td></tr>
-<tr class="memitem:a0663a03faead5317d481c6ecc80e3352" id="r_a0663a03faead5317d481c6ecc80e3352"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0663a03faead5317d481c6ecc80e3352">uart_update_timeout</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *port, unsigned int cflag, unsigned int baud)</td></tr>
-<tr class="memitem:a5a23df6facf83d08cf5fbc7a603874f5" id="r_a5a23df6facf83d08cf5fbc7a603874f5"><td class="memItemLeft" align="right" valign="top">unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5a23df6facf83d08cf5fbc7a603874f5">uart_get_baud_rate</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *port, struct <a class="el" href="structktermios.html">ktermios</a> *<a class="el" href="structtermios.html">termios</a>, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> struct <a class="el" href="structktermios.html">ktermios</a> *old, unsigned int <a class="el" href="minmax_8h.html#ac6afabdc09a49a433ee19d8a9486056d">min</a>, unsigned int <a class="el" href="minmax_8h.html#affe776513b24d84b39af8ab0930fef7f">max</a>)</td></tr>
-<tr class="memitem:a1e97d3decef8b94bbda2915bcdf07122" id="r_a1e97d3decef8b94bbda2915bcdf07122"><td class="memItemLeft" align="right" valign="top">unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e97d3decef8b94bbda2915bcdf07122">uart_get_divisor</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *port, unsigned int baud)</td></tr>
-<tr class="memitem:a9ccb9510edf665246c4a78fc36fc18a8" id="r_a9ccb9510edf665246c4a78fc36fc18a8"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ccb9510edf665246c4a78fc36fc18a8">of_setup_earlycon</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> struct <a class="el" href="structearlycon__id.html">earlycon_id</a> *match, unsigned long <a class="el" href="kthread_8h.html#af3fd9d829538e36331bf4a6fe7e6b7bc">node</a>, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *<a class="el" href="m__menu_8c.html#a4b37bdef2780007abd91047d5c9d5d4ba5eb3f84958aa2200df58a6af276027eb">options</a>)</td></tr>
-<tr class="memitem:a5826f281112e1468df11eb0f7234572b" id="r_a5826f281112e1468df11eb0f7234572b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5826f281112e1468df11eb0f7234572b">uart_parse_earlycon</a> (char *p, enum <a class="el" href="#abaedfd820c759f3c08b40ef3b6ee476e">uart_iotype</a> *iotype, <a class="el" href="linux_2kernel_8h.html#a7ec757cd816c30cf4deea3d7f9653078">resource_size_t</a> *addr, char **<a class="el" href="m__menu_8c.html#a4b37bdef2780007abd91047d5c9d5d4ba5eb3f84958aa2200df58a6af276027eb">options</a>)</td></tr>
-<tr class="memitem:a57b94b28dd89dd66cc04f268212adab4" id="r_a57b94b28dd89dd66cc04f268212adab4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57b94b28dd89dd66cc04f268212adab4">uart_parse_options</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *<a class="el" href="m__menu_8c.html#a4b37bdef2780007abd91047d5c9d5d4ba5eb3f84958aa2200df58a6af276027eb">options</a>, int *baud, int *parity, int *bits, int *flow)</td></tr>
-<tr class="memitem:a31813f1110a448b3ca7f892b3b81f7bf" id="r_a31813f1110a448b3ca7f892b3b81f7bf"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a31813f1110a448b3ca7f892b3b81f7bf">uart_set_options</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *port, struct <a class="el" href="structconsole.html">console</a> *co, int baud, int parity, int bits, int flow)</td></tr>
-<tr class="memitem:ae481e1e6a412b94d5ca66a686e3eab33" id="r_ae481e1e6a412b94d5ca66a686e3eab33"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structtty__driver.html">tty_driver</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae481e1e6a412b94d5ca66a686e3eab33">uart_console_device</a> (struct <a class="el" href="structconsole.html">console</a> *co, int *<a class="el" href="Libs_2XEClib_2includes_2string_8h.html#a48b8e98743833e6ce735f3d9f2fb240f">index</a>)</td></tr>
-<tr class="memitem:a4c867f3bc45b2bd6cccab3c9533f059d" id="r_a4c867f3bc45b2bd6cccab3c9533f059d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4c867f3bc45b2bd6cccab3c9533f059d">uart_console_write</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *port, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *s, unsigned int count, void(*<a class="el" href="BaseHdr_2stdio_8h.html#a11545ba0d66ca201aab1652e1031ee02">putchar</a>)(struct <a class="el" href="structuart__port.html">uart_port</a> *, unsigned char))</td></tr>
-<tr class="memitem:a5cd9b30b6c487406b824924facbeea97" id="r_a5cd9b30b6c487406b824924facbeea97"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5cd9b30b6c487406b824924facbeea97">uart_register_driver</a> (struct <a class="el" href="structuart__driver.html">uart_driver</a> *uart)</td></tr>
+<tr class="memitem:a0663a03faead5317d481c6ecc80e3352" id="r_a0663a03faead5317d481c6ecc80e3352"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0663a03faead5317d481c6ecc80e3352">uart_update_timeout</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *port, unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> cflag, unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> baud)</td></tr>
+<tr class="memitem:a5a23df6facf83d08cf5fbc7a603874f5" id="r_a5a23df6facf83d08cf5fbc7a603874f5"><td class="memItemLeft" align="right" valign="top">unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5a23df6facf83d08cf5fbc7a603874f5">uart_get_baud_rate</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *port, struct <a class="el" href="structktermios.html">ktermios</a> *<a class="el" href="structtermios.html">termios</a>, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> struct <a class="el" href="structktermios.html">ktermios</a> *old, unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="minmax_8h.html#ac6afabdc09a49a433ee19d8a9486056d">min</a>, unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="minmax_8h.html#affe776513b24d84b39af8ab0930fef7f">max</a>)</td></tr>
+<tr class="memitem:a1e97d3decef8b94bbda2915bcdf07122" id="r_a1e97d3decef8b94bbda2915bcdf07122"><td class="memItemLeft" align="right" valign="top">unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e97d3decef8b94bbda2915bcdf07122">uart_get_divisor</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *port, unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> baud)</td></tr>
+<tr class="memitem:a9ccb9510edf665246c4a78fc36fc18a8" id="r_a9ccb9510edf665246c4a78fc36fc18a8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ccb9510edf665246c4a78fc36fc18a8">of_setup_earlycon</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> struct <a class="el" href="structearlycon__id.html">earlycon_id</a> *match, unsigned long <a class="el" href="kthread_8h.html#af3fd9d829538e36331bf4a6fe7e6b7bc">node</a>, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *<a class="el" href="m__menu_8c.html#a4b37bdef2780007abd91047d5c9d5d4ba5eb3f84958aa2200df58a6af276027eb">options</a>)</td></tr>
+<tr class="memitem:a5826f281112e1468df11eb0f7234572b" id="r_a5826f281112e1468df11eb0f7234572b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5826f281112e1468df11eb0f7234572b">uart_parse_earlycon</a> (char *p, enum <a class="el" href="#abaedfd820c759f3c08b40ef3b6ee476e">uart_iotype</a> *iotype, <a class="el" href="linux_2kernel_8h.html#a7ec757cd816c30cf4deea3d7f9653078">resource_size_t</a> *addr, char **<a class="el" href="m__menu_8c.html#a4b37bdef2780007abd91047d5c9d5d4ba5eb3f84958aa2200df58a6af276027eb">options</a>)</td></tr>
+<tr class="memitem:a57b94b28dd89dd66cc04f268212adab4" id="r_a57b94b28dd89dd66cc04f268212adab4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57b94b28dd89dd66cc04f268212adab4">uart_parse_options</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *<a class="el" href="m__menu_8c.html#a4b37bdef2780007abd91047d5c9d5d4ba5eb3f84958aa2200df58a6af276027eb">options</a>, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *baud, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *parity, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *bits, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *flow)</td></tr>
+<tr class="memitem:a31813f1110a448b3ca7f892b3b81f7bf" id="r_a31813f1110a448b3ca7f892b3b81f7bf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a31813f1110a448b3ca7f892b3b81f7bf">uart_set_options</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *port, struct <a class="el" href="structconsole.html">console</a> *co, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> baud, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> parity, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> bits, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> flow)</td></tr>
+<tr class="memitem:ae481e1e6a412b94d5ca66a686e3eab33" id="r_ae481e1e6a412b94d5ca66a686e3eab33"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structtty__driver.html">tty_driver</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae481e1e6a412b94d5ca66a686e3eab33">uart_console_device</a> (struct <a class="el" href="structconsole.html">console</a> *co, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *<a class="el" href="Libs_2XEClib_2includes_2string_8h.html#a48b8e98743833e6ce735f3d9f2fb240f">index</a>)</td></tr>
+<tr class="memitem:a4c867f3bc45b2bd6cccab3c9533f059d" id="r_a4c867f3bc45b2bd6cccab3c9533f059d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4c867f3bc45b2bd6cccab3c9533f059d">uart_console_write</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *port, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *<a class="el" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a>, unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>, void(*<a class="el" href="BaseHdr_2stdio_8h.html#a11545ba0d66ca201aab1652e1031ee02">putchar</a>)(struct <a class="el" href="structuart__port.html">uart_port</a> *, unsigned char))</td></tr>
+<tr class="memitem:a5cd9b30b6c487406b824924facbeea97" id="r_a5cd9b30b6c487406b824924facbeea97"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5cd9b30b6c487406b824924facbeea97">uart_register_driver</a> (struct <a class="el" href="structuart__driver.html">uart_driver</a> *uart)</td></tr>
 <tr class="memitem:ac57c6b43542e40d9e32a042d9660f710" id="r_ac57c6b43542e40d9e32a042d9660f710"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac57c6b43542e40d9e32a042d9660f710">uart_unregister_driver</a> (struct <a class="el" href="structuart__driver.html">uart_driver</a> *uart)</td></tr>
-<tr class="memitem:a981220b9378a5f35240297c7b38dc9b5" id="r_a981220b9378a5f35240297c7b38dc9b5"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a981220b9378a5f35240297c7b38dc9b5">uart_add_one_port</a> (struct <a class="el" href="structuart__driver.html">uart_driver</a> *reg, struct <a class="el" href="structuart__port.html">uart_port</a> *port)</td></tr>
+<tr class="memitem:a981220b9378a5f35240297c7b38dc9b5" id="r_a981220b9378a5f35240297c7b38dc9b5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a981220b9378a5f35240297c7b38dc9b5">uart_add_one_port</a> (struct <a class="el" href="structuart__driver.html">uart_driver</a> *reg, struct <a class="el" href="structuart__port.html">uart_port</a> *port)</td></tr>
 <tr class="memitem:a923ee85f4396d2a5c367b7da238979ac" id="r_a923ee85f4396d2a5c367b7da238979ac"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a923ee85f4396d2a5c367b7da238979ac">uart_remove_one_port</a> (struct <a class="el" href="structuart__driver.html">uart_driver</a> *reg, struct <a class="el" href="structuart__port.html">uart_port</a> *port)</td></tr>
-<tr class="memitem:a5f1902260f2702552d38a953f3697224" id="r_a5f1902260f2702552d38a953f3697224"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5f1902260f2702552d38a953f3697224">uart_read_port_properties</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *port)</td></tr>
-<tr class="memitem:ae386e8bd053b3b9ba3fd113f27723af6" id="r_ae386e8bd053b3b9ba3fd113f27723af6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae386e8bd053b3b9ba3fd113f27723af6">uart_read_and_validate_port_properties</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *port)</td></tr>
+<tr class="memitem:a5f1902260f2702552d38a953f3697224" id="r_a5f1902260f2702552d38a953f3697224"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5f1902260f2702552d38a953f3697224">uart_read_port_properties</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *port)</td></tr>
+<tr class="memitem:ae386e8bd053b3b9ba3fd113f27723af6" id="r_ae386e8bd053b3b9ba3fd113f27723af6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae386e8bd053b3b9ba3fd113f27723af6">uart_read_and_validate_port_properties</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *port)</td></tr>
 <tr class="memitem:a48bab7585b23b46c3dacbc86cf755de8" id="r_a48bab7585b23b46c3dacbc86cf755de8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a48bab7585b23b46c3dacbc86cf755de8">uart_match_port</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> struct <a class="el" href="structuart__port.html">uart_port</a> *port1, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> struct <a class="el" href="structuart__port.html">uart_port</a> *port2)</td></tr>
-<tr class="memitem:affaf0a73e9eadb9accb5f2c57446d87c" id="r_affaf0a73e9eadb9accb5f2c57446d87c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#affaf0a73e9eadb9accb5f2c57446d87c">uart_suspend_port</a> (struct <a class="el" href="structuart__driver.html">uart_driver</a> *reg, struct <a class="el" href="structuart__port.html">uart_port</a> *port)</td></tr>
-<tr class="memitem:a9610bb132818c053705654dbd11e84ef" id="r_a9610bb132818c053705654dbd11e84ef"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9610bb132818c053705654dbd11e84ef">uart_resume_port</a> (struct <a class="el" href="structuart__driver.html">uart_driver</a> *reg, struct <a class="el" href="structuart__port.html">uart_port</a> *port)</td></tr>
-<tr class="memitem:acc5d58aceee376898f3e62c35d0de68d" id="r_acc5d58aceee376898f3e62c35d0de68d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc5d58aceee376898f3e62c35d0de68d">uart_handle_dcd_change</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *uport, <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> active)</td></tr>
-<tr class="memitem:ab3e1b47cd995e1324984809eb7c5e4f6" id="r_ab3e1b47cd995e1324984809eb7c5e4f6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab3e1b47cd995e1324984809eb7c5e4f6">uart_handle_cts_change</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *uport, <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> active)</td></tr>
-<tr class="memitem:abb34a5b40a984b156b41356c57039aec" id="r_abb34a5b40a984b156b41356c57039aec"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb34a5b40a984b156b41356c57039aec">uart_insert_char</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *port, unsigned int status, unsigned int overrun, <a class="el" href="linux_2kernel_8h.html#a92c50087ca0e64fa93fc59402c55f8ca">u8</a> ch, <a class="el" href="linux_2kernel_8h.html#a92c50087ca0e64fa93fc59402c55f8ca">u8</a> <a class="el" href="bytecode_8h.html#a7847560c748814fd3070e9149a9578bd">flag</a>)</td></tr>
-<tr class="memitem:a331bc0bbf29b33f4e5d1a243a40fa98a" id="r_a331bc0bbf29b33f4e5d1a243a40fa98a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a331bc0bbf29b33f4e5d1a243a40fa98a">uart_xchar_out</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *uport, int <a class="el" href="drm__bridge_8h.html#ad5b30797981ed10bc3571a689a73eeac">offset</a>)</td></tr>
+<tr class="memitem:affaf0a73e9eadb9accb5f2c57446d87c" id="r_affaf0a73e9eadb9accb5f2c57446d87c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#affaf0a73e9eadb9accb5f2c57446d87c">uart_suspend_port</a> (struct <a class="el" href="structuart__driver.html">uart_driver</a> *reg, struct <a class="el" href="structuart__port.html">uart_port</a> *port)</td></tr>
+<tr class="memitem:a9610bb132818c053705654dbd11e84ef" id="r_a9610bb132818c053705654dbd11e84ef"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9610bb132818c053705654dbd11e84ef">uart_resume_port</a> (struct <a class="el" href="structuart__driver.html">uart_driver</a> *reg, struct <a class="el" href="structuart__port.html">uart_port</a> *port)</td></tr>
+<tr class="memitem:acc5d58aceee376898f3e62c35d0de68d" id="r_acc5d58aceee376898f3e62c35d0de68d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc5d58aceee376898f3e62c35d0de68d">uart_handle_dcd_change</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *uport, <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> <a class="el" href="maibradrag_8cpp.html#a03c996f9fcf0e10baeb3e700be0c409a">active</a>)</td></tr>
+<tr class="memitem:ab3e1b47cd995e1324984809eb7c5e4f6" id="r_ab3e1b47cd995e1324984809eb7c5e4f6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab3e1b47cd995e1324984809eb7c5e4f6">uart_handle_cts_change</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *uport, <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> <a class="el" href="maibradrag_8cpp.html#a03c996f9fcf0e10baeb3e700be0c409a">active</a>)</td></tr>
+<tr class="memitem:abb34a5b40a984b156b41356c57039aec" id="r_abb34a5b40a984b156b41356c57039aec"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb34a5b40a984b156b41356c57039aec">uart_insert_char</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *port, unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> status, unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> overrun, <a class="el" href="linux_2kernel_8h.html#a92c50087ca0e64fa93fc59402c55f8ca">u8</a> ch, <a class="el" href="linux_2kernel_8h.html#a92c50087ca0e64fa93fc59402c55f8ca">u8</a> <a class="el" href="bytecode_8h.html#a7847560c748814fd3070e9149a9578bd">flag</a>)</td></tr>
+<tr class="memitem:a331bc0bbf29b33f4e5d1a243a40fa98a" id="r_a331bc0bbf29b33f4e5d1a243a40fa98a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a331bc0bbf29b33f4e5d1a243a40fa98a">uart_xchar_out</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *uport, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="drm__bridge_8h.html#ad5b30797981ed10bc3571a689a73eeac">offset</a>)</td></tr>
 <tr class="memitem:ad89070b0216b73d0103165cdc756963c" id="r_ad89070b0216b73d0103165cdc756963c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad89070b0216b73d0103165cdc756963c">DEFINE_LOCK_GUARD_1</a> (uart_port_lock_check_sysrq_irqsave, struct <a class="el" href="structuart__port.html">uart_port</a>, uart_port_lock_irqsave(_T-&gt;lock, &amp;_T-&gt;<a class="el" href="Drivers_2virtio_8h.html#a04a0bd666e371f3fab92b8d0ef5dbdb0">flags</a>), uart_unlock_and_check_sysrq_irqrestore(_T-&gt;lock, _T-&gt;<a class="el" href="Drivers_2virtio_8h.html#a04a0bd666e371f3fab92b8d0ef5dbdb0">flags</a>), unsigned long <a class="el" href="Drivers_2virtio_8h.html#a04a0bd666e371f3fab92b8d0ef5dbdb0">flags</a>)</td></tr>
-<tr class="memitem:a1b340b77d86d2ee218a1308b0a8fa6d1" id="r_a1b340b77d86d2ee218a1308b0a8fa6d1"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1b340b77d86d2ee218a1308b0a8fa6d1">uart_get_rs485_mode</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *port)</td></tr>
+<tr class="memitem:a1b340b77d86d2ee218a1308b0a8fa6d1" id="r_a1b340b77d86d2ee218a1308b0a8fa6d1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1b340b77d86d2ee218a1308b0a8fa6d1">uart_get_rs485_mode</a> (struct <a class="el" href="structuart__port.html">uart_port</a> *port)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -590,7 +590,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line"><a class="code hl_define" href="#af4342b68356659e677bb1a8013dc1878">OF_EARLYCON_DECLARE</a>(_name, <span class="stringliteral">&quot;&quot;</span>, <a class="code hl_variable" href="audrv_8c.html#aea8e2a19f1f3b20aa70f643b755d1b4a">fn</a>)</div>
-<div class="ttc" id="aaudrv_8c_html_aea8e2a19f1f3b20aa70f643b755d1b4a"><div class="ttname"><a href="audrv_8c.html#aea8e2a19f1f3b20aa70f643b755d1b4a">fn</a></div><div class="ttdeci">void * fn</div><div class="ttdef"><b>Definition</b> audrv.c:980</div></div>
+<div class="ttc" id="aaudrv_8c_html_aea8e2a19f1f3b20aa70f643b755d1b4a"><div class="ttname"><a href="audrv_8c.html#aea8e2a19f1f3b20aa70f643b755d1b4a">fn</a></div><div class="ttdeci">void * fn</div><div class="ttdef"><b>Definition</b> audrv.c:988</div></div>
 <div class="ttc" id="aserial__core_8h_html_af4342b68356659e677bb1a8013dc1878"><div class="ttname"><a href="#af4342b68356659e677bb1a8013dc1878">OF_EARLYCON_DECLARE</a></div><div class="ttdeci">#define OF_EARLYCON_DECLARE(_name, compat, fn)</div><div class="ttdef"><b>Definition</b> serial_core.h:1352</div></div>
 </div><!-- fragment -->
 </div>
@@ -2115,7 +2115,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>count</em></span>, </td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em><a class="el" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -2135,10 +2135,11 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    ({ \</div>
-<div class="line">    <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> __count = (count);                       \</div>
+<div class="line">    <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> __count = (<a class="code hl_variable" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>);                       \</div>
 <div class="line">    __uart_port_tx(port, ch, 0, tx_ready, put_char, tx_done, __count,     \</div>
 <div class="line">            __count--);                       \</div>
 <div class="line">})</div>
+<div class="ttc" id="aProcess_2handctl_2main_8c_html_ad43c3812e6d13e0518d9f8b8f463ffcf"><div class="ttname"><a href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a></div><div class="ttdeci">int count</div><div class="ttdef"><b>Definition</b> main.c:83</div></div>
 </div><!-- fragment --><p>uart_port_tx_limited &ndash; transmit helper for <a class="el" href="structuart__port.html">uart_port</a> with count limiting @port: uart port @ch: variable to store a character to be written to the HW @count: a limit of characters to send @tx_ready: can HW accept more data function @put_char: function to write a character @tx_done: function to call after the loop is done</p>
 <p>This helper transmits characters from the xmit buffer to the hardware using @put_char(). It does so until @count characters are sent and while @tx_ready evaluates to true.</p>
 <p>Returns: the number of characters in the xmit buffer when done.</p>
@@ -2175,7 +2176,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>count</em></span>, </td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em><a class="el" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -2195,7 +2196,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    ({ \</div>
-<div class="line">    <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> __count = (count);                            \</div>
+<div class="line">    <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> __count = (<a class="code hl_variable" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>);                            \</div>
 <div class="line">    __uart_port_tx(port, ch, <a class="code hl_variable" href="Drivers_2virtio_8h.html#a04a0bd666e371f3fab92b8d0ef5dbdb0">flags</a>, tx_ready, put_char, tx_done, __count,          \</div>
 <div class="line">            __count--);                            \</div>
 <div class="line">})</div>
@@ -2786,7 +2787,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef unsigned int <a class="el" href="compiler_8h.html#a0a94220228d52a4743bb8f43501b5e49">__bitwise</a> <a class="el" href="#a449eea6096d4fd83ebd0a47c2f348055">upstat_t</a></td>
+          <td class="memname">typedef unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="compiler_8h.html#a0a94220228d52a4743bb8f43501b5e49">__bitwise</a> <a class="el" href="#a449eea6096d4fd83ebd0a47c2f348055">upstat_t</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -3000,7 +3001,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int of_setup_earlycon </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> of_setup_earlycon </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> struct <a class="el" href="structearlycon__id.html">earlycon_id</a> *</td>          <td class="paramname"><span class="paramname"><em>match</em></span>, </td>
         </tr>
@@ -3026,7 +3027,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int uart_add_one_port </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> uart_add_one_port </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structuart__driver.html">uart_driver</a> *</td>          <td class="paramname"><span class="paramname"><em>reg</em></span>, </td>
         </tr>
@@ -3054,7 +3055,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>index</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>index</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -3080,7 +3081,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">unsigned int</td>          <td class="paramname"><span class="paramname"><em>count</em></span>, </td>
+          <td class="paramtype">unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>count</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -3099,7 +3100,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">unsigned int uart_get_baud_rate </td>
+          <td class="memname">unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> uart_get_baud_rate </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structuart__port.html">uart_port</a> *</td>          <td class="paramname"><span class="paramname"><em>port</em></span>, </td>
         </tr>
@@ -3116,12 +3117,12 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">unsigned int</td>          <td class="paramname"><span class="paramname"><em>min</em></span>, </td>
+          <td class="paramtype">unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>min</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">unsigned int</td>          <td class="paramname"><span class="paramname"><em>max</em></span>&#160;)</td>
+          <td class="paramtype">unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>max</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -3135,14 +3136,14 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">unsigned int uart_get_divisor </td>
+          <td class="memname">unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> uart_get_divisor </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structuart__port.html">uart_port</a> *</td>          <td class="paramname"><span class="paramname"><em>port</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">unsigned int</td>          <td class="paramname"><span class="paramname"><em>baud</em></span>&#160;)</td>
+          <td class="paramtype">unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>baud</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -3156,7 +3157,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int uart_get_rs485_mode </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> uart_get_rs485_mode </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structuart__port.html">uart_port</a> *</td>          <td class="paramname"><span class="paramname"><em>port</em></span></td><td>)</td>
           <td></td>
@@ -3222,12 +3223,12 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">unsigned int</td>          <td class="paramname"><span class="paramname"><em>status</em></span>, </td>
+          <td class="paramtype">unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>status</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">unsigned int</td>          <td class="paramname"><span class="paramname"><em>overrun</em></span>, </td>
+          <td class="paramtype">unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>overrun</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -3272,7 +3273,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int uart_parse_earlycon </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> uart_parse_earlycon </td>
           <td>(</td>
           <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
         </tr>
@@ -3310,22 +3311,22 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>baud</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>baud</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>parity</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>parity</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>flow</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>flow</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -3339,7 +3340,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int uart_read_and_validate_port_properties </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> uart_read_and_validate_port_properties </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structuart__port.html">uart_port</a> *</td>          <td class="paramname"><span class="paramname"><em>port</em></span></td><td>)</td>
           <td></td>
@@ -3356,7 +3357,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int uart_read_port_properties </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> uart_read_port_properties </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structuart__port.html">uart_port</a> *</td>          <td class="paramname"><span class="paramname"><em>port</em></span></td><td>)</td>
           <td></td>
@@ -3373,7 +3374,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int uart_register_driver </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> uart_register_driver </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structuart__driver.html">uart_driver</a> *</td>          <td class="paramname"><span class="paramname"><em>uart</em></span></td><td>)</td>
           <td></td>
@@ -3411,7 +3412,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int uart_resume_port </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> uart_resume_port </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structuart__driver.html">uart_driver</a> *</td>          <td class="paramname"><span class="paramname"><em>reg</em></span>, </td>
         </tr>
@@ -3432,7 +3433,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int uart_set_options </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> uart_set_options </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structuart__port.html">uart_port</a> *</td>          <td class="paramname"><span class="paramname"><em>port</em></span>, </td>
         </tr>
@@ -3444,22 +3445,22 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>baud</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>baud</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>parity</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>parity</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>bits</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>flow</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>flow</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -3473,7 +3474,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int uart_suspend_port </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> uart_suspend_port </td>
           <td>(</td>
           <td class="paramtype">struct <a class="el" href="structuart__driver.html">uart_driver</a> *</td>          <td class="paramname"><span class="paramname"><em>reg</em></span>, </td>
         </tr>
@@ -3518,12 +3519,12 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">unsigned int</td>          <td class="paramname"><span class="paramname"><em>cflag</em></span>, </td>
+          <td class="paramtype">unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>cflag</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">unsigned int</td>          <td class="paramname"><span class="paramname"><em>baud</em></span>&#160;)</td>
+          <td class="paramtype">unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>baud</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -3561,7 +3562,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>offset</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>offset</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">

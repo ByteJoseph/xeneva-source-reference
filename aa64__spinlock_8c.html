@@ -93,25 +93,28 @@ $(function(){initNavTree('aa64__spinlock_8c.html','',''); });
 <div class="contents">
 <div class="textblock"><code>#include &lt;<a class="el" href="Sync_2spinlock_8h_source.html">Sync/spinlock.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="__null_8h_source.html">_null.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="BaseHdr_2Hal_2lowlevel_8h_source.html">Hal/lowlevel.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="kmalloc_8h_source.html">Mm/kmalloc.h</a>&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for aa64_spinlock.c:</div>
 <div class="dyncontent">
 <div class="center"><img src="aa64__spinlock_8c__incl.png" border="0" usemap="#aXenevaOS_2KernelAA64_2Sync_2aa64__spinlock_8c" loading="lazy" alt=""/></div>
 <map name="aXenevaOS_2KernelAA64_2Sync_2aa64__spinlock_8c" id="aXenevaOS_2KernelAA64_2Sync_2aa64__spinlock_8c">
-<area shape="rect" title=" " alt="" coords="122,5,289,50"/>
-<area shape="rect" href="Sync_2spinlock_8h.html" title=" " alt="" coords="144,98,266,126"/>
-<area shape="poly" title=" " alt="" coords="207,48,208,83,203,81,204,53"/>
+<area shape="rect" title=" " alt="" coords="182,5,349,50"/>
+<area shape="rect" href="Sync_2spinlock_8h.html" title=" " alt="" coords="5,98,128,126"/>
+<area shape="poly" title=" " alt="" coords="211,53,113,94,111,89,214,48"/>
 <area shape="rect" href="__null_8h.html" title=" " alt="" coords="290,98,355,126"/>
-<area shape="poly" title=" " alt="" coords="237,48,294,89,289,89,235,53"/>
-<area shape="rect" href="kmalloc_8h.html" title=" " alt="" coords="5,98,120,126"/>
-<area shape="poly" title=" " alt="" coords="166,53,100,92,97,88,169,49"/>
-<area shape="rect" title=" " alt="" coords="50,174,120,201"/>
-<area shape="poly" title=" " alt="" coords="186,126,120,168,118,163,181,127"/>
-<area shape="rect" title=" " alt="" coords="156,174,231,201"/>
-<area shape="poly" title=" " alt="" coords="205,124,200,160,196,157,201,128"/>
-<area shape="poly" title=" " alt="" coords="68,124,79,159,74,159,65,128"/>
-<area shape="poly" title=" " alt="" coords="87,124,159,165,154,167,85,129"/>
+<area shape="poly" title=" " alt="" coords="281,48,307,85,302,85,279,53"/>
+<area shape="rect" href="BaseHdr_2Hal_2lowlevel_8h.html" title=" " alt="" coords="379,98,493,126"/>
+<area shape="poly" title=" " alt="" coords="311,48,397,91,392,91,310,53"/>
+<area shape="rect" href="kmalloc_8h.html" title=" " alt="" coords="152,98,266,126"/>
+<area shape="poly" title=" " alt="" coords="253,49,229,87,225,83,248,52"/>
+<area shape="rect" title=" " alt="" coords="54,174,124,201"/>
+<area shape="poly" title=" " alt="" coords="72,124,83,159,78,159,69,128"/>
+<area shape="rect" title=" " alt="" coords="160,174,235,201"/>
+<area shape="poly" title=" " alt="" coords="91,124,163,165,158,167,89,129"/>
+<area shape="poly" title=" " alt="" coords="190,126,124,168,122,163,185,127"/>
+<area shape="poly" title=" " alt="" coords="209,124,204,160,200,157,205,128"/>
 </map>
 </div>
 </div><table class="memberdecls">
@@ -123,6 +126,8 @@ Functions</h2></td></tr>
 <tr class="memitem:aa8c3ff82a2015ac2a9dad93b786b8b59" id="r_aa8c3ff82a2015ac2a9dad93b786b8b59"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa8c3ff82a2015ac2a9dad93b786b8b59">AuDeleteSpinlock</a> (<a class="el" href="Sync_2spinlock_8h.html#a0e7f62c4bed54709c418c1beb90bead7">Spinlock</a> *lock)</td></tr>
 <tr class="memitem:ad5f3a75dfd09a0487f248c2bd5d2cce9" id="r_ad5f3a75dfd09a0487f248c2bd5d2cce9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad5f3a75dfd09a0487f248c2bd5d2cce9">AuAcquireSpinlock</a> (<a class="el" href="Sync_2spinlock_8h.html#a0e7f62c4bed54709c418c1beb90bead7">Spinlock</a> *lock)</td></tr>
 <tr class="memitem:aa9060481a15049fcb7806ecaaeb45ca9" id="r_aa9060481a15049fcb7806ecaaeb45ca9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa9060481a15049fcb7806ecaaeb45ca9">AuReleaseSpinlock</a> (<a class="el" href="Sync_2spinlock_8h.html#a0e7f62c4bed54709c418c1beb90bead7">Spinlock</a> *lock)</td></tr>
+<tr class="memitem:a9db077f988fb0dcee0e7e214c5397180" id="r_a9db077f988fb0dcee0e7e214c5397180"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9db077f988fb0dcee0e7e214c5397180">AuAcquireSpinlockIrqSave</a> (<a class="el" href="Sync_2spinlock_8h.html#a0e7f62c4bed54709c418c1beb90bead7">Spinlock</a> *lock)</td></tr>
+<tr class="memitem:a744683e1adcc851382ee8561cc669d98" id="r_a744683e1adcc851382ee8561cc669d98"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a744683e1adcc851382ee8561cc669d98">AuReleaseSpinlockIrqRestore</a> (<a class="el" href="Sync_2spinlock_8h.html#a0e7f62c4bed54709c418c1beb90bead7">Spinlock</a> *lock, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> daif)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="ad1a9e59a7023a99e2d489e12a98f09dd" name="ad1a9e59a7023a99e2d489e12a98f09dd"></a>
@@ -200,6 +205,23 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a9db077f988fb0dcee0e7e214c5397180" name="a9db077f988fb0dcee0e7e214c5397180"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9db077f988fb0dcee0e7e214c5397180">&#9670;&#160;</a></span>AuAcquireSpinlockIrqSave()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> AuAcquireSpinlockIrqSave </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="Sync_2spinlock_8h.html#a0e7f62c4bed54709c418c1beb90bead7">Spinlock</a> *</td>          <td class="paramname"><span class="paramname"><em>lock</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a74ce4f5c57aa6acfe46d9f35c59105c9" name="a74ce4f5c57aa6acfe46d9f35c59105c9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a74ce4f5c57aa6acfe46d9f35c59105c9">&#9670;&#160;</a></span>AuCreateSpinlock()</h2>
 
@@ -245,6 +267,27 @@ Functions</h2></td></tr>
           <td>(</td>
           <td class="paramtype"><a class="el" href="Sync_2spinlock_8h.html#a0e7f62c4bed54709c418c1beb90bead7">Spinlock</a> *</td>          <td class="paramname"><span class="paramname"><em>lock</em></span></td><td>)</td>
           <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a744683e1adcc851382ee8561cc669d98" name="a744683e1adcc851382ee8561cc669d98"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a744683e1adcc851382ee8561cc669d98">&#9670;&#160;</a></span>AuReleaseSpinlockIrqRestore()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void AuReleaseSpinlockIrqRestore </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="Sync_2spinlock_8h.html#a0e7f62c4bed54709c418c1beb90bead7">Spinlock</a> *</td>          <td class="paramname"><span class="paramname"><em>lock</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>daif</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">

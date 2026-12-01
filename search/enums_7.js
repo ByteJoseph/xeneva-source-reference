@@ -10,7 +10,8 @@ var searchData=
   ['gaudi_5fdcores_7',['gaudi_dcores',['../habanalabs__accel_8h.html#a18adf094fa45ee737e98f96c619534f0',1,'habanalabs_accel.h']]],
   ['gaudi_5fengine_5fid_8',['gaudi_engine_id',['../habanalabs__accel_8h.html#a44b0d93d1b308dda28de4fb91aecd746',1,'habanalabs_accel.h']]],
   ['gaudi_5fqueue_5fid_9',['gaudi_queue_id',['../habanalabs__accel_8h.html#a5d4f904436d585fd3420365ffa435f58',1,'habanalabs_accel.h']]],
-  ['goya_5fengine_5fid_10',['goya_engine_id',['../habanalabs__accel_8h.html#a3cb8f95663a81c10c75ac53857f130db',1,'habanalabs_accel.h']]],
-  ['goya_5fqueue_5fid_11',['goya_queue_id',['../habanalabs__accel_8h.html#a87fa467bdda54a833790190530c4a0ef',1,'habanalabs_accel.h']]],
-  ['gpiod_5fflags_12',['gpiod_flags',['../consumer_8h.html#a5a2f0423cb129fe0b6acecc3513e1b39',1,'consumer.h']]]
+  ['glyph_5foutline_5fpoint_5ftype_5ft_10',['glyph_outline_point_type_t',['../hb-wasm-api_8h.html#ad8a20855b07a3c239e09cc847b2d32ab',1,'hb-wasm-api.h']]],
+  ['goya_5fengine_5fid_11',['goya_engine_id',['../habanalabs__accel_8h.html#a3cb8f95663a81c10c75ac53857f130db',1,'habanalabs_accel.h']]],
+  ['goya_5fqueue_5fid_12',['goya_queue_id',['../habanalabs__accel_8h.html#a87fa467bdda54a833790190530c4a0ef',1,'habanalabs_accel.h']]],
+  ['gpiod_5fflags_13',['gpiod_flags',['../consumer_8h.html#a5a2f0423cb129fe0b6acecc3513e1b39',1,'consumer.h']]]
 ];

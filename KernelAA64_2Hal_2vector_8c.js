@@ -1,8 +1,11 @@
 var KernelAA64_2Hal_2vector_8c =
 [
+    [ "IRQ_DEFER_WORDS", "KernelAA64_2Hal_2vector_8c.html#a057eaf9a004a01a640675f5fc4e5dde8", null ],
     [ "aa64_restore_context", "KernelAA64_2Hal_2vector_8c.html#a3c2deea38f61964918decee16d7eac4c", null ],
     [ "AA64InitializeVectorTable", "KernelAA64_2Hal_2vector_8c.html#a2de080caea07fb2e9d31213ca49f9c66", null ],
     [ "AuDumpRegisters", "KernelAA64_2Hal_2vector_8c.html#af2ca9426f8f33a4ceb6b2b19b971b80e", null ],
+    [ "AuSyscallFast", "KernelAA64_2Hal_2vector_8c.html#a8cfde14466de3df03abe84ec6f89edc3", null ],
+    [ "AuSyscallHandler", "KernelAA64_2Hal_2vector_8c.html#a9543e2b9ca519439120a1eadbe4b359f", null ],
     [ "fault_el1_handler", "KernelAA64_2Hal_2vector_8c.html#a50bcad00a60fbfc4c0a2e9e38f0d0e20", null ],
     [ "irq_el1_handler", "KernelAA64_2Hal_2vector_8c.html#aef542c61529d2c5f53692dae311071c2", null ],
     [ "read_sp", "KernelAA64_2Hal_2vector_8c.html#aed75629c4a2d6293f29dbf7ee3ae29c1", null ],

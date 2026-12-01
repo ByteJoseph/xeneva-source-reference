@@ -96,10 +96,10 @@ $(function(){initNavTree('linux_2kernel_8h_source.html','',''); });
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#define __LINUX_KERNEL_H__</span></div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
 <div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;stdint.h&gt;</span></div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;<a class="code" href="aa64cpu_8h.html">Hal/AA64/aa64cpu.h</a>&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;<a class="code" href="cpu_8h.html">Hal/cpu.h</a>&gt;</span></div>
 <div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;<a class="code" href="kmalloc_8h.html">Mm/kmalloc.h</a>&gt;</span></div>
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;<a class="code" href="__null_8h.html">_null.h</a>&gt;</span></div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;<a class="code" href="aa64lowlevel_8h.html">Hal/AA64/aa64lowlevel.h</a>&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;<a class="code" href="BaseHdr_2Hal_2lowlevel_8h.html">Hal/lowlevel.h</a>&gt;</span></div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;<a class="code" href="build__bug_8h.html">linux/build_bug.h</a>&gt;</span></div>
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
 <div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="linux_2kernel_8h.html#a92c50087ca0e64fa93fc59402c55f8ca">   14</a></span><span class="keyword">typedef</span> <a class="code hl_typedef" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> <a class="code hl_typedef" href="linux_2kernel_8h.html#a92c50087ca0e64fa93fc59402c55f8ca">u8</a>;</div>
@@ -851,14 +851,14 @@ $(function(){initNavTree('linux_2kernel_8h_source.html','',''); });
 <div class="line"><a id="l00750" name="l00750"></a><span class="lineno">  750</span><span class="comment"> * mainline: include/linux/string.h -&gt; lib/string.c; see the note above this</span></div>
 <div class="line"><a id="l00751" name="l00751"></a><span class="lineno">  751</span><span class="comment"> * block for why the definition sits in this file instead.</span></div>
 <div class="line"><a id="l00752" name="l00752"></a><span class="lineno">  752</span><span class="comment"> */</span></div>
-<div class="line"><a id="l00753" name="l00753"></a><span class="lineno">  753</span><span class="keyword">static</span> <span class="keyword">inline</span> <span class="keywordtype">long</span> sized_strscpy(<span class="keywordtype">char</span>* dst, <span class="keyword">const</span> <span class="keywordtype">char</span>* src, <span class="keywordtype">size_t</span> count)</div>
+<div class="line"><a id="l00753" name="l00753"></a><span class="lineno">  753</span><span class="keyword">static</span> <span class="keyword">inline</span> <span class="keywordtype">long</span> sized_strscpy(<span class="keywordtype">char</span>* dst, <span class="keyword">const</span> <span class="keywordtype">char</span>* src, <span class="keywordtype">size_t</span> <a class="code hl_variable" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>)</div>
 <div class="line"><a id="l00754" name="l00754"></a><span class="lineno">  754</span>{</div>
 <div class="line"><a id="l00755" name="l00755"></a><span class="lineno">  755</span>    <span class="keywordtype">size_t</span> i;</div>
 <div class="line"><a id="l00756" name="l00756"></a><span class="lineno">  756</span> </div>
-<div class="line"><a id="l00757" name="l00757"></a><span class="lineno">  757</span>    <span class="keywordflow">if</span> (count == 0)</div>
+<div class="line"><a id="l00757" name="l00757"></a><span class="lineno">  757</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a> == 0)</div>
 <div class="line"><a id="l00758" name="l00758"></a><span class="lineno">  758</span>        <span class="keywordflow">return</span> -<a class="code hl_define" href="linux_2kernel_8h.html#aba8481985c201ff726f349d7f2d09895">E2BIG</a>;</div>
 <div class="line"><a id="l00759" name="l00759"></a><span class="lineno">  759</span> </div>
-<div class="line"><a id="l00760" name="l00760"></a><span class="lineno">  760</span>    <span class="keywordflow">for</span> (i = 0; i + 1 &lt; count &amp;&amp; src[i]; i++)</div>
+<div class="line"><a id="l00760" name="l00760"></a><span class="lineno">  760</span>    <span class="keywordflow">for</span> (i = 0; i + 1 &lt; <a class="code hl_variable" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a> &amp;&amp; src[i]; i++)</div>
 <div class="line"><a id="l00761" name="l00761"></a><span class="lineno">  761</span>        dst[i] = src[i];</div>
 <div class="line"><a id="l00762" name="l00762"></a><span class="lineno">  762</span> </div>
 <div class="line"><a id="l00763" name="l00763"></a><span class="lineno">  763</span>    <span class="keywordflow">if</span> (src[i])</div>
@@ -919,6 +919,7 @@ $(function(){initNavTree('linux_2kernel_8h_source.html','',''); });
 <div class="line"><a id="l00818" name="l00818"></a><span class="lineno"><a class="line" href="linux_2kernel_8h.html#adb47fce5a27012b8c1ef7fd7895fe504">  818</a></span><span class="preprocessor">#define strscpy(dst, src, ...)      __strscpy_args(__VA_ARGS__)(dst, src, __VA_ARGS__)</span></div>
 <div class="line"><a id="l00819" name="l00819"></a><span class="lineno">  819</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00820" name="l00820"></a><span class="lineno">  820</span> </div>
+<div class="ttc" id="aBaseHdr_2Hal_2lowlevel_8h_html"><div class="ttname"><a href="BaseHdr_2Hal_2lowlevel_8h.html">lowlevel.h</a></div></div>
 <div class="ttc" id="aBaseHdr_2linux_2bitmap_8h_html"><div class="ttname"><a href="BaseHdr_2linux_2bitmap_8h.html">bitmap.h</a></div></div>
 <div class="ttc" id="aBaseHdr_2linux_2list_8h_html"><div class="ttname"><a href="BaseHdr_2linux_2list_8h.html">list.h</a></div></div>
 <div class="ttc" id="aBaseHdr_2linux_2math_8h_html"><div class="ttname"><a href="BaseHdr_2linux_2math_8h.html">math.h</a></div></div>
@@ -926,9 +927,8 @@ $(function(){initNavTree('linux_2kernel_8h_source.html','',''); });
 <div class="ttc" id="aBaseHdr_2stdint_8h_html_a728e973c799f206f0151c8a3bd1e5699"><div class="ttname"><a href="BaseHdr_2stdint_8h.html#a728e973c799f206f0151c8a3bd1e5699">uintptr_t</a></div><div class="ttdeci">unsigned int uintptr_t</div><div class="ttdef"><b>Definition</b> stdint.h:94</div></div>
 <div class="ttc" id="aProcess_2NetSurf_2main_8cpp_html_a81e02a278aaeae99b5dbef355ee6dd2f"><div class="ttname"><a href="Process_2NetSurf_2main_8cpp.html#a81e02a278aaeae99b5dbef355ee6dd2f">a</a></div><div class="ttdeci">size_t a</div><div class="ttdef"><b>Definition</b> main.cpp:156</div></div>
 <div class="ttc" id="aProcess_2NetSurf_2main_8cpp_html_a9dc54a811b75d3d05d3deff10980ca7e"><div class="ttname"><a href="Process_2NetSurf_2main_8cpp.html#a9dc54a811b75d3d05d3deff10980ca7e">b</a></div><div class="ttdeci">size_t b</div><div class="ttdef"><b>Definition</b> main.cpp:156</div></div>
+<div class="ttc" id="aProcess_2handctl_2main_8c_html_ad43c3812e6d13e0518d9f8b8f463ffcf"><div class="ttname"><a href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a></div><div class="ttdeci">int count</div><div class="ttdef"><b>Definition</b> main.c:83</div></div>
 <div class="ttc" id="a__null_8h_html"><div class="ttname"><a href="__null_8h.html">_null.h</a></div></div>
-<div class="ttc" id="aaa64cpu_8h_html"><div class="ttname"><a href="aa64cpu_8h.html">aa64cpu.h</a></div></div>
-<div class="ttc" id="aaa64lowlevel_8h_html"><div class="ttname"><a href="aa64lowlevel_8h.html">aa64lowlevel.h</a></div></div>
 <div class="ttc" id="aaa64lowlevel_8h_html_a0d05cc095653b14764cd153fe21887c5"><div class="ttname"><a href="aa64lowlevel_8h.html#a0d05cc095653b14764cd153fe21887c5">get_cntpct_el0</a></div><div class="ttdeci">AU_EXTERN AU_EXPORT uint64_t get_cntpct_el0()</div></div>
 <div class="ttc" id="aaa64lowlevel_8h_html_ab5910fed70441916f9607fc6bdcfc15a"><div class="ttname"><a href="aa64lowlevel_8h.html#ab5910fed70441916f9607fc6bdcfc15a">get_cntfrq_el0</a></div><div class="ttdeci">AU_EXTERN AU_EXPORT uint64_t get_cntfrq_el0()</div></div>
 <div class="ttc" id="aacefiex_8h_html_a32f2e37ee053cf2ce8ca28d1f74630e5"><div class="ttname"><a href="acefiex_8h.html#a32f2e37ee053cf2ce8ca28d1f74630e5">int32_t</a></div><div class="ttdeci">int int32_t</div><div class="ttdef"><b>Definition</b> acefiex.h:160</div></div>
@@ -942,6 +942,7 @@ $(function(){initNavTree('linux_2kernel_8h_source.html','',''); });
 <div class="ttc" id="abuild__bug_8h_html"><div class="ttname"><a href="build__bug_8h.html">build_bug.h</a></div></div>
 <div class="ttc" id="ach9_8h_html"><div class="ttname"><a href="ch9_8h.html">ch9.h</a></div></div>
 <div class="ttc" id="acompiler_8h_html"><div class="ttname"><a href="compiler_8h.html">compiler.h</a></div></div>
+<div class="ttc" id="acpu_8h_html"><div class="ttname"><a href="cpu_8h.html">cpu.h</a></div></div>
 <div class="ttc" id="adrm_2drm_8h_html_a09b5294c079d104bb9e372deb40ef0bc"><div class="ttname"><a href="drm_2drm_8h.html#a09b5294c079d104bb9e372deb40ef0bc">__s8</a></div><div class="ttdeci">int8_t __s8</div><div class="ttdef"><b>Definition</b> drm.h:37</div></div>
 <div class="ttc" id="adrm_2drm_8h_html_a375730bf3d49b04b76cd45693a00e5d5"><div class="ttname"><a href="drm_2drm_8h.html#a375730bf3d49b04b76cd45693a00e5d5">__s32</a></div><div class="ttdeci">int32_t __s32</div><div class="ttdef"><b>Definition</b> drm.h:41</div></div>
 <div class="ttc" id="adrm_2drm_8h_html_a3acae9310e2c2e411e800a8a369171c6"><div class="ttname"><a href="drm_2drm_8h.html#a3acae9310e2c2e411e800a8a369171c6">__u32</a></div><div class="ttdeci">uint32_t __u32</div><div class="ttdef"><b>Definition</b> drm.h:42</div></div>

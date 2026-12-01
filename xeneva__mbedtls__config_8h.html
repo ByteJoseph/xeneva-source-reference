@@ -674,8 +674,8 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Enable the memory allocation layer.</p>
-<p>By default Mbed TLS uses the system-provided <a class="el" href="stdlib_8h.html#a9b24d5b3c4fe645dbf55be0a8b928c1a">calloc()</a> and <a class="el" href="quickjs_8c.html#a9d4b5df3530d1bc733070a4669ba6ebc">free()</a>. This allows different allocators (self-implemented or provided) to be provided to the platform abstraction layer.</p>
-<p>Enabling <a class="el" href="#ae58dba1b4a4c30f8c4d2f0e6080351af">MBEDTLS_PLATFORM_MEMORY</a> without the MBEDTLS_PLATFORM_{FREE,CALLOC}_MACROs will provide "mbedtls_platform_set_calloc_free()" allowing you to set an alternative <a class="el" href="stdlib_8h.html#a9b24d5b3c4fe645dbf55be0a8b928c1a">calloc()</a> and <a class="el" href="quickjs_8c.html#a9d4b5df3530d1bc733070a4669ba6ebc">free()</a> function pointer at runtime.</p>
+<p>By default Mbed TLS uses the system-provided <a class="el" href="Libs_2XEClib_2includes_2stdlib_8h.html#a9b24d5b3c4fe645dbf55be0a8b928c1a">calloc()</a> and <a class="el" href="quickjs_8c.html#a9d4b5df3530d1bc733070a4669ba6ebc">free()</a>. This allows different allocators (self-implemented or provided) to be provided to the platform abstraction layer.</p>
+<p>Enabling <a class="el" href="#ae58dba1b4a4c30f8c4d2f0e6080351af">MBEDTLS_PLATFORM_MEMORY</a> without the MBEDTLS_PLATFORM_{FREE,CALLOC}_MACROs will provide "mbedtls_platform_set_calloc_free()" allowing you to set an alternative <a class="el" href="Libs_2XEClib_2includes_2stdlib_8h.html#a9b24d5b3c4fe645dbf55be0a8b928c1a">calloc()</a> and <a class="el" href="quickjs_8c.html#a9d4b5df3530d1bc733070a4669ba6ebc">free()</a> function pointer at runtime.</p>
 <p>Enabling <a class="el" href="#ae58dba1b4a4c30f8c4d2f0e6080351af">MBEDTLS_PLATFORM_MEMORY</a> and specifying MBEDTLS_PLATFORM_{CALLOC,FREE}_MACROs will allow you to specify the alternate function at compile time.</p>
 <p>An overview of how the value of mbedtls_calloc is determined:</p>
 <ul>

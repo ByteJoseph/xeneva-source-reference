@@ -11,7 +11,7 @@ var postbox_8c =
     [ "PostBoxCreate", "postbox_8c.html#a142d36188cbbae11ecb6c0da656bb2a3", null ],
     [ "PostBoxDestroy", "postbox_8c.html#aacfcdde938bd8c0d9158d6e55afc1037", null ],
     [ "PostBoxDestroyByID", "postbox_8c.html#a225984811baa705f2ba384ec57cfd03b", null ],
-    [ "PostBoxGetEvent", "postbox_8c.html#a1590812031b60654625d02d940296de6", null ],
+    [ "PostBoxGetEvent", "postbox_8c.html#a430c176bef4f14f6f1ece6d5162d36a1", null ],
     [ "PostBoxIOControl", "postbox_8c.html#a335239715ced641b831b264326fadac8", null ],
     [ "PostBoxPutEvent", "postbox_8c.html#a96c77b2b5df235431472fd56b822ce20", null ],
     [ "PostBoxRetreat", "postbox_8c.html#aff8b2b8d078f0bb3a0baa3ba3f1f839c", null ],

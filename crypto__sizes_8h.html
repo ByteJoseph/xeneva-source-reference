@@ -257,7 +257,7 @@ Macros</h2></td></tr>
 <tr class="memitem:af2edfe992db358f8eefd4bc82d069592" id="r_af2edfe992db358f8eefd4bc82d069592"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af2edfe992db358f8eefd4bc82d069592">PSA_BITS_TO_BYTES</a>(bits)</td></tr>
 <tr class="memitem:a997f71feb68cca794f7ed676600e06db" id="r_a997f71feb68cca794f7ed676600e06db"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a997f71feb68cca794f7ed676600e06db">PSA_BYTES_TO_BITS</a>(bytes)</td></tr>
 <tr class="memitem:afbf0c86bb3652ab37c04b43c98659873" id="r_afbf0c86bb3652ab37c04b43c98659873"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afbf0c86bb3652ab37c04b43c98659873">PSA_MAX_OF_THREE</a>(<a class="el" href="Process_2NetSurf_2main_8cpp.html#a81e02a278aaeae99b5dbef355ee6dd2f">a</a>,  <a class="el" href="Process_2NetSurf_2main_8cpp.html#a9dc54a811b75d3d05d3deff10980ca7e">b</a>,  c)</td></tr>
-<tr class="memitem:a0d9fea0449db3d4ddfe5942e739027a3" id="r_a0d9fea0449db3d4ddfe5942e739027a3"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0d9fea0449db3d4ddfe5942e739027a3">PSA_ROUND_UP_TO_MULTIPLE</a>(block_size,  length)</td></tr>
+<tr class="memitem:a0d9fea0449db3d4ddfe5942e739027a3" id="r_a0d9fea0449db3d4ddfe5942e739027a3"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0d9fea0449db3d4ddfe5942e739027a3">PSA_ROUND_UP_TO_MULTIPLE</a>(block_size,  <a class="el" href="riscv_8c.html#ac94dc16b22556ba5fa815655f27442da">length</a>)</td></tr>
 <tr class="memitem:ae0c23128dc05e9680d2c4c1b292bcc77" id="r_ae0c23128dc05e9680d2c4c1b292bcc77"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0c23128dc05e9680d2c4c1b292bcc77">PSA_HASH_LENGTH</a>(alg)</td></tr>
 <tr class="memitem:ab650de09f5b291b6dedaf15c346a2cfe" id="r_ab650de09f5b291b6dedaf15c346a2cfe"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab650de09f5b291b6dedaf15c346a2cfe">PSA_HASH_BLOCK_LENGTH</a>(alg)</td></tr>
 <tr class="memitem:a123539632874601194b1d86a398e14ff" id="r_a123539632874601194b1d86a398e14ff"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a123539632874601194b1d86a398e14ff">PSA_HMAC_MAX_HASH_BLOCK_SIZE</a>&#160;&#160;&#160;64u</td></tr>
@@ -822,7 +822,7 @@ Macros</h2></td></tr>
 <div class="ttc" id="acrypto__sizes_8h_html_aec0bcba60e7514b83f967b171d494ed3"><div class="ttname"><a href="#aec0bcba60e7514b83f967b171d494ed3">PSA_RSA_MINIMUM_PADDING_SIZE</a></div><div class="ttdeci">#define PSA_RSA_MINIMUM_PADDING_SIZE(alg)</div><div class="ttdef"><b>Definition</b> crypto_sizes.h:605</div></div>
 <div class="ttc" id="agroup__crypto__types_html_ga0e1d8f241228e49c9cadadfb4579ef1a"><div class="ttname"><a href="group__crypto__types.html#ga0e1d8f241228e49c9cadadfb4579ef1a">PSA_KEY_TYPE_IS_RSA</a></div><div class="ttdeci">#define PSA_KEY_TYPE_IS_RSA(type)</div><div class="ttdef"><b>Definition</b> crypto_values.h:544</div></div>
 </div><!-- fragment --><p>Sufficient output buffer size for <a class="el" href="group__asymmetric.html#ga4f968756f6b22aab362b598b202d83d7" title="Decrypt a short message with a private key.">psa_asymmetric_decrypt()</a>.</p>
-<p>This macro returns a sufficient buffer size for a plaintext produced using a key of the specified type and size, with the specified algorithm. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that the actual size of the plaintext may be smaller, depending on the algorithm.</p>
+<p>This macro returns a sufficient buffer size for a plaintext produced using a key of the specified type and size, with the specified algorithm. Note that the actual size of the plaintext may be smaller, depending on the algorithm.</p>
 <dl class="section warning"><dt>Warning</dt><dd>This function may call its arguments multiple times or zero times, so you should not pass arguments that contain side effects.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -880,7 +880,7 @@ Macros</h2></td></tr>
 <div class="line">     0u)</div>
 <div class="ttc" id="acrypto__sizes_8h_html_af2edfe992db358f8eefd4bc82d069592"><div class="ttname"><a href="#af2edfe992db358f8eefd4bc82d069592">PSA_BITS_TO_BYTES</a></div><div class="ttdeci">#define PSA_BITS_TO_BYTES(bits)</div><div class="ttdef"><b>Definition</b> crypto_sizes.h:40</div></div>
 </div><!-- fragment --><p>Sufficient output buffer size for <a class="el" href="group__asymmetric.html#gaa17f61e4ddafd1823d2c834b3706c290" title="Encrypt a short message with a public key.">psa_asymmetric_encrypt()</a>.</p>
-<p>This macro returns a sufficient buffer size for a ciphertext produced using a key of the specified type and size, with the specified algorithm. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that the actual size of the ciphertext may be smaller, depending on the algorithm.</p>
+<p>This macro returns a sufficient buffer size for a ciphertext produced using a key of the specified type and size, with the specified algorithm. Note that the actual size of the ciphertext may be smaller, depending on the algorithm.</p>
 <dl class="section warning"><dt>Warning</dt><dd>This function may call its arguments multiple times or zero times, so you should not pass arguments that contain side effects.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -1230,7 +1230,7 @@ Macros</h2></td></tr>
 </div><div class="memdoc">
 <p>Maximum key length for ciphers.</p>
 <p>Since there is no additional PSA_WANT_xxx symbol to specifiy the size of the key once a cipher is enabled (as it happens for asymmetric keys for example), the maximum key length is taken into account for each cipher. The resulting value will be the maximum cipher's key length given depending on which ciphers are enabled.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a>: max value for AES used below would be doubled if XTS were enabled, but this mode is currently not supported in Mbed TLS implementation of PSA APIs. </p>
+<p>Note: max value for AES used below would be doubled if XTS were enabled, but this mode is currently not supported in Mbed TLS implementation of PSA APIs. </p>
 
 </div>
 </div>
@@ -1389,10 +1389,10 @@ Macros</h2></td></tr>
 <div class="line"><span class="keywordtype">size_t</span> key_bits = psa_get_key_bits(&amp;attributes);</div>
 <div class="line"><span class="keywordtype">size_t</span> buffer_size = <a class="code hl_define" href="#a2e3ff71b9f4e639c03c9e55c7774dc51">PSA_EXPORT_KEY_OUTPUT_SIZE</a>(key_type, key_bits);</div>
 <div class="line"><a class="code hl_function" href="group__attributes.html#ga382b7f11fc6d706645cefea22c3bd458">psa_reset_key_attributes</a>(&amp;attributes);</div>
-<div class="line"><a class="code hl_typedef" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *buffer = <a class="code hl_define" href="quickjs_8c.html#a6bb12c9cae32ecd32a4584a86c4c6c99">malloc</a>(buffer_size);</div>
-<div class="line"><span class="keywordflow">if</span> (buffer == <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) handle_error(...);</div>
+<div class="line"><a class="code hl_typedef" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *<a class="code hl_variable" href="hb-wasm-api_8h.html#a38acb51b2a63fccbafac9c0afca0c1b9">buffer</a> = <a class="code hl_define" href="quickjs_8c.html#a6bb12c9cae32ecd32a4584a86c4c6c99">malloc</a>(buffer_size);</div>
+<div class="line"><span class="keywordflow">if</span> (<a class="code hl_variable" href="hb-wasm-api_8h.html#a38acb51b2a63fccbafac9c0afca0c1b9">buffer</a> == <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) handle_error(...);</div>
 <div class="line"><span class="keywordtype">size_t</span> buffer_length;</div>
-<div class="line">status = <a class="code hl_function" href="group__import__export.html#ga668e35be8d2852ad3feeef74ac6f75bf">psa_export_key</a>(key, buffer, buffer_size, &amp;buffer_length);</div>
+<div class="line">status = <a class="code hl_function" href="group__import__export.html#ga668e35be8d2852ad3feeef74ac6f75bf">psa_export_key</a>(key, <a class="code hl_variable" href="hb-wasm-api_8h.html#a38acb51b2a63fccbafac9c0afca0c1b9">buffer</a>, buffer_size, &amp;buffer_length);</div>
 <div class="line"><span class="keywordflow">if</span> (status != <a class="code hl_define" href="group__error.html#ga4cc859e2c66ca381c7418db3527a65e1">PSA_SUCCESS</a>) handle_error(...);</div>
 <div class="ttc" id="aacefiex_8h_html_aba7bc1797add20fe3efdf37ced1182c5"><div class="ttname"><a href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></div><div class="ttdeci">unsigned char uint8_t</div><div class="ttdef"><b>Definition</b> acefiex.h:161</div></div>
 <div class="ttc" id="aactypes_8h_html_a070d2ce7b6bb7e5c05602aa8c308d0c4"><div class="ttname"><a href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a></div><div class="ttdeci">#define NULL</div><div class="ttdef"><b>Definition</b> actypes.h:561</div></div>
@@ -1405,6 +1405,7 @@ Macros</h2></td></tr>
 <div class="ttc" id="agroup__error_html_ga05676e70ba5c6a7565aff3c36677c1f9"><div class="ttname"><a href="group__error.html#ga05676e70ba5c6a7565aff3c36677c1f9">psa_status_t</a></div><div class="ttdeci">int32_t psa_status_t</div><div class="ttdoc">Function return status.</div><div class="ttdef"><b>Definition</b> crypto_types.h:59</div></div>
 <div class="ttc" id="agroup__error_html_ga4cc859e2c66ca381c7418db3527a65e1"><div class="ttname"><a href="group__error.html#ga4cc859e2c66ca381c7418db3527a65e1">PSA_SUCCESS</a></div><div class="ttdeci">#define PSA_SUCCESS</div><div class="ttdef"><b>Definition</b> crypto_values.h:57</div></div>
 <div class="ttc" id="agroup__import__export_html_ga668e35be8d2852ad3feeef74ac6f75bf"><div class="ttname"><a href="group__import__export.html#ga668e35be8d2852ad3feeef74ac6f75bf">psa_export_key</a></div><div class="ttdeci">psa_status_t psa_export_key(mbedtls_svc_key_id_t key, uint8_t *data, size_t data_size, size_t *data_length)</div><div class="ttdoc">Export a key in binary format.</div></div>
+<div class="ttc" id="ahb-wasm-api_8h_html_a38acb51b2a63fccbafac9c0afca0c1b9"><div class="ttname"><a href="hb-wasm-api_8h.html#a38acb51b2a63fccbafac9c0afca0c1b9">buffer</a></div><div class="ttdeci">buffer</div><div class="ttdef"><b>Definition</b> hb-wasm-api.h:157</div></div>
 <div class="ttc" id="aquickjs_8c_html_a6bb12c9cae32ecd32a4584a86c4c6c99"><div class="ttname"><a href="quickjs_8c.html#a6bb12c9cae32ecd32a4584a86c4c6c99">malloc</a></div><div class="ttdeci">#define malloc(s)</div><div class="ttdef"><b>Definition</b> quickjs.c:2290</div></div>
 </div><!-- fragment --><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -1503,10 +1504,10 @@ Macros</h2></td></tr>
 <div class="line"><span class="keywordtype">size_t</span> key_bits = psa_get_key_bits(&amp;attributes);</div>
 <div class="line"><span class="keywordtype">size_t</span> buffer_size = <a class="code hl_define" href="#adf475af5fd8eae67bc9cf524d38209f2">PSA_EXPORT_PUBLIC_KEY_OUTPUT_SIZE</a>(key_type, key_bits);</div>
 <div class="line"><a class="code hl_function" href="group__attributes.html#ga382b7f11fc6d706645cefea22c3bd458">psa_reset_key_attributes</a>(&amp;attributes);</div>
-<div class="line"><a class="code hl_typedef" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *buffer = <a class="code hl_define" href="quickjs_8c.html#a6bb12c9cae32ecd32a4584a86c4c6c99">malloc</a>(buffer_size);</div>
-<div class="line"><span class="keywordflow">if</span> (buffer == <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) handle_error(...);</div>
+<div class="line"><a class="code hl_typedef" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *<a class="code hl_variable" href="hb-wasm-api_8h.html#a38acb51b2a63fccbafac9c0afca0c1b9">buffer</a> = <a class="code hl_define" href="quickjs_8c.html#a6bb12c9cae32ecd32a4584a86c4c6c99">malloc</a>(buffer_size);</div>
+<div class="line"><span class="keywordflow">if</span> (<a class="code hl_variable" href="hb-wasm-api_8h.html#a38acb51b2a63fccbafac9c0afca0c1b9">buffer</a> == <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) handle_error(...);</div>
 <div class="line"><span class="keywordtype">size_t</span> buffer_length;</div>
-<div class="line">status = <a class="code hl_function" href="group__import__export.html#gaf22ae73312217aaede2ea02cdebb6062">psa_export_public_key</a>(key, buffer, buffer_size, &amp;buffer_length);</div>
+<div class="line">status = <a class="code hl_function" href="group__import__export.html#gaf22ae73312217aaede2ea02cdebb6062">psa_export_public_key</a>(key, <a class="code hl_variable" href="hb-wasm-api_8h.html#a38acb51b2a63fccbafac9c0afca0c1b9">buffer</a>, buffer_size, &amp;buffer_length);</div>
 <div class="line"><span class="keywordflow">if</span> (status != <a class="code hl_define" href="group__error.html#ga4cc859e2c66ca381c7418db3527a65e1">PSA_SUCCESS</a>) handle_error(...);</div>
 <div class="ttc" id="acrypto__sizes_8h_html_adf475af5fd8eae67bc9cf524d38209f2"><div class="ttname"><a href="#adf475af5fd8eae67bc9cf524d38209f2">PSA_EXPORT_PUBLIC_KEY_OUTPUT_SIZE</a></div><div class="ttdeci">#define PSA_EXPORT_PUBLIC_KEY_OUTPUT_SIZE(key_type, key_bits)</div><div class="ttdef"><b>Definition</b> crypto_sizes.h:970</div></div>
 <div class="ttc" id="agroup__import__export_html_gaf22ae73312217aaede2ea02cdebb6062"><div class="ttname"><a href="group__import__export.html#gaf22ae73312217aaede2ea02cdebb6062">psa_export_public_key</a></div><div class="ttdeci">psa_status_t psa_export_public_key(mbedtls_svc_key_id_t key, uint8_t *data, size_t data_size, size_t *data_length)</div><div class="ttdoc">Export a public key or the public part of a key pair in binary format.</div></div>
@@ -1976,11 +1977,12 @@ Unspecified if the key parameters are not consistent with the algorithm. </dd></
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>length</em></span>&#160;)</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em><a class="el" href="riscv_8c.html#ac94dc16b22556ba5fa815655f27442da">length</a></em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">    (((length) + (block_size) - 1) / (block_size) * (block_size))</div>
+<b>Value:</b><div class="fragment"><div class="line">    (((<a class="code hl_variable" href="riscv_8c.html#ac94dc16b22556ba5fa815655f27442da">length</a>) + (block_size) - 1) / (block_size) * (block_size))</div>
+<div class="ttc" id="ariscv_8c_html_ac94dc16b22556ba5fa815655f27442da"><div class="ttname"><a href="riscv_8c.html#ac94dc16b22556ba5fa815655f27442da">length</a></div><div class="ttdeci">unsigned length</div><div class="ttdef"><b>Definition</b> riscv.c:13</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -2034,7 +2036,7 @@ Unspecified if the key parameters are not consistent with the algorithm. </dd></
 <div class="line">     ((void) alg, 0u))</div>
 <div class="ttc" id="acrypto__sizes_8h_html_a10c472a35f04051add6b20cc228ffc11"><div class="ttname"><a href="#a10c472a35f04051add6b20cc228ffc11">PSA_ECDSA_SIGNATURE_SIZE</a></div><div class="ttdeci">#define PSA_ECDSA_SIGNATURE_SIZE(curve_bits)</div><div class="ttdoc">ECDSA signature size for a given curve bit size.</div><div class="ttdef"><b>Definition</b> crypto_sizes.h:618</div></div>
 </div><!-- fragment --><p>Sufficient signature buffer size for <a class="el" href="group__asymmetric.html#ga785e746a31a7b2a35ae5175c5ace3c5c" title="Sign a hash or short message with a private key.">psa_sign_hash()</a>.</p>
-<p>This macro returns a sufficient buffer size for a signature using a key of the specified type and size, with the specified algorithm. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that the actual size of the signature may be smaller (some algorithms produce a variable-size signature).</p>
+<p>This macro returns a sufficient buffer size for a signature using a key of the specified type and size, with the specified algorithm. Note that the actual size of the signature may be smaller (some algorithms produce a variable-size signature).</p>
 <dl class="section warning"><dt>Warning</dt><dd>This function may call its arguments multiple times or zero times, so you should not pass arguments that contain side effects.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">

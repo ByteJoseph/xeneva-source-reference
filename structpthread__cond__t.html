@@ -92,24 +92,62 @@ $(function(){initNavTree('structpthread__cond__t.html','','structpthread__cond__
 </div><!--header-->
 <div class="contents">
 
-<p><code>#include &lt;<a class="el" href="Ports_2quickjs_2port_2pthread_8h_source.html">pthread.h</a>&gt;</code></p>
+<p><code>#include &lt;<a class="el" href="pthread_8h_source.html">pthread.h</a>&gt;</code></p>
+<div class="dynheader">
+Collaboration diagram for pthread_cond_t:</div>
+<div class="dyncontent">
+<div class="center"><img src="structpthread__cond__t__coll__graph.png" border="0" usemap="#apthread__cond__t_coll__map" loading="lazy" alt="Collaboration graph"/></div>
+<map name="apthread__cond__t_coll__map" id="apthread__cond__t_coll__map">
+<area shape="rect" title=" " alt="" coords="23,128,145,156"/>
+<area shape="rect" href="structpthread__cond__waiter.html" title=" " alt="" coords="5,5,163,33"/>
+<area shape="poly" title=" " alt="" coords="86,47,87,128,81,127,82,50"/>
+<area shape="poly" title=" " alt="" coords="178,9,189,19,181,29,164,32,162,28,179,24,184,19,178,14"/>
+</map>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a40505ac45416a085ad3fa2c86bc6249a" id="r_a40505ac45416a085ad3fa2c86bc6249a"><td class="memItemLeft" align="right" valign="top">unsigned long long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a40505ac45416a085ad3fa2c86bc6249a">opaque</a></td></tr>
+<tr class="memitem:ad7198581c53334f58d054601e0e9fe48" id="r_ad7198581c53334f58d054601e0e9fe48"><td class="memItemLeft" align="right" valign="top">volatile <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad7198581c53334f58d054601e0e9fe48">lock</a></td></tr>
+<tr class="memitem:ad6be393208bfc393e3daae480f932e53" id="r_ad6be393208bfc393e3daae480f932e53"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structpthread__cond__waiter.html">pthread_cond_waiter</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad6be393208bfc393e3daae480f932e53">head</a></td></tr>
+<tr class="memitem:a88ad2b10f6bb5f26714fca64259a42f3" id="r_a88ad2b10f6bb5f26714fca64259a42f3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structpthread__cond__waiter.html">pthread_cond_waiter</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a88ad2b10f6bb5f26714fca64259a42f3">tail</a></td></tr>
 </table>
-<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>pthread.h shim for the QuickJS port on XenevaOS.</p>
-<p>XEClib's pthread.h has mutexes, threads and rwlocks but no condition variables; the porter's os.o stubbed pthread_cond_* as no-ops anyway (XenevaOS userland runs quickjs single-threaded). This header keeps the XEClib declarations (include_next) and adds cond types around them. </p>
-</div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
-<a id="a40505ac45416a085ad3fa2c86bc6249a" name="a40505ac45416a085ad3fa2c86bc6249a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a40505ac45416a085ad3fa2c86bc6249a">&#9670;&#160;</a></span>opaque</h2>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="ad6be393208bfc393e3daae480f932e53" name="ad6be393208bfc393e3daae480f932e53"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6be393208bfc393e3daae480f932e53">&#9670;&#160;</a></span>head</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">unsigned long long pthread_cond_t::opaque</td>
+          <td class="memname"><a class="el" href="structpthread__cond__waiter.html">pthread_cond_waiter</a>* pthread_cond_t::head</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad7198581c53334f58d054601e0e9fe48" name="ad7198581c53334f58d054601e0e9fe48"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad7198581c53334f58d054601e0e9fe48">&#9670;&#160;</a></span>lock</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">volatile <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> pthread_cond_t::lock</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a88ad2b10f6bb5f26714fca64259a42f3" name="a88ad2b10f6bb5f26714fca64259a42f3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88ad2b10f6bb5f26714fca64259a42f3">&#9670;&#160;</a></span>tail</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structpthread__cond__waiter.html">pthread_cond_waiter</a>* pthread_cond_t::tail</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -117,7 +155,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>XenevaOS/Ports/quickjs/port/<a class="el" href="Ports_2quickjs_2port_2pthread_8h_source.html">pthread.h</a></li>
+<li>XenevaOS/Libs/XEClib/includes/<a class="el" href="pthread_8h_source.html">pthread.h</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

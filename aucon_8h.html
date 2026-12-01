@@ -128,7 +128,7 @@ Macros</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
 <tr class="memitem:aac25aef9defe336f873f4f08b398a8dd" id="r_aac25aef9defe336f873f4f08b398a8dd"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__aucon__.html">_aucon_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac25aef9defe336f873f4f08b398a8dd">AuConsole</a></td></tr>
-<tr class="memitem:afc70ba7fc48cf31d7796f111aba0938a" id="r_afc70ba7fc48cf31d7796f111aba0938a"><td class="memItemLeft" align="right" valign="top">typedef void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afc70ba7fc48cf31d7796f111aba0938a">AuConsolePresentFn</a>) (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *src, <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> src_pitch, int x, int y, int w, int <a class="el" href="layout_8c.html#a16611451551e3d15916bae723c3f59f7">h</a>)</td></tr>
+<tr class="memitem:afc70ba7fc48cf31d7796f111aba0938a" id="r_afc70ba7fc48cf31d7796f111aba0938a"><td class="memItemLeft" align="right" valign="top">typedef void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afc70ba7fc48cf31d7796f111aba0938a">AuConsolePresentFn</a>) (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *src, <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> src_pitch, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> x, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> y, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> w, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="maibradrag_8cpp.html#a16611451551e3d15916bae723c3f59f7">h</a>)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -147,15 +147,15 @@ Functions</h2></td></tr>
 <tr class="memdesc:a281044ff3d31487f9f8f49db87a32413"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuConsoleEarlyEnable &ndash; enables or disable early mode text output.  <br /></td></tr>
 <tr class="memitem:a0dd9a7569894a39f7e47f3b497944af9" id="r_a0dd9a7569894a39f7e47f3b497944af9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0dd9a7569894a39f7e47f3b497944af9">AuConsoleSetDisplayOwned</a> (void)</td></tr>
 <tr class="memdesc:a0dd9a7569894a39f7e47f3b497944af9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Put a character to console output.  <br /></td></tr>
-<tr class="memitem:aca6ffae334e5294de4aaa861bb05938c" id="r_aca6ffae334e5294de4aaa861bb05938c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aca6ffae334e5294de4aaa861bb05938c">AuConsoleRestoreBootFb</a> (void)</td></tr>
+<tr class="memitem:aca6ffae334e5294de4aaa861bb05938c" id="r_aca6ffae334e5294de4aaa861bb05938c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aca6ffae334e5294de4aaa861bb05938c">AuConsoleRestoreBootFb</a> (void)</td></tr>
 <tr class="memdesc:aca6ffae334e5294de4aaa861bb05938c"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuConsoleRestoreBootFb &ndash; move the kernel console back onto the boot (GOP/ramfb) framebuffer saved by the first SetConInfo repoint.  <br /></td></tr>
 <tr class="memitem:ac598315755aaea09795f8f3886dcd32d" id="r_ac598315755aaea09795f8f3886dcd32d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac598315755aaea09795f8f3886dcd32d">AuConsoleSetPresentHook</a> (<a class="el" href="#afc70ba7fc48cf31d7796f111aba0938a">AuConsolePresentFn</a> <a class="el" href="audrv_8c.html#aea8e2a19f1f3b20aa70f643b755d1b4a">fn</a>)</td></tr>
-<tr class="memitem:a650263d9c499080d498232ae4723097d" id="r_a650263d9c499080d498232ae4723097d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a650263d9c499080d498232ae4723097d">AuConsolePresentRect</a> (int x, int y, int w, int <a class="el" href="layout_8c.html#a16611451551e3d15916bae723c3f59f7">h</a>)</td></tr>
+<tr class="memitem:a650263d9c499080d498232ae4723097d" id="r_a650263d9c499080d498232ae4723097d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a650263d9c499080d498232ae4723097d">AuConsolePresentRect</a> (<a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> x, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> y, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> w, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="maibradrag_8cpp.html#a16611451551e3d15916bae723c3f59f7">h</a>)</td></tr>
 <tr class="memdesc:a650263d9c499080d498232ae4723097d"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuConsolePresentRect &ndash; hand an explicit damage rectangle to the scanout mirror installed by AuConsoleSetPresentHook.  <br /></td></tr>
-<tr class="memitem:a1f6d8705a1f72010834c0258b722c84d" id="r_a1f6d8705a1f72010834c0258b722c84d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1f6d8705a1f72010834c0258b722c84d">AuConsoleGetScreenWidth</a> ()</td></tr>
-<tr class="memdesc:a1f6d8705a1f72010834c0258b722c84d"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuConsoleGetScreenWidth &ndash; return the screen width.  <br /></td></tr>
-<tr class="memitem:a3d69d72db5223a62059b5edabe679749" id="r_a3d69d72db5223a62059b5edabe679749"><td class="memItemLeft" align="right" valign="top"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d69d72db5223a62059b5edabe679749">AuConsoleGetScreenHeight</a> ()</td></tr>
-<tr class="memdesc:a3d69d72db5223a62059b5edabe679749"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuConsoleGetScreenHeight &ndash; return the screen height.  <br /></td></tr>
+<tr class="memitem:a4517f5f4a4a5432fee96d90e2f740050" id="r_a4517f5f4a4a5432fee96d90e2f740050"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4517f5f4a4a5432fee96d90e2f740050">AuConsoleGetScreenWidth</a> ()</td></tr>
+<tr class="memdesc:a4517f5f4a4a5432fee96d90e2f740050"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuConsoleGetScreenWidth &ndash; return the screen width.  <br /></td></tr>
+<tr class="memitem:aa35439fdf4090e1222a86753c529cdbd" id="r_aa35439fdf4090e1222a86753c529cdbd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa35439fdf4090e1222a86753c529cdbd">AuConsoleGetScreenHeight</a> ()</td></tr>
+<tr class="memdesc:aa35439fdf4090e1222a86753c529cdbd"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuConsoleGetScreenHeight &ndash; return the screen height.  <br /></td></tr>
 <tr class="memitem:ac3811c6042a00951490a1523ee00d0da" id="r_ac3811c6042a00951490a1523ee00d0da"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac3811c6042a00951490a1523ee00d0da">AuConsoleSetConInfo</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> <a class="el" href="littleboot_8c.html#a433fff092567e18c6f92251f275a5bec">phys</a>, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> virt, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> xres, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> yres)</td></tr>
 </table>
 <a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
@@ -343,7 +343,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef void(* AuConsolePresentFn) (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *src, <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> src_pitch, int x, int y, int w, int <a class="el" href="layout_8c.html#a16611451551e3d15916bae723c3f59f7">h</a>)</td>
+          <td class="memname">typedef void(* AuConsolePresentFn) (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *src, <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> src_pitch, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> x, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> y, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> w, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="maibradrag_8cpp.html#a16611451551e3d15916bae723c3f59f7">h</a>)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -376,27 +376,19 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a3d69d72db5223a62059b5edabe679749" name="a3d69d72db5223a62059b5edabe679749"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3d69d72db5223a62059b5edabe679749">&#9670;&#160;</a></span>AuConsoleGetScreenHeight()</h2>
+<a id="aa35439fdf4090e1222a86753c529cdbd" name="aa35439fdf4090e1222a86753c529cdbd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa35439fdf4090e1222a86753c529cdbd">&#9670;&#160;</a></span>AuConsoleGetScreenHeight()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> AuConsoleGetScreenHeight </td>
+          <td class="memname"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> AuConsoleGetScreenHeight </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 <p>AuConsoleGetScreenHeight &ndash; return the screen height. </p>
@@ -404,27 +396,19 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a1f6d8705a1f72010834c0258b722c84d" name="a1f6d8705a1f72010834c0258b722c84d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1f6d8705a1f72010834c0258b722c84d">&#9670;&#160;</a></span>AuConsoleGetScreenWidth()</h2>
+<a id="a4517f5f4a4a5432fee96d90e2f740050" name="a4517f5f4a4a5432fee96d90e2f740050"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4517f5f4a4a5432fee96d90e2f740050">&#9670;&#160;</a></span>AuConsoleGetScreenWidth()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> AuConsoleGetScreenWidth </td>
+          <td class="memname"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> AuConsoleGetScreenWidth </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 <p>AuConsoleGetScreenWidth &ndash; return the screen width. </p>
@@ -511,22 +495,22 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname">void AuConsolePresentRect </td>
           <td>(</td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>w</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>w</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>h</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>h</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -543,7 +527,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int AuConsoleRestoreBootFb </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> AuConsoleRestoreBootFb </td>
           <td>(</td>
           <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>

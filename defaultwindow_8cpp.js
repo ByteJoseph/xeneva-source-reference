@@ -11,5 +11,6 @@ var defaultwindow_8cpp =
     [ "ChWindowPaintMainActivity", "defaultwindow_8cpp.html#a14283e9108b3539edef66d0b907a99c6", null ],
     [ "ChWindowPaintMaximButton", "defaultwindow_8cpp.html#a847589102563bdd3651a8ac0e52b6773", null ],
     [ "ChWindowPaintMinimButton", "defaultwindow_8cpp.html#a2695670b4731f169a26bed7406cf1973", null ],
-    [ "ChWindowPaintTitlebar", "defaultwindow_8cpp.html#a0e75e0fae3746888a77c4235326dffe6", null ]
+    [ "ChWindowPaintTitlebar", "defaultwindow_8cpp.html#a0e75e0fae3746888a77c4235326dffe6", null ],
+    [ "ChWindowRelayoutControls", "defaultwindow_8cpp.html#a1e005710b06608efb8a6b0acff950349", null ]
 ];

@@ -255,15 +255,15 @@ Macros</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ae5835d528bbfec2ae2452ba4617469b8" id="r_ae5835d528bbfec2ae2452ba4617469b8"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae5835d528bbfec2ae2452ba4617469b8">mbedtls_cipher_cmac_starts</a> (<a class="el" href="structmbedtls__cipher__context__t.html">mbedtls_cipher_context_t</a> *ctx, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned char *key, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> keybits)</td></tr>
+<tr class="memitem:ae5835d528bbfec2ae2452ba4617469b8" id="r_ae5835d528bbfec2ae2452ba4617469b8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae5835d528bbfec2ae2452ba4617469b8">mbedtls_cipher_cmac_starts</a> (<a class="el" href="structmbedtls__cipher__context__t.html">mbedtls_cipher_context_t</a> *ctx, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned char *key, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> keybits)</td></tr>
 <tr class="memdesc:ae5835d528bbfec2ae2452ba4617469b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function starts a new CMAC computation by setting the CMAC key, and preparing to authenticate the input data. It must be called with an initialized cipher context.  <br /></td></tr>
-<tr class="memitem:a14441964606982e0a664a8bb48bddad6" id="r_a14441964606982e0a664a8bb48bddad6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a14441964606982e0a664a8bb48bddad6">mbedtls_cipher_cmac_update</a> (<a class="el" href="structmbedtls__cipher__context__t.html">mbedtls_cipher_context_t</a> *ctx, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned char *<a class="el" href="virtiokbd_8c.html#ac7ea4a68c5710086113a183d16feaf8d">input</a>, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> ilen)</td></tr>
+<tr class="memitem:a14441964606982e0a664a8bb48bddad6" id="r_a14441964606982e0a664a8bb48bddad6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a14441964606982e0a664a8bb48bddad6">mbedtls_cipher_cmac_update</a> (<a class="el" href="structmbedtls__cipher__context__t.html">mbedtls_cipher_context_t</a> *ctx, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned char *<a class="el" href="virtiokbd_8c.html#ac7ea4a68c5710086113a183d16feaf8d">input</a>, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> ilen)</td></tr>
 <tr class="memdesc:a14441964606982e0a664a8bb48bddad6"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function feeds an input buffer into an ongoing CMAC computation.  <br /></td></tr>
-<tr class="memitem:a9adc5b4b09b40d41bb6554c8ecfa755d" id="r_a9adc5b4b09b40d41bb6554c8ecfa755d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9adc5b4b09b40d41bb6554c8ecfa755d">mbedtls_cipher_cmac_finish</a> (<a class="el" href="structmbedtls__cipher__context__t.html">mbedtls_cipher_context_t</a> *ctx, unsigned char *output)</td></tr>
+<tr class="memitem:a9adc5b4b09b40d41bb6554c8ecfa755d" id="r_a9adc5b4b09b40d41bb6554c8ecfa755d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9adc5b4b09b40d41bb6554c8ecfa755d">mbedtls_cipher_cmac_finish</a> (<a class="el" href="structmbedtls__cipher__context__t.html">mbedtls_cipher_context_t</a> *ctx, unsigned char *output)</td></tr>
 <tr class="memdesc:a9adc5b4b09b40d41bb6554c8ecfa755d"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function finishes an ongoing CMAC operation, and writes the result to the output buffer.  <br /></td></tr>
-<tr class="memitem:a364af1a9ac845cbf21d7a64f1f43c71a" id="r_a364af1a9ac845cbf21d7a64f1f43c71a"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a364af1a9ac845cbf21d7a64f1f43c71a">mbedtls_cipher_cmac_reset</a> (<a class="el" href="structmbedtls__cipher__context__t.html">mbedtls_cipher_context_t</a> *ctx)</td></tr>
+<tr class="memitem:a364af1a9ac845cbf21d7a64f1f43c71a" id="r_a364af1a9ac845cbf21d7a64f1f43c71a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a364af1a9ac845cbf21d7a64f1f43c71a">mbedtls_cipher_cmac_reset</a> (<a class="el" href="structmbedtls__cipher__context__t.html">mbedtls_cipher_context_t</a> *ctx)</td></tr>
 <tr class="memdesc:a364af1a9ac845cbf21d7a64f1f43c71a"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function starts a new CMAC operation with the same key as the previous one.  <br /></td></tr>
-<tr class="memitem:af44bc935db9b27fbfe485936b5ad99ed" id="r_af44bc935db9b27fbfe485936b5ad99ed"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af44bc935db9b27fbfe485936b5ad99ed">mbedtls_cipher_cmac</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="structmbedtls__cipher__info__t.html">mbedtls_cipher_info_t</a> *cipher_info, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned char *key, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> keylen, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned char *<a class="el" href="virtiokbd_8c.html#ac7ea4a68c5710086113a183d16feaf8d">input</a>, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> ilen, unsigned char *output)</td></tr>
+<tr class="memitem:af44bc935db9b27fbfe485936b5ad99ed" id="r_af44bc935db9b27fbfe485936b5ad99ed"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af44bc935db9b27fbfe485936b5ad99ed">mbedtls_cipher_cmac</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="structmbedtls__cipher__info__t.html">mbedtls_cipher_info_t</a> *cipher_info, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned char *key, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> keylen, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> unsigned char *<a class="el" href="virtiokbd_8c.html#ac7ea4a68c5710086113a183d16feaf8d">input</a>, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> ilen, unsigned char *output)</td></tr>
 <tr class="memdesc:af44bc935db9b27fbfe485936b5ad99ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function calculates the full generic CMAC on the input buffer with the provided key.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
@@ -337,7 +337,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int mbedtls_cipher_cmac </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> mbedtls_cipher_cmac </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="structmbedtls__cipher__info__t.html">mbedtls_cipher_info_t</a> *</td>          <td class="paramname"><span class="paramname"><em>cipher_info</em></span>, </td>
         </tr>
@@ -397,7 +397,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int mbedtls_cipher_cmac_finish </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> mbedtls_cipher_cmac_finish </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structmbedtls__cipher__context__t.html">mbedtls_cipher_context_t</a> *</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
         </tr>
@@ -431,7 +431,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int mbedtls_cipher_cmac_reset </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> mbedtls_cipher_cmac_reset </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structmbedtls__cipher__context__t.html">mbedtls_cipher_context_t</a> *</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span></td><td>)</td>
           <td></td>
@@ -460,7 +460,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int mbedtls_cipher_cmac_starts </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> mbedtls_cipher_cmac_starts </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structmbedtls__cipher__context__t.html">mbedtls_cipher_context_t</a> *</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
         </tr>
@@ -502,7 +502,7 @@ A cipher-specific error code on failure. </dd></dl>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int mbedtls_cipher_cmac_update </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> mbedtls_cipher_cmac_update </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structmbedtls__cipher__context__t.html">mbedtls_cipher_context_t</a> *</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
         </tr>

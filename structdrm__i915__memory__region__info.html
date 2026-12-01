@@ -120,7 +120,7 @@ Public Attributes</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>struct <a class="el" href="structdrm__i915__memory__region__info.html">drm_i915_memory_region_info</a> - Describes one region as known to the driver.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> this is using both struct <a class="el" href="structdrm__i915__query__item.html">drm_i915_query_item</a> and struct <a class="el" href="structdrm__i915__query.html">drm_i915_query</a>. For this new query we are adding the new query id DRM_I915_QUERY_MEMORY_REGIONS at &amp;<a class="el" href="structdrm__i915__query__item.html#af1fb3671d29fc0ae6c66bff7668c7478">drm_i915_query_item.query_id</a>. </p>
+<p>Note this is using both struct <a class="el" href="structdrm__i915__query__item.html">drm_i915_query_item</a> and struct <a class="el" href="structdrm__i915__query.html">drm_i915_query</a>. For this new query we are adding the new query id DRM_I915_QUERY_MEMORY_REGIONS at &amp;<a class="el" href="structdrm__i915__query__item.html#af1fb3671d29fc0ae6c66bff7668c7478">drm_i915_query_item.query_id</a>. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a6d2d31b58fb488551bf1b64bbf522242" name="a6d2d31b58fb488551bf1b64bbf522242"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6d2d31b58fb488551bf1b64bbf522242">&#9670;&#160;</a></span>[union]</h2>
@@ -150,8 +150,8 @@ Public Attributes</h2></td></tr>
 <p>@probed_cpu_visible_size: Memory probed by the driver that is CPU accessible.</p>
 <p>This will be always be &lt;= @probed_size, and the remainder (if there is any) will not be CPU accessible.</p>
 <p>On systems without small BAR, the @probed_size will always equal the @probed_cpu_visible_size, since all of it will be CPU accessible.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> this is only tracked for I915_MEMORY_CLASS_DEVICE regions (for other types the value here will always equal the @probed_size).</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that if the value returned here is zero, then this must be an old kernel which lacks the relevant small-bar uAPI support (including I915_GEM_CREATE_EXT_FLAG_NEEDS_CPU_ACCESS), but on such systems we should never actually end up with a small BAR configuration, assuming we are able to load the kernel module. Hence it should be safe to treat this the same as when @probed_cpu_visible_size == @probed_size. </p>
+<p>Note this is only tracked for I915_MEMORY_CLASS_DEVICE regions (for other types the value here will always equal the @probed_size).</p>
+<p>Note that if the value returned here is zero, then this must be an old kernel which lacks the relevant small-bar uAPI support (including I915_GEM_CREATE_EXT_FLAG_NEEDS_CPU_ACCESS), but on such systems we should never actually end up with a small BAR configuration, assuming we are able to load the kernel module. Hence it should be safe to treat this the same as when @probed_cpu_visible_size == @probed_size. </p>
 
 </div>
 </div>
@@ -167,7 +167,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>@probed_size: Memory probed by the driver</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that it should not be possible to ever encounter a zero value here, also note that no current region type will ever return -1 here. Although for future region types, this might be a possibility. The same applies to the other size fields. </p>
+<p>Note that it should not be possible to ever encounter a zero value here, also note that no current region type will ever return -1 here. Although for future region types, this might be a possibility. The same applies to the other size fields. </p>
 
 </div>
 </div>
@@ -228,8 +228,8 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>@unallocated_cpu_visible_size: Estimate of CPU visible memory remaining.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> this is only tracked for I915_MEMORY_CLASS_DEVICE regions (for other types the value here will always equal the @probed_cpu_visible_size).</p>
-<p>Requires CAP_PERFMON or CAP_SYS_ADMIN to get reliable accounting. Without this the value here will always equal the @probed_cpu_visible_size. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> this is only currently tracked for I915_MEMORY_CLASS_DEVICE regions (for other types the value here will also always equal the @probed_cpu_visible_size).</p>
+<p>Note this is only tracked for I915_MEMORY_CLASS_DEVICE regions (for other types the value here will always equal the @probed_cpu_visible_size).</p>
+<p>Requires CAP_PERFMON or CAP_SYS_ADMIN to get reliable accounting. Without this the value here will always equal the @probed_cpu_visible_size. Note this is only currently tracked for I915_MEMORY_CLASS_DEVICE regions (for other types the value here will also always equal the @probed_cpu_visible_size).</p>
 <p>If this is an older kernel the value here will be zero, see also @probed_cpu_visible_size. </p>
 
 </div>
@@ -246,7 +246,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>@unallocated_size: Estimate of memory remaining</p>
-<p>Requires CAP_PERFMON or CAP_SYS_ADMIN to get reliable accounting. Without this (or if this is an older kernel) the value here will always equal the @probed_size. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> this is only currently tracked for I915_MEMORY_CLASS_DEVICE regions (for other types the value here will always equal the @probed_size). </p>
+<p>Requires CAP_PERFMON or CAP_SYS_ADMIN to get reliable accounting. Without this (or if this is an older kernel) the value here will always equal the @probed_size. Note this is only currently tracked for I915_MEMORY_CLASS_DEVICE regions (for other types the value here will always equal the @probed_size). </p>
 
 </div>
 </div>

@@ -9,6 +9,8 @@ var struct__FatFS__ =
     [ "__FatCache", "struct__FatFS__.html#aa9ca9d9fef9db391f56272ce017aac41", null ],
     [ "__FatCacheLBA", "struct__FatFS__.html#abaaa36573dc65dd0e442ce305d47d38f", null ],
     [ "__FatCacheValid", "struct__FatFS__.html#a0309f3e813d115b76be6077eaa071ae6", null ],
+    [ "__FsInfoInvalidated", "struct__FatFS__.html#a31051f54f3fa9ff989f252bc72b87203", null ],
+    [ "__FsInfoSector", "struct__FatFS__.html#a5bffeff7adeb3bc18d223d36d043b1d5", null ],
     [ "__LastIndexInFat", "struct__FatFS__.html#aa3f18a23d8401c6b35ce8dc0a7e3ba7e", null ],
     [ "__LastIndexSector", "struct__FatFS__.html#a2bc6e2531016fdcc737e0c89a8b3652f", null ],
     [ "__NumFats", "struct__FatFS__.html#ac3a0c95af72e2fe39795e23afeed9166", null ],

@@ -92,48 +92,53 @@ $(function(){initNavTree('nvme_8h.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &lt;stdint.h&gt;</code><br />
-<code>#include &lt;list.h&gt;</code><br />
-<code>#include &lt;<a class="el" href="vfs_8h_source.html">Fs/vfs.h</a>&gt;</code><br />
 <code>#include &lt;aurora.h&gt;</code><br />
+<code>#include &lt;<a class="el" href="vdisk_8h_source.html">Fs/vdisk.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="Sync_2spinlock_8h_source.html">Sync/spinlock.h</a>&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for nvme.h:</div>
 <div class="dyncontent">
 <div class="center"><img src="nvme_8h__incl.png" border="0" usemap="#aXenevaOS_2Drivers_2NVMe_2nvme_8h" loading="lazy" alt=""/></div>
 <map name="aXenevaOS_2Drivers_2NVMe_2nvme_8h" id="aXenevaOS_2Drivers_2NVMe_2nvme_8h">
-<area shape="rect" title=" " alt="" coords="114,5,296,50"/>
-<area shape="rect" title=" " alt="" coords="301,476,371,504"/>
-<area shape="poly" title=" " alt="" coords="137,53,94,74,52,103,34,121,20,140,11,162,8,186,8,340,10,361,16,380,38,412,71,437,112,456,157,469,203,478,288,488,283,489,202,483,156,474,110,461,68,442,34,416,11,382,5,362,3,340,3,186,6,161,16,138,30,117,48,99,92,69,140,48"/>
-<area shape="rect" title=" " alt="" coords="43,174,96,201"/>
-<area shape="poly" title=" " alt="" coords="186,53,93,163,88,160,188,48"/>
-<area shape="rect" href="vfs_8h.html" title=" " alt="" coords="214,98,287,126"/>
-<area shape="poly" title=" " alt="" coords="217,48,239,84,233,84,217,53"/>
-<area shape="rect" title=" " alt="" coords="661,476,736,504"/>
-<area shape="poly" title=" " alt="" coords="296,34,433,51,509,63,582,80,648,99,702,123,723,137,738,152,748,168,752,186,752,340,748,375,740,408,715,465,712,460,735,406,743,374,747,340,747,186,743,170,734,155,719,141,699,128,646,104,581,85,508,69,433,56,298,39"/>
-<area shape="poly" title=" " alt="" coords="248,124,238,192,235,234,240,276,256,330,278,381,322,463,317,462,273,383,251,332,235,278,230,234,232,191,246,128"/>
-<area shape="poly" title=" " alt="" coords="217,128,112,172,109,168,220,124"/>
-<area shape="poly" title=" " alt="" coords="287,115,397,131,534,159,598,179,651,202,687,230,698,245,701,262,701,340,701,462,696,459,696,340,696,262,693,247,683,233,648,207,596,184,532,165,396,136,288,120"/>
-<area shape="rect" href="group_8h.html" title=" " alt="" coords="249,249,354,277"/>
-<area shape="poly" title=" " alt="" coords="256,123,295,234,289,234,254,128"/>
-<area shape="rect" href="user_8h.html" title=" " alt="" coords="120,174,214,201"/>
-<area shape="poly" title=" " alt="" coords="234,128,195,165,191,162,237,124"/>
-<area shape="rect" href="BaseHdr_2Sync_2poll_8h.html" title=" " alt="" coords="370,174,462,201"/>
-<area shape="poly" title=" " alt="" coords="280,124,375,166,370,168,280,129"/>
-<area shape="poly" title=" " alt="" coords="303,275,308,342,320,428,329,463,324,460,315,429,303,343,300,280"/>
-<area shape="poly" title=" " alt="" coords="412,200,389,256,364,326,349,399,341,463,336,459,344,398,359,324,384,254,408,204"/>
-<area shape="rect" href="waitq_8h.html" title=" " alt="" coords="486,249,591,277"/>
-<area shape="poly" title=" " alt="" coords="438,199,507,241,501,241,438,205"/>
-<area shape="rect" href="Hal_2AA64_2sched_8h.html" title=" " alt="" coords="374,325,509,353"/>
-<area shape="poly" title=" " alt="" coords="420,199,439,310,434,309,417,204"/>
-<area shape="poly" title=" " alt="" coords="541,275,538,314,533,335,524,354,493,393,455,425,416,451,380,472,378,467,413,447,452,421,489,389,519,351,528,333,533,313,537,280"/>
-<area shape="rect" href="aa64cpu_8h.html" title=" " alt="" coords="509,401,662,428"/>
-<area shape="poly" title=" " alt="" coords="547,275,568,324,583,387,578,384,563,326,544,280"/>
-<area shape="poly" title=" " alt="" coords="524,276,472,318,469,313,519,279"/>
-<area shape="poly" title=" " alt="" coords="543,429,387,477,386,472,538,429"/>
-<area shape="poly" title=" " alt="" coords="606,426,669,468,663,467,605,431"/>
-<area shape="rect" title=" " alt="" coords="554,476,617,504"/>
-<area shape="poly" title=" " alt="" coords="587,427,587,462,583,459,583,431"/>
-<area shape="poly" title=" " alt="" coords="435,352,356,466,352,461,430,354"/>
-<area shape="poly" title=" " alt="" coords="468,351,549,393,544,393,467,356"/>
+<area shape="rect" title=" " alt="" coords="86,5,268,50"/>
+<area shape="rect" title=" " alt="" coords="570,401,640,428"/>
+<area shape="poly" title=" " alt="" coords="123,53,86,75,48,105,32,123,19,142,11,163,8,186,8,264,12,284,25,301,45,317,72,332,142,356,226,375,317,389,408,399,557,411,552,412,407,404,317,395,225,380,140,361,70,337,42,322,21,305,7,286,3,265,3,186,6,162,15,140,28,119,44,101,83,71,126,48"/>
+<area shape="rect" title=" " alt="" coords="216,325,291,353"/>
+<area shape="poly" title=" " alt="" coords="185,49,249,310,244,310,180,52"/>
+<area shape="rect" href="vdisk_8h.html" title=" " alt="" coords="460,98,548,126"/>
+<area shape="poly" title=" " alt="" coords="264,48,447,94,443,97,264,53"/>
+<area shape="rect" href="Sync_2spinlock_8h.html" title=" " alt="" coords="43,249,165,277"/>
+<area shape="poly" title=" " alt="" coords="173,49,115,235,110,234,169,52"/>
+<area shape="poly" title=" " alt="" coords="548,110,589,114,634,124,677,142,697,156,714,172,730,195,740,218,744,240,742,263,735,286,724,308,691,354,669,377,644,395,642,390,666,372,687,351,719,306,730,284,737,262,739,241,735,219,726,198,710,175,694,160,675,147,632,129,588,119,549,115"/>
+<area shape="poly" title=" " alt="" coords="471,128,435,148,387,175,338,210,295,251,276,281,263,312,259,309,272,278,291,248,335,206,384,171,432,143,476,125"/>
+<area shape="rect" href="vfs_8h.html" title=" " alt="" coords="468,174,540,201"/>
+<area shape="poly" title=" " alt="" coords="505,124,506,159,502,157,503,128"/>
+<area shape="rect" href="__FsGUIDs_8h.html" title=" " alt="" coords="585,174,700,201"/>
+<area shape="poly" title=" " alt="" coords="529,124,607,166,602,166,529,129"/>
+<area shape="poly" title=" " alt="" coords="504,200,504,236,511,276,525,308,544,338,584,390,579,388,539,342,520,311,505,278,499,237,501,204"/>
+<area shape="poly" title=" " alt="" coords="465,197,401,217,365,232,331,251,297,282,271,315,268,311,293,278,328,247,363,227,400,212,470,195"/>
+<area shape="rect" title=" " alt="" coords="520,249,573,277"/>
+<area shape="poly" title=" " alt="" coords="513,199,534,237,529,235,511,204"/>
+<area shape="rect" href="group_8h.html" title=" " alt="" coords="341,249,446,277"/>
+<area shape="poly" title=" " alt="" coords="487,201,427,243,424,238,482,203"/>
+<area shape="rect" href="user_8h.html" title=" " alt="" coords="597,249,691,277"/>
+<area shape="poly" title=" " alt="" coords="529,199,608,242,603,242,529,205"/>
+<area shape="rect" href="BaseHdr_2Sync_2poll_8h.html" title=" " alt="" coords="844,249,937,277"/>
+<area shape="poly" title=" " alt="" coords="541,193,832,249,827,251,541,198"/>
+<area shape="poly" title=" " alt="" coords="402,275,428,312,466,351,510,377,558,399,553,398,508,382,462,355,424,316,400,280"/>
+<area shape="poly" title=" " alt="" coords="371,277,293,320,290,315,366,279"/>
+<area shape="poly" title=" " alt="" coords="883,276,848,316,825,337,799,355,763,373,726,387,656,406,655,401,724,382,761,368,796,350,821,333,844,312,878,278"/>
+<area shape="rect" href="waitq_8h.html" title=" " alt="" coords="866,325,971,353"/>
+<area shape="poly" title=" " alt="" coords="897,275,911,312,906,309,894,280"/>
+<area shape="rect" href="Hal_2sched_8h.html" title=" " alt="" coords="959,401,1057,428"/>
+<area shape="poly" title=" " alt="" coords="921,275,955,295,985,323,1000,354,1007,387,1003,384,995,356,981,327,952,299,920,280"/>
+<area shape="poly" title=" " alt="" coords="869,352,656,404,655,399,863,353"/>
+<area shape="rect" href="cpu_8h.html" title=" " alt="" coords="854,401,936,428"/>
+<area shape="poly" title=" " alt="" coords="917,352,905,388,902,384,912,355"/>
+<area shape="poly" title=" " alt="" coords="936,351,983,391,978,390,934,356"/>
+<area shape="poly" title=" " alt="" coords="662,199,687,220,705,248,708,263,705,278,691,311,672,342,631,392,628,387,667,339,686,309,700,276,703,263,700,250,682,224,661,204"/>
+<area shape="poly" title=" " alt="" coords="115,275,153,314,178,334,205,350,272,370,368,386,557,409,552,409,367,391,271,375,203,355,174,338,149,318,114,280"/>
+<area shape="poly" title=" " alt="" coords="131,275,216,317,211,319,130,280"/>
 </map>
 </div>
 </div><div class="textblock"><div class="dynheader">
@@ -141,15 +146,14 @@ This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
 <div class="center"><img src="nvme_8h__dep__incl.png" border="0" usemap="#aXenevaOS_2Drivers_2NVMe_2nvme_8hdep" loading="lazy" alt=""/></div>
 <map name="aXenevaOS_2Drivers_2NVMe_2nvme_8hdep" id="aXenevaOS_2Drivers_2NVMe_2nvme_8hdep">
-<area shape="rect" title=" " alt="" coords="109,5,292,50"/>
+<area shape="rect" title=" " alt="" coords="69,5,252,50"/>
 <area shape="rect" href="namespace_8cpp.html" title=" " alt="" coords="5,191,188,235"/>
-<area shape="poly" title=" " alt="" coords="135,60,117,78,100,99,92,122,90,146,94,191,88,190,84,146,87,121,95,97,113,74,138,56"/>
-<area shape="rect" href="Drivers_2NVMe_2namespace_8h.html" title=" " alt="" coords="109,98,292,143"/>
-<area shape="poly" title=" " alt="" coords="202,63,203,99,198,97,199,68"/>
-<area shape="rect" href="nvme_8cpp.html" title=" " alt="" coords="224,191,406,235"/>
-<area shape="poly" title=" " alt="" coords="263,55,287,74,305,97,316,120,320,145,320,192,316,189,315,146,310,122,301,99,283,78,262,61"/>
-<area shape="poly" title=" " alt="" coords="167,152,123,192,120,188,162,154"/>
-<area shape="poly" title=" " alt="" coords="240,150,290,190,285,190,238,155"/>
+<area shape="poly" title=" " alt="" coords="95,61,76,78,60,99,55,122,59,146,69,169,82,190,77,190,64,171,54,147,49,122,55,97,73,74,98,56"/>
+<area shape="rect" href="Drivers_2NVMe_2namespace_8h.html" title=" " alt="" coords="69,98,252,143"/>
+<area shape="poly" title=" " alt="" coords="162,63,163,99,158,97,159,68"/>
+<area shape="rect" href="nvme_8cpp.html" title=" " alt="" coords="276,98,458,143"/>
+<area shape="poly" title=" " alt="" coords="224,54,320,97,315,98,224,59"/>
+<area shape="poly" title=" " alt="" coords="139,154,113,192,110,189,134,157"/>
 </map>
 </div>
 </div>
@@ -157,153 +161,136 @@ This graph shows which files directly or indirectly include this file:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:_5Fnvme_5Fidentify_5Fcmd_5F" id="r__5Fnvme_5Fidentify_5Fcmd_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__nvme__identify__cmd__.html">_nvme_identify_cmd_</a></td></tr>
-<tr class="memitem:_5Fnvme_5Fcreate_5Fio_5Fcomp_5Fqueue_5Fcmd_5F" id="r__5Fnvme_5Fcreate_5Fio_5Fcomp_5Fqueue_5Fcmd_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__nvme__create__io__comp__queue__cmd__.html">_nvme_create_io_comp_queue_cmd_</a></td></tr>
-<tr class="memitem:_5Fnvme_5Fcreate_5Fio_5Fsub_5Fqueue_5F" id="r__5Fnvme_5Fcreate_5Fio_5Fsub_5Fqueue_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__nvme__create__io__sub__queue__.html">_nvme_create_io_sub_queue_</a></td></tr>
-<tr class="memitem:_5Fnvme_5Fdelete_5Fio_5Fqueue_5Fcmd_5F" id="r__5Fnvme_5Fdelete_5Fio_5Fqueue_5Fcmd_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__nvme__delete__io__queue__cmd__.html">_nvme_delete_io_queue_cmd_</a></td></tr>
-<tr class="memitem:_5Fnvme_5Fset_5Ffeatures_5Fcmd_5F" id="r__5Fnvme_5Fset_5Ffeatures_5Fcmd_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__nvme__set__features__cmd__.html">_nvme_set_features_cmd_</a></td></tr>
-<tr class="memitem:_5FNVMeReadCommand_5F" id="r__5FNVMeReadCommand_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__NVMeReadCommand__.html">_NVMeReadCommand_</a></td></tr>
-<tr class="memitem:_5FNVMeWriteCommand_5F" id="r__5FNVMeWriteCommand_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__NVMeWriteCommand__.html">_NVMeWriteCommand_</a></td></tr>
-<tr class="memitem:_5Fnvme_5Fcmd_5F" id="r__5Fnvme_5Fcmd_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__nvme__cmd__.html">_nvme_cmd_</a></td></tr>
-<tr class="memitem:_5Fnvme_5Fcompletion_5F" id="r__5Fnvme_5Fcompletion_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__nvme__completion__.html">_nvme_completion_</a></td></tr>
-<tr class="memitem:_5Fcontroller_5Fidentity_5F" id="r__5Fcontroller_5Fidentity_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__controller__identity__.html">_controller_identity_</a></td></tr>
-<tr class="memitem:NVMeLBAFormat" id="r_NVMeLBAFormat"><td class="memItemLeft" align="right" valign="top">union &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unionNVMeLBAFormat.html">NVMeLBAFormat</a></td></tr>
-<tr class="memitem:_5Fnamespace_5Fid_5F" id="r__5Fnamespace_5Fid_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__namespace__id__.html">_namespace_id_</a></td></tr>
+<tr class="memitem:_5Fnvme_5Fsqe_5F" id="r__5Fnvme_5Fsqe_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__nvme__sqe__.html">_nvme_sqe_</a></td></tr>
+<tr class="memitem:_5Fnvme_5Fcqe_5F" id="r__5Fnvme_5Fcqe_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__nvme__cqe__.html">_nvme_cqe_</a></td></tr>
 <tr class="memitem:_5Fnvme_5Fqueue_5F" id="r__5Fnvme_5Fqueue_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__nvme__queue__.html">_nvme_queue_</a></td></tr>
-<tr class="memitem:_5Fnvme_5Fdev_5F" id="r__5Fnvme_5Fdev_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__nvme__dev__.html">_nvme_dev_</a></td></tr>
+<tr class="memitem:_5Fnvme_5Fcmd_5Fslot_5F" id="r__5Fnvme_5Fcmd_5Fslot_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__nvme__cmd__slot__.html">_nvme_cmd_slot_</a></td></tr>
+<tr class="memitem:_5Fnvme_5Frequest_5F" id="r__5Fnvme_5Frequest_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__nvme__request__.html">_nvme_request_</a></td></tr>
+<tr class="memitem:_5Fnvme_5Fns_5F" id="r__5Fnvme_5Fns_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__nvme__ns__.html">_nvme_ns_</a></td></tr>
+<tr class="memitem:_5Fnvme_5Fctrl_5F" id="r__5Fnvme_5Fctrl_5F"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct__nvme__ctrl__.html">_nvme_ctrl_</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
-<tr class="memitem:aaf46499928ea74d46b4414544b3e7734" id="r_aaf46499928ea74d46b4414544b3e7734"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaf46499928ea74d46b4414544b3e7734">NVME_REGISTER_CAP</a>&#160;&#160;&#160;0x00</td></tr>
-<tr class="memitem:a62be3116f6cc59264390e5caf7ed4a24" id="r_a62be3116f6cc59264390e5caf7ed4a24"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a62be3116f6cc59264390e5caf7ed4a24">NVME_REGISTER_VS</a>&#160;&#160;&#160;0x08</td></tr>
-<tr class="memitem:af0aa306a8f0a5139ae273b2901adc0ff" id="r_af0aa306a8f0a5139ae273b2901adc0ff"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af0aa306a8f0a5139ae273b2901adc0ff">NVME_REGISTER_INTMS</a>&#160;&#160;&#160;0x0C</td></tr>
-<tr class="memitem:afaaeb3ca2448b481d9586d37f78a731f" id="r_afaaeb3ca2448b481d9586d37f78a731f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afaaeb3ca2448b481d9586d37f78a731f">NVME_REGISTER_INTMC</a>&#160;&#160;&#160;0x10</td></tr>
-<tr class="memitem:a9502db735cdd60891d7a254b5c4b4055" id="r_a9502db735cdd60891d7a254b5c4b4055"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9502db735cdd60891d7a254b5c4b4055">NVME_REGISTER_CC</a>&#160;&#160;&#160;0x14</td></tr>
-<tr class="memitem:ad82fe93a0cfc56d81c59a3604d605843" id="r_ad82fe93a0cfc56d81c59a3604d605843"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad82fe93a0cfc56d81c59a3604d605843">NVME_REGISTER_CSTS</a>&#160;&#160;&#160;0x1C</td></tr>
-<tr class="memitem:ac326a83bb0c5ebeaffe154c8f876b5a0" id="r_ac326a83bb0c5ebeaffe154c8f876b5a0"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac326a83bb0c5ebeaffe154c8f876b5a0">NVME_REGISTER_AQA</a>&#160;&#160;&#160;0x24</td></tr>
-<tr class="memitem:a5c3c5f4283f67e3b0fc92cf07c1fe471" id="r_a5c3c5f4283f67e3b0fc92cf07c1fe471"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5c3c5f4283f67e3b0fc92cf07c1fe471">NVME_REGISTER_ASQ</a>&#160;&#160;&#160;0x28</td></tr>
-<tr class="memitem:a109135188ef7af46c9573e3612729f35" id="r_a109135188ef7af46c9573e3612729f35"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a109135188ef7af46c9573e3612729f35">NVME_REGISTER_ACQ</a>&#160;&#160;&#160;0x30</td></tr>
-<tr class="memitem:a2d45e9542f07dba51a4586b564202672" id="r_a2d45e9542f07dba51a4586b564202672"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2d45e9542f07dba51a4586b564202672">NVME_CC_DISABLE</a>&#160;&#160;&#160;0</td></tr>
-<tr class="memitem:abb5aac50c1135393368293561c680774" id="r_abb5aac50c1135393368293561c680774"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb5aac50c1135393368293561c680774">NVME_CC_EN</a>&#160;&#160;&#160;0x1</td></tr>
-<tr class="memitem:a50289b18d3218e886a4e78fd1c8a0d55" id="r_a50289b18d3218e886a4e78fd1c8a0d55"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a50289b18d3218e886a4e78fd1c8a0d55">NVME_CC_EN_MASK</a>&#160;&#160;&#160;0x1</td></tr>
-<tr class="memitem:a10590acd24ec938b17f635b5e6052357" id="r_a10590acd24ec938b17f635b5e6052357"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a10590acd24ec938b17f635b5e6052357">NVME_CC_CSNVME</a>&#160;&#160;&#160;0x0</td></tr>
-<tr class="memitem:a633efcbd7e54c38cb94b3740816d7582" id="r_a633efcbd7e54c38cb94b3740816d7582"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a633efcbd7e54c38cb94b3740816d7582">NVME_CC_CSS_MASK</a>&#160;&#160;&#160;0x70</td></tr>
-<tr class="memitem:ad8e561f18dcbc1eb5053f4d5e88db4f5" id="r_ad8e561f18dcbc1eb5053f4d5e88db4f5"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad8e561f18dcbc1eb5053f4d5e88db4f5">NVME_CC_MPS_MASK</a>&#160;&#160;&#160;0x780</td></tr>
-<tr class="memitem:a105262c4945fe1792fa72bc4a86f7bca" id="r_a105262c4945fe1792fa72bc4a86f7bca"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a105262c4945fe1792fa72bc4a86f7bca">NVME_CC_MPS_SHIFT</a>&#160;&#160;&#160;7</td></tr>
-<tr class="memitem:a6413369fc39193344cbcec6749a69c52" id="r_a6413369fc39193344cbcec6749a69c52"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6413369fc39193344cbcec6749a69c52">NVME_CC_AMS_ROUNDROBIN</a>&#160;&#160;&#160;0</td></tr>
-<tr class="memitem:a81c23cddfa84baa4f6403bc48d6db4fc" id="r_a81c23cddfa84baa4f6403bc48d6db4fc"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a81c23cddfa84baa4f6403bc48d6db4fc">NVME_CC_AMS_WIGHTED</a>&#160;&#160;&#160;(1&lt;&lt;11)</td></tr>
-<tr class="memitem:a48563729dbdb2a65c923cd86e095f88f" id="r_a48563729dbdb2a65c923cd86e095f88f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a48563729dbdb2a65c923cd86e095f88f">NVME_CC_AMS_MASK</a>&#160;&#160;&#160;(0x7 &lt;&lt; 11)</td></tr>
-<tr class="memitem:a6d4018853c22f6eca1674fafd308da1b" id="r_a6d4018853c22f6eca1674fafd308da1b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6d4018853c22f6eca1674fafd308da1b">NVME_CAP_MPS_MASK</a>&#160;&#160;&#160;0xfU</td></tr>
-<tr class="memitem:a7f36067ab7addbd2c14b4b4c1e01617c" id="r_a7f36067ab7addbd2c14b4b4c1e01617c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7f36067ab7addbd2c14b4b4c1e01617c">NVME_CAP_MPSMAX</a>(x)</td></tr>
-<tr class="memitem:a14915ae273f4ef37003f06ab14d9f298" id="r_a14915ae273f4ef37003f06ab14d9f298"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a14915ae273f4ef37003f06ab14d9f298">NVME_CAP_MPSMIN</a>(x)</td></tr>
-<tr class="memitem:ad6bb64ed810fca4177261fec83d74485" id="r_ad6bb64ed810fca4177261fec83d74485"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad6bb64ed810fca4177261fec83d74485">NVME_CAP_MQES_MASK</a>&#160;&#160;&#160;0xffffU</td></tr>
-<tr class="memitem:a531f534ff90993e6c0b2c7fdd61cecd8" id="r_a531f534ff90993e6c0b2c7fdd61cecd8"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a531f534ff90993e6c0b2c7fdd61cecd8">NVME_CAP_MQES</a>(x)</td></tr>
-<tr class="memitem:ad110df155dfa9a001405abcc6898352e" id="r_ad110df155dfa9a001405abcc6898352e"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad110df155dfa9a001405abcc6898352e">NVME_CFG_MPS_MASK</a>&#160;&#160;&#160;0xfUL</td></tr>
-<tr class="memitem:a3cbfc4a4eaff86888b6d944ea3e6bc2e" id="r_a3cbfc4a4eaff86888b6d944ea3e6bc2e"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3cbfc4a4eaff86888b6d944ea3e6bc2e">NVME_CFG_MPS</a>(x)</td></tr>
-<tr class="memitem:a2109ef6646bf46d4be650880ae6ca391" id="r_a2109ef6646bf46d4be650880ae6ca391"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2109ef6646bf46d4be650880ae6ca391">NVME_CFG_CSS_MASK</a>&#160;&#160;&#160;0x7</td></tr>
-<tr class="memitem:a795865fd7b53e5a1733ba4dcd6c981fb" id="r_a795865fd7b53e5a1733ba4dcd6c981fb"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a795865fd7b53e5a1733ba4dcd6c981fb">NVME_CFG_CSS</a>(x)</td></tr>
-<tr class="memitem:a3028b3676817e2eb0af518f98eaa9c85" id="r_a3028b3676817e2eb0af518f98eaa9c85"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3028b3676817e2eb0af518f98eaa9c85">NVME_CFG_ENABLE</a>&#160;&#160;&#160;(1&lt;&lt;0)</td></tr>
-<tr class="memitem:a02a18828f7a74d65fdc27b76db326bde" id="r_a02a18828f7a74d65fdc27b76db326bde"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a02a18828f7a74d65fdc27b76db326bde">NVME_CONFIG_COMMAND_SET_NVM</a>&#160;&#160;&#160;0x0</td></tr>
-<tr class="memitem:a6c49a24638ebfa859bcf7939a13b4ea6" id="r_a6c49a24638ebfa859bcf7939a13b4ea6"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c49a24638ebfa859bcf7939a13b4ea6">NVME_CONFIG_COMMAND_ALL_SUPPORTED_IO</a>&#160;&#160;&#160;0x6</td></tr>
-<tr class="memitem:a44db114cd1305aaacf3309197fda20fa" id="r_a44db114cd1305aaacf3309197fda20fa"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a44db114cd1305aaacf3309197fda20fa">NVME_CONFIG_COMMAND_SET_ADMIN_ONLY</a>&#160;&#160;&#160;0x7</td></tr>
-<tr class="memitem:a66f923792cbf1b342faf7144f340a6bb" id="r_a66f923792cbf1b342faf7144f340a6bb"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a66f923792cbf1b342faf7144f340a6bb">NVME_CFG_DEFAULT_IOCQES</a>&#160;&#160;&#160;(4&lt;&lt;20)</td></tr>
-<tr class="memitem:aad75c91ab105452a5400b35e58ff506d" id="r_aad75c91ab105452a5400b35e58ff506d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aad75c91ab105452a5400b35e58ff506d">NVME_CFG_DEFAULT_IOSQES</a>&#160;&#160;&#160;(6&lt;&lt;16)</td></tr>
-<tr class="memitem:a340810a2ff8224a08318374c4dd26e3f" id="r_a340810a2ff8224a08318374c4dd26e3f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a340810a2ff8224a08318374c4dd26e3f">NVME_AQA_AQS_MASK</a>&#160;&#160;&#160;0xfffU</td></tr>
-<tr class="memitem:a520db4955a05537509ae6c8ca50d2056" id="r_a520db4955a05537509ae6c8ca50d2056"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a520db4955a05537509ae6c8ca50d2056">NVME_AQA_ACQS</a>(x)</td></tr>
-<tr class="memitem:a4cdb119d9195bab578592e934d1464cf" id="r_a4cdb119d9195bab578592e934d1464cf"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4cdb119d9195bab578592e934d1464cf">NVME_AQA_ASQS</a>(x)</td></tr>
-<tr class="memitem:a63f2dc703c299fa28745e2ea1ad2ebc2" id="r_a63f2dc703c299fa28745e2ea1ad2ebc2"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63f2dc703c299fa28745e2ea1ad2ebc2">NVME_CAP_DSTRD_MASK</a>&#160;&#160;&#160;0xfU</td></tr>
-<tr class="memitem:a82192c0faa87bf8e50a78ef9907cbfda" id="r_a82192c0faa87bf8e50a78ef9907cbfda"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a82192c0faa87bf8e50a78ef9907cbfda">NVME_CAP_DSTRD</a>(x)</td></tr>
-<tr class="memitem:afa93beb9daa255c38b23c6083d21c4ac" id="r_afa93beb9daa255c38b23c6083d21c4ac"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afa93beb9daa255c38b23c6083d21c4ac">NVME_NSSR_RESET_VALUE</a>&#160;&#160;&#160;0x4e564d65</td></tr>
+<tr class="memitem:a2619e54d54ee18fdd7568694ddc0225f" id="r_a2619e54d54ee18fdd7568694ddc0225f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2619e54d54ee18fdd7568694ddc0225f">NVME_REG_CAP</a>&#160;&#160;&#160;0x00   /* capabilities, 64 bit */</td></tr>
+<tr class="memitem:ad2f80fadec97ec46740a6d0f6c233640" id="r_ad2f80fadec97ec46740a6d0f6c233640"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad2f80fadec97ec46740a6d0f6c233640">NVME_REG_VS</a>&#160;&#160;&#160;0x08   /* <a class="el" href="module__version.html">version</a> */</td></tr>
+<tr class="memitem:a53de6d6770a98e12ecb0a14ada9f7230" id="r_a53de6d6770a98e12ecb0a14ada9f7230"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a53de6d6770a98e12ecb0a14ada9f7230">NVME_REG_INTMS</a>&#160;&#160;&#160;0x0C   /* interrupt mask set */</td></tr>
+<tr class="memitem:aab7b4de02cef964af2ec5b6ff08dfdd5" id="r_aab7b4de02cef964af2ec5b6ff08dfdd5"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aab7b4de02cef964af2ec5b6ff08dfdd5">NVME_REG_INTMC</a>&#160;&#160;&#160;0x10   /* interrupt mask clear */</td></tr>
+<tr class="memitem:a0d0c583415645d679ad1471ae1536aff" id="r_a0d0c583415645d679ad1471ae1536aff"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0d0c583415645d679ad1471ae1536aff">NVME_REG_CC</a>&#160;&#160;&#160;0x14   /* <a class="el" href="ahci_8cpp.html#aaeb451b3072c96aaed88a9aecf3e75fa">controller</a> configuration */</td></tr>
+<tr class="memitem:a13425819d2ef8c03ac302abc537cd53c" id="r_a13425819d2ef8c03ac302abc537cd53c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a13425819d2ef8c03ac302abc537cd53c">NVME_REG_CSTS</a>&#160;&#160;&#160;0x1C   /* <a class="el" href="ahci_8cpp.html#aaeb451b3072c96aaed88a9aecf3e75fa">controller</a> status */</td></tr>
+<tr class="memitem:aa0379d70d55feaeba108f10f0630fa60" id="r_aa0379d70d55feaeba108f10f0630fa60"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa0379d70d55feaeba108f10f0630fa60">NVME_REG_AQA</a>&#160;&#160;&#160;0x24   /* admin <a class="el" href="virtiokbd_8c.html#a8cc8fabe0cad99331de0e29d0d978f03">queue</a> attributes */</td></tr>
+<tr class="memitem:a36d103d318b3ec39608445327bede061" id="r_a36d103d318b3ec39608445327bede061"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a36d103d318b3ec39608445327bede061">NVME_REG_ASQ</a>&#160;&#160;&#160;0x28   /* admin submission <a class="el" href="virtiokbd_8c.html#a8cc8fabe0cad99331de0e29d0d978f03">queue</a> <a class="el" href="i915__drm_8h.html#affb2b44d51b78eb04cb5f01829db0281">base</a>, 64 bit */</td></tr>
+<tr class="memitem:a4bc952cc2ab498444621656e9f54f024" id="r_a4bc952cc2ab498444621656e9f54f024"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4bc952cc2ab498444621656e9f54f024">NVME_REG_ACQ</a>&#160;&#160;&#160;0x30   /* admin <a class="el" href="structcompletion.html">completion</a> <a class="el" href="virtiokbd_8c.html#a8cc8fabe0cad99331de0e29d0d978f03">queue</a> <a class="el" href="i915__drm_8h.html#affb2b44d51b78eb04cb5f01829db0281">base</a>, 64 bit */</td></tr>
+<tr class="memitem:a0777623293437c6a176a7295afbe35f8" id="r_a0777623293437c6a176a7295afbe35f8"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0777623293437c6a176a7295afbe35f8">NVME_REG_DBS</a>&#160;&#160;&#160;0x1000 /* doorbells */</td></tr>
+<tr class="memitem:a22d01e29485b6ef296d399e8fc70d9dd" id="r_a22d01e29485b6ef296d399e8fc70d9dd"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22d01e29485b6ef296d399e8fc70d9dd">NVME_CAP_MQES</a>(c)</td></tr>
+<tr class="memitem:aaa4cd0d4785d46245397aecf6ca887b1" id="r_aaa4cd0d4785d46245397aecf6ca887b1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaa4cd0d4785d46245397aecf6ca887b1">NVME_CAP_TO</a>(c)</td></tr>
+<tr class="memitem:a0f8ee8aeb3b4cbe7f6c50760691259a1" id="r_a0f8ee8aeb3b4cbe7f6c50760691259a1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f8ee8aeb3b4cbe7f6c50760691259a1">NVME_CAP_DSTRD</a>(c)</td></tr>
+<tr class="memitem:ae338a17cacb60022542324a19fc7db4a" id="r_ae338a17cacb60022542324a19fc7db4a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae338a17cacb60022542324a19fc7db4a">NVME_CAP_CSS_NVM</a>(c)</td></tr>
+<tr class="memitem:a5bc4e7912aeabdf90ce935af137a4e5b" id="r_a5bc4e7912aeabdf90ce935af137a4e5b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5bc4e7912aeabdf90ce935af137a4e5b">NVME_CAP_MPSMIN</a>(c)</td></tr>
+<tr class="memitem:abb5aac50c1135393368293561c680774" id="r_abb5aac50c1135393368293561c680774"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb5aac50c1135393368293561c680774">NVME_CC_EN</a>&#160;&#160;&#160;(1u &lt;&lt; 0)</td></tr>
+<tr class="memitem:a02dbd92a9d0bf9910c714c7f62eef424" id="r_a02dbd92a9d0bf9910c714c7f62eef424"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a02dbd92a9d0bf9910c714c7f62eef424">NVME_CC_CSS_NVM</a>&#160;&#160;&#160;(0u &lt;&lt; 4)</td></tr>
+<tr class="memitem:a010df59c52d408659700ac7902d4c622" id="r_a010df59c52d408659700ac7902d4c622"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a010df59c52d408659700ac7902d4c622">NVME_CC_MPS</a>(shift)</td></tr>
+<tr class="memitem:a0a8c1a75694ce8c3f899a04366a8b4ae" id="r_a0a8c1a75694ce8c3f899a04366a8b4ae"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0a8c1a75694ce8c3f899a04366a8b4ae">NVME_CC_AMS_RR</a>&#160;&#160;&#160;(0u &lt;&lt; 11)</td></tr>
+<tr class="memitem:a4b652115f77bf911d955188be4422253" id="r_a4b652115f77bf911d955188be4422253"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4b652115f77bf911d955188be4422253">NVME_CC_SHN_NONE</a>&#160;&#160;&#160;(0u &lt;&lt; 14)</td></tr>
+<tr class="memitem:adaa11ed1f66b13fee943308e08024156" id="r_adaa11ed1f66b13fee943308e08024156"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adaa11ed1f66b13fee943308e08024156">NVME_CC_IOSQES</a>&#160;&#160;&#160;(6u &lt;&lt; 16)   /* 64 <a class="el" href="doomtype_8h.html#ab8ef12fab634c171394422d0ee8baf94">byte</a> submission entries */</td></tr>
+<tr class="memitem:ae32a0367cfee034f06143ca1c9ee7892" id="r_ae32a0367cfee034f06143ca1c9ee7892"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae32a0367cfee034f06143ca1c9ee7892">NVME_CC_IOCQES</a>&#160;&#160;&#160;(4u &lt;&lt; 20)   /* 16 <a class="el" href="doomtype_8h.html#ab8ef12fab634c171394422d0ee8baf94">byte</a> <a class="el" href="structcompletion.html">completion</a> entries */</td></tr>
+<tr class="memitem:aae311b213965eeb0713e0be8ac0729c8" id="r_aae311b213965eeb0713e0be8ac0729c8"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aae311b213965eeb0713e0be8ac0729c8">NVME_CSTS_RDY</a>&#160;&#160;&#160;(1u &lt;&lt; 0)</td></tr>
+<tr class="memitem:a4b4b6a6b0104342f558a85dad0d55deb" id="r_a4b4b6a6b0104342f558a85dad0d55deb"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4b4b6a6b0104342f558a85dad0d55deb">NVME_CSTS_CFS</a>&#160;&#160;&#160;(1u &lt;&lt; 1)</td></tr>
+<tr class="memitem:a1e6db5a200ab306af2d8872e0be7a01a" id="r_a1e6db5a200ab306af2d8872e0be7a01a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e6db5a200ab306af2d8872e0be7a01a">NVME_ID_CNS_NS</a>&#160;&#160;&#160;0x00</td></tr>
+<tr class="memitem:aac0237e89fe6b4efce404c7f1ce4ec07" id="r_aac0237e89fe6b4efce404c7f1ce4ec07"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac0237e89fe6b4efce404c7f1ce4ec07">NVME_ID_CNS_CTRL</a>&#160;&#160;&#160;0x01</td></tr>
+<tr class="memitem:ae230c22f10aa7a315d850b636393e123" id="r_ae230c22f10aa7a315d850b636393e123"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae230c22f10aa7a315d850b636393e123">NVME_ID_CNS_NS_ACTIVE</a>&#160;&#160;&#160;0x02</td></tr>
+<tr class="memitem:a7a3dca7b21cda200e9f2f4679685835f" id="r_a7a3dca7b21cda200e9f2f4679685835f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7a3dca7b21cda200e9f2f4679685835f">NVME_FEAT_NUM_QUEUES</a>&#160;&#160;&#160;0x07</td></tr>
+<tr class="memitem:aff5a18c7e5b7a42ce63dd061bd71b1a1" id="r_aff5a18c7e5b7a42ce63dd061bd71b1a1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aff5a18c7e5b7a42ce63dd061bd71b1a1">NVME_IDC_SN</a>&#160;&#160;&#160;4      /* serial number, 20 ASCII bytes */</td></tr>
+<tr class="memitem:abe00375a38a7819b0d3cef7f1d4ff713" id="r_abe00375a38a7819b0d3cef7f1d4ff713"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abe00375a38a7819b0d3cef7f1d4ff713">NVME_IDC_MN</a>&#160;&#160;&#160;24     /* model number, 40 ASCII bytes */</td></tr>
+<tr class="memitem:ac4da966b58769ab58763d10d62b887e5" id="r_ac4da966b58769ab58763d10d62b887e5"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac4da966b58769ab58763d10d62b887e5">NVME_IDC_MDTS</a>&#160;&#160;&#160;77     /* <a class="el" href="minmax_8h.html#affe776513b24d84b39af8ab0930fef7f">max</a> <a class="el" href="kthread_8h.html#a735984d41155bc1032e09bece8f8d66d">data</a> transfer, 2^n <a class="el" href="minmax_8h.html#ac6afabdc09a49a433ee19d8a9486056d">min</a> <a class="el" href="audrv_8c.html#a68500bf3713e530f85d34c2ce24997d8">pages</a> */</td></tr>
+<tr class="memitem:adb042f8bba393cb185e2b7028468a4c9" id="r_adb042f8bba393cb185e2b7028468a4c9"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adb042f8bba393cb185e2b7028468a4c9">NVME_IDC_NN</a>&#160;&#160;&#160;516    /* number of namespaces */</td></tr>
+<tr class="memitem:a4d3e679bbb09c7ad430d626bade75009" id="r_a4d3e679bbb09c7ad430d626bade75009"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4d3e679bbb09c7ad430d626bade75009">NVME_IDNS_NSZE</a>&#160;&#160;&#160;0      /* namespace <a class="el" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a> in blocks, 64 bit */</td></tr>
+<tr class="memitem:ac935f430ae81b266f7d34bab8cfd30ff" id="r_ac935f430ae81b266f7d34bab8cfd30ff"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac935f430ae81b266f7d34bab8cfd30ff">NVME_IDNS_FLBAS</a>&#160;&#160;&#160;26     /* formatted LBA <a class="el" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a> <a class="el" href="Libs_2XEClib_2includes_2string_8h.html#a48b8e98743833e6ce735f3d9f2fb240f">index</a> */</td></tr>
+<tr class="memitem:aa021490cc85d112928415ca4b99d925c" id="r_aa021490cc85d112928415ca4b99d925c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa021490cc85d112928415ca4b99d925c">NVME_IDNS_LBAF</a>&#160;&#160;&#160;128    /* LBA <a class="el" href="drm__print_8h.html#a1ce35a3203533ba50386468eaf65a450">format</a> <a class="el" href="codec__8859_8c.html#a05be6af94bcc30c135e4b6089bf9cfd9">table</a>, 32 bit entries */</td></tr>
+<tr class="memitem:a95194347ce6e1ea60313225be6e7e091" id="r_a95194347ce6e1ea60313225be6e7e091"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a95194347ce6e1ea60313225be6e7e091">NVME_MAX_CTRL</a>&#160;&#160;&#160;2</td></tr>
+<tr class="memitem:ae6ef84904ec41ce36676cd024d4eebab" id="r_ae6ef84904ec41ce36676cd024d4eebab"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae6ef84904ec41ce36676cd024d4eebab">NVME_MAX_NS</a>&#160;&#160;&#160;4</td></tr>
+<tr class="memitem:adc3f490665fc8b063a401a860ed91f83" id="r_adc3f490665fc8b063a401a860ed91f83"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adc3f490665fc8b063a401a860ed91f83">NVME_ADMIN_DEPTH</a>&#160;&#160;&#160;32</td></tr>
+<tr class="memitem:abc2d1959ea85b035195f2a70cd8bc855" id="r_abc2d1959ea85b035195f2a70cd8bc855"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc2d1959ea85b035195f2a70cd8bc855">NVME_IO_DEPTH</a>&#160;&#160;&#160;64</td></tr>
+<tr class="memitem:a7dbd8759829a09e08379eb55a45f4e12" id="r_a7dbd8759829a09e08379eb55a45f4e12"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7dbd8759829a09e08379eb55a45f4e12">NVME_IO_SLOTS</a>&#160;&#160;&#160;(<a class="el" href="#abc2d1959ea85b035195f2a70cd8bc855">NVME_IO_DEPTH</a> - 1)   /* commands in flight */</td></tr>
+<tr class="memitem:ae25824fd3bb57a550947eedfa1890f6c" id="r_ae25824fd3bb57a550947eedfa1890f6c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae25824fd3bb57a550947eedfa1890f6c">NVME_MAX_REQS</a>&#160;&#160;&#160;16                     /* SubmitRead requests in flight */</td></tr>
+<tr class="memitem:a4fffa46ddd41c0213cbf0baebf8ad83e" id="r_a4fffa46ddd41c0213cbf0baebf8ad83e"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4fffa46ddd41c0213cbf0baebf8ad83e">NVME_MAX_XFER</a>&#160;&#160;&#160;(128u * 1024u)         /* per command, MDTS may lower it */</td></tr>
+<tr class="memitem:af634eff60e1fcec31ab16c51ac14458a" id="r_af634eff60e1fcec31ab16c51ac14458a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af634eff60e1fcec31ab16c51ac14458a">NVME_PRP_SLOT_BYTES</a>&#160;&#160;&#160;512                    /* PRP <a class="el" href="Process_2monitor_2main_8cpp.html#a67027eed2bf6d1d5e1650c8ce28bf115">list</a> room per command */</td></tr>
+<tr class="memitem:a5633fc34cb727fc12d02a053f13b30f1" id="r_a5633fc34cb727fc12d02a053f13b30f1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5633fc34cb727fc12d02a053f13b30f1">NVME_IO_TIMEOUT_MS</a>&#160;&#160;&#160;5000</td></tr>
+<tr class="memitem:ace173f054681d2bfdf51585e8122a1fe" id="r_ace173f054681d2bfdf51585e8122a1fe"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ace173f054681d2bfdf51585e8122a1fe">NVME_PAGE_SIZE</a>&#160;&#160;&#160;4096u</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
-<tr class="memitem:ab4d1551db26d8ce98b8034a717ac4f4d" id="r_ab4d1551db26d8ce98b8034a717ac4f4d"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__nvme__identify__cmd__.html">_nvme_identify_cmd_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab4d1551db26d8ce98b8034a717ac4f4d">NVMeIdentifyCommand</a></td></tr>
-<tr class="memitem:a83c128313b9e51ad112287505820865e" id="r_a83c128313b9e51ad112287505820865e"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__nvme__create__io__comp__queue__cmd__.html">_nvme_create_io_comp_queue_cmd_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a83c128313b9e51ad112287505820865e">NVMeCreateIOCompletionQueueCommand</a></td></tr>
-<tr class="memitem:a4a4fe5982de09fadcdb2d2e53b16d090" id="r_a4a4fe5982de09fadcdb2d2e53b16d090"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__nvme__create__io__sub__queue__.html">_nvme_create_io_sub_queue_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4a4fe5982de09fadcdb2d2e53b16d090">NVMeCreateIOSubmissionQueueCommand</a></td></tr>
-<tr class="memitem:ad79a7dc44f782f8270dbf4697a580463" id="r_ad79a7dc44f782f8270dbf4697a580463"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__nvme__delete__io__queue__cmd__.html">_nvme_delete_io_queue_cmd_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad79a7dc44f782f8270dbf4697a580463">NVMeDeleteIOQueueCommand</a></td></tr>
-<tr class="memitem:a4f8f7f4ea4f54911a6bc14ca74537291" id="r_a4f8f7f4ea4f54911a6bc14ca74537291"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__nvme__set__features__cmd__.html">_nvme_set_features_cmd_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4f8f7f4ea4f54911a6bc14ca74537291">NVMeSetFeatureCommand</a></td></tr>
-<tr class="memitem:a8ed7bc21c2589316c12982f7496fabaa" id="r_a8ed7bc21c2589316c12982f7496fabaa"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__NVMeReadCommand__.html">_NVMeReadCommand_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8ed7bc21c2589316c12982f7496fabaa">NVMeReadCommand</a></td></tr>
-<tr class="memitem:a86fe8375da039ef6a48b81ad39f98970" id="r_a86fe8375da039ef6a48b81ad39f98970"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__NVMeWriteCommand__.html">_NVMeWriteCommand_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a86fe8375da039ef6a48b81ad39f98970">NVMeWriteCommand</a></td></tr>
-<tr class="memitem:a30c7d70de93346fb89cc8a9838a92119" id="r_a30c7d70de93346fb89cc8a9838a92119"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__nvme__cmd__.html">_nvme_cmd_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a30c7d70de93346fb89cc8a9838a92119">NVMeCommand</a></td></tr>
-<tr class="memitem:a9ddc420306da1b72ea6805a703f944c2" id="r_a9ddc420306da1b72ea6805a703f944c2"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__nvme__completion__.html">_nvme_completion_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ddc420306da1b72ea6805a703f944c2">NVMeCompletion</a></td></tr>
-<tr class="memitem:a90fd6442945177a28ccab4b35134a648" id="r_a90fd6442945177a28ccab4b35134a648"><td class="memItemLeft" align="right" valign="top">typedef volatile struct <a class="el" href="struct__controller__identity__.html">_controller_identity_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a90fd6442945177a28ccab4b35134a648">NVMeControllerIdentity</a></td></tr>
-<tr class="memitem:afc790c5cdeddec337aced50706e0c229" id="r_afc790c5cdeddec337aced50706e0c229"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__namespace__id__.html">_namespace_id_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afc790c5cdeddec337aced50706e0c229">NamespaceIdentity</a></td></tr>
+<tr class="memitem:ae0494194da857f6514efd38aa6147074" id="r_ae0494194da857f6514efd38aa6147074"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__nvme__sqe__.html">_nvme_sqe_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0494194da857f6514efd38aa6147074">NVMeSQE</a></td></tr>
+<tr class="memitem:ae4d4685dc51bdfeda28039c447c2c9a5" id="r_ae4d4685dc51bdfeda28039c447c2c9a5"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__nvme__cqe__.html">_nvme_cqe_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae4d4685dc51bdfeda28039c447c2c9a5">NVMeCQE</a></td></tr>
 <tr class="memitem:af5398e8b36e607b22b737275663a5e21" id="r_af5398e8b36e607b22b737275663a5e21"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__nvme__queue__.html">_nvme_queue_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af5398e8b36e607b22b737275663a5e21">NVMeQueue</a></td></tr>
-<tr class="memitem:abd8209998e1d2d1a343cf545fef0ab88" id="r_abd8209998e1d2d1a343cf545fef0ab88"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__nvme__dev__.html">_nvme_dev_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abd8209998e1d2d1a343cf545fef0ab88">NVMeDev</a></td></tr>
+<tr class="memitem:a177d7653992ec2b34d024ff4e90190d2" id="r_a177d7653992ec2b34d024ff4e90190d2"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__nvme__cmd__slot__.html">_nvme_cmd_slot_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a177d7653992ec2b34d024ff4e90190d2">NVMeCmdSlot</a></td></tr>
+<tr class="memitem:aa1f34cf7abeb4fd27b3eba3b8307c944" id="r_aa1f34cf7abeb4fd27b3eba3b8307c944"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__nvme__request__.html">_nvme_request_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa1f34cf7abeb4fd27b3eba3b8307c944">NVMeRequest</a></td></tr>
+<tr class="memitem:abe61a426d6d424502fb0ca406a8b01c4" id="r_abe61a426d6d424502fb0ca406a8b01c4"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__nvme__ns__.html">_nvme_ns_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abe61a426d6d424502fb0ca406a8b01c4">NVMeNamespace</a></td></tr>
+<tr class="memitem:a4865e9ea2400fbb3ca06b2cabacb1453" id="r_a4865e9ea2400fbb3ca06b2cabacb1453"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="struct__nvme__ctrl__.html">_nvme_ctrl_</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4865e9ea2400fbb3ca06b2cabacb1453">NVMeCtrl</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
-<tr class="memitem:a9b3c8cb42384e85a0400260224da4e47" id="r_a9b3c8cb42384e85a0400260224da4e47"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b3c8cb42384e85a0400260224da4e47">AdminCommands</a> { <br />
-&#160;&#160;<a class="el" href="#a9b3c8cb42384e85a0400260224da4e47a00d20b768d6edf59366b842bc6f61a1d">AdminCmdDeleteIOSubmissionQueue</a> = 0x0
-, <a class="el" href="#a9b3c8cb42384e85a0400260224da4e47ae1a86ca2cbd1197191347248e296851d">AdminCmdCreateIOSubmissionQueue</a> = 0x1
-, <a class="el" href="#a9b3c8cb42384e85a0400260224da4e47a7944df27b67b17b8f6a7dd4a676da239">AdminCmdGetLogPage</a> = 0x2
-, <a class="el" href="#a9b3c8cb42384e85a0400260224da4e47a6115193a522706621c86945ff5ee3431">AdminCmdDeleteIOCompletionQueue</a> = 0x4
+<tr class="memitem:ab731cad88261b5809b2cbc2fd781425a" id="r_ab731cad88261b5809b2cbc2fd781425a"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom">{ <br />
+&#160;&#160;<a class="el" href="#ab731cad88261b5809b2cbc2fd781425aad30c5b14785c54772f674bb3ecdf8905">NVME_ADMIN_DELETE_SQ</a> = 0x00
+, <a class="el" href="#ab731cad88261b5809b2cbc2fd781425aac62b0f8484fbd3a13cb8841657232c27">NVME_ADMIN_CREATE_SQ</a> = 0x01
+, <a class="el" href="#ab731cad88261b5809b2cbc2fd781425aa1c6f5dc4080715177858490f6fc660cd">NVME_ADMIN_DELETE_CQ</a> = 0x04
+, <a class="el" href="#ab731cad88261b5809b2cbc2fd781425aa879c48b13e27be75d068421671008300">NVME_ADMIN_CREATE_CQ</a> = 0x05
 , <br />
-&#160;&#160;<a class="el" href="#a9b3c8cb42384e85a0400260224da4e47a2573065a4e5589f9e038904490dc0289">AdminCmdCreateIOCompletionQueue</a> = 0x5
-, <a class="el" href="#a9b3c8cb42384e85a0400260224da4e47a82ec15b0bf1517d867af13f97395ab7e">AdminCmdIdentify</a> = 0x6
-, <a class="el" href="#a9b3c8cb42384e85a0400260224da4e47a3e656d647a2375dc7840087091cc81c2">AdminCmdSetFeatures</a> = 0x9
+&#160;&#160;<a class="el" href="#ab731cad88261b5809b2cbc2fd781425aa2b15485041b866cbbf5e1360e4d15d89">NVME_ADMIN_IDENTIFY</a> = 0x06
+, <a class="el" href="#ab731cad88261b5809b2cbc2fd781425aad7810ac7e2cb7d8d8421971d810ad697">NVME_ADMIN_SET_FEATURES</a> = 0x09
 <br />
+ }</td></tr>
+<tr class="memitem:ae1b95b45b09f44c45ef79df9538d3595" id="r_ae1b95b45b09f44c45ef79df9538d3595"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom">{ <a class="el" href="#ae1b95b45b09f44c45ef79df9538d3595a95c9b9c84ed8581bc4a06c07611e594c">NVME_CMD_FLUSH</a> = 0x00
+, <a class="el" href="#ae1b95b45b09f44c45ef79df9538d3595af12c69a9bdf0ad418e4a144ef5424336">NVME_CMD_WRITE</a> = 0x01
+, <a class="el" href="#ae1b95b45b09f44c45ef79df9538d3595a13421e16e166f06ef616c86258232336">NVME_CMD_READ</a> = 0x02
  }</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a308d2dd8e98f5204e46acd7b8a274d82" id="r_a308d2dd8e98f5204e46acd7b8a274d82"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#af5398e8b36e607b22b737275663a5e21">NVMeQueue</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a308d2dd8e98f5204e46acd7b8a274d82">NVMeGetQueue</a> (<a class="el" href="acefiex_8h.html#adf4d876453337156dde61095e1f20223">uint16_t</a> queueid)</td></tr>
-<tr class="memitem:af0e03c8d3b6bf33fb505f0e101ff78ee" id="r_af0e03c8d3b6bf33fb505f0e101ff78ee"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af0e03c8d3b6bf33fb505f0e101ff78ee">NVMeSubmitCommand</a> (<a class="el" href="#af5398e8b36e607b22b737275663a5e21">NVMeQueue</a> *<a class="el" href="virtiokbd_8c.html#a8cc8fabe0cad99331de0e29d0d978f03">queue</a>, <a class="el" href="#a30c7d70de93346fb89cc8a9838a92119">NVMeCommand</a> *cmd, <a class="el" href="#a9ddc420306da1b72ea6805a703f944c2">NVMeCompletion</a> *comp)</td></tr>
+<tr class="memitem:aaeff49a92c96d4a5ff6d062711966f3a" id="r_aaeff49a92c96d4a5ff6d062711966f3a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaeff49a92c96d4a5ff6d062711966f3a">NVMeAdminCommand</a> (<a class="el" href="#a4865e9ea2400fbb3ca06b2cabacb1453">NVMeCtrl</a> *c, <a class="el" href="#ae0494194da857f6514efd38aa6147074">NVMeSQE</a> *cmd, <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *result)</td></tr>
+<tr class="memitem:a4ccc19044b54db74940a009e371f128e" id="r_a4ccc19044b54db74940a009e371f128e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4ccc19044b54db74940a009e371f128e">NVMeSubmitIO</a> (<a class="el" href="#abe61a426d6d424502fb0ca406a8b01c4">NVMeNamespace</a> *ns, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="acwin_8h.html#ac40a1eaac5f8dbc1eef9b944d494770c">write</a>, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> lba, <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> <a class="el" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>, <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *buf, <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *tag)</td></tr>
+<tr class="memitem:a8bc595ed7ad5fd9e0f3a43a040787d6b" id="r_a8bc595ed7ad5fd9e0f3a43a040787d6b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8bc595ed7ad5fd9e0f3a43a040787d6b">NVMePollIO</a> (<a class="el" href="#a4865e9ea2400fbb3ca06b2cabacb1453">NVMeCtrl</a> *c, <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> tag)</td></tr>
+<tr class="memitem:a49b1e48dd68cfa319f872027c395e1c6" id="r_a49b1e48dd68cfa319f872027c395e1c6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a49b1e48dd68cfa319f872027c395e1c6">NVMeSyncIO</a> (<a class="el" href="#abe61a426d6d424502fb0ca406a8b01c4">NVMeNamespace</a> *ns, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="acwin_8h.html#ac40a1eaac5f8dbc1eef9b944d494770c">write</a>, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> lba, <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> <a class="el" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>, <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *buf)</td></tr>
+<tr class="memitem:a976f17f55c28e68a03870fa3133fd07c" id="r_a976f17f55c28e68a03870fa3133fd07c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a976f17f55c28e68a03870fa3133fd07c">NVMeFlush</a> (<a class="el" href="#abe61a426d6d424502fb0ca406a8b01c4">NVMeNamespace</a> *ns)</td></tr>
+<tr class="memitem:a5b83fb2f006b459356a02389c7d57c9f" id="r_a5b83fb2f006b459356a02389c7d57c9f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5b83fb2f006b459356a02389c7d57c9f">NVMeCacheClean</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *p, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> <a class="el" href="initial_8c.html#a7360b55975153b822efc5217b7734e6a">len</a>)</td></tr>
+<tr class="memitem:a01c9b48da75f82877353386f70c65153" id="r_a01c9b48da75f82877353386f70c65153"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a01c9b48da75f82877353386f70c65153">NVMeCacheCleanInvalidate</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *p, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> <a class="el" href="initial_8c.html#a7360b55975153b822efc5217b7734e6a">len</a>)</td></tr>
+<tr class="memitem:a9b2a5e49cf218af08f3757b8e44cc589" id="r_a9b2a5e49cf218af08f3757b8e44cc589"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b2a5e49cf218af08f3757b8e44cc589">NVMeScanNamespaces</a> (<a class="el" href="#a4865e9ea2400fbb3ca06b2cabacb1453">NVMeCtrl</a> *c)</td></tr>
+<tr class="memdesc:a9b2a5e49cf218af08f3757b8e44cc589"><td class="mdescLeft">&#160;</td><td class="mdescRight">NVMeScanNamespaces &ndash; identify the controller's active namespaces and register each usable one as a vdisk (nvme&lt;c&gt;n&lt;id&gt;).  <br /></td></tr>
 </table>
 <a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
-<a id="a520db4955a05537509ae6c8ca50d2056" name="a520db4955a05537509ae6c8ca50d2056"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a520db4955a05537509ae6c8ca50d2056">&#9670;&#160;</a></span>NVME_AQA_ACQS</h2>
+<a id="adc3f490665fc8b063a401a860ed91f83" name="adc3f490665fc8b063a401a860ed91f83"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adc3f490665fc8b063a401a860ed91f83">&#9670;&#160;</a></span>NVME_ADMIN_DEPTH</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_AQA_ACQS</td>
+          <td class="memname">#define NVME_ADMIN_DEPTH&#160;&#160;&#160;32</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae338a17cacb60022542324a19fc7db4a" name="ae338a17cacb60022542324a19fc7db4a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae338a17cacb60022542324a19fc7db4a">&#9670;&#160;</a></span>NVME_CAP_CSS_NVM</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NVME_CAP_CSS_NVM</td>
           <td>(</td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>c</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">(((x) &amp; <a class="code hl_define" href="#a340810a2ff8224a08318374c4dd26e3f">NVME_AQA_AQS_MASK</a>) &lt;&lt; 16)</div>
-<div class="ttc" id="anvme_8h_html_a340810a2ff8224a08318374c4dd26e3f"><div class="ttname"><a href="#a340810a2ff8224a08318374c4dd26e3f">NVME_AQA_AQS_MASK</a></div><div class="ttdeci">#define NVME_AQA_AQS_MASK</div><div class="ttdef"><b>Definition</b> nvme.h:368</div></div>
+<b>Value:</b><div class="fragment"><div class="line">((((c) &gt;&gt; 37) &amp; 1) != 0)</div>
 </div><!-- fragment -->
 </div>
 </div>
-<a id="a340810a2ff8224a08318374c4dd26e3f" name="a340810a2ff8224a08318374c4dd26e3f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a340810a2ff8224a08318374c4dd26e3f">&#9670;&#160;</a></span>NVME_AQA_AQS_MASK</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define NVME_AQA_AQS_MASK&#160;&#160;&#160;0xfffU</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a4cdb119d9195bab578592e934d1464cf" name="a4cdb119d9195bab578592e934d1464cf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4cdb119d9195bab578592e934d1464cf">&#9670;&#160;</a></span>NVME_AQA_ASQS</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define NVME_AQA_ASQS</td>
-          <td>(</td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">(((x) &amp; <a class="code hl_define" href="#a340810a2ff8224a08318374c4dd26e3f">NVME_AQA_AQS_MASK</a>) &lt;&lt; 0)</div>
-</div><!-- fragment -->
-</div>
-</div>
-<a id="a82192c0faa87bf8e50a78ef9907cbfda" name="a82192c0faa87bf8e50a78ef9907cbfda"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a82192c0faa87bf8e50a78ef9907cbfda">&#9670;&#160;</a></span>NVME_CAP_DSTRD</h2>
+<a id="a0f8ee8aeb3b4cbe7f6c50760691259a1" name="a0f8ee8aeb3b4cbe7f6c50760691259a1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f8ee8aeb3b4cbe7f6c50760691259a1">&#9670;&#160;</a></span>NVME_CAP_DSTRD</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -311,65 +298,18 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname">#define NVME_CAP_DSTRD</td>
           <td>(</td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>c</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">(((x) &gt;&gt; 32) &amp; <a class="code hl_define" href="#a63f2dc703c299fa28745e2ea1ad2ebc2">NVME_CAP_DSTRD_MASK</a>)</div>
-<div class="ttc" id="anvme_8h_html_a63f2dc703c299fa28745e2ea1ad2ebc2"><div class="ttname"><a href="#a63f2dc703c299fa28745e2ea1ad2ebc2">NVME_CAP_DSTRD_MASK</a></div><div class="ttdeci">#define NVME_CAP_DSTRD_MASK</div><div class="ttdef"><b>Definition</b> nvme.h:372</div></div>
+<b>Value:</b><div class="fragment"><div class="line">((<a class="code hl_typedef" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>)(((c) &gt;&gt; 32) &amp; 0xF))   <span class="comment">/* doorbell stride, 4 &lt;&lt; n bytes */</span></div>
+<div class="ttc" id="aacefiex_8h_html_a435d1572bf3f880d55459d9805097f62"><div class="ttname"><a href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a></div><div class="ttdeci">unsigned int uint32_t</div><div class="ttdef"><b>Definition</b> acefiex.h:163</div></div>
 </div><!-- fragment -->
 </div>
 </div>
-<a id="a63f2dc703c299fa28745e2ea1ad2ebc2" name="a63f2dc703c299fa28745e2ea1ad2ebc2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a63f2dc703c299fa28745e2ea1ad2ebc2">&#9670;&#160;</a></span>NVME_CAP_DSTRD_MASK</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define NVME_CAP_DSTRD_MASK&#160;&#160;&#160;0xfU</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a6d4018853c22f6eca1674fafd308da1b" name="a6d4018853c22f6eca1674fafd308da1b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6d4018853c22f6eca1674fafd308da1b">&#9670;&#160;</a></span>NVME_CAP_MPS_MASK</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define NVME_CAP_MPS_MASK&#160;&#160;&#160;0xfU</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a7f36067ab7addbd2c14b4b4c1e01617c" name="a7f36067ab7addbd2c14b4b4c1e01617c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7f36067ab7addbd2c14b4b4c1e01617c">&#9670;&#160;</a></span>NVME_CAP_MPSMAX</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define NVME_CAP_MPSMAX</td>
-          <td>(</td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">((x &gt;&gt; 52) &amp; <a class="code hl_define" href="#a6d4018853c22f6eca1674fafd308da1b">NVME_CAP_MPS_MASK</a>)</div>
-<div class="ttc" id="anvme_8h_html_a6d4018853c22f6eca1674fafd308da1b"><div class="ttname"><a href="#a6d4018853c22f6eca1674fafd308da1b">NVME_CAP_MPS_MASK</a></div><div class="ttdeci">#define NVME_CAP_MPS_MASK</div><div class="ttdef"><b>Definition</b> nvme.h:348</div></div>
-</div><!-- fragment -->
-</div>
-</div>
-<a id="a14915ae273f4ef37003f06ab14d9f298" name="a14915ae273f4ef37003f06ab14d9f298"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a14915ae273f4ef37003f06ab14d9f298">&#9670;&#160;</a></span>NVME_CAP_MPSMIN</h2>
+<a id="a5bc4e7912aeabdf90ce935af137a4e5b" name="a5bc4e7912aeabdf90ce935af137a4e5b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5bc4e7912aeabdf90ce935af137a4e5b">&#9670;&#160;</a></span>NVME_CAP_MPSMIN</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -377,17 +317,17 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname">#define NVME_CAP_MPSMIN</td>
           <td>(</td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>c</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">((x &gt;&gt; 48) &amp; <a class="code hl_define" href="#a6d4018853c22f6eca1674fafd308da1b">NVME_CAP_MPS_MASK</a>)</div>
+<b>Value:</b><div class="fragment"><div class="line">((<a class="code hl_typedef" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>)(((c) &gt;&gt; 48) &amp; 0xF))</div>
 </div><!-- fragment -->
 </div>
 </div>
-<a id="a531f534ff90993e6c0b2c7fdd61cecd8" name="a531f534ff90993e6c0b2c7fdd61cecd8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a531f534ff90993e6c0b2c7fdd61cecd8">&#9670;&#160;</a></span>NVME_CAP_MQES</h2>
+<a id="a22d01e29485b6ef296d399e8fc70d9dd" name="a22d01e29485b6ef296d399e8fc70d9dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a22d01e29485b6ef296d399e8fc70d9dd">&#9670;&#160;</a></span>NVME_CAP_MQES</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -395,108 +335,55 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname">#define NVME_CAP_MQES</td>
           <td>(</td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>c</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">((x) &amp; <a class="code hl_define" href="#ad6bb64ed810fca4177261fec83d74485">NVME_CAP_MQES_MASK</a>)</div>
-<div class="ttc" id="anvme_8h_html_ad6bb64ed810fca4177261fec83d74485"><div class="ttname"><a href="#ad6bb64ed810fca4177261fec83d74485">NVME_CAP_MQES_MASK</a></div><div class="ttdeci">#define NVME_CAP_MQES_MASK</div><div class="ttdef"><b>Definition</b> nvme.h:352</div></div>
+<b>Value:</b><div class="fragment"><div class="line">((<a class="code hl_typedef" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>)((c) &amp; 0xFFFF))        <span class="comment">/* max queue entries - 1 */</span></div>
 </div><!-- fragment -->
 </div>
 </div>
-<a id="ad6bb64ed810fca4177261fec83d74485" name="ad6bb64ed810fca4177261fec83d74485"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad6bb64ed810fca4177261fec83d74485">&#9670;&#160;</a></span>NVME_CAP_MQES_MASK</h2>
+<a id="aaa4cd0d4785d46245397aecf6ca887b1" name="aaa4cd0d4785d46245397aecf6ca887b1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa4cd0d4785d46245397aecf6ca887b1">&#9670;&#160;</a></span>NVME_CAP_TO</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_CAP_MQES_MASK&#160;&#160;&#160;0xffffU</td>
+          <td class="memname">#define NVME_CAP_TO</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>c</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Value:</b><div class="fragment"><div class="line">((<a class="code hl_typedef" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>)(((c) &gt;&gt; 24) &amp; 0xFF))  <span class="comment">/* ready timeout, 500 ms units */</span></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a0a8c1a75694ce8c3f899a04366a8b4ae" name="a0a8c1a75694ce8c3f899a04366a8b4ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a8c1a75694ce8c3f899a04366a8b4ae">&#9670;&#160;</a></span>NVME_CC_AMS_RR</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NVME_CC_AMS_RR&#160;&#160;&#160;(0u &lt;&lt; 11)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a48563729dbdb2a65c923cd86e095f88f" name="a48563729dbdb2a65c923cd86e095f88f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a48563729dbdb2a65c923cd86e095f88f">&#9670;&#160;</a></span>NVME_CC_AMS_MASK</h2>
+<a id="a02dbd92a9d0bf9910c714c7f62eef424" name="a02dbd92a9d0bf9910c714c7f62eef424"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02dbd92a9d0bf9910c714c7f62eef424">&#9670;&#160;</a></span>NVME_CC_CSS_NVM</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_CC_AMS_MASK&#160;&#160;&#160;(0x7 &lt;&lt; 11)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a6413369fc39193344cbcec6749a69c52" name="a6413369fc39193344cbcec6749a69c52"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6413369fc39193344cbcec6749a69c52">&#9670;&#160;</a></span>NVME_CC_AMS_ROUNDROBIN</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define NVME_CC_AMS_ROUNDROBIN&#160;&#160;&#160;0</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a81c23cddfa84baa4f6403bc48d6db4fc" name="a81c23cddfa84baa4f6403bc48d6db4fc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a81c23cddfa84baa4f6403bc48d6db4fc">&#9670;&#160;</a></span>NVME_CC_AMS_WIGHTED</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define NVME_CC_AMS_WIGHTED&#160;&#160;&#160;(1&lt;&lt;11)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a10590acd24ec938b17f635b5e6052357" name="a10590acd24ec938b17f635b5e6052357"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a10590acd24ec938b17f635b5e6052357">&#9670;&#160;</a></span>NVME_CC_CSNVME</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define NVME_CC_CSNVME&#160;&#160;&#160;0x0</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a633efcbd7e54c38cb94b3740816d7582" name="a633efcbd7e54c38cb94b3740816d7582"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a633efcbd7e54c38cb94b3740816d7582">&#9670;&#160;</a></span>NVME_CC_CSS_MASK</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define NVME_CC_CSS_MASK&#160;&#160;&#160;0x70</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a2d45e9542f07dba51a4586b564202672" name="a2d45e9542f07dba51a4586b564202672"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2d45e9542f07dba51a4586b564202672">&#9670;&#160;</a></span>NVME_CC_DISABLE</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define NVME_CC_DISABLE&#160;&#160;&#160;0</td>
+          <td class="memname">#define NVME_CC_CSS_NVM&#160;&#160;&#160;(0u &lt;&lt; 4)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -510,339 +397,523 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_CC_EN&#160;&#160;&#160;0x1</td>
+          <td class="memname">#define NVME_CC_EN&#160;&#160;&#160;(1u &lt;&lt; 0)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a50289b18d3218e886a4e78fd1c8a0d55" name="a50289b18d3218e886a4e78fd1c8a0d55"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a50289b18d3218e886a4e78fd1c8a0d55">&#9670;&#160;</a></span>NVME_CC_EN_MASK</h2>
+<a id="ae32a0367cfee034f06143ca1c9ee7892" name="ae32a0367cfee034f06143ca1c9ee7892"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae32a0367cfee034f06143ca1c9ee7892">&#9670;&#160;</a></span>NVME_CC_IOCQES</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_CC_EN_MASK&#160;&#160;&#160;0x1</td>
+          <td class="memname">#define NVME_CC_IOCQES&#160;&#160;&#160;(4u &lt;&lt; 20)   /* 16 <a class="el" href="doomtype_8h.html#ab8ef12fab634c171394422d0ee8baf94">byte</a> <a class="el" href="structcompletion.html">completion</a> entries */</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="ad8e561f18dcbc1eb5053f4d5e88db4f5" name="ad8e561f18dcbc1eb5053f4d5e88db4f5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad8e561f18dcbc1eb5053f4d5e88db4f5">&#9670;&#160;</a></span>NVME_CC_MPS_MASK</h2>
+<a id="adaa11ed1f66b13fee943308e08024156" name="adaa11ed1f66b13fee943308e08024156"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adaa11ed1f66b13fee943308e08024156">&#9670;&#160;</a></span>NVME_CC_IOSQES</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_CC_MPS_MASK&#160;&#160;&#160;0x780</td>
+          <td class="memname">#define NVME_CC_IOSQES&#160;&#160;&#160;(6u &lt;&lt; 16)   /* 64 <a class="el" href="doomtype_8h.html#ab8ef12fab634c171394422d0ee8baf94">byte</a> submission entries */</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a105262c4945fe1792fa72bc4a86f7bca" name="a105262c4945fe1792fa72bc4a86f7bca"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a105262c4945fe1792fa72bc4a86f7bca">&#9670;&#160;</a></span>NVME_CC_MPS_SHIFT</h2>
+<a id="a010df59c52d408659700ac7902d4c622" name="a010df59c52d408659700ac7902d4c622"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a010df59c52d408659700ac7902d4c622">&#9670;&#160;</a></span>NVME_CC_MPS</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_CC_MPS_SHIFT&#160;&#160;&#160;7</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a795865fd7b53e5a1733ba4dcd6c981fb" name="a795865fd7b53e5a1733ba4dcd6c981fb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a795865fd7b53e5a1733ba4dcd6c981fb">&#9670;&#160;</a></span>NVME_CFG_CSS</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define NVME_CFG_CSS</td>
+          <td class="memname">#define NVME_CC_MPS</td>
           <td>(</td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>shift</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">(((x) &amp; <a class="code hl_define" href="#a2109ef6646bf46d4be650880ae6ca391">NVME_CFG_CSS_MASK</a>) &lt;&lt; 4)</div>
-<div class="ttc" id="anvme_8h_html_a2109ef6646bf46d4be650880ae6ca391"><div class="ttname"><a href="#a2109ef6646bf46d4be650880ae6ca391">NVME_CFG_CSS_MASK</a></div><div class="ttdeci">#define NVME_CFG_CSS_MASK</div><div class="ttdef"><b>Definition</b> nvme.h:357</div></div>
+<b>Value:</b><div class="fragment"><div class="line">((<a class="code hl_typedef" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>)((shift) - 12) &lt;&lt; 7)</div>
 </div><!-- fragment -->
 </div>
 </div>
-<a id="a2109ef6646bf46d4be650880ae6ca391" name="a2109ef6646bf46d4be650880ae6ca391"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2109ef6646bf46d4be650880ae6ca391">&#9670;&#160;</a></span>NVME_CFG_CSS_MASK</h2>
+<a id="a4b652115f77bf911d955188be4422253" name="a4b652115f77bf911d955188be4422253"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b652115f77bf911d955188be4422253">&#9670;&#160;</a></span>NVME_CC_SHN_NONE</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_CFG_CSS_MASK&#160;&#160;&#160;0x7</td>
+          <td class="memname">#define NVME_CC_SHN_NONE&#160;&#160;&#160;(0u &lt;&lt; 14)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a66f923792cbf1b342faf7144f340a6bb" name="a66f923792cbf1b342faf7144f340a6bb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a66f923792cbf1b342faf7144f340a6bb">&#9670;&#160;</a></span>NVME_CFG_DEFAULT_IOCQES</h2>
+<a id="a4b4b6a6b0104342f558a85dad0d55deb" name="a4b4b6a6b0104342f558a85dad0d55deb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b4b6a6b0104342f558a85dad0d55deb">&#9670;&#160;</a></span>NVME_CSTS_CFS</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_CFG_DEFAULT_IOCQES&#160;&#160;&#160;(4&lt;&lt;20)</td>
+          <td class="memname">#define NVME_CSTS_CFS&#160;&#160;&#160;(1u &lt;&lt; 1)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="aad75c91ab105452a5400b35e58ff506d" name="aad75c91ab105452a5400b35e58ff506d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aad75c91ab105452a5400b35e58ff506d">&#9670;&#160;</a></span>NVME_CFG_DEFAULT_IOSQES</h2>
+<a id="aae311b213965eeb0713e0be8ac0729c8" name="aae311b213965eeb0713e0be8ac0729c8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae311b213965eeb0713e0be8ac0729c8">&#9670;&#160;</a></span>NVME_CSTS_RDY</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_CFG_DEFAULT_IOSQES&#160;&#160;&#160;(6&lt;&lt;16)</td>
+          <td class="memname">#define NVME_CSTS_RDY&#160;&#160;&#160;(1u &lt;&lt; 0)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a3028b3676817e2eb0af518f98eaa9c85" name="a3028b3676817e2eb0af518f98eaa9c85"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3028b3676817e2eb0af518f98eaa9c85">&#9670;&#160;</a></span>NVME_CFG_ENABLE</h2>
+<a id="a7a3dca7b21cda200e9f2f4679685835f" name="a7a3dca7b21cda200e9f2f4679685835f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a3dca7b21cda200e9f2f4679685835f">&#9670;&#160;</a></span>NVME_FEAT_NUM_QUEUES</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_CFG_ENABLE&#160;&#160;&#160;(1&lt;&lt;0)</td>
+          <td class="memname">#define NVME_FEAT_NUM_QUEUES&#160;&#160;&#160;0x07</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a3cbfc4a4eaff86888b6d944ea3e6bc2e" name="a3cbfc4a4eaff86888b6d944ea3e6bc2e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3cbfc4a4eaff86888b6d944ea3e6bc2e">&#9670;&#160;</a></span>NVME_CFG_MPS</h2>
+<a id="aac0237e89fe6b4efce404c7f1ce4ec07" name="aac0237e89fe6b4efce404c7f1ce4ec07"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac0237e89fe6b4efce404c7f1ce4ec07">&#9670;&#160;</a></span>NVME_ID_CNS_CTRL</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_CFG_MPS</td>
-          <td>(</td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">(((x) &amp; <a class="code hl_define" href="#ad110df155dfa9a001405abcc6898352e">NVME_CFG_MPS_MASK</a>) &lt;&lt; 7)</div>
-<div class="ttc" id="anvme_8h_html_ad110df155dfa9a001405abcc6898352e"><div class="ttname"><a href="#ad110df155dfa9a001405abcc6898352e">NVME_CFG_MPS_MASK</a></div><div class="ttdeci">#define NVME_CFG_MPS_MASK</div><div class="ttdef"><b>Definition</b> nvme.h:355</div></div>
-</div><!-- fragment -->
-</div>
-</div>
-<a id="ad110df155dfa9a001405abcc6898352e" name="ad110df155dfa9a001405abcc6898352e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad110df155dfa9a001405abcc6898352e">&#9670;&#160;</a></span>NVME_CFG_MPS_MASK</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define NVME_CFG_MPS_MASK&#160;&#160;&#160;0xfUL</td>
+          <td class="memname">#define NVME_ID_CNS_CTRL&#160;&#160;&#160;0x01</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a6c49a24638ebfa859bcf7939a13b4ea6" name="a6c49a24638ebfa859bcf7939a13b4ea6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6c49a24638ebfa859bcf7939a13b4ea6">&#9670;&#160;</a></span>NVME_CONFIG_COMMAND_ALL_SUPPORTED_IO</h2>
+<a id="a1e6db5a200ab306af2d8872e0be7a01a" name="a1e6db5a200ab306af2d8872e0be7a01a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e6db5a200ab306af2d8872e0be7a01a">&#9670;&#160;</a></span>NVME_ID_CNS_NS</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_CONFIG_COMMAND_ALL_SUPPORTED_IO&#160;&#160;&#160;0x6</td>
+          <td class="memname">#define NVME_ID_CNS_NS&#160;&#160;&#160;0x00</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a44db114cd1305aaacf3309197fda20fa" name="a44db114cd1305aaacf3309197fda20fa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a44db114cd1305aaacf3309197fda20fa">&#9670;&#160;</a></span>NVME_CONFIG_COMMAND_SET_ADMIN_ONLY</h2>
+<a id="ae230c22f10aa7a315d850b636393e123" name="ae230c22f10aa7a315d850b636393e123"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae230c22f10aa7a315d850b636393e123">&#9670;&#160;</a></span>NVME_ID_CNS_NS_ACTIVE</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_CONFIG_COMMAND_SET_ADMIN_ONLY&#160;&#160;&#160;0x7</td>
+          <td class="memname">#define NVME_ID_CNS_NS_ACTIVE&#160;&#160;&#160;0x02</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a02a18828f7a74d65fdc27b76db326bde" name="a02a18828f7a74d65fdc27b76db326bde"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a02a18828f7a74d65fdc27b76db326bde">&#9670;&#160;</a></span>NVME_CONFIG_COMMAND_SET_NVM</h2>
+<a id="ac4da966b58769ab58763d10d62b887e5" name="ac4da966b58769ab58763d10d62b887e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4da966b58769ab58763d10d62b887e5">&#9670;&#160;</a></span>NVME_IDC_MDTS</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_CONFIG_COMMAND_SET_NVM&#160;&#160;&#160;0x0</td>
+          <td class="memname">#define NVME_IDC_MDTS&#160;&#160;&#160;77     /* <a class="el" href="minmax_8h.html#affe776513b24d84b39af8ab0930fef7f">max</a> <a class="el" href="kthread_8h.html#a735984d41155bc1032e09bece8f8d66d">data</a> transfer, 2^n <a class="el" href="minmax_8h.html#ac6afabdc09a49a433ee19d8a9486056d">min</a> <a class="el" href="audrv_8c.html#a68500bf3713e530f85d34c2ce24997d8">pages</a> */</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="afa93beb9daa255c38b23c6083d21c4ac" name="afa93beb9daa255c38b23c6083d21c4ac"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afa93beb9daa255c38b23c6083d21c4ac">&#9670;&#160;</a></span>NVME_NSSR_RESET_VALUE</h2>
+<a id="abe00375a38a7819b0d3cef7f1d4ff713" name="abe00375a38a7819b0d3cef7f1d4ff713"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abe00375a38a7819b0d3cef7f1d4ff713">&#9670;&#160;</a></span>NVME_IDC_MN</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_NSSR_RESET_VALUE&#160;&#160;&#160;0x4e564d65</td>
+          <td class="memname">#define NVME_IDC_MN&#160;&#160;&#160;24     /* model number, 40 ASCII bytes */</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a109135188ef7af46c9573e3612729f35" name="a109135188ef7af46c9573e3612729f35"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a109135188ef7af46c9573e3612729f35">&#9670;&#160;</a></span>NVME_REGISTER_ACQ</h2>
+<a id="adb042f8bba393cb185e2b7028468a4c9" name="adb042f8bba393cb185e2b7028468a4c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb042f8bba393cb185e2b7028468a4c9">&#9670;&#160;</a></span>NVME_IDC_NN</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_REGISTER_ACQ&#160;&#160;&#160;0x30</td>
+          <td class="memname">#define NVME_IDC_NN&#160;&#160;&#160;516    /* number of namespaces */</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="ac326a83bb0c5ebeaffe154c8f876b5a0" name="ac326a83bb0c5ebeaffe154c8f876b5a0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac326a83bb0c5ebeaffe154c8f876b5a0">&#9670;&#160;</a></span>NVME_REGISTER_AQA</h2>
+<a id="aff5a18c7e5b7a42ce63dd061bd71b1a1" name="aff5a18c7e5b7a42ce63dd061bd71b1a1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff5a18c7e5b7a42ce63dd061bd71b1a1">&#9670;&#160;</a></span>NVME_IDC_SN</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_REGISTER_AQA&#160;&#160;&#160;0x24</td>
+          <td class="memname">#define NVME_IDC_SN&#160;&#160;&#160;4      /* serial number, 20 ASCII bytes */</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a5c3c5f4283f67e3b0fc92cf07c1fe471" name="a5c3c5f4283f67e3b0fc92cf07c1fe471"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5c3c5f4283f67e3b0fc92cf07c1fe471">&#9670;&#160;</a></span>NVME_REGISTER_ASQ</h2>
+<a id="ac935f430ae81b266f7d34bab8cfd30ff" name="ac935f430ae81b266f7d34bab8cfd30ff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac935f430ae81b266f7d34bab8cfd30ff">&#9670;&#160;</a></span>NVME_IDNS_FLBAS</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_REGISTER_ASQ&#160;&#160;&#160;0x28</td>
+          <td class="memname">#define NVME_IDNS_FLBAS&#160;&#160;&#160;26     /* formatted LBA <a class="el" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a> <a class="el" href="Libs_2XEClib_2includes_2string_8h.html#a48b8e98743833e6ce735f3d9f2fb240f">index</a> */</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="aaf46499928ea74d46b4414544b3e7734" name="aaf46499928ea74d46b4414544b3e7734"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aaf46499928ea74d46b4414544b3e7734">&#9670;&#160;</a></span>NVME_REGISTER_CAP</h2>
+<a id="aa021490cc85d112928415ca4b99d925c" name="aa021490cc85d112928415ca4b99d925c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa021490cc85d112928415ca4b99d925c">&#9670;&#160;</a></span>NVME_IDNS_LBAF</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_REGISTER_CAP&#160;&#160;&#160;0x00</td>
+          <td class="memname">#define NVME_IDNS_LBAF&#160;&#160;&#160;128    /* LBA <a class="el" href="drm__print_8h.html#a1ce35a3203533ba50386468eaf65a450">format</a> <a class="el" href="codec__8859_8c.html#a05be6af94bcc30c135e4b6089bf9cfd9">table</a>, 32 bit entries */</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a9502db735cdd60891d7a254b5c4b4055" name="a9502db735cdd60891d7a254b5c4b4055"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9502db735cdd60891d7a254b5c4b4055">&#9670;&#160;</a></span>NVME_REGISTER_CC</h2>
+<a id="a4d3e679bbb09c7ad430d626bade75009" name="a4d3e679bbb09c7ad430d626bade75009"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d3e679bbb09c7ad430d626bade75009">&#9670;&#160;</a></span>NVME_IDNS_NSZE</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_REGISTER_CC&#160;&#160;&#160;0x14</td>
+          <td class="memname">#define NVME_IDNS_NSZE&#160;&#160;&#160;0      /* namespace <a class="el" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a> in blocks, 64 bit */</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="ad82fe93a0cfc56d81c59a3604d605843" name="ad82fe93a0cfc56d81c59a3604d605843"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad82fe93a0cfc56d81c59a3604d605843">&#9670;&#160;</a></span>NVME_REGISTER_CSTS</h2>
+<a id="abc2d1959ea85b035195f2a70cd8bc855" name="abc2d1959ea85b035195f2a70cd8bc855"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc2d1959ea85b035195f2a70cd8bc855">&#9670;&#160;</a></span>NVME_IO_DEPTH</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_REGISTER_CSTS&#160;&#160;&#160;0x1C</td>
+          <td class="memname">#define NVME_IO_DEPTH&#160;&#160;&#160;64</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="afaaeb3ca2448b481d9586d37f78a731f" name="afaaeb3ca2448b481d9586d37f78a731f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afaaeb3ca2448b481d9586d37f78a731f">&#9670;&#160;</a></span>NVME_REGISTER_INTMC</h2>
+<a id="a7dbd8759829a09e08379eb55a45f4e12" name="a7dbd8759829a09e08379eb55a45f4e12"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7dbd8759829a09e08379eb55a45f4e12">&#9670;&#160;</a></span>NVME_IO_SLOTS</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_REGISTER_INTMC&#160;&#160;&#160;0x10</td>
+          <td class="memname">#define NVME_IO_SLOTS&#160;&#160;&#160;(<a class="el" href="#abc2d1959ea85b035195f2a70cd8bc855">NVME_IO_DEPTH</a> - 1)   /* commands in flight */</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="af0aa306a8f0a5139ae273b2901adc0ff" name="af0aa306a8f0a5139ae273b2901adc0ff"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af0aa306a8f0a5139ae273b2901adc0ff">&#9670;&#160;</a></span>NVME_REGISTER_INTMS</h2>
+<a id="a5633fc34cb727fc12d02a053f13b30f1" name="a5633fc34cb727fc12d02a053f13b30f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5633fc34cb727fc12d02a053f13b30f1">&#9670;&#160;</a></span>NVME_IO_TIMEOUT_MS</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_REGISTER_INTMS&#160;&#160;&#160;0x0C</td>
+          <td class="memname">#define NVME_IO_TIMEOUT_MS&#160;&#160;&#160;5000</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a62be3116f6cc59264390e5caf7ed4a24" name="a62be3116f6cc59264390e5caf7ed4a24"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a62be3116f6cc59264390e5caf7ed4a24">&#9670;&#160;</a></span>NVME_REGISTER_VS</h2>
+<a id="a95194347ce6e1ea60313225be6e7e091" name="a95194347ce6e1ea60313225be6e7e091"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a95194347ce6e1ea60313225be6e7e091">&#9670;&#160;</a></span>NVME_MAX_CTRL</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NVME_REGISTER_VS&#160;&#160;&#160;0x08</td>
+          <td class="memname">#define NVME_MAX_CTRL&#160;&#160;&#160;2</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae6ef84904ec41ce36676cd024d4eebab" name="ae6ef84904ec41ce36676cd024d4eebab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6ef84904ec41ce36676cd024d4eebab">&#9670;&#160;</a></span>NVME_MAX_NS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NVME_MAX_NS&#160;&#160;&#160;4</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae25824fd3bb57a550947eedfa1890f6c" name="ae25824fd3bb57a550947eedfa1890f6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae25824fd3bb57a550947eedfa1890f6c">&#9670;&#160;</a></span>NVME_MAX_REQS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NVME_MAX_REQS&#160;&#160;&#160;16                     /* SubmitRead requests in flight */</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4fffa46ddd41c0213cbf0baebf8ad83e" name="a4fffa46ddd41c0213cbf0baebf8ad83e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4fffa46ddd41c0213cbf0baebf8ad83e">&#9670;&#160;</a></span>NVME_MAX_XFER</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NVME_MAX_XFER&#160;&#160;&#160;(128u * 1024u)         /* per command, MDTS may lower it */</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ace173f054681d2bfdf51585e8122a1fe" name="ace173f054681d2bfdf51585e8122a1fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace173f054681d2bfdf51585e8122a1fe">&#9670;&#160;</a></span>NVME_PAGE_SIZE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NVME_PAGE_SIZE&#160;&#160;&#160;4096u</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af634eff60e1fcec31ab16c51ac14458a" name="af634eff60e1fcec31ab16c51ac14458a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af634eff60e1fcec31ab16c51ac14458a">&#9670;&#160;</a></span>NVME_PRP_SLOT_BYTES</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NVME_PRP_SLOT_BYTES&#160;&#160;&#160;512                    /* PRP <a class="el" href="Process_2monitor_2main_8cpp.html#a67027eed2bf6d1d5e1650c8ce28bf115">list</a> room per command */</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4bc952cc2ab498444621656e9f54f024" name="a4bc952cc2ab498444621656e9f54f024"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4bc952cc2ab498444621656e9f54f024">&#9670;&#160;</a></span>NVME_REG_ACQ</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NVME_REG_ACQ&#160;&#160;&#160;0x30   /* admin <a class="el" href="structcompletion.html">completion</a> <a class="el" href="virtiokbd_8c.html#a8cc8fabe0cad99331de0e29d0d978f03">queue</a> <a class="el" href="i915__drm_8h.html#affb2b44d51b78eb04cb5f01829db0281">base</a>, 64 bit */</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa0379d70d55feaeba108f10f0630fa60" name="aa0379d70d55feaeba108f10f0630fa60"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0379d70d55feaeba108f10f0630fa60">&#9670;&#160;</a></span>NVME_REG_AQA</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NVME_REG_AQA&#160;&#160;&#160;0x24   /* admin <a class="el" href="virtiokbd_8c.html#a8cc8fabe0cad99331de0e29d0d978f03">queue</a> attributes */</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a36d103d318b3ec39608445327bede061" name="a36d103d318b3ec39608445327bede061"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36d103d318b3ec39608445327bede061">&#9670;&#160;</a></span>NVME_REG_ASQ</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NVME_REG_ASQ&#160;&#160;&#160;0x28   /* admin submission <a class="el" href="virtiokbd_8c.html#a8cc8fabe0cad99331de0e29d0d978f03">queue</a> <a class="el" href="i915__drm_8h.html#affb2b44d51b78eb04cb5f01829db0281">base</a>, 64 bit */</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2619e54d54ee18fdd7568694ddc0225f" name="a2619e54d54ee18fdd7568694ddc0225f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2619e54d54ee18fdd7568694ddc0225f">&#9670;&#160;</a></span>NVME_REG_CAP</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NVME_REG_CAP&#160;&#160;&#160;0x00   /* capabilities, 64 bit */</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>BSD 2-Clause License</p>
+<p>Copyright (c) 2022-2026, Manas Kamal Choudhury All rights reserved.</p>
+<p>Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:</p>
+<ol type="1">
+<li>Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.</li>
+<li>Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.</li>
+</ol>
+<p>THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. </p>
+
+</div>
+</div>
+<a id="a0d0c583415645d679ad1471ae1536aff" name="a0d0c583415645d679ad1471ae1536aff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d0c583415645d679ad1471ae1536aff">&#9670;&#160;</a></span>NVME_REG_CC</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NVME_REG_CC&#160;&#160;&#160;0x14   /* <a class="el" href="ahci_8cpp.html#aaeb451b3072c96aaed88a9aecf3e75fa">controller</a> configuration */</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a13425819d2ef8c03ac302abc537cd53c" name="a13425819d2ef8c03ac302abc537cd53c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a13425819d2ef8c03ac302abc537cd53c">&#9670;&#160;</a></span>NVME_REG_CSTS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NVME_REG_CSTS&#160;&#160;&#160;0x1C   /* <a class="el" href="ahci_8cpp.html#aaeb451b3072c96aaed88a9aecf3e75fa">controller</a> status */</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0777623293437c6a176a7295afbe35f8" name="a0777623293437c6a176a7295afbe35f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0777623293437c6a176a7295afbe35f8">&#9670;&#160;</a></span>NVME_REG_DBS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NVME_REG_DBS&#160;&#160;&#160;0x1000 /* doorbells */</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aab7b4de02cef964af2ec5b6ff08dfdd5" name="aab7b4de02cef964af2ec5b6ff08dfdd5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aab7b4de02cef964af2ec5b6ff08dfdd5">&#9670;&#160;</a></span>NVME_REG_INTMC</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NVME_REG_INTMC&#160;&#160;&#160;0x10   /* interrupt mask clear */</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a53de6d6770a98e12ecb0a14ada9f7230" name="a53de6d6770a98e12ecb0a14ada9f7230"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53de6d6770a98e12ecb0a14ada9f7230">&#9670;&#160;</a></span>NVME_REG_INTMS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NVME_REG_INTMS&#160;&#160;&#160;0x0C   /* interrupt mask set */</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad2f80fadec97ec46740a6d0f6c233640" name="ad2f80fadec97ec46740a6d0f6c233640"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2f80fadec97ec46740a6d0f6c233640">&#9670;&#160;</a></span>NVME_REG_VS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NVME_REG_VS&#160;&#160;&#160;0x08   /* <a class="el" href="module__version.html">version</a> */</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -850,137 +921,59 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
-<a id="afc790c5cdeddec337aced50706e0c229" name="afc790c5cdeddec337aced50706e0c229"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afc790c5cdeddec337aced50706e0c229">&#9670;&#160;</a></span>NamespaceIdentity</h2>
+<a id="a177d7653992ec2b34d024ff4e90190d2" name="a177d7653992ec2b34d024ff4e90190d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a177d7653992ec2b34d024ff4e90190d2">&#9670;&#160;</a></span>NVMeCmdSlot</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef struct <a class="el" href="struct__namespace__id__.html">_namespace_id_</a> <a class="el" href="#afc790c5cdeddec337aced50706e0c229">NamespaceIdentity</a></td>
+          <td class="memname">typedef struct <a class="el" href="struct__nvme__cmd__slot__.html">_nvme_cmd_slot_</a> <a class="el" href="#a177d7653992ec2b34d024ff4e90190d2">NVMeCmdSlot</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a30c7d70de93346fb89cc8a9838a92119" name="a30c7d70de93346fb89cc8a9838a92119"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a30c7d70de93346fb89cc8a9838a92119">&#9670;&#160;</a></span>NVMeCommand</h2>
+<a id="ae4d4685dc51bdfeda28039c447c2c9a5" name="ae4d4685dc51bdfeda28039c447c2c9a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4d4685dc51bdfeda28039c447c2c9a5">&#9670;&#160;</a></span>NVMeCQE</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef struct <a class="el" href="struct__nvme__cmd__.html">_nvme_cmd_</a> <a class="el" href="#a30c7d70de93346fb89cc8a9838a92119">NVMeCommand</a></td>
+          <td class="memname">typedef struct <a class="el" href="struct__nvme__cqe__.html">_nvme_cqe_</a> <a class="el" href="#ae4d4685dc51bdfeda28039c447c2c9a5">NVMeCQE</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a9ddc420306da1b72ea6805a703f944c2" name="a9ddc420306da1b72ea6805a703f944c2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9ddc420306da1b72ea6805a703f944c2">&#9670;&#160;</a></span>NVMeCompletion</h2>
+<a id="a4865e9ea2400fbb3ca06b2cabacb1453" name="a4865e9ea2400fbb3ca06b2cabacb1453"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4865e9ea2400fbb3ca06b2cabacb1453">&#9670;&#160;</a></span>NVMeCtrl</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef struct <a class="el" href="struct__nvme__completion__.html">_nvme_completion_</a> <a class="el" href="#a9ddc420306da1b72ea6805a703f944c2">NVMeCompletion</a></td>
+          <td class="memname">typedef struct <a class="el" href="struct__nvme__ctrl__.html">_nvme_ctrl_</a> <a class="el" href="#a4865e9ea2400fbb3ca06b2cabacb1453">NVMeCtrl</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a90fd6442945177a28ccab4b35134a648" name="a90fd6442945177a28ccab4b35134a648"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a90fd6442945177a28ccab4b35134a648">&#9670;&#160;</a></span>NVMeControllerIdentity</h2>
+<a id="abe61a426d6d424502fb0ca406a8b01c4" name="abe61a426d6d424502fb0ca406a8b01c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abe61a426d6d424502fb0ca406a8b01c4">&#9670;&#160;</a></span>NVMeNamespace</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef volatile struct <a class="el" href="struct__controller__identity__.html">_controller_identity_</a> <a class="el" href="#a90fd6442945177a28ccab4b35134a648">NVMeControllerIdentity</a></td>
+          <td class="memname">typedef struct <a class="el" href="struct__nvme__ns__.html">_nvme_ns_</a> <a class="el" href="#abe61a426d6d424502fb0ca406a8b01c4">NVMeNamespace</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
-
-</div>
-</div>
-<a id="a83c128313b9e51ad112287505820865e" name="a83c128313b9e51ad112287505820865e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a83c128313b9e51ad112287505820865e">&#9670;&#160;</a></span>NVMeCreateIOCompletionQueueCommand</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef struct <a class="el" href="struct__nvme__create__io__comp__queue__cmd__.html">_nvme_create_io_comp_queue_cmd_</a> <a class="el" href="#a83c128313b9e51ad112287505820865e">NVMeCreateIOCompletionQueueCommand</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a4a4fe5982de09fadcdb2d2e53b16d090" name="a4a4fe5982de09fadcdb2d2e53b16d090"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4a4fe5982de09fadcdb2d2e53b16d090">&#9670;&#160;</a></span>NVMeCreateIOSubmissionQueueCommand</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef struct <a class="el" href="struct__nvme__create__io__sub__queue__.html">_nvme_create_io_sub_queue_</a> <a class="el" href="#a4a4fe5982de09fadcdb2d2e53b16d090">NVMeCreateIOSubmissionQueueCommand</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ad79a7dc44f782f8270dbf4697a580463" name="ad79a7dc44f782f8270dbf4697a580463"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad79a7dc44f782f8270dbf4697a580463">&#9670;&#160;</a></span>NVMeDeleteIOQueueCommand</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef struct <a class="el" href="struct__nvme__delete__io__queue__cmd__.html">_nvme_delete_io_queue_cmd_</a> <a class="el" href="#ad79a7dc44f782f8270dbf4697a580463">NVMeDeleteIOQueueCommand</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="abd8209998e1d2d1a343cf545fef0ab88" name="abd8209998e1d2d1a343cf545fef0ab88"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abd8209998e1d2d1a343cf545fef0ab88">&#9670;&#160;</a></span>NVMeDev</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef struct <a class="el" href="struct__nvme__dev__.html">_nvme_dev_</a> <a class="el" href="#abd8209998e1d2d1a343cf545fef0ab88">NVMeDev</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ab4d1551db26d8ce98b8034a717ac4f4d" name="ab4d1551db26d8ce98b8034a717ac4f4d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab4d1551db26d8ce98b8034a717ac4f4d">&#9670;&#160;</a></span>NVMeIdentifyCommand</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef struct <a class="el" href="struct__nvme__identify__cmd__.html">_nvme_identify_cmd_</a> <a class="el" href="#ab4d1551db26d8ce98b8034a717ac4f4d">NVMeIdentifyCommand</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>BSD 2-Clause License</p>
-<p>Copyright (c) 2022-2024, Manas Kamal Choudhury All rights reserved.</p>
-<p>Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:</p>
-<ol type="1">
-<li>Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.</li>
-<li>Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.</li>
-</ol>
-<p>THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. </p>
 
 </div>
 </div>
@@ -998,42 +991,28 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a8ed7bc21c2589316c12982f7496fabaa" name="a8ed7bc21c2589316c12982f7496fabaa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8ed7bc21c2589316c12982f7496fabaa">&#9670;&#160;</a></span>NVMeReadCommand</h2>
+<a id="aa1f34cf7abeb4fd27b3eba3b8307c944" name="aa1f34cf7abeb4fd27b3eba3b8307c944"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa1f34cf7abeb4fd27b3eba3b8307c944">&#9670;&#160;</a></span>NVMeRequest</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef struct <a class="el" href="struct__NVMeReadCommand__.html">_NVMeReadCommand_</a> <a class="el" href="#a8ed7bc21c2589316c12982f7496fabaa">NVMeReadCommand</a></td>
+          <td class="memname">typedef struct <a class="el" href="struct__nvme__request__.html">_nvme_request_</a> <a class="el" href="#aa1f34cf7abeb4fd27b3eba3b8307c944">NVMeRequest</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a4f8f7f4ea4f54911a6bc14ca74537291" name="a4f8f7f4ea4f54911a6bc14ca74537291"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4f8f7f4ea4f54911a6bc14ca74537291">&#9670;&#160;</a></span>NVMeSetFeatureCommand</h2>
+<a id="ae0494194da857f6514efd38aa6147074" name="ae0494194da857f6514efd38aa6147074"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0494194da857f6514efd38aa6147074">&#9670;&#160;</a></span>NVMeSQE</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef struct <a class="el" href="struct__nvme__set__features__cmd__.html">_nvme_set_features_cmd_</a> <a class="el" href="#a4f8f7f4ea4f54911a6bc14ca74537291">NVMeSetFeatureCommand</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a86fe8375da039ef6a48b81ad39f98970" name="a86fe8375da039ef6a48b81ad39f98970"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a86fe8375da039ef6a48b81ad39f98970">&#9670;&#160;</a></span>NVMeWriteCommand</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef struct <a class="el" href="struct__NVMeWriteCommand__.html">_NVMeWriteCommand_</a> <a class="el" href="#a86fe8375da039ef6a48b81ad39f98970">NVMeWriteCommand</a></td>
+          <td class="memname">typedef struct <a class="el" href="struct__nvme__sqe__.html">_nvme_sqe_</a> <a class="el" href="#ae0494194da857f6514efd38aa6147074">NVMeSQE</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1041,32 +1020,50 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
-<a id="a9b3c8cb42384e85a0400260224da4e47" name="a9b3c8cb42384e85a0400260224da4e47"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9b3c8cb42384e85a0400260224da4e47">&#9670;&#160;</a></span>AdminCommands</h2>
+<a id="ab731cad88261b5809b2cbc2fd781425a" name="ab731cad88261b5809b2cbc2fd781425a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab731cad88261b5809b2cbc2fd781425a">&#9670;&#160;</a></span>anonymous enum</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">enum <a class="el" href="#a9b3c8cb42384e85a0400260224da4e47">AdminCommands</a></td>
+          <td class="memname">anonymous enum</td>
         </tr>
       </table>
 </div><div class="memdoc">
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a9b3c8cb42384e85a0400260224da4e47a00d20b768d6edf59366b842bc6f61a1d" name="a9b3c8cb42384e85a0400260224da4e47a00d20b768d6edf59366b842bc6f61a1d"></a>AdminCmdDeleteIOSubmissionQueue&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a9b3c8cb42384e85a0400260224da4e47ae1a86ca2cbd1197191347248e296851d" name="a9b3c8cb42384e85a0400260224da4e47ae1a86ca2cbd1197191347248e296851d"></a>AdminCmdCreateIOSubmissionQueue&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a9b3c8cb42384e85a0400260224da4e47a7944df27b67b17b8f6a7dd4a676da239" name="a9b3c8cb42384e85a0400260224da4e47a7944df27b67b17b8f6a7dd4a676da239"></a>AdminCmdGetLogPage&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a9b3c8cb42384e85a0400260224da4e47a6115193a522706621c86945ff5ee3431" name="a9b3c8cb42384e85a0400260224da4e47a6115193a522706621c86945ff5ee3431"></a>AdminCmdDeleteIOCompletionQueue&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a9b3c8cb42384e85a0400260224da4e47a2573065a4e5589f9e038904490dc0289" name="a9b3c8cb42384e85a0400260224da4e47a2573065a4e5589f9e038904490dc0289"></a>AdminCmdCreateIOCompletionQueue&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a9b3c8cb42384e85a0400260224da4e47a82ec15b0bf1517d867af13f97395ab7e" name="a9b3c8cb42384e85a0400260224da4e47a82ec15b0bf1517d867af13f97395ab7e"></a>AdminCmdIdentify&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a9b3c8cb42384e85a0400260224da4e47a3e656d647a2375dc7840087091cc81c2" name="a9b3c8cb42384e85a0400260224da4e47a3e656d647a2375dc7840087091cc81c2"></a>AdminCmdSetFeatures&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ab731cad88261b5809b2cbc2fd781425aad30c5b14785c54772f674bb3ecdf8905" name="ab731cad88261b5809b2cbc2fd781425aad30c5b14785c54772f674bb3ecdf8905"></a>NVME_ADMIN_DELETE_SQ&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab731cad88261b5809b2cbc2fd781425aac62b0f8484fbd3a13cb8841657232c27" name="ab731cad88261b5809b2cbc2fd781425aac62b0f8484fbd3a13cb8841657232c27"></a>NVME_ADMIN_CREATE_SQ&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab731cad88261b5809b2cbc2fd781425aa1c6f5dc4080715177858490f6fc660cd" name="ab731cad88261b5809b2cbc2fd781425aa1c6f5dc4080715177858490f6fc660cd"></a>NVME_ADMIN_DELETE_CQ&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab731cad88261b5809b2cbc2fd781425aa879c48b13e27be75d068421671008300" name="ab731cad88261b5809b2cbc2fd781425aa879c48b13e27be75d068421671008300"></a>NVME_ADMIN_CREATE_CQ&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab731cad88261b5809b2cbc2fd781425aa2b15485041b866cbbf5e1360e4d15d89" name="ab731cad88261b5809b2cbc2fd781425aa2b15485041b866cbbf5e1360e4d15d89"></a>NVME_ADMIN_IDENTIFY&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab731cad88261b5809b2cbc2fd781425aad7810ac7e2cb7d8d8421971d810ad697" name="ab731cad88261b5809b2cbc2fd781425aad7810ac7e2cb7d8d8421971d810ad697"></a>NVME_ADMIN_SET_FEATURES&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a id="ae1b95b45b09f44c45ef79df9538d3595" name="ae1b95b45b09f44c45ef79df9538d3595"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1b95b45b09f44c45ef79df9538d3595">&#9670;&#160;</a></span>anonymous enum</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">anonymous enum</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ae1b95b45b09f44c45ef79df9538d3595a95c9b9c84ed8581bc4a06c07611e594c" name="ae1b95b45b09f44c45ef79df9538d3595a95c9b9c84ed8581bc4a06c07611e594c"></a>NVME_CMD_FLUSH&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ae1b95b45b09f44c45ef79df9538d3595af12c69a9bdf0ad418e4a144ef5424336" name="ae1b95b45b09f44c45ef79df9538d3595af12c69a9bdf0ad418e4a144ef5424336"></a>NVME_CMD_WRITE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ae1b95b45b09f44c45ef79df9538d3595a13421e16e166f06ef616c86258232336" name="ae1b95b45b09f44c45ef79df9538d3595a13421e16e166f06ef616c86258232336"></a>NVME_CMD_READ&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
-<a id="a308d2dd8e98f5204e46acd7b8a274d82" name="a308d2dd8e98f5204e46acd7b8a274d82"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a308d2dd8e98f5204e46acd7b8a274d82">&#9670;&#160;</a></span>NVMeGetQueue()</h2>
+<a id="aaeff49a92c96d4a5ff6d062711966f3a" name="aaeff49a92c96d4a5ff6d062711966f3a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaeff49a92c96d4a5ff6d062711966f3a">&#9670;&#160;</a></span>NVMeAdminCommand()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1075,9 +1072,101 @@ Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#af5398e8b36e607b22b737275663a5e21">NVMeQueue</a> * NVMeGetQueue </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> NVMeAdminCommand </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="acefiex_8h.html#adf4d876453337156dde61095e1f20223">uint16_t</a></td>          <td class="paramname"><span class="paramname"><em>queueid</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="#a4865e9ea2400fbb3ca06b2cabacb1453">NVMeCtrl</a> *</td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#ae0494194da857f6514efd38aa6147074">NVMeSQE</a> *</td>          <td class="paramname"><span class="paramname"><em>cmd</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *</td>          <td class="paramname"><span class="paramname"><em>result</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5b83fb2f006b459356a02389c7d57c9f" name="a5b83fb2f006b459356a02389c7d57c9f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b83fb2f006b459356a02389c7d57c9f">&#9670;&#160;</a></span>NVMeCacheClean()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NVMeCacheClean </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a01c9b48da75f82877353386f70c65153" name="a01c9b48da75f82877353386f70c65153"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a01c9b48da75f82877353386f70c65153">&#9670;&#160;</a></span>NVMeCacheCleanInvalidate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NVMeCacheCleanInvalidate </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a976f17f55c28e68a03870fa3133fd07c" name="a976f17f55c28e68a03870fa3133fd07c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a976f17f55c28e68a03870fa3133fd07c">&#9670;&#160;</a></span>NVMeFlush()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> NVMeFlush </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#abe61a426d6d424502fb0ca406a8b01c4">NVMeNamespace</a> *</td>          <td class="paramname"><span class="paramname"><em>ns</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -1090,8 +1179,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="af0e03c8d3b6bf33fb505f0e101ff78ee" name="af0e03c8d3b6bf33fb505f0e101ff78ee"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af0e03c8d3b6bf33fb505f0e101ff78ee">&#9670;&#160;</a></span>NVMeSubmitCommand()</h2>
+<a id="a8bc595ed7ad5fd9e0f3a43a040787d6b" name="a8bc595ed7ad5fd9e0f3a43a040787d6b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8bc595ed7ad5fd9e0f3a43a040787d6b">&#9670;&#160;</a></span>NVMePollIO()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1100,19 +1189,142 @@ Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void NVMeSubmitCommand </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> NVMePollIO </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="#af5398e8b36e607b22b737275663a5e21">NVMeQueue</a> *</td>          <td class="paramname"><span class="paramname"><em>queue</em></span>, </td>
+          <td class="paramtype"><a class="el" href="#a4865e9ea2400fbb3ca06b2cabacb1453">NVMeCtrl</a> *</td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="#a30c7d70de93346fb89cc8a9838a92119">NVMeCommand</a> *</td>          <td class="paramname"><span class="paramname"><em>cmd</em></span>, </td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a></td>          <td class="paramname"><span class="paramname"><em>tag</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9b2a5e49cf218af08f3757b8e44cc589" name="a9b2a5e49cf218af08f3757b8e44cc589"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b2a5e49cf218af08f3757b8e44cc589">&#9670;&#160;</a></span>NVMeScanNamespaces()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> NVMeScanNamespaces </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a4865e9ea2400fbb3ca06b2cabacb1453">NVMeCtrl</a> *</td>          <td class="paramname"><span class="paramname"><em>c</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>NVMeScanNamespaces &ndash; identify the controller's active namespaces and register each usable one as a vdisk (nvme&lt;c&gt;n&lt;id&gt;). </p>
+<p>BSD 2-Clause License</p>
+<p>Copyright (c) 2022-2026, Manas Kamal Choudhury All rights reserved.</p>
+<p>Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:</p>
+<ol type="1">
+<li>Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.</li>
+<li>Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.</li>
+</ol>
+<p>THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. </p><dl class="section return"><dt>Returns</dt><dd>number of namespaces registered, -1 on error </dd></dl>
+
+</div>
+</div>
+<a id="a4ccc19044b54db74940a009e371f128e" name="a4ccc19044b54db74940a009e371f128e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ccc19044b54db74940a009e371f128e">&#9670;&#160;</a></span>NVMeSubmitIO()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> NVMeSubmitIO </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#abe61a426d6d424502fb0ca406a8b01c4">NVMeNamespace</a> *</td>          <td class="paramname"><span class="paramname"><em>ns</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="#a9ddc420306da1b72ea6805a703f944c2">NVMeCompletion</a> *</td>          <td class="paramname"><span class="paramname"><em>comp</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>write</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>lba</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a></td>          <td class="paramname"><span class="paramname"><em>count</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *</td>          <td class="paramname"><span class="paramname"><em>buf</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *</td>          <td class="paramname"><span class="paramname"><em>tag</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a49b1e48dd68cfa319f872027c395e1c6" name="a49b1e48dd68cfa319f872027c395e1c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49b1e48dd68cfa319f872027c395e1c6">&#9670;&#160;</a></span>NVMeSyncIO()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> NVMeSyncIO </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#abe61a426d6d424502fb0ca406a8b01c4">NVMeNamespace</a> *</td>          <td class="paramname"><span class="paramname"><em>ns</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>write</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>lba</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a></td>          <td class="paramname"><span class="paramname"><em>count</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *</td>          <td class="paramname"><span class="paramname"><em>buf</em></span>&#160;)</td>
         </tr>
       </table>
   </td>

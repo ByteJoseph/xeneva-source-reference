@@ -303,7 +303,7 @@ Variables</h2></td></tr>
     <tr><td class="paramname">EFI_INVALID_PARAMETER</td><td>One or more following conditions are TRUE<ul>
 <li>This is NULL.</li>
 <li>OptionCount &gt; 0 and OptionList is NULL.</li>
-<li>OptionList is not NULL, and Client Id option, Reconfigure Accept option, Rapid Commit option or any IA option is specified in the OptionList.</li>
+<li>OptionList is not NULL, and <a class="el" href="structClient.html">Client</a> Id option, Reconfigure Accept option, Rapid Commit option or any IA option is specified in the OptionList.</li>
 <li>IaDescriptor.Type is neither EFI_DHCP6_IA_TYPE_NA nor EFI_DHCP6_IA_TYPE_NA.</li>
 <li>IaDescriptor is not unique.</li>
 <li>Both IaInfoEvent and SolicitRetransimssion are NULL.</li>
@@ -436,11 +436,11 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Request configuration information without the assignment of any IA addresses of the client.</p>
-<p>The InfoRequest() function is used to request configuration information without the assignment of any IPv6 address of the client. Client sends out Information Request packet to obtain the required configuration information, and DHCPv6 server responds with Reply packet containing the information for the client. The received Reply packet will be passed to the user by ReplyCallback function. If user returns EFI_NOT_READY from ReplyCallback, the EFI DHCPv6 Protocol instance will continue to receive other Reply packets unless timeout according to the Retransmission parameter. Otherwise, the Information Request exchange process will be finished successfully if user returns EFI_SUCCESS from ReplyCallback.</p>
+<p>The InfoRequest() function is used to request configuration information without the assignment of any IPv6 address of the client. <a class="el" href="structClient.html">Client</a> sends out Information Request packet to obtain the required configuration information, and DHCPv6 server responds with Reply packet containing the information for the client. The received Reply packet will be passed to the user by ReplyCallback function. If user returns EFI_NOT_READY from ReplyCallback, the EFI DHCPv6 Protocol instance will continue to receive other Reply packets unless timeout according to the Retransmission parameter. Otherwise, the Information Request exchange process will be finished successfully if user returns EFI_SUCCESS from ReplyCallback.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">This</td><td>Pointer to the <a class="el" href="#a31bc905f98dda239fe40c4cef1f434c4">EFI_DHCP6_PROTOCOL</a> instance. </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">SendClientId</td><td>If TRUE, the EFI DHCPv6 Protocol instance will build Client Identifier option and include it into Information Request packet. If FALSE, Client Identifier option will not be included. Client Identifier option can not be specified through OptionList parameter. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">SendClientId</td><td>If TRUE, the EFI DHCPv6 Protocol instance will build <a class="el" href="structClient.html">Client</a> Identifier option and include it into Information Request packet. If FALSE, <a class="el" href="structClient.html">Client</a> Identifier option will not be included. <a class="el" href="structClient.html">Client</a> Identifier option can not be specified through OptionList parameter. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">OptionRequest</td><td>Pointer to the Option Request option in the Information Request packet. Option Request option can not be specified through OptionList parameter. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">OptionCount</td><td>Number of options in OptionList. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">OptionList</td><td>List of other DHCPv6 options. These options will be appended to the Option Request option. The caller is responsible for freeing this buffer. Type is defined in <a class="el" href="struct__EFI__DHCP6__PROTOCOL.html#aad7771fa058e12fc99d32c02331769d2">EFI_DHCP6_PROTOCOL.GetModeData()</a>. </td></tr>
@@ -459,7 +459,7 @@ Variables</h2></td></tr>
 <li>This is NULL.</li>
 <li>OptionRequest is NULL or OptionRequest-&gt;OpCode is invalid.</li>
 <li>OptionCount &gt; 0 and OptionList is NULL.</li>
-<li>OptionList is not NULL, and Client Identify option or Option Request option is specified in the OptionList.</li>
+<li>OptionList is not NULL, and <a class="el" href="structClient.html">Client</a> Identify option or Option Request option is specified in the OptionList.</li>
 <li>Retransimssion is NULL.</li>
 <li>Both Retransimssion-&gt;Mrc and Retransmission-&gt;Mrd are zero.</li>
 <li>ReplyCallback is NULL. </li>

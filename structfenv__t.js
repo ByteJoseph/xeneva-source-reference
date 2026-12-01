@@ -1,4 +1,5 @@
 var structfenv__t =
 [
-    [ "cw", "structfenv__t.html#aab1d12885b139fe3a5b465c8d648d6b1", null ]
+    [ "__fpcr", "structfenv__t.html#ac438978ecf68f2a64d27226ead60f11f", null ],
+    [ "__fpsr", "structfenv__t.html#a03975bb75bdc5c044ed9c9858c76cd33", null ]
 ];

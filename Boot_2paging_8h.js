@@ -7,5 +7,6 @@ var Boot_2paging_8h =
     [ "check_free", "Boot_2paging_8h.html#ae276a60e038745036d3e0fb90ffa25a8", null ],
     [ "set_paging_attributes", "Boot_2paging_8h.html#a3a0a558141051590a8b65e816ce26b24", null ],
     [ "XEInitialisePaging", "Boot_2paging_8h.html#ac085a453adba54bf6798fd70c86f1d44", null ],
+    [ "XEPagingInstallPhysicalDirectMap", "Boot_2paging_8h.html#adfc34a53b246d69e8a5c376c440c1711", null ],
     [ "XEPagingMap", "Boot_2paging_8h.html#a754ac05a606a4901d02fbe45a2ca474a", null ]
 ];

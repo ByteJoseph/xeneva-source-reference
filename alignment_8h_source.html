@@ -102,7 +102,7 @@ $(function(){initNavTree('alignment_8h_source.html','',''); });
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
 <div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;stdint.h&gt;</span></div>
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &lt;string.h&gt;</span></div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &lt;<a class="code" href="stdlib_8h.html">stdlib.h</a>&gt;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &lt;stdlib.h&gt;</span></div>
 <div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
 <div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment">/*</span></div>
 <div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment"> * Define MBEDTLS_EFFICIENT_UNALIGNED_ACCESS for architectures where unaligned memory</span></div>
@@ -204,7 +204,7 @@ $(function(){initNavTree('alignment_8h_source.html','',''); });
 <div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>    mbedtls_uint16_unaligned_t *p16 = (mbedtls_uint16_unaligned_t *) p;</div>
 <div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>    r = p16-&gt;x;</div>
 <div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span><span class="preprocessor">#else</span></div>
-<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    <a class="code hl_function" href="kernel__exports_8c.html#adc3b1e0cfaf8284eaf41e372a25b255f">memcpy</a>(&amp;r, p, <span class="keyword">sizeof</span>(r));</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    <a class="code hl_define" href="atomic_8c.html#a30c75e139b07107ef1c8d3f8490aee7d">memcpy</a>(&amp;r, p, <span class="keyword">sizeof</span>(r));</div>
 <div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>    <span class="keywordflow">return</span> r;</div>
 <div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>}</div>
@@ -223,7 +223,7 @@ $(function(){initNavTree('alignment_8h_source.html','',''); });
 <div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>    mbedtls_uint16_unaligned_t *p16 = (mbedtls_uint16_unaligned_t *) p;</div>
 <div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>    p16-&gt;x = x;</div>
 <div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span><span class="preprocessor">#else</span></div>
-<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>    <a class="code hl_function" href="kernel__exports_8c.html#adc3b1e0cfaf8284eaf41e372a25b255f">memcpy</a>(p, &amp;x, <span class="keyword">sizeof</span>(x));</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>    <a class="code hl_define" href="atomic_8c.html#a30c75e139b07107ef1c8d3f8490aee7d">memcpy</a>(p, &amp;x, <span class="keyword">sizeof</span>(x));</div>
 <div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>}</div>
 <div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span></div>
@@ -242,7 +242,7 @@ $(function(){initNavTree('alignment_8h_source.html','',''); });
 <div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>    mbedtls_uint32_unaligned_t *p32 = (mbedtls_uint32_unaligned_t *) p;</div>
 <div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>    r = p32-&gt;x;</div>
 <div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span><span class="preprocessor">#else</span></div>
-<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>    <a class="code hl_function" href="kernel__exports_8c.html#adc3b1e0cfaf8284eaf41e372a25b255f">memcpy</a>(&amp;r, p, <span class="keyword">sizeof</span>(r));</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>    <a class="code hl_define" href="atomic_8c.html#a30c75e139b07107ef1c8d3f8490aee7d">memcpy</a>(&amp;r, p, <span class="keyword">sizeof</span>(r));</div>
 <div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>    <span class="keywordflow">return</span> r;</div>
 <div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>}</div>
@@ -261,7 +261,7 @@ $(function(){initNavTree('alignment_8h_source.html','',''); });
 <div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>    mbedtls_uint32_unaligned_t *p32 = (mbedtls_uint32_unaligned_t *) p;</div>
 <div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>    p32-&gt;x = x;</div>
 <div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span><span class="preprocessor">#else</span></div>
-<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>    <a class="code hl_function" href="kernel__exports_8c.html#adc3b1e0cfaf8284eaf41e372a25b255f">memcpy</a>(p, &amp;x, <span class="keyword">sizeof</span>(x));</div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>    <a class="code hl_define" href="atomic_8c.html#a30c75e139b07107ef1c8d3f8490aee7d">memcpy</a>(p, &amp;x, <span class="keyword">sizeof</span>(x));</div>
 <div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>}</div>
 <div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span></div>
@@ -280,7 +280,7 @@ $(function(){initNavTree('alignment_8h_source.html','',''); });
 <div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>    mbedtls_uint64_unaligned_t *p64 = (mbedtls_uint64_unaligned_t *) p;</div>
 <div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>    r = p64-&gt;x;</div>
 <div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span><span class="preprocessor">#else</span></div>
-<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>    <a class="code hl_function" href="kernel__exports_8c.html#adc3b1e0cfaf8284eaf41e372a25b255f">memcpy</a>(&amp;r, p, <span class="keyword">sizeof</span>(r));</div>
+<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>    <a class="code hl_define" href="atomic_8c.html#a30c75e139b07107ef1c8d3f8490aee7d">memcpy</a>(&amp;r, p, <span class="keyword">sizeof</span>(r));</div>
 <div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>    <span class="keywordflow">return</span> r;</div>
 <div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>}</div>
@@ -299,7 +299,7 @@ $(function(){initNavTree('alignment_8h_source.html','',''); });
 <div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>    mbedtls_uint64_unaligned_t *p64 = (mbedtls_uint64_unaligned_t *) p;</div>
 <div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>    p64-&gt;x = x;</div>
 <div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span><span class="preprocessor">#else</span></div>
-<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>    <a class="code hl_function" href="kernel__exports_8c.html#adc3b1e0cfaf8284eaf41e372a25b255f">memcpy</a>(p, &amp;x, <span class="keyword">sizeof</span>(x));</div>
+<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>    <a class="code hl_define" href="atomic_8c.html#a30c75e139b07107ef1c8d3f8490aee7d">memcpy</a>(p, &amp;x, <span class="keyword">sizeof</span>(x));</div>
 <div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span>}</div>
 <div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span> </div>
@@ -616,9 +616,8 @@ $(function(){initNavTree('alignment_8h_source.html','',''); });
 <div class="ttc" id="aacefiex_8h_html_a435d1572bf3f880d55459d9805097f62"><div class="ttname"><a href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a></div><div class="ttdeci">unsigned int uint32_t</div><div class="ttdef"><b>Definition</b> acefiex.h:163</div></div>
 <div class="ttc" id="aacefiex_8h_html_ace97e810e06af5096bfe72ee3e7c5316"><div class="ttname"><a href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></div><div class="ttdeci">COMPILER_DEPENDENT_UINT64 uint64_t</div><div class="ttdef"><b>Definition</b> acefiex.h:165</div></div>
 <div class="ttc" id="aacefiex_8h_html_adf4d876453337156dde61095e1f20223"><div class="ttname"><a href="acefiex_8h.html#adf4d876453337156dde61095e1f20223">uint16_t</a></div><div class="ttdeci">unsigned short int uint16_t</div><div class="ttdef"><b>Definition</b> acefiex.h:162</div></div>
+<div class="ttc" id="aatomic_8c_html_a30c75e139b07107ef1c8d3f8490aee7d"><div class="ttname"><a href="atomic_8c.html#a30c75e139b07107ef1c8d3f8490aee7d">memcpy</a></div><div class="ttdeci">#define memcpy</div><div class="ttdef"><b>Definition</b> atomic.c:33</div></div>
 <div class="ttc" id="acompiler__attributes_8h_html_a4639bef3a768a9f7494a263b414dbfa1"><div class="ttname"><a href="compiler__attributes_8h.html#a4639bef3a768a9f7494a263b414dbfa1">__packed</a></div><div class="ttdeci">#define __packed</div><div class="ttdef"><b>Definition</b> compiler_attributes.h:300</div></div>
-<div class="ttc" id="akernel__exports_8c_html_adc3b1e0cfaf8284eaf41e372a25b255f"><div class="ttname"><a href="kernel__exports_8c.html#adc3b1e0cfaf8284eaf41e372a25b255f">memcpy</a></div><div class="ttdeci">void memcpy(void)</div></div>
-<div class="ttc" id="astdlib_8h_html"><div class="ttname"><a href="stdlib_8h.html">stdlib.h</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

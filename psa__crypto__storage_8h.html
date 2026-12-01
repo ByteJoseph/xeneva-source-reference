@@ -293,7 +293,7 @@ Macros</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a95d26803213b8425cf14a9f16916bb65" id="r_a95d26803213b8425cf14a9f16916bb65"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a95d26803213b8425cf14a9f16916bb65">psa_is_key_present_in_storage</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="group__key__lifetimes.html#ga9a5375bd0cb9694f3a2694adc0a6ae13">mbedtls_svc_key_id_t</a> key)</td></tr>
+<tr class="memitem:a95d26803213b8425cf14a9f16916bb65" id="r_a95d26803213b8425cf14a9f16916bb65"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a95d26803213b8425cf14a9f16916bb65">psa_is_key_present_in_storage</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="group__key__lifetimes.html#ga9a5375bd0cb9694f3a2694adc0a6ae13">mbedtls_svc_key_id_t</a> key)</td></tr>
 <tr class="memdesc:a95d26803213b8425cf14a9f16916bb65"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if persistent data is stored for the given key slot number.  <br /></td></tr>
 <tr class="memitem:a465b0a63e63483f9e082dadde127c1f6" id="r_a465b0a63e63483f9e082dadde127c1f6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__error.html#ga05676e70ba5c6a7565aff3c36677c1f9">psa_status_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a465b0a63e63483f9e082dadde127c1f6">psa_save_persistent_key</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="group__attributes.html#ga0ec645e1fdafe59d591104451ebf5680">psa_key_attributes_t</a> *attr, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *<a class="el" href="kthread_8h.html#a735984d41155bc1032e09bece8f8d66d">data</a>, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> data_length)</td></tr>
 <tr class="memdesc:a465b0a63e63483f9e082dadde127c1f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Format key data and metadata and save to a location for given key slot.  <br /></td></tr>
@@ -460,7 +460,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int psa_is_key_present_in_storage </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> psa_is_key_present_in_storage </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="group__key__lifetimes.html#ga9a5375bd0cb9694f3a2694adc0a6ae13">mbedtls_svc_key_id_t</a></td>          <td class="paramname"><span class="paramname"><em>key</em></span></td><td>)</td>
           <td></td>
@@ -512,7 +512,7 @@ Functions</h2></td></tr>
 
 <p>Parses key data and metadata and load persistent key for given key slot number. </p>
 <p>This function reads from a storage backend, parses the key data and metadata and writes them to the appropriate output parameters.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a>: This function allocates a buffer and returns a pointer to it through the data parameter. On successful return, the pointer is guaranteed to be valid and the buffer contains at least one byte of data. <a class="el" href="#ae0dd64dae227f5ce4b230155afd3004b" title="Free the temporary buffer allocated by psa_load_persistent_key().">psa_free_persistent_key_data()</a> must be called on the data buffer afterwards to zeroize and free this buffer.</p>
+<p>Note: This function allocates a buffer and returns a pointer to it through the data parameter. On successful return, the pointer is guaranteed to be valid and the buffer contains at least one byte of data. <a class="el" href="#ae0dd64dae227f5ce4b230155afd3004b" title="Free the temporary buffer allocated by psa_load_persistent_key().">psa_free_persistent_key_data()</a> must be called on the data buffer afterwards to zeroize and free this buffer.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in,out]</td><td class="paramname">attr</td><td>On input, the key identifier field identifies the key to load. Other fields are ignored. On success, the attribute structure contains the key metadata that was loaded from storage. </td></tr>
@@ -616,7 +616,7 @@ Functions</h2></td></tr>
 
 <p>Format key data and metadata and save to a location for given key slot. </p>
 <p>This function formats the key data and metadata and saves it to a persistent storage backend. The storage location corresponding to the key slot must be empty, otherwise this function will fail. This function should be called after loading the key into an internal slot to ensure the persistent key is not saved into a storage location corresponding to an already occupied non-persistent key, as well as ensuring the key data is validated.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a>: This function will only succeed for key buffers which are not empty. If passed a NULL pointer or zero-length, the function will fail with <a class="el" href="group__error.html#ga798df25a505ebf931f7bec1f80f1f85f">PSA_ERROR_INVALID_ARGUMENT</a>.</p>
+<p>Note: This function will only succeed for key buffers which are not empty. If passed a NULL pointer or zero-length, the function will fail with <a class="el" href="group__error.html#ga798df25a505ebf931f7bec1f80f1f85f">PSA_ERROR_INVALID_ARGUMENT</a>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">attr</td><td>The attributes of the key to save. The key identifier field in the attributes determines the key's location. </td></tr>

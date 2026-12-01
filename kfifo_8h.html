@@ -148,7 +148,7 @@ Classes</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
 <tr class="memitem:acbad10b93574d29fac2d27fa9469a34a" id="r_acbad10b93574d29fac2d27fa9469a34a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acbad10b93574d29fac2d27fa9469a34a">DECLARE_KFIFO_PTR</a>(fifo,  type)</td></tr>
-<tr class="memitem:aefff172a9de4014c4810f84ebf63c4d6" id="r_aefff172a9de4014c4810f84ebf63c4d6"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aefff172a9de4014c4810f84ebf63c4d6">kfifo_init</a>(<a class="el" href="drm__print_8h.html#add955a53b78465a0b2e692b0795c9bd2">f</a>,  buffer,  sz)</td></tr>
+<tr class="memitem:aefff172a9de4014c4810f84ebf63c4d6" id="r_aefff172a9de4014c4810f84ebf63c4d6"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aefff172a9de4014c4810f84ebf63c4d6">kfifo_init</a>(<a class="el" href="drm__print_8h.html#add955a53b78465a0b2e692b0795c9bd2">f</a>,  <a class="el" href="hb-wasm-api_8h.html#a38acb51b2a63fccbafac9c0afca0c1b9">buffer</a>,  sz)</td></tr>
 <tr class="memitem:a95452121f9968fa85cd92e1c17cf6fd0" id="r_a95452121f9968fa85cd92e1c17cf6fd0"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a95452121f9968fa85cd92e1c17cf6fd0">INIT_KFIFO</a>(fifo)</td></tr>
 <tr class="memitem:ae860829f5eb0f5bf12ae9bbad3af62c1" id="r_ae860829f5eb0f5bf12ae9bbad3af62c1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae860829f5eb0f5bf12ae9bbad3af62c1">kfifo_reset</a>(fifo)</td></tr>
 <tr class="memitem:a35451503565934049c8a34cd5094d480" id="r_a35451503565934049c8a34cd5094d480"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a35451503565934049c8a34cd5094d480">kfifo_is_empty</a>(fifo)</td></tr>
@@ -231,7 +231,7 @@ Macros</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em><a class="el" href="hb-wasm-api_8h.html#a38acb51b2a63fccbafac9c0afca0c1b9">buffer</a></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -241,14 +241,15 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    <span class="keywordflow">do</span> {                                \</div>
-<div class="line">        (<a class="code hl_variable" href="drm__print_8h.html#add955a53b78465a0b2e692b0795c9bd2">f</a>)-&gt;buf = (<span class="keywordtype">unsigned</span> <span class="keywordtype">char</span>*)(buffer);            \</div>
-<div class="line">        (<a class="code hl_variable" href="drm__print_8h.html#add955a53b78465a0b2e692b0795c9bd2">f</a>)-&gt;<a class="code hl_variable" href="drm__bridge_8h.html#a854352f53b148adc24983a58a1866d66">size</a> = (<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span>)(sz);             \</div>
+<div class="line">        (<a class="code hl_variable" href="drm__print_8h.html#add955a53b78465a0b2e692b0795c9bd2">f</a>)-&gt;buf = (<span class="keywordtype">unsigned</span> <span class="keywordtype">char</span>*)(<a class="code hl_variable" href="hb-wasm-api_8h.html#a38acb51b2a63fccbafac9c0afca0c1b9">buffer</a>);            \</div>
+<div class="line">        (<a class="code hl_variable" href="drm__print_8h.html#add955a53b78465a0b2e692b0795c9bd2">f</a>)-&gt;<a class="code hl_variable" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a> = (<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span>)(sz);             \</div>
 <div class="line">        (<a class="code hl_variable" href="drm__print_8h.html#add955a53b78465a0b2e692b0795c9bd2">f</a>)-&gt;in = 0;                        \</div>
 <div class="line">        (<a class="code hl_variable" href="drm__print_8h.html#add955a53b78465a0b2e692b0795c9bd2">f</a>)-&gt;<a class="code hl_define" href="Process_2wifictl_2main_8cpp.html#a50fe33eaae68b43814656f241a6ac907">out</a> = 0;                       \</div>
 <div class="line">    } <span class="keywordflow">while</span> (0)</div>
 <div class="ttc" id="aProcess_2wifictl_2main_8cpp_html_a50fe33eaae68b43814656f241a6ac907"><div class="ttname"><a href="Process_2wifictl_2main_8cpp.html#a50fe33eaae68b43814656f241a6ac907">out</a></div><div class="ttdeci">#define out(...)</div><div class="ttdef"><b>Definition</b> main.cpp:65</div></div>
-<div class="ttc" id="adrm__bridge_8h_html_a854352f53b148adc24983a58a1866d66"><div class="ttname"><a href="drm__bridge_8h.html#a854352f53b148adc24983a58a1866d66">size</a></div><div class="ttdeci">size_t size</div><div class="ttdef"><b>Definition</b> drm_bridge.h:1299</div></div>
+<div class="ttc" id="adrm__bridge_8h_html_a20a63614485a6e8d9614a255f71630b0"><div class="ttname"><a href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a></div><div class="ttdeci">size_t size</div><div class="ttdef"><b>Definition</b> drm_bridge.h:1299</div></div>
 <div class="ttc" id="adrm__print_8h_html_add955a53b78465a0b2e692b0795c9bd2"><div class="ttname"><a href="drm__print_8h.html#add955a53b78465a0b2e692b0795c9bd2">f</a></div><div class="ttdeci">const char * f</div><div class="ttdef"><b>Definition</b> drm_print.h:205</div></div>
+<div class="ttc" id="ahb-wasm-api_8h_html_a38acb51b2a63fccbafac9c0afca0c1b9"><div class="ttname"><a href="hb-wasm-api_8h.html#a38acb51b2a63fccbafac9c0afca0c1b9">buffer</a></div><div class="ttdeci">buffer</div><div class="ttdef"><b>Definition</b> hb-wasm-api.h:157</div></div>
 </div><!-- fragment -->
 </div>
 </div>

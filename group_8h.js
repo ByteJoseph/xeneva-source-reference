@@ -32,7 +32,7 @@ var group_8h =
       [ "AURORA_GID_MISC_DAEMONS", "group_8h.html#a7faf502306dbe3d6052eba1a43cb57faaa8d3341bb47da3c7970670f4195a4843", null ]
     ] ],
     [ "AuCredGetGroupCategory", "group_8h.html#a492d3477bbd53d158ba780d07254846e", null ],
-    [ "AuCredGetGroupID", "group_8h.html#a334bfffda71c76d4d094831a095b0874", null ],
+    [ "AuCredGetGroupID", "group_8h.html#aaa1936600ecddee3281a5950b9dbe0ca", null ],
     [ "AuCredGroupAdd", "group_8h.html#a61a6ed6dacdcfa2e54d77ff71c13823b", null ],
     [ "AuCredGroupInitialize", "group_8h.html#a2e22fd005386f0e92fb1933e40d0dc8f", null ]
 ];

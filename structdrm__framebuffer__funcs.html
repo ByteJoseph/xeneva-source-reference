@@ -97,8 +97,8 @@ $(function(){initNavTree('structdrm__framebuffer__funcs.html','','structdrm__fra
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:aaae48d150ac92cd882f9a1979600ffb7" id="r_aaae48d150ac92cd882f9a1979600ffb7"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaae48d150ac92cd882f9a1979600ffb7">destroy</a> )(struct <a class="el" href="structdrm__framebuffer.html">drm_framebuffer</a> *framebuffer)</td></tr>
-<tr class="memitem:adb9f0b64ee44b13ea54883a1f2a54afd" id="r_adb9f0b64ee44b13ea54883a1f2a54afd"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adb9f0b64ee44b13ea54883a1f2a54afd">create_handle</a> )(struct <a class="el" href="structdrm__framebuffer.html">drm_framebuffer</a> *fb, struct <a class="el" href="structdrm__file.html">drm_file</a> *file_priv, unsigned int *handle)</td></tr>
-<tr class="memitem:acd11ce37afe479b48da756b97ab55a48" id="r_acd11ce37afe479b48da756b97ab55a48"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acd11ce37afe479b48da756b97ab55a48">dirty</a> )(struct <a class="el" href="structdrm__framebuffer.html">drm_framebuffer</a> *framebuffer, struct <a class="el" href="structdrm__file.html">drm_file</a> *file_priv, unsigned <a class="el" href="Drivers_2virtio_8h.html#a04a0bd666e371f3fab92b8d0ef5dbdb0">flags</a>, unsigned <a class="el" href="structcolor.html">color</a>, struct <a class="el" href="structdrm__clip__rect.html">drm_clip_rect</a> *clips, unsigned num_clips)</td></tr>
+<tr class="memitem:adb9f0b64ee44b13ea54883a1f2a54afd" id="r_adb9f0b64ee44b13ea54883a1f2a54afd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adb9f0b64ee44b13ea54883a1f2a54afd">create_handle</a> )(struct <a class="el" href="structdrm__framebuffer.html">drm_framebuffer</a> *fb, struct <a class="el" href="structdrm__file.html">drm_file</a> *file_priv, unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *handle)</td></tr>
+<tr class="memitem:acd11ce37afe479b48da756b97ab55a48" id="r_acd11ce37afe479b48da756b97ab55a48"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acd11ce37afe479b48da756b97ab55a48">dirty</a> )(struct <a class="el" href="structdrm__framebuffer.html">drm_framebuffer</a> *framebuffer, struct <a class="el" href="structdrm__file.html">drm_file</a> *file_priv, unsigned <a class="el" href="Drivers_2virtio_8h.html#a04a0bd666e371f3fab92b8d0ef5dbdb0">flags</a>, unsigned <a class="el" href="structcolor.html">color</a>, struct <a class="el" href="structdrm__clip__rect.html">drm_clip_rect</a> *clips, unsigned num_clips)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>struct <a class="el" href="structdrm__framebuffer__funcs.html">drm_framebuffer_funcs</a> - framebuffer hooks </p>
@@ -110,7 +110,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* drm_framebuffer_funcs::create_handle) (struct <a class="el" href="structdrm__framebuffer.html">drm_framebuffer</a> *fb, struct <a class="el" href="structdrm__file.html">drm_file</a> *file_priv, unsigned int *handle)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* drm_framebuffer_funcs::create_handle) (struct <a class="el" href="structdrm__framebuffer.html">drm_framebuffer</a> *fb, struct <a class="el" href="structdrm__file.html">drm_file</a> *file_priv, unsigned <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *handle)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -145,7 +145,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* drm_framebuffer_funcs::dirty) (struct <a class="el" href="structdrm__framebuffer.html">drm_framebuffer</a> *framebuffer, struct <a class="el" href="structdrm__file.html">drm_file</a> *file_priv, unsigned <a class="el" href="Drivers_2virtio_8h.html#a04a0bd666e371f3fab92b8d0ef5dbdb0">flags</a>, unsigned <a class="el" href="structcolor.html">color</a>, struct <a class="el" href="structdrm__clip__rect.html">drm_clip_rect</a> *clips, unsigned num_clips)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* drm_framebuffer_funcs::dirty) (struct <a class="el" href="structdrm__framebuffer.html">drm_framebuffer</a> *framebuffer, struct <a class="el" href="structdrm__file.html">drm_file</a> *file_priv, unsigned <a class="el" href="Drivers_2virtio_8h.html#a04a0bd666e371f3fab92b8d0ef5dbdb0">flags</a>, unsigned <a class="el" href="structcolor.html">color</a>, struct <a class="el" href="structdrm__clip__rect.html">drm_clip_rect</a> *clips, unsigned num_clips)</td>
         </tr>
       </table>
 </div><div class="memdoc">

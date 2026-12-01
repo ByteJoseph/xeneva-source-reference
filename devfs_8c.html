@@ -93,14 +93,14 @@ $(function(){initNavTree('devfs_8c.html','',''); });
 <div class="contents">
 <div class="textblock"><code>#include &lt;<a class="el" href="devfs_8h_source.html">Fs/Dev/devfs.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="devinput_8h_source.html">Fs/Dev/devinput.h</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="aa64cpu_8h_source.html">Hal/AA64/aa64cpu.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="cpu_8h_source.html">Hal/cpu.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="kmalloc_8h_source.html">Mm/kmalloc.h</a>&gt;</code><br />
 <code>#include &lt;list.h&gt;</code><br />
 <code>#include &lt;string.h&gt;</code><br />
 <code>#include &lt;<a class="el" href="__null_8h_source.html">_null.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="aucon_8h_source.html">aucon.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="uart_8h_source.html">Drivers/uart.h</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="aa64lowlevel_8h_source.html">Hal/AA64/aa64lowlevel.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="BaseHdr_2Hal_2lowlevel_8h_source.html">Hal/lowlevel.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="group_8h_source.html">Cred/group.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="aucomponent_8h_source.html">aucomponent.h</a>&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
@@ -108,104 +108,98 @@ Include dependency graph for devfs.c:</div>
 <div class="dyncontent">
 <div class="center"><img src="devfs_8c__incl.png" border="0" usemap="#aXenevaOS_2KernelAA64_2Fs_2Dev_2devfs_8c" loading="lazy" alt=""/></div>
 <map name="aXenevaOS_2KernelAA64_2Fs_2Dev_2devfs_8c" id="aXenevaOS_2KernelAA64_2Fs_2Dev_2devfs_8c">
-<area shape="rect" title=" " alt="" coords="611,5,778,50"/>
-<area shape="rect" href="devfs_8h.html" title=" " alt="" coords="622,174,741,201"/>
-<area shape="poly" title=" " alt="" coords="692,48,687,98,684,159,679,157,682,98,690,52"/>
-<area shape="rect" title=" " alt="" coords="708,325,762,353"/>
-<area shape="poly" title=" " alt="" coords="674,48,648,81,624,118,609,159,609,180,613,200,631,235,655,266,707,316,702,315,651,269,627,238,608,202,603,180,604,158,619,116,644,78,670,52"/>
-<area shape="rect" href="group_8h.html" title=" " alt="" coords="836,325,940,353"/>
-<area shape="poly" title=" " alt="" coords="728,48,756,70,780,96,807,143,820,184,831,226,852,276,873,313,868,311,847,278,826,227,815,186,802,146,775,100,752,74,728,53"/>
-<area shape="rect" href="aa64cpu_8h.html" title=" " alt="" coords="1116,560,1268,588"/>
-<area shape="poly" title=" " alt="" coords="734,48,806,96,836,123,857,148,877,172,906,199,957,243,981,258,1015,275,1047,286,1077,290,1130,290,1156,291,1182,294,1210,304,1239,323,1287,363,1306,383,1321,405,1330,428,1334,452,1329,478,1317,505,1305,522,1289,536,1254,557,1252,552,1286,532,1301,518,1313,503,1324,476,1328,452,1325,429,1316,408,1302,387,1283,367,1236,327,1207,309,1181,300,1156,296,1130,296,1076,295,1046,291,1012,279,979,263,954,247,902,203,873,175,852,151,832,127,803,100,734,53"/>
-<area shape="rect" href="devinput_8h.html" title=" " alt="" coords="304,560,443,588"/>
-<area shape="poly" title=" " alt="" coords="608,32,523,43,477,53,433,68,394,88,364,114,343,146,338,165,336,186,336,416,339,451,346,486,365,547,360,545,341,487,334,452,331,416,331,186,333,164,339,144,360,110,392,83,431,63,475,48,522,38,613,29"/>
-<area shape="rect" href="kmalloc_8h.html" title=" " alt="" coords="166,560,280,588"/>
-<area shape="poly" title=" " alt="" coords="608,33,550,40,483,52,413,72,348,100,315,118,290,134,273,155,267,186,267,416,264,452,257,487,237,547,232,544,251,486,259,451,262,416,262,186,268,152,286,130,313,113,346,96,412,67,481,47,550,35,613,30"/>
-<area shape="rect" title=" " alt="" coords="696,98,766,126"/>
-<area shape="poly" title=" " alt="" coords="705,48,722,84,716,83,704,53"/>
-<area shape="rect" href="__null_8h.html" title=" " alt="" coords="1025,249,1090,277"/>
-<area shape="poly" title=" " alt="" coords="779,46,829,66,874,96,895,122,904,148,912,174,931,199,970,227,1013,248,1008,248,967,231,928,203,908,176,899,150,890,125,870,100,826,71,779,51"/>
-<area shape="rect" href="aucon_8h.html" title=" " alt="" coords="1217,98,1290,126"/>
-<area shape="poly" title=" " alt="" coords="779,39,1204,102,1199,104,779,44"/>
-<area shape="rect" href="uart_8h.html" title=" " alt="" coords="472,401,582,428"/>
-<area shape="poly" title=" " alt="" coords="609,37,537,53,500,65,464,80,433,99,409,123,393,152,387,186,387,264,389,285,397,305,421,340,454,369,489,393,484,393,451,373,417,344,392,307,384,287,382,265,382,186,388,150,405,120,430,95,462,75,498,60,536,48,613,34"/>
-<area shape="rect" href="aa64lowlevel_8h.html" title=" " alt="" coords="5,401,190,428"/>
-<area shape="poly" title=" " alt="" coords="609,37,410,61,314,79,275,89,247,100,212,117,184,133,165,154,161,168,159,186,159,265,155,300,144,333,117,389,112,386,139,331,149,298,154,264,154,186,155,167,161,151,180,128,209,112,244,96,274,84,313,74,409,56,613,34"/>
-<area shape="rect" href="aucomponent_8h.html" title=" " alt="" coords="1011,98,1133,126"/>
-<area shape="poly" title=" " alt="" coords="779,45,999,93,994,95,779,50"/>
-<area shape="rect" title=" " alt="" coords="892,645,962,672"/>
-<area shape="poly" title=" " alt="" coords="681,199,680,269,685,311,699,352,712,375,727,392,760,416,795,438,814,454,833,475,860,515,884,557,918,631,914,629,880,559,856,518,829,478,810,457,792,442,757,420,724,396,708,378,694,354,680,312,674,269,678,204"/>
-<area shape="rect" title=" " alt="" coords="336,645,411,672"/>
-<area shape="poly" title=" " alt="" coords="639,203,537,246,470,277,399,317,329,364,262,419,203,482,178,517,156,553,148,575,150,585,155,595,181,613,223,627,323,650,318,650,222,632,179,617,152,598,145,586,143,575,151,551,173,514,199,479,258,415,325,360,397,312,468,273,535,241,643,200"/>
-<area shape="rect" href="vfs_8h.html" title=" " alt="" coords="861,249,934,277"/>
-<area shape="poly" title=" " alt="" coords="720,199,850,244,844,245,720,205"/>
-<area shape="poly" title=" " alt="" coords="913,275,935,297,954,324,975,366,980,413,980,492,976,531,967,569,942,633,939,628,962,567,971,530,975,491,975,413,970,368,950,326,931,300,912,280"/>
-<area shape="poly" title=" " alt="" coords="886,276,839,318,808,338,774,355,727,368,683,371,604,361,568,357,532,360,498,374,462,403,449,420,442,436,440,452,442,469,451,506,457,552,461,575,461,585,457,598,440,621,417,639,415,634,436,617,452,595,456,585,456,575,452,552,446,507,437,470,435,452,437,435,444,417,458,399,495,369,531,355,568,352,605,356,683,365,726,363,773,350,805,334,836,314,882,279"/>
-<area shape="poly" title=" " alt="" coords="866,279,777,322,775,317,871,276"/>
-<area shape="poly" title=" " alt="" coords="897,275,894,311,890,308,894,280"/>
-<area shape="rect" href="user_8h.html" title=" " alt="" coords="1014,325,1109,353"/>
-<area shape="poly" title=" " alt="" coords="927,275,1021,318,1016,318,927,280"/>
-<area shape="rect" href="BaseHdr_2Sync_2poll_8h.html" title=" " alt="" coords="1133,325,1225,353"/>
-<area shape="poly" title=" " alt="" coords="934,271,1120,321,1115,322,934,277"/>
-<area shape="poly" title=" " alt="" coords="892,351,926,630,921,628,888,355"/>
-<area shape="poly" title=" " alt="" coords="1143,352,1105,375,1071,402,1053,428,1042,451,1033,497,1024,544,1014,570,998,598,980,619,959,638,957,633,976,616,994,595,1010,568,1019,543,1027,496,1037,449,1049,425,1068,399,1102,370,1138,354"/>
-<area shape="rect" href="waitq_8h.html" title=" " alt="" coords="1081,401,1186,428"/>
-<area shape="poly" title=" " alt="" coords="1173,352,1151,389,1148,385,1169,355"/>
-<area shape="rect" href="Hal_2AA64_2sched_8h.html" title=" " alt="" coords="1167,476,1302,504"/>
-<area shape="poly" title=" " alt="" coords="1185,351,1227,463,1222,461,1182,355"/>
-<area shape="poly" title=" " alt="" coords="1132,427,1123,462,1107,507,1082,555,1049,599,1015,625,977,643,976,638,1012,620,1045,595,1077,552,1102,505,1118,461,1128,431"/>
-<area shape="poly" title=" " alt="" coords="1137,427,1145,463,1157,503,1179,549,1174,546,1152,505,1140,464,1134,431"/>
-<area shape="poly" title=" " alt="" coords="1152,426,1207,468,1202,467,1151,431"/>
-<area shape="poly" title=" " alt="" coords="1152,588,978,644,977,639,1147,589"/>
-<area shape="poly" title=" " alt="" coords="1116,586,427,654,427,649,1115,581"/>
-<area shape="rect" title=" " alt="" coords="1160,645,1224,672"/>
-<area shape="poly" title=" " alt="" coords="1194,587,1194,631,1190,627,1190,591"/>
-<area shape="poly" title=" " alt="" coords="1249,502,1268,522,1283,547,1291,573,1289,586,1282,598,1261,614,1230,627,1148,645,1057,655,978,659,977,654,1056,649,1147,640,1228,622,1259,610,1278,595,1284,585,1286,573,1279,549,1263,525,1248,507"/>
-<area shape="poly" title=" " alt="" coords="1230,503,1207,549,1204,545,1226,506"/>
-<area shape="poly" title=" " alt="" coords="444,583,878,648,874,651,443,589"/>
-<area shape="poly" title=" " alt="" coords="375,587,376,631,371,628,372,591"/>
-<area shape="poly" title=" " alt="" coords="261,586,293,594,459,621,624,638,769,648,879,656,873,656,769,654,624,643,458,626,292,599,261,591"/>
-<area shape="poly" title=" " alt="" coords="248,586,339,637,334,637,246,591"/>
-<area shape="rect" href="BaseHdr_2aurora_8h.html" title=" " alt="" coords="1277,174,1352,201"/>
-<area shape="poly" title=" " alt="" coords="1265,124,1297,162,1292,161,1264,129"/>
-<area shape="rect" href="BaseHdr_2stdint_8h.html" title=" " alt="" coords="1133,249,1203,277"/>
-<area shape="poly" title=" " alt="" coords="1291,201,1209,245,1207,240,1286,203"/>
-<area shape="poly" title=" " alt="" coords="582,420,705,440,763,456,802,474,817,488,826,503,835,532,842,562,860,595,899,636,893,634,855,598,837,564,830,533,821,505,812,492,799,479,761,461,704,445,582,425"/>
-<area shape="poly" title=" " alt="" coords="508,427,483,451,464,477,461,490,464,503,472,517,482,526,493,536,501,551,508,575,507,586,501,598,486,616,468,630,427,648,425,643,465,625,483,612,497,595,502,585,503,575,496,553,488,539,478,530,468,520,459,505,455,490,459,475,479,447,503,430"/>
-<area shape="rect" href="aa64hcode_8h.html" title=" " alt="" coords="473,476,578,504"/>
-<area shape="poly" title=" " alt="" coords="528,427,528,462,524,459,525,431"/>
-<area shape="rect" href="imx8mp_8h.html" title=" " alt="" coords="601,476,788,504"/>
-<area shape="poly" title=" " alt="" coords="557,426,654,470,649,470,557,432"/>
-<area shape="rect" href="imx8mp__uart_8h.html" title=" " alt="" coords="610,552,785,597"/>
-<area shape="poly" title=" " alt="" coords="697,503,698,538,694,534,694,507"/>
-<area shape="poly" title=" " alt="" coords="759,595,880,640,874,639,758,600"/>
-<area shape="poly" title=" " alt="" coords="95,426,89,462,85,506,91,554,99,575,111,595,125,606,145,615,200,631,263,642,323,652,318,652,262,648,199,636,143,620,122,610,108,598,94,578,86,555,80,506,84,461,93,431"/>
-<area shape="poly" title=" " alt="" coords="1134,120,1180,139,1201,153,1217,172,1223,190,1219,208,1196,241,1193,236,1214,206,1217,190,1213,175,1197,157,1178,144,1134,126"/>
-<area shape="rect" href="BaseHdr_2stddef_8h.html" title=" " alt="" coords="1036,174,1109,201"/>
-<area shape="poly" title=" " alt="" coords="1074,124,1074,159,1070,157,1071,128"/>
-<area shape="rect" href="audrv_8h.html" title=" " alt="" coords="942,174,1011,201"/>
-<area shape="poly" title=" " alt="" coords="1057,125,1007,166,1004,162,1053,128"/>
-<area shape="rect" href="drvctl_8h.html" title=" " alt="" coords="1133,174,1203,201"/>
-<area shape="poly" title=" " alt="" coords="1090,124,1142,164,1136,164,1089,129"/>
-<area shape="poly" title=" " alt="" coords="1071,200,1065,236,1061,232,1068,204"/>
-<area shape="poly" title=" " alt="" coords="1090,199,1142,240,1136,239,1089,205"/>
-<area shape="poly" title=" " alt="" coords="964,200,924,241,921,236,960,203"/>
-<area shape="poly" title=" " alt="" coords="1011,199,1122,243,1117,244,1010,205"/>
-<area shape="poly" title=" " alt="" coords="1170,200,1170,235,1166,232,1167,204"/>
+<area shape="rect" title=" " alt="" coords="894,5,1061,50"/>
+<area shape="rect" href="devfs_8h.html" title=" " alt="" coords="797,174,915,201"/>
+<area shape="poly" title=" " alt="" coords="963,49,877,163,874,159,959,52"/>
+<area shape="rect" title=" " alt="" coords="721,325,775,353"/>
+<area shape="poly" title=" " alt="" coords="935,49,898,74,858,102,819,136,787,175,771,209,760,245,751,311,746,308,755,244,766,207,783,172,816,132,855,98,895,70,931,52"/>
+<area shape="rect" href="group_8h.html" title=" " alt="" coords="900,325,1004,353"/>
+<area shape="poly" title=" " alt="" coords="977,48,956,311,952,309,973,52"/>
+<area shape="rect" href="cpu_8h.html" title=" " alt="" coords="1328,493,1410,521"/>
+<area shape="poly" title=" " alt="" coords="980,48,985,82,993,122,1007,163,1030,200,1057,221,1097,242,1173,274,1200,283,1225,286,1271,286,1292,287,1313,293,1334,304,1354,323,1366,341,1374,361,1383,403,1382,444,1377,480,1374,476,1377,444,1377,403,1369,362,1361,344,1350,327,1330,308,1311,298,1291,293,1271,291,1225,291,1199,288,1171,280,1095,247,1054,225,1026,203,1003,165,988,123,979,83,977,53"/>
+<area shape="rect" href="devinput_8h.html" title=" " alt="" coords="369,325,508,353"/>
+<area shape="poly" title=" " alt="" coords="902,52,847,74,788,100,692,155,601,216,468,317,465,313,598,212,689,151,785,96,845,69,907,49"/>
+<area shape="rect" href="kmalloc_8h.html" title=" " alt="" coords="583,325,697,353"/>
+<area shape="poly" title=" " alt="" coords="908,52,866,73,824,100,769,153,721,212,682,268,655,314,652,310,678,266,716,209,765,149,821,96,864,68,912,49"/>
+<area shape="rect" title=" " alt="" coords="1525,98,1595,126"/>
+<area shape="poly" title=" " alt="" coords="1061,35,1265,58,1507,95,1512,98,1507,99,1506,101,1264,64,1062,40"/>
+<area shape="rect" href="__null_8h.html" title=" " alt="" coords="1369,249,1433,277"/>
+<area shape="poly" title=" " alt="" coords="1061,34,1244,58,1330,75,1390,96,1417,111,1437,126,1452,145,1465,173,1469,188,1465,202,1452,224,1434,242,1431,237,1448,221,1460,200,1463,188,1460,175,1447,148,1433,130,1414,115,1388,100,1328,80,1243,63,1062,40"/>
+<area shape="rect" href="aucon_8h.html" title=" " alt="" coords="1305,98,1377,126"/>
+<area shape="poly" title=" " alt="" coords="1061,45,1292,99,1287,99,1061,50"/>
+<area shape="rect" href="uart_8h.html" title=" " alt="" coords="238,249,348,277"/>
+<area shape="poly" title=" " alt="" coords="890,30,811,36,713,47,611,68,560,83,512,100,453,131,399,169,353,208,318,240,314,236,349,204,395,165,450,127,509,96,558,77,609,63,713,42,810,31,895,28"/>
+<area shape="rect" href="BaseHdr_2Hal_2lowlevel_8h.html" title=" " alt="" coords="1619,98,1733,126"/>
+<area shape="poly" title=" " alt="" coords="1061,34,1301,58,1606,97,1601,98,1300,63,1062,39"/>
+<area shape="rect" href="aucomponent_8h.html" title=" " alt="" coords="1085,98,1208,126"/>
+<area shape="poly" title=" " alt="" coords="1022,48,1109,91,1103,91,1022,53"/>
+<area shape="rect" title=" " alt="" coords="827,493,898,521"/>
+<area shape="poly" title=" " alt="" coords="858,200,864,479,860,476,854,203"/>
+<area shape="rect" title=" " alt="" coords="732,409,807,437"/>
+<area shape="poly" title=" " alt="" coords="853,200,781,396,777,393,849,203"/>
+<area shape="rect" href="vfs_8h.html" title=" " alt="" coords="1013,249,1085,277"/>
+<area shape="poly" title=" " alt="" coords="891,199,1004,244,998,244,890,205"/>
+<area shape="poly" title=" " alt="" coords="1053,275,1056,313,1053,334,1046,354,1017,398,979,435,940,465,903,488,901,483,937,461,976,431,1013,394,1041,351,1048,333,1051,312,1050,279"/>
+<area shape="poly" title=" " alt="" coords="1050,275,1042,316,1032,337,1018,355,972,386,920,406,869,417,823,423,822,418,868,412,919,401,970,381,1014,351,1028,334,1037,314,1046,279"/>
+<area shape="poly" title=" " alt="" coords="1010,274,790,330,789,325,1015,273"/>
+<area shape="poly" title=" " alt="" coords="1034,276,982,318,980,313,1029,279"/>
+<area shape="rect" href="user_8h.html" title=" " alt="" coords="1129,325,1223,353"/>
+<area shape="poly" title=" " alt="" coords="1072,275,1143,317,1138,317,1071,280"/>
+<area shape="rect" href="BaseHdr_2Sync_2poll_8h.html" title=" " alt="" coords="1247,325,1339,353"/>
+<area shape="poly" title=" " alt="" coords="1086,273,1238,320,1232,320,1086,278"/>
+<area shape="poly" title=" " alt="" coords="947,352,878,482,875,478,943,354"/>
+<area shape="poly" title=" " alt="" coords="925,353,813,405,811,400,920,354"/>
+<area shape="poly" title=" " alt="" coords="1266,353,1173,403,1143,426,1112,448,1061,468,1007,483,913,502,913,497,1006,478,1059,463,1109,443,1140,422,1170,398,1261,354"/>
+<area shape="rect" href="waitq_8h.html" title=" " alt="" coords="1184,409,1288,437"/>
+<area shape="poly" title=" " alt="" coords="1286,352,1255,399,1252,394,1282,355"/>
+<area shape="rect" href="Hal_2sched_8h.html" title=" " alt="" coords="1194,493,1291,521"/>
+<area shape="poly" title=" " alt="" coords="1299,351,1308,395,1308,421,1302,446,1290,467,1273,485,1271,480,1286,464,1297,444,1303,420,1303,395,1296,355"/>
+<area shape="poly" title=" " alt="" coords="1195,437,1163,448,1028,478,914,500,913,494,1027,472,1162,443,1190,438"/>
+<area shape="poly" title=" " alt="" coords="1258,435,1337,485,1332,484,1257,440"/>
+<area shape="poly" title=" " alt="" coords="1239,435,1242,480,1238,476,1235,439"/>
+<area shape="poly" title=" " alt="" coords="465,351,557,394,673,443,815,492,810,492,671,448,554,399,464,356"/>
+<area shape="poly" title=" " alt="" coords="492,351,719,408,714,409,491,356"/>
+<area shape="poly" title=" " alt="" coords="648,351,677,396,698,421,721,443,767,470,815,492,810,491,764,475,718,447,694,425,673,399,646,356"/>
+<area shape="poly" title=" " alt="" coords="661,351,738,401,733,400,660,356"/>
+<area shape="rect" href="BaseHdr_2aurora_8h.html" title=" " alt="" coords="1376,174,1451,201"/>
+<area shape="poly" title=" " alt="" coords="1355,124,1392,163,1387,162,1353,129"/>
+<area shape="rect" href="BaseHdr_2stdint_8h.html" title=" " alt="" coords="1183,249,1254,277"/>
+<area shape="poly" title=" " alt="" coords="1381,201,1268,246,1266,241,1376,203"/>
+<area shape="poly" title=" " alt="" coords="235,270,177,278,112,289,55,306,34,315,21,327,12,342,8,357,10,372,16,387,40,417,74,443,117,456,192,468,404,485,636,496,814,505,809,505,635,502,404,491,191,473,116,461,72,448,36,421,12,390,5,374,3,357,7,340,17,323,31,311,53,301,110,284,176,273,240,267"/>
+<area shape="poly" title=" " alt="" coords="349,273,431,293,521,323,547,336,572,350,648,380,720,406,714,406,646,385,569,355,544,341,519,327,430,298,349,278"/>
+<area shape="rect" href="aa64hcode_8h.html" title=" " alt="" coords="241,325,345,353"/>
+<area shape="poly" title=" " alt="" coords="295,275,296,310,291,308,292,280"/>
+<area shape="rect" href="imx8mp_8h.html" title=" " alt="" coords="30,325,218,353"/>
+<area shape="poly" title=" " alt="" coords="261,279,169,321,166,316,265,276"/>
+<area shape="rect" href="imx8mp__uart_8h.html" title=" " alt="" coords="86,401,261,445"/>
+<area shape="poly" title=" " alt="" coords="132,351,155,387,150,387,131,356"/>
+<area shape="poly" title=" " alt="" coords="261,432,813,497,811,502,261,437"/>
+<area shape="poly" title=" " alt="" coords="1150,124,1159,160,1174,200,1199,238,1194,237,1170,203,1154,162,1147,129"/>
+<area shape="rect" href="BaseHdr_2stddef_8h.html" title=" " alt="" coords="1278,174,1351,201"/>
+<area shape="poly" title=" " alt="" coords="1177,124,1274,167,1268,167,1176,129"/>
+<area shape="rect" href="audrv_8h.html" title=" " alt="" coords="1040,174,1109,201"/>
+<area shape="poly" title=" " alt="" coords="1136,125,1099,165,1096,160,1131,128"/>
+<area shape="rect" href="drvctl_8h.html" title=" " alt="" coords="1183,174,1254,201"/>
+<area shape="poly" title=" " alt="" coords="1160,124,1198,163,1193,162,1159,129"/>
+<area shape="poly" title=" " alt="" coords="1331,199,1377,240,1372,239,1329,204"/>
+<area shape="poly" title=" " alt="" coords="1300,201,1249,242,1246,237,1295,203"/>
+<area shape="poly" title=" " alt="" coords="1072,200,1061,236,1057,233,1068,204"/>
+<area shape="poly" title=" " alt="" coords="1101,199,1182,242,1177,242,1100,205"/>
+<area shape="poly" title=" " alt="" coords="1220,200,1221,235,1216,232,1217,204"/>
 </map>
 </div>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a8f42887b38a7d007bb2fdcfcccd76a83" id="r_a8f42887b38a7d007bb2fdcfcccd76a83"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8f42887b38a7d007bb2fdcfcccd76a83">AuDeviceFsInitialize</a> ()</td></tr>
-<tr class="memitem:a2da267b04f52db235ad81b38fc68111e" id="r_a2da267b04f52db235ad81b38fc68111e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2da267b04f52db235ad81b38fc68111e">AuDevFSCreateFile</a> (<a class="el" href="devclip_8h.html#a5e5aff63d019f11b9e810ff9f2165b57">AuVFSNode</a> *fs, char *<a class="el" href="structpath.html">path</a>, <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> <a class="el" href="treebuilder_8c.html#a2aa8bc6e431cc1e0cc602ac69a419095">mode</a>)</td></tr>
-<tr class="memitem:a712cbd35544801645d42b2d56ed0fd07" id="r_a712cbd35544801645d42b2d56ed0fd07"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a712cbd35544801645d42b2d56ed0fd07">AuDevFSAddFile</a> (<a class="el" href="devclip_8h.html#a5e5aff63d019f11b9e810ff9f2165b57">AuVFSNode</a> *fs, char *<a class="el" href="structpath.html">path</a>, <a class="el" href="devclip_8h.html#a5e5aff63d019f11b9e810ff9f2165b57">AuVFSNode</a> *<a class="el" href="structfile.html">file</a>)</td></tr>
+<tr class="memitem:a2da267b04f52db235ad81b38fc68111e" id="r_a2da267b04f52db235ad81b38fc68111e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2da267b04f52db235ad81b38fc68111e">AuDevFSCreateFile</a> (<a class="el" href="devclip_8h.html#a5e5aff63d019f11b9e810ff9f2165b57">AuVFSNode</a> *fs, char *<a class="el" href="structpath.html">path</a>, <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> <a class="el" href="treebuilder_8c.html#a2aa8bc6e431cc1e0cc602ac69a419095">mode</a>)</td></tr>
+<tr class="memitem:a712cbd35544801645d42b2d56ed0fd07" id="r_a712cbd35544801645d42b2d56ed0fd07"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a712cbd35544801645d42b2d56ed0fd07">AuDevFSAddFile</a> (<a class="el" href="devclip_8h.html#a5e5aff63d019f11b9e810ff9f2165b57">AuVFSNode</a> *fs, char *<a class="el" href="structpath.html">path</a>, <a class="el" href="devclip_8h.html#a5e5aff63d019f11b9e810ff9f2165b57">AuVFSNode</a> *<a class="el" href="structfile.html">file</a>)</td></tr>
 <tr class="memitem:a850d2e623f27e5a3b175f4f9befe19a5" id="r_a850d2e623f27e5a3b175f4f9befe19a5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a850d2e623f27e5a3b175f4f9befe19a5">AuDevFSListDir</a> (<a class="el" href="devclip_8h.html#a5e5aff63d019f11b9e810ff9f2165b57">AuVFSNode</a> *fs, <a class="el" href="devclip_8h.html#a5e5aff63d019f11b9e810ff9f2165b57">AuVFSNode</a> *dir)</td></tr>
 <tr class="memitem:aae5c4d288d0146157f90c72644de81fa" id="r_aae5c4d288d0146157f90c72644de81fa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aae5c4d288d0146157f90c72644de81fa">AuDevFSList</a> (<a class="el" href="devclip_8h.html#a5e5aff63d019f11b9e810ff9f2165b57">AuVFSNode</a> *fs)</td></tr>
 <tr class="memitem:aa6d403e99e03d02c78bfeefeb45c9214" id="r_aa6d403e99e03d02c78bfeefeb45c9214"><td class="memItemLeft" align="right" valign="top"><a class="el" href="devclip_8h.html#a5e5aff63d019f11b9e810ff9f2165b57">AuVFSNode</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa6d403e99e03d02c78bfeefeb45c9214">AuDevFSOpen</a> (<a class="el" href="devclip_8h.html#a5e5aff63d019f11b9e810ff9f2165b57">AuVFSNode</a> *fs, char *<a class="el" href="structpath.html">path</a>)</td></tr>
 <tr class="memitem:a1858cf26c73a8a99ef4673b6fae2a2b8" id="r_a1858cf26c73a8a99ef4673b6fae2a2b8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1858cf26c73a8a99ef4673b6fae2a2b8">AuDevFSNodeOpen</a> (<a class="el" href="devclip_8h.html#a5e5aff63d019f11b9e810ff9f2165b57">AuVFSNode</a> *<a class="el" href="kthread_8h.html#af3fd9d829538e36331bf4a6fe7e6b7bc">node</a>)</td></tr>
 <tr class="memitem:a74670fa0482216d2bb520cf96c50f3fa" id="r_a74670fa0482216d2bb520cf96c50f3fa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a74670fa0482216d2bb520cf96c50f3fa">AuDevFSNodeClose</a> (<a class="el" href="devclip_8h.html#a5e5aff63d019f11b9e810ff9f2165b57">AuVFSNode</a> *<a class="el" href="kthread_8h.html#af3fd9d829538e36331bf4a6fe7e6b7bc">node</a>)</td></tr>
-<tr class="memitem:aadc9f4144c4ead35f540ef4aa9007ad7" id="r_aadc9f4144c4ead35f540ef4aa9007ad7"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aadc9f4144c4ead35f540ef4aa9007ad7">AuDevFSRemoveFile</a> (<a class="el" href="devclip_8h.html#a5e5aff63d019f11b9e810ff9f2165b57">AuVFSNode</a> *fs, char *<a class="el" href="structpath.html">path</a>)</td></tr>
+<tr class="memitem:aadc9f4144c4ead35f540ef4aa9007ad7" id="r_aadc9f4144c4ead35f540ef4aa9007ad7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aadc9f4144c4ead35f540ef4aa9007ad7">AuDevFSRemoveFile</a> (<a class="el" href="devclip_8h.html#a5e5aff63d019f11b9e810ff9f2165b57">AuVFSNode</a> *fs, char *<a class="el" href="structpath.html">path</a>)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="a712cbd35544801645d42b2d56ed0fd07" name="a712cbd35544801645d42b2d56ed0fd07"></a>
@@ -215,7 +209,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int AuDevFSAddFile </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> AuDevFSAddFile </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="devclip_8h.html#a5e5aff63d019f11b9e810ff9f2165b57">AuVFSNode</a> *</td>          <td class="paramname"><span class="paramname"><em>fs</em></span>, </td>
         </tr>
@@ -241,7 +235,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int AuDevFSCreateFile </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> AuDevFSCreateFile </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="devclip_8h.html#a5e5aff63d019f11b9e810ff9f2165b57">AuVFSNode</a> *</td>          <td class="paramname"><span class="paramname"><em>fs</em></span>, </td>
         </tr>
@@ -360,7 +354,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int AuDevFSRemoveFile </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> AuDevFSRemoveFile </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="devclip_8h.html#a5e5aff63d019f11b9e810ff9f2165b57">AuVFSNode</a> *</td>          <td class="paramname"><span class="paramname"><em>fs</em></span>, </td>
         </tr>

@@ -107,7 +107,7 @@ Public Attributes</h2></td></tr>
 <p>The @flags can be:</p><ul>
 <li>DRM_XE_MMAP_OFFSET_FLAG_PCI_BARRIER - For user to query special offset for use in mmap ioctl. Writing to the returned mmap address will generate a PCI memory barrier with low overhead (avoiding IOCTL call as well as writing to VRAM which would also add overhead), acting like an MI_MEM_FENCE instruction.</li>
 </ul>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a>: The mmap size can be at most 4K, due to HW limitations. As a result this interface is only supported on CPU architectures that support 4K page size. The mmap_offset ioctl will detect this and gracefully return an error, where userspace is expected to have a different fallback method for triggering a barrier.</p>
+<p>Note: The mmap size can be at most 4K, due to HW limitations. As a result this interface is only supported on CPU architectures that support 4K page size. The mmap_offset ioctl will detect this and gracefully return an error, where userspace is expected to have a different fallback method for triggering a barrier.</p>
 <p>Roughly the usage would be as follows:</p>
 <p>.. code-block:: C </p><pre class="fragment">struct drm_xe_gem_mmap_offset mmo = {
     .handle = 0, // must be set to 0

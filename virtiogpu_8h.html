@@ -228,15 +228,15 @@ Functions</h2></td></tr>
 <tr class="memdesc:aa150fe3b7fdcfdaa81b181733168f621"><td class="mdescLeft">&#160;</td><td class="mdescRight">gpu_is_edid_supported &ndash; returns if edid blob is supported by host  <br /></td></tr>
 <tr class="memitem:a9c84563040e8de23b32536656f953f14" id="r_a9c84563040e8de23b32536656f953f14"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c84563040e8de23b32536656f953f14">gpu_execute_command</a> (<a class="el" href="structVirtioCommonCfg.html">VirtioCommonCfg</a> *cfg, void *cmd, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="initial_8c.html#a7360b55975153b822efc5217b7734e6a">len</a>)</td></tr>
 <tr class="memdesc:a9c84563040e8de23b32536656f953f14"><td class="mdescLeft">&#160;</td><td class="mdescRight">gpu_execute_command &ndash; submit a command to gpu  <br /></td></tr>
-<tr class="memitem:a568dbe2d8a09862ca13f48244233bb32" id="r_a568dbe2d8a09862ca13f48244233bb32"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a568dbe2d8a09862ca13f48244233bb32">gpu_allocate_resource_id</a> ()</td></tr>
+<tr class="memitem:a568dbe2d8a09862ca13f48244233bb32" id="r_a568dbe2d8a09862ca13f48244233bb32"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a568dbe2d8a09862ca13f48244233bb32">gpu_allocate_resource_id</a> ()</td></tr>
 <tr class="memdesc:a568dbe2d8a09862ca13f48244233bb32"><td class="mdescLeft">&#160;</td><td class="mdescRight">gpu_allocate_resource_id &ndash; allocates resource for commands  <br /></td></tr>
 <tr class="memitem:a88fa8be545f16009fe4caa52b7e83d32" id="r_a88fa8be545f16009fe4caa52b7e83d32"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a88fa8be545f16009fe4caa52b7e83d32">gpu_attach_back_cmd</a> (<a class="el" href="structVirtioCommonCfg.html">VirtioCommonCfg</a> *cfg, void *req, <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> len1, void *req2, <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> len2)</td></tr>
 <tr class="memdesc:a88fa8be545f16009fe4caa52b7e83d32"><td class="mdescLeft">&#160;</td><td class="mdescRight">gpu_attach_back_cmd &ndash; attach backing stroe command needs two descriptor previous gpu_execute_command won't satisfy this  <br /></td></tr>
 <tr class="memitem:ac98e46097ada599e8d49b07e3b3c9284" id="r_ac98e46097ada599e8d49b07e3b3c9284"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structVirtioCommonCfg.html">VirtioCommonCfg</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac98e46097ada599e8d49b07e3b3c9284">gpu_get_config_pointer</a> ()</td></tr>
 <tr class="memdesc:ac98e46097ada599e8d49b07e3b3c9284"><td class="mdescLeft">&#160;</td><td class="mdescRight">gpu_get_config_pointer &ndash; return the pointer virtio common config descriptor from pcie  <br /></td></tr>
-<tr class="memitem:a52fc7876abba67feb806e390f52c1303" id="r_a52fc7876abba67feb806e390f52c1303"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a52fc7876abba67feb806e390f52c1303">virt_gpu_default_resource_id</a> ()</td></tr>
+<tr class="memitem:a52fc7876abba67feb806e390f52c1303" id="r_a52fc7876abba67feb806e390f52c1303"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a52fc7876abba67feb806e390f52c1303">virt_gpu_default_resource_id</a> ()</td></tr>
 <tr class="memdesc:a52fc7876abba67feb806e390f52c1303"><td class="mdescLeft">&#160;</td><td class="mdescRight">virt_gpu_default_resource_id &ndash; resource id of the scanout created at driver init (the one the console mirror presents to)  <br /></td></tr>
-<tr class="memitem:a3a43b96278032b26a8f68c58df7188c6" id="r_a3a43b96278032b26a8f68c58df7188c6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3a43b96278032b26a8f68c58df7188c6">VirtGpuConsolePresent</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *src, <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> src_pitch, int x, int y, int w, int <a class="el" href="layout_8c.html#a16611451551e3d15916bae723c3f59f7">h</a>)</td></tr>
+<tr class="memitem:a3a43b96278032b26a8f68c58df7188c6" id="r_a3a43b96278032b26a8f68c58df7188c6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3a43b96278032b26a8f68c58df7188c6">VirtGpuConsolePresent</a> (<a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *src, <a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> src_pitch, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> x, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> y, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> w, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="maibradrag_8cpp.html#a16611451551e3d15916bae723c3f59f7">h</a>)</td></tr>
 <tr class="memdesc:a3a43b96278032b26a8f68c58df7188c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">VirtGpuConsolePresent &ndash; copy a console damage rect into the scanout backing and transfer+flush exactly that rect. Installed as the kernel console present hook; aucon only calls it while no compositor owns the display. Exported: under this toolchain AU_EXPORT is the only thing lld honors for COFF exports, and the kernel resolves the hook by plain name from our export table &ndash; an unexported symbol silently never matches (C linkage alone is not enough). &ndash;axiss.  <br /></td></tr>
 </table>
 <a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
@@ -429,7 +429,7 @@ Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">int gpu_allocate_resource_id </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> gpu_allocate_resource_id </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -641,7 +641,7 @@ Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">int virt_gpu_default_resource_id </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> virt_gpu_default_resource_id </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -677,22 +677,22 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>w</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>w</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>h</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>h</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">

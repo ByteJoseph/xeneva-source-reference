@@ -103,7 +103,7 @@ Public Attributes</h2></td></tr>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>struct <a class="el" href="structdrm__i915__gem__set__domain.html">drm_i915_gem_set_domain</a> - Adjust the objects write or read domain, in preparation for accessing the pages via some CPU domain.</p>
 <p>Specifying a new write or read domain will flush the object out of the previous domain(if required), before then updating the objects domain tracking with the new domain.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> this might involve waiting for the object first if it is still active on the GPU.</p>
+<p>Note this might involve waiting for the object first if it is still active on the GPU.</p>
 <p>Supported values for @read_domains and @write_domain:</p>
 <ul>
 <li>I915_GEM_DOMAIN_WC: Uncached write-combined domain</li>
@@ -111,13 +111,13 @@ Public Attributes</h2></td></tr>
 <li>I915_GEM_DOMAIN_GTT: Mappable aperture domain</li>
 </ul>
 <p>All other domains are rejected.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that for discrete, starting from DG1, this is no longer supported, and is instead rejected. On such platforms the CPU domain is effectively static, where we also only support a single &amp;<a class="el" href="structdrm__i915__gem__mmap__offset.html">drm_i915_gem_mmap_offset</a> cache mode, which can't be set explicitly and instead depends on the object placements, as per the below.</p>
+<p>Note that for discrete, starting from DG1, this is no longer supported, and is instead rejected. On such platforms the CPU domain is effectively static, where we also only support a single &amp;<a class="el" href="structdrm__i915__gem__mmap__offset.html">drm_i915_gem_mmap_offset</a> cache mode, which can't be set explicitly and instead depends on the object placements, as per the below.</p>
 <p>Implicit caching rules, starting from DG1:</p>
 <ul>
 <li>If any of the object placements (see &amp;<a class="el" href="structdrm__i915__gem__create__ext__memory__regions.html">drm_i915_gem_create_ext_memory_regions</a>) contain I915_MEMORY_CLASS_DEVICE then the object will be allocated and mapped as write-combined only.</li>
 <li>Everything else is always allocated and mapped as write-back, with the guarantee that everything is also coherent with the GPU.</li>
 </ul>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that this is likely to change in the future again, where we might need more flexibility on future devices, so making this all explicit as part of a new &amp;<a class="el" href="structdrm__i915__gem__create__ext.html">drm_i915_gem_create_ext</a> extension is probable. </p>
+<p>Note that this is likely to change in the future again, where we might need more flexibility on future devices, so making this all explicit as part of a new &amp;<a class="el" href="structdrm__i915__gem__create__ext.html">drm_i915_gem_create_ext</a> extension is probable. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="ad5c96e1da035d02fc33b41ac3df3fb70" name="ad5c96e1da035d02fc33b41ac3df3fb70"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad5c96e1da035d02fc33b41ac3df3fb70">&#9670;&#160;</a></span>handle</h2>
@@ -161,7 +161,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>@write_domain: New write domain.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that having something in the write domain implies it's in the read domain, and only that read domain. </p>
+<p>Note that having something in the write domain implies it's in the read domain, and only that read domain. </p>
 
 </div>
 </div>

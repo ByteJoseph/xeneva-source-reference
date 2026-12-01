@@ -10,5 +10,6 @@ var namespaces_dup =
       [ "endl", "namespacestd.html#a867036e60a77c009f3b761f4f4729392", null ],
       [ "operator<<", "namespacestd.html#ad20f2378aded38e87f7f67ac044c159d", null ],
       [ "operator>>", "namespacestd.html#a70045384b251cca484593c917fe14f40", null ]
-    ] ]
+    ] ],
+    [ "xe_detail", "namespacexe__detail.html", "namespacexe__detail" ]
 ];

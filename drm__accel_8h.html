@@ -247,8 +247,8 @@ Macros</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-member-group" class="groupheader"><a id="member-group" name="member-group"></a>
 : name for the generated structure</h2></td></tr>
 <tr><td class="ititle" colspan="2"><p><a class="el" href="#a087ce8a25bd6ea4850fbcb85c0f5a367">DEFINE_DRM_ACCEL_FOPS()</a> - macro to generate file operations for accelerators drivers</p>
-<p>This macro autogenerates a suitable &amp;struct <a class="el" href="structfile__operations.html">file_operations</a> for accelerators based drivers, which can be assigned to &amp;<a class="el" href="structdrm__driver.html#a8611487c6a71c5eae02d4fdc0ef048ab">drm_driver.fops</a>. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that this structure cannot be shared between drivers, because it contains a reference to the current module using THIS_MODULE.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that the declaration is already marked as static - if you need a non-static version of this you're probably doing it wrong and will break the THIS_MODULE reference by accident. </p>
+<p>This macro autogenerates a suitable &amp;struct <a class="el" href="structfile__operations.html">file_operations</a> for accelerators based drivers, which can be assigned to &amp;<a class="el" href="structdrm__driver.html#a8611487c6a71c5eae02d4fdc0ef048ab">drm_driver.fops</a>. Note that this structure cannot be shared between drivers, because it contains a reference to the current module using THIS_MODULE.</p>
+<p>Note that the declaration is already marked as static - if you need a non-static version of this you're probably doing it wrong and will break the THIS_MODULE reference by accident. </p>
 </td></tr>
 <tr class="memitem:a087ce8a25bd6ea4850fbcb85c0f5a367" id="r_a087ce8a25bd6ea4850fbcb85c0f5a367"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a087ce8a25bd6ea4850fbcb85c0f5a367">DEFINE_DRM_ACCEL_FOPS</a>(<a class="el" href="drm__crtc_8h.html#aed88e009d7772dfc9026cb1f5492b458">name</a>)</td></tr>
 </table>

@@ -123,7 +123,7 @@ Public Attributes</h2></td></tr>
 <p>I915_USERPTR_PROBE:</p>
 <p>Probe the provided @user_ptr range and validate that the @user_ptr is indeed pointing to normal memory and that the range is also valid. For example if some garbage address is given to the kernel, then this should complain.</p>
 <p>Returns -EFAULT if the probe failed.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that this doesn't populate the backing pages, and also doesn't guarantee that the object will remain valid when the object is eventually used.</p>
+<p>Note that this doesn't populate the backing pages, and also doesn't guarantee that the object will remain valid when the object is eventually used.</p>
 <p>The kernel supports this feature if I915_PARAM_HAS_USERPTR_PROBE returns a non-zero value.</p>
 <p>I915_USERPTR_UNSYNCHRONIZED:</p>
 <p>NOT USED. Setting this flag will result in an error. </p>

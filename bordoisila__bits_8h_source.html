@@ -98,37 +98,45 @@ $(function(){initNavTree('bordoisila__bits_8h_source.html','',''); });
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="preprocessor">#include &lt;<a class="code" href="BaseHdr_2stdint_8h.html">stdint.h</a>&gt;</span></div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#a369ecd38b3ab077fc235f892354bb46f">   35</a></span><span class="preprocessor">#define BITS_PER_BYTE 8</span></div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#a2f660aa23a5dbc0f4b8df48b4302b8c3">   36</a></span><span class="preprocessor">#define BITS_PER_LONG (sizeof(long) * BITS_PER_BYTE)</span></div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#ac210ffd3d3706d17e94cd8404d65b62b">   38</a></span><span class="preprocessor">#define BORDOISILA_DIV_ROUND_UP(n, d) (((n) + (d) - 1) / (d))</span></div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#ab3ba090d4e822e3d52107f5c18c21290">   39</a></span><span class="preprocessor">#define BITS_TO_LONGS(nr)  BORDOISILA_DIV_ROUND_UP(nr, BITS_PER_LONG)</span></div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#abbde66ce6ce3d759b73950275cf9b09d">   40</a></span><span class="preprocessor">#define BORDOISILA_BITS_PER_TYPE(type)  (sizeof(type) * BITS_PER_BYTE)</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="preprocessor">#ifndef BITS_PER_BYTE</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#a369ecd38b3ab077fc235f892354bb46f">   36</a></span><span class="preprocessor">#define BITS_PER_BYTE 8</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="preprocessor">#ifndef BITS_PER_LONG</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#a2f660aa23a5dbc0f4b8df48b4302b8c3">   39</a></span><span class="preprocessor">#define BITS_PER_LONG (sizeof(long) * BITS_PER_BYTE)</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#a35c19db14c981e9539b1e41d2c07ea69">   43</a></span><span class="preprocessor">#define BORDOISILA_BIT(nr)   (1UL &lt;&lt; (nr))</span></div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#a82c2075ce12f6e1f4ec6336c06862af8">   44</a></span><span class="preprocessor">#define BORDOISILA_GENMASK(h, l)  (((~0UL) - (1UL &lt;&lt; (l)) + 1) &amp; (~0UL &gt;&gt; (BITS_PER_LONG - 1 - (h))))</span></div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="keyword">static</span> <span class="keyword">inline</span> <span class="keywordtype">int</span> <a class="code hl_define" href="bitfield_8h.html#a54f999e99cdda52dc57cd267a1bb80c8">__bf_shf</a>(<a class="code hl_typedef" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> mask) {</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <span class="keywordflow">if</span> (mask == 0) <span class="keywordflow">return</span> 0;</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="keywordtype">int</span> shift = 0;</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keywordflow">while</span> ((mask &amp; 1) == 0) {</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        mask &gt;&gt;= 1;</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        shift++;</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    }</div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <span class="keywordflow">return</span> shift;</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>}</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#a3265b8c07792765e5c055bba7046a331">   56</a></span><span class="preprocessor">#define BORDOISILA_GET_FIELD(_mask, _reg)    (((_reg) &amp; (_mask)) &gt;&gt; __bf_shf(_mask))</span></div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
-<div class="foldopen" id="foldopen00058" data-start="" data-end="">
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#ae4e5feb5b92f9425d6c83d9b298c2ad2">   58</a></span><span class="preprocessor">#define BORDOISILA_PREP_FIELD(_mask, _val) \</span></div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="preprocessor">       (((_val) &lt;&lt; __bf_shf(_mask)) &amp; (_mask))</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#ac210ffd3d3706d17e94cd8404d65b62b">   42</a></span><span class="preprocessor">#define BORDOISILA_DIV_ROUND_UP(n, d) (((n) + (d) - 1) / (d))</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="preprocessor">#ifndef BITS_TO_LONGS</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#ab3ba090d4e822e3d52107f5c18c21290">   44</a></span><span class="preprocessor">#define BITS_TO_LONGS(nr)  BORDOISILA_DIV_ROUND_UP(nr, BITS_PER_LONG)</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#abbde66ce6ce3d759b73950275cf9b09d">   46</a></span><span class="preprocessor">#define BORDOISILA_BITS_PER_TYPE(type)  (sizeof(type) * BITS_PER_BYTE)</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#a35c19db14c981e9539b1e41d2c07ea69">   49</a></span><span class="preprocessor">#define BORDOISILA_BIT(nr)   (1UL &lt;&lt; (nr))</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#a82c2075ce12f6e1f4ec6336c06862af8">   50</a></span><span class="preprocessor">#define BORDOISILA_GENMASK(h, l)  (((~0UL) - (1UL &lt;&lt; (l)) + 1) &amp; (~0UL &gt;&gt; (BITS_PER_LONG - 1 - (h))))</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="keyword">static</span> <span class="keyword">inline</span> <span class="keywordtype">int</span> <a class="code hl_define" href="bitfield_8h.html#a54f999e99cdda52dc57cd267a1bb80c8">__bf_shf</a>(<a class="code hl_typedef" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> mask) {</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <span class="keywordflow">if</span> (mask == 0) <span class="keywordflow">return</span> 0;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keywordtype">int</span> shift = 0;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <span class="keywordflow">while</span> ((mask &amp; 1) == 0) {</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>        mask &gt;&gt;= 1;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>        shift++;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    }</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="keywordflow">return</span> shift;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>}</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span> </div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#a3265b8c07792765e5c055bba7046a331">   62</a></span><span class="preprocessor">#define BORDOISILA_GET_FIELD(_mask, _reg)    (((_reg) &amp; (_mask)) &gt;&gt; __bf_shf(_mask))</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span> </div>
+<div class="foldopen" id="foldopen00064" data-start="" data-end="">
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#ae4e5feb5b92f9425d6c83d9b298c2ad2">   64</a></span><span class="preprocessor">#define BORDOISILA_PREP_FIELD(_mask, _val) \</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="preprocessor">       (((_val) &lt;&lt; __bf_shf(_mask)) &amp; (_mask))</span></div>
 </div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#a3c7c6a69f690fc8d2abf0e385280a532">   61</a></span><span class="preprocessor">#define ARRAY_SIZE(arr) (sizeof(arr) / sizeof((arr)[0]))</span></div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span> </div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="preprocessor">#ifndef ARRAY_SIZE</span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="bordoisila__bits_8h.html#a3c7c6a69f690fc8d2abf0e385280a532">   68</a></span><span class="preprocessor">#define ARRAY_SIZE(arr) (sizeof(arr) / sizeof((arr)[0]))</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span><span class="preprocessor">#endif</span></div>
 <div class="ttc" id="aBaseHdr_2stdint_8h_html"><div class="ttname"><a href="BaseHdr_2stdint_8h.html">stdint.h</a></div></div>
 <div class="ttc" id="aacefiex_8h_html_a435d1572bf3f880d55459d9805097f62"><div class="ttname"><a href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a></div><div class="ttdeci">unsigned int uint32_t</div><div class="ttdef"><b>Definition</b> acefiex.h:163</div></div>
 <div class="ttc" id="abitfield_8h_html_a54f999e99cdda52dc57cd267a1bb80c8"><div class="ttname"><a href="bitfield_8h.html#a54f999e99cdda52dc57cd267a1bb80c8">__bf_shf</a></div><div class="ttdeci">#define __bf_shf</div><div class="ttdef"><b>Definition</b> bitfield.h:47</div></div>

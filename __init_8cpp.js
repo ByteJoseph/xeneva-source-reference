@@ -7,6 +7,7 @@ var __init_8cpp =
     [ "GROUP_NETWORK", "__init_8cpp.html#acf95a35d2c5b92d3a0d13434823db3bb", null ],
     [ "GROUP_TTY", "__init_8cpp.html#a2e2fb0027a65f02a8e1ccb319e4add0a", null ],
     [ "GROUP_VIDEO", "__init_8cpp.html#adce2336a04885291080c4d9354bdd231", null ],
+    [ "INIT_REQUEST_NETMNGR", "__init_8cpp.html#ad913d555bdf7db76a6327db3c1e71a91", null ],
     [ "INIT_REQUEST_PW_DOWN", "__init_8cpp.html#a1628ff189d94b33e17a56c6e87b41986", null ],
     [ "INIT_REQUEST_PW_REBOOT", "__init_8cpp.html#a7d9d2d41935119a452ab3cda86b2dd12", null ],
     [ "UAC_DEAMONS", "__init_8cpp.html#ad3351730d2928a532bce9447543f86fa", null ],

@@ -9,5 +9,6 @@ var FatFile_8c =
     [ "FatFileWriteContent", "FatFile_8c.html#ad44a2d30c0cf315c2dc683440686a978", null ],
     [ "FatFileWriteDone", "FatFile_8c.html#a54a353ec335582bf22023f0b17933c8f", null ],
     [ "FatWrite", "FatFile_8c.html#aa7ea3a71a217081d41e39eb526676213", null ],
+    [ "FatWriteLegacy", "FatFile_8c.html#a85a080b61fba3a9561dc9251ddd4426e", null ],
     [ "__RootFS", "FatFile_8c.html#abb8d37f907beea96bfbfce1841a9205a", null ]
 ];

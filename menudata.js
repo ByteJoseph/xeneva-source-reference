@@ -117,7 +117,6 @@ var menudata={children:[
 {text:"_",url:"functions_eval.html#index__5F"},
 {text:"c",url:"functions_eval.html#index_c"},
 {text:"d",url:"functions_eval.html#index_d"},
-{text:"f",url:"functions_eval.html#index_f"},
 {text:"h",url:"functions_eval.html#index_h"},
 {text:"i",url:"functions_eval.html#index_i"},
 {text:"n",url:"functions_eval.html#index_n"},

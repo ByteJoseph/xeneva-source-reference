@@ -1480,7 +1480,7 @@ Macros</h2></td></tr>
 </div><!-- fragment --><p><a class="el" href="#a918c87f64b7c6254166a50dab718730f">context_unsafe_alias()</a> - helper to insert a context lock "alias barrier" <code class="param"></code>: pointer aliasing a context lock or object containing context locks</p>
 <p>No-op function that acts as a "context lock alias barrier", where the analysis rightfully detects that we're switching aliases, but the switch is considered safe but beyond the analysis reasoning abilities.</p>
 <p>This should be inserted before the first use of such an alias.</p>
-<p>Implementation <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a>: The compiler ignores aliases that may be reassigned but their value cannot be determined (e.g. when passing a non-const pointer to an alias as a function argument). </p>
+<p>Implementation Note: The compiler ignores aliases that may be reassigned but their value cannot be determined (e.g. when passing a non-const pointer to an alias as a function argument). </p>
 
 </div>
 </div>

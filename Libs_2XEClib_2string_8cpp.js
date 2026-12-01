@@ -13,7 +13,6 @@ var Libs_2XEClib_2string_8cpp =
     [ "memcmp", "Libs_2XEClib_2string_8cpp.html#ac376fcece8fcc2d0f8b1cf3de18b10df", null ],
     [ "memcpy", "Libs_2XEClib_2string_8cpp.html#adacfef81d2097049c430c54169f85ec9", null ],
     [ "memmove", "Libs_2XEClib_2string_8cpp.html#aa1226dab152b7ab70cc08a0300508af2", null ],
-    [ "memmove_aarch64", "Libs_2XEClib_2string_8cpp.html#a3304e55e5c9ed3f63479c1d8b4a41b80", null ],
     [ "memmove_x64", "Libs_2XEClib_2string_8cpp.html#aea5abe51f9f80789bc26fb5d3ad6fd4f", null ],
     [ "memset", "Libs_2XEClib_2string_8cpp.html#a2a0bd9d3ff838ed31a905299ca2a0e9d", null ],
     [ "strcasecmp", "Libs_2XEClib_2string_8cpp.html#a706b36f3a672f84685576723c3928baa", null ],

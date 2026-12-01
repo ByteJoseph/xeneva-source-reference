@@ -37,7 +37,7 @@ var searchData=
   ['vgaarb_2eh_34',['vgaarb.h',['../vgaarb_8h.html',1,'']]],
   ['vgem_5fdrm_2eh_35',['vgem_drm.h',['../vgem__drm_8h.html',1,'']]],
   ['video_2ecpp_36',['video.cpp',['../Boot_2video_8cpp.html',1,'(Global Namespace)'],['../BootAA64_2video_8cpp.html',1,'(Global Namespace)']]],
-  ['video_2eh_37',['video.h',['../Boot_2video_8h.html',1,'(Global Namespace)'],['../BootAA64_2video_8h.html',1,'(Global Namespace)']]],
+  ['video_2eh_37',['video.h',['../BaseHdr_2Drivers_2video_8h.html',1,'(Global Namespace)'],['../Boot_2video_8h.html',1,'(Global Namespace)'],['../BootAA64_2video_8h.html',1,'(Global Namespace)']]],
   ['videomode_2eh_38',['videomode.h',['../videomode_8h.html',1,'']]],
   ['view_2ecpp_39',['view.cpp',['../view_8cpp.html',1,'']]],
   ['view_2eh_40',['view.h',['../view_8h.html',1,'']]],

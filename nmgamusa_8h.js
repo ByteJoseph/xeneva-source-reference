@@ -6,6 +6,7 @@ var nmgamusa_8h =
     [ "NM_GM_ICON_MAXH", "nmgamusa_8h.html#a3f68836b1048c592282b827f132b2e4b", null ],
     [ "NM_GM_ICON_MAXW", "nmgamusa_8h.html#af515f362d30c042805ecf1c7704ee60b", null ],
     [ "NM_GM_RADIUS", "nmgamusa_8h.html#a34fc95b9a8437b5a95e19dd9d51707f1", null ],
+    [ "NmGmArrowPaint", "nmgamusa_8h.html#a8a244164995ba005268bbfeb9b707170", null ],
     [ "NmGmButtonPaint", "nmgamusa_8h.html#a2593bdc36dde0be9acec0103fb7525ea", null ],
     [ "NmGmClockPaint", "nmgamusa_8h.html#a9ba6a6b4eba55d61543029727ea0f414", null ],
     [ "NmGmGoPaint", "nmgamusa_8h.html#ae6c10effabebebeb90a4e78963481662", null ],

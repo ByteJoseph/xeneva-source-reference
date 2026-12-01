@@ -20,6 +20,7 @@ var uart_8h =
     [ "UART_LCR_H_WLEN_8BIT", "uart_8h.html#acccc84353067749d79fb8ed082da1e21", null ],
     [ "is_uart_initialized", "uart_8h.html#a6a7fbcf8a00a0a16861207e940be43d4", null ],
     [ "UARTDebugOut", "uart_8h.html#ad576672b6fa9f1daf5aa35db897c9949", null ],
+    [ "UARTDebugOutUser", "uart_8h.html#a39c1e5c76e239912ccd3d6bd3dbffe7d", null ],
     [ "UARTInitialize", "uart_8h.html#a3da1d2f96b840b32ef45864e3971848d", null ],
     [ "uartPutc", "uart_8h.html#a4a3e4dc8b91639e737f20d6ab412b695", null ],
     [ "uartPuts", "uart_8h.html#a02496c73793d134605879c3cf87d30e1", null ]

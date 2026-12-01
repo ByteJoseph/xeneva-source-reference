@@ -92,6 +92,7 @@ $(function(){initNavTree('Process_2inputsrv_2main_8cpp.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &lt;<a class="el" href="__xeneva_8h_source.html">_xeneva.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="xe__cpu_8h_source.html">xe_cpu.h</a>&gt;</code><br />
 <code>#include &lt;stdio.h&gt;</code><br />
 <code>#include &lt;string.h&gt;</code><br />
 <code>#include &lt;<a class="el" href="__kefile_8h_source.html">sys/_kefile.h</a>&gt;</code><br />
@@ -104,41 +105,46 @@ Include dependency graph for main.cpp:</div>
 <div class="dyncontent">
 <div class="center"><img src="Process_2inputsrv_2main_8cpp__incl.png" border="0" usemap="#aXenevaOS_2Process_2inputsrv_2main_8cpp" loading="lazy" alt=""/></div>
 <map name="aXenevaOS_2Process_2inputsrv_2main_8cpp" id="aXenevaOS_2Process_2inputsrv_2main_8cpp">
-<area shape="rect" title=" " alt="" coords="368,5,568,50"/>
-<area shape="rect" href="__xeneva_8h.html" title=" " alt="" coords="150,174,237,201"/>
-<area shape="poly" title=" " alt="" coords="366,34,286,42,201,54,129,73,103,85,85,100,79,109,79,118,90,135,112,151,142,166,137,168,109,156,86,139,74,119,74,108,81,96,100,81,127,68,200,49,285,37,370,31"/>
-<area shape="rect" title=" " alt="" coords="490,98,556,126"/>
-<area shape="poly" title=" " alt="" coords="483,48,508,85,503,85,482,53"/>
-<area shape="rect" title=" " alt="" coords="580,98,650,126"/>
-<area shape="poly" title=" " alt="" coords="507,48,581,90,575,90,507,53"/>
-<area shape="rect" href="__kefile_8h.html" title=" " alt="" coords="364,98,466,126"/>
-<area shape="poly" title=" " alt="" coords="456,49,434,86,430,83,452,52"/>
-<area shape="rect" href="__keproc_8h.html" title=" " alt="" coords="95,98,204,126"/>
-<area shape="poly" title=" " alt="" coords="382,53,216,96,214,91,385,49"/>
-<area shape="rect" href="__ketime_8h.html" title=" " alt="" coords="228,98,340,126"/>
-<area shape="poly" title=" " alt="" coords="417,52,329,94,326,89,422,49"/>
-<area shape="rect" href="hwdev_8h.html" title=" " alt="" coords="674,98,750,126"/>
-<area shape="poly" title=" " alt="" coords="533,48,662,92,657,93,533,53"/>
-<area shape="rect" href="inputsrv_8h.html" title=" " alt="" coords="774,98,859,126"/>
-<area shape="poly" title=" " alt="" coords="561,48,761,96,756,98,560,53"/>
-<area shape="rect" href="Libs_2XEClib_2includes_2stdint_8h.html" title=" " alt="" coords="158,249,229,277"/>
-<area shape="poly" title=" " alt="" coords="195,200,196,235,191,233,192,204"/>
-<area shape="rect" href="size__t_8h.html" title=" " alt="" coords="158,325,229,353"/>
-<area shape="poly" title=" " alt="" coords="195,276,196,311,191,308,192,279"/>
-<area shape="poly" title=" " alt="" coords="373,128,249,171,246,166,377,125"/>
-<area shape="rect" title=" " alt="" coords="261,174,331,201"/>
-<area shape="poly" title=" " alt="" coords="396,125,331,168,328,163,391,128"/>
-<area shape="rect" title=" " alt="" coords="367,174,462,201"/>
-<area shape="poly" title=" " alt="" coords="416,124,417,159,412,157,413,128"/>
-<area shape="poly" title=" " alt="" coords="158,124,181,160,175,160,157,129"/>
-<area shape="poly" title=" " alt="" coords="176,124,259,166,254,168,176,129"/>
-<area shape="rect" href="__kesignal_8h.html" title=" " alt="" coords="5,174,126,201"/>
-<area shape="poly" title=" " alt="" coords="133,128,94,165,90,162,136,124"/>
-<area shape="poly" title=" " alt="" coords="266,128,223,166,220,162,270,124"/>
-<area shape="poly" title=" " alt="" coords="287,124,294,159,289,158,285,129"/>
-<area shape="rect" href="BaseHdr_2stdint_8h.html" title=" " alt="" coords="729,174,799,201"/>
-<area shape="poly" title=" " alt="" coords="722,124,749,162,744,160,720,129"/>
-<area shape="poly" title=" " alt="" coords="809,125,784,163,780,159,805,128"/>
+<area shape="rect" title=" " alt="" coords="172,5,371,50"/>
+<area shape="rect" href="__xeneva_8h.html" title=" " alt="" coords="44,249,131,277"/>
+<area shape="poly" title=" " alt="" coords="170,39,138,48,104,60,73,77,46,100,27,124,19,147,20,171,29,200,41,221,59,239,54,241,37,224,24,202,14,172,14,146,23,121,42,96,70,73,102,55,137,42,174,35"/>
+<area shape="rect" href="xe__cpu_8h.html" title=" " alt="" coords="55,98,134,126"/>
+<area shape="poly" title=" " alt="" coords="223,53,138,93,135,89,226,48"/>
+<area shape="rect" href="__ketime_8h.html" title=" " alt="" coords="39,174,150,201"/>
+<area shape="poly" title=" " alt="" coords="246,53,122,165,118,161,248,48"/>
+<area shape="rect" href="__keproc_8h.html" title=" " alt="" coords="174,174,284,201"/>
+<area shape="poly" title=" " alt="" coords="267,48,239,159,234,157,264,52"/>
+<area shape="rect" title=" " alt="" coords="310,98,375,126"/>
+<area shape="poly" title=" " alt="" coords="290,48,324,86,318,86,290,53"/>
+<area shape="rect" title=" " alt="" coords="399,98,470,126"/>
+<area shape="poly" title=" " alt="" coords="315,48,397,90,392,91,315,53"/>
+<area shape="rect" href="__kefile_8h.html" title=" " alt="" coords="308,174,409,201"/>
+<area shape="poly" title=" " alt="" coords="275,48,285,86,301,124,315,144,333,163,327,163,311,148,296,127,280,88,274,53"/>
+<area shape="rect" href="hwdev_8h.html" title=" " alt="" coords="602,98,677,126"/>
+<area shape="poly" title=" " alt="" coords="372,47,589,96,584,99,372,52"/>
+<area shape="rect" href="inputsrv_8h.html" title=" " alt="" coords="493,98,578,126"/>
+<area shape="poly" title=" " alt="" coords="342,48,481,92,476,94,342,53"/>
+<area shape="rect" href="Libs_2XEClib_2includes_2stdint_8h.html" title=" " alt="" coords="6,325,76,353"/>
+<area shape="poly" title=" " alt="" coords="78,280,60,313,55,311,81,275"/>
+<area shape="rect" href="size__t_8h.html" title=" " alt="" coords="5,401,77,428"/>
+<area shape="poly" title=" " alt="" coords="43,351,44,385,38,385,39,355"/>
+<area shape="poly" title=" " alt="" coords="70,129,48,148,29,175,20,209,20,246,25,280,33,310,28,310,20,281,14,246,14,209,24,173,44,144,73,124"/>
+<area shape="poly" title=" " alt="" coords="95,124,97,158,92,158,94,129"/>
+<area shape="poly" title=" " alt="" coords="118,124,195,165,190,167,119,129"/>
+<area shape="poly" title=" " alt="" coords="94,199,93,234,88,233,92,204"/>
+<area shape="rect" title=" " alt="" coords="300,249,371,277"/>
+<area shape="poly" title=" " alt="" coords="137,199,287,245,283,248,138,205"/>
+<area shape="poly" title=" " alt="" coords="202,204,128,244,125,240,205,200"/>
+<area shape="poly" title=" " alt="" coords="248,199,307,240,302,241,248,205"/>
+<area shape="rect" href="__kesignal_8h.html" title=" " alt="" coords="156,249,276,277"/>
+<area shape="poly" title=" " alt="" coords="228,200,223,235,218,233,225,204"/>
+<area shape="poly" title=" " alt="" coords="309,204,147,249,145,244,311,200"/>
+<area shape="poly" title=" " alt="" coords="356,200,346,236,342,233,353,204"/>
+<area shape="rect" title=" " alt="" coords="395,249,490,277"/>
+<area shape="poly" title=" " alt="" coords="374,199,419,239,413,239,373,205"/>
+<area shape="rect" href="BaseHdr_2stdint_8h.html" title=" " alt="" coords="552,174,623,201"/>
+<area shape="poly" title=" " alt="" coords="632,125,607,163,604,159,628,128"/>
+<area shape="poly" title=" " alt="" coords="546,124,572,162,567,161,544,129"/>
 </map>
 </div>
 </div><table class="memberdecls">
@@ -173,7 +179,7 @@ Enumerations</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a0ddf1224851353fc92bfbff6f499fa97" id="r_a0ddf1224851353fc92bfbff6f499fa97"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0ddf1224851353fc92bfbff6f499fa97">main</a> (int argc, char *argv[])</td></tr>
+<tr class="memitem:a0ddf1224851353fc92bfbff6f499fa97" id="r_a0ddf1224851353fc92bfbff6f499fa97"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0ddf1224851353fc92bfbff6f499fa97">main</a> (<a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> argc, char *argv[])</td></tr>
 </table>
 <a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
 <a id="a429e1d7e5380660f5dcd3607ece51559" name="a429e1d7e5380660f5dcd3607ece51559"></a>
@@ -386,9 +392,9 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int main </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> main </td>
           <td>(</td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>argc</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>argc</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>

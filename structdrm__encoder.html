@@ -264,7 +264,7 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:aef816d0141adf87afa9f462e5a254826" id="r_aef816d0141adf87afa9f462e5a254826"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structlist__head.html">list_head</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef816d0141adf87afa9f462e5a254826">head</a></td></tr>
 <tr class="memitem:a24631075e6152fce9c37f548754ed2b3" id="r_a24631075e6152fce9c37f548754ed2b3"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structdrm__mode__object.html">drm_mode_object</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a24631075e6152fce9c37f548754ed2b3">base</a></td></tr>
 <tr class="memitem:aec60f9bf58c5686dd47ef2ba76c08b85" id="r_aec60f9bf58c5686dd47ef2ba76c08b85"><td class="memItemLeft" align="right" valign="top">char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aec60f9bf58c5686dd47ef2ba76c08b85">name</a></td></tr>
-<tr class="memitem:ae05e94fc8b18efb1edc27c4f155b2119" id="r_ae05e94fc8b18efb1edc27c4f155b2119"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae05e94fc8b18efb1edc27c4f155b2119">encoder_type</a></td></tr>
+<tr class="memitem:ae05e94fc8b18efb1edc27c4f155b2119" id="r_ae05e94fc8b18efb1edc27c4f155b2119"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae05e94fc8b18efb1edc27c4f155b2119">encoder_type</a></td></tr>
 <tr class="memitem:a40a7cad0c5b2366266752c689879ba51" id="r_a40a7cad0c5b2366266752c689879ba51"><td class="memItemLeft" align="right" valign="top">unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a40a7cad0c5b2366266752c689879ba51">index</a></td></tr>
 <tr class="memitem:ab6d771a3a146997aa3515e02aedf66e7" id="r_ab6d771a3a146997aa3515e02aedf66e7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab6d771a3a146997aa3515e02aedf66e7">possible_crtcs</a></td></tr>
 <tr class="memitem:ae76334dd19a9c63f76ba68f1b3ba32b3" id="r_ae76334dd19a9c63f76ba68f1b3ba32b3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="acefiex_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae76334dd19a9c63f76ba68f1b3ba32b3">possible_clones</a></td></tr>
@@ -372,7 +372,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int drm_encoder::encoder_type</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> drm_encoder::encoder_type</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -476,7 +476,7 @@ Public Attributes</h2></td></tr>
 <p>@possible_clones: Bitmask of potential sibling encoders for cloning, using drm_encoder_index() as the index into the bitfield. The driver must set the bits for all &amp;<a class="el" href="structdrm__encoder.html">drm_encoder</a> objects which can clone a &amp;<a class="el" href="structdrm__crtc.html">drm_crtc</a> together with this encoder before calling <a class="el" href="drm__drv_8h.html#aa400aa845e16d611d6db9ee0e7e6726e">drm_dev_register()</a>. Drivers should set the bit representing the encoder itself, too. Cloning bits should be set such that when two encoders can be used in a cloned configuration, they both should have each another bits set.</p>
 <p>As an exception to the above rule if the driver doesn't implement any cloning it can leave @possible_clones set to 0. The core will automagically fix this up by setting the bit for the encoder itself.</p>
 <p>You will get a WARN if you get this wrong in the driver.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that since encoder objects can't be hotplugged the assigned indices are stable and hence known before registering all objects. </p>
+<p>Note that since encoder objects can't be hotplugged the assigned indices are stable and hence known before registering all objects. </p>
 
 </div>
 </div>
@@ -493,7 +493,7 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>@possible_crtcs: Bitmask of potential CRTC bindings, using drm_crtc_index() as the index into the bitfield. The driver must set the bits for all &amp;<a class="el" href="structdrm__crtc.html">drm_crtc</a> objects this encoder can be connected to before calling <a class="el" href="drm__drv_8h.html#aa400aa845e16d611d6db9ee0e7e6726e">drm_dev_register()</a>.</p>
 <p>You will get a WARN if you get this wrong in the driver.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that since CRTC objects can't be hotplugged the assigned indices are stable and hence known before registering all objects. </p>
+<p>Note that since CRTC objects can't be hotplugged the assigned indices are stable and hence known before registering all objects. </p>
 
 </div>
 </div>

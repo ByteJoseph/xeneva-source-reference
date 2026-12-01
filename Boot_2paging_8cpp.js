@@ -23,6 +23,7 @@ var Boot_2paging_8cpp =
     [ "identity_map_4kb", "Boot_2paging_8cpp.html#a26a255d8a8208c305bd786cc2bbfa58b", null ],
     [ "set_paging_attributes", "Boot_2paging_8cpp.html#a3a0a558141051590a8b65e816ce26b24", null ],
     [ "XEInitialisePaging", "Boot_2paging_8cpp.html#ac085a453adba54bf6798fd70c86f1d44", null ],
+    [ "XEPagingInstallPhysicalDirectMap", "Boot_2paging_8cpp.html#adfc34a53b246d69e8a5c376c440c1711", null ],
     [ "XEPagingMap", "Boot_2paging_8cpp.html#a754ac05a606a4901d02fbe45a2ca474a", null ],
     [ "XEPagingMap_", "Boot_2paging_8cpp.html#aafe9099fd03e45088543ba3ab841de41", null ],
     [ "pdptr", "Boot_2paging_8cpp.html#afbcf0d9a7681d347e742d688713b180f", null ],

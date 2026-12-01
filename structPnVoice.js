@@ -1,0 +1,26 @@
+var structPnVoice =
+[
+    [ "a1", "structPnVoice.html#aa745592e5912684d8ed9bc154bc6d05f", null ],
+    [ "a2", "structPnVoice.html#a5d0c8f9f8d62521f05f4d66d11e9f648", null ],
+    [ "active", "structPnVoice.html#a842c2253d4118478ce25667dde0614a0", null ],
+    [ "age", "structPnVoice.html#a5dc36b7dc56718fce5968ce652a5ccac", null ],
+    [ "attack", "structPnVoice.html#ad431fbbb8e0c95fe149fbd569268b3a9", null ],
+    [ "base", "structPnVoice.html#a8dbc49a1f5cb8f54193ea28dd5bb7b6f", null ],
+    [ "e1", "structPnVoice.html#ad5028da49004c84e516a7891e61d4a2f", null ],
+    [ "e2", "structPnVoice.html#a1416aaa37ac51ad29ae25d9a17e4c3b2", null ],
+    [ "gain", "structPnVoice.html#a55ddda70bf103137b342d21a67ef47cb", null ],
+    [ "held", "structPnVoice.html#ac10b8f7309faa0dcf39584431006acd2", null ],
+    [ "inc", "structPnVoice.html#ae696fdfc288696ed99e60a95f6bb4e4f", null ],
+    [ "noise", "structPnVoice.html#a5940b76efd72ca8d9d7e291509935f39", null ],
+    [ "noiseCoef", "structPnVoice.html#aaa007fdfc689de9b87d48c94554b18d4", null ],
+    [ "noiseDec", "structPnVoice.html#a64727dadf53891de88dd5ea6f98247d2", null ],
+    [ "noiseLp", "structPnVoice.html#ac78906a1c598411fed9dccebb7c65cd8", null ],
+    [ "note", "structPnVoice.html#ad06b302220c7fef9a359863d85f5324b", null ],
+    [ "np", "structPnVoice.html#a894bb66a81c42968c3482259da9aa76f", null ],
+    [ "panL", "structPnVoice.html#a0485718a6a744152a600bfafc2895da2", null ],
+    [ "panR", "structPnVoice.html#a2d62aa57d25d891f5c0e1882ef5336ff", null ],
+    [ "pedal", "structPnVoice.html#a6708dc5a6f085318ba528e2c067033b9", null ],
+    [ "phase", "structPnVoice.html#af624f8ea2289c0c2fdacc13c6eeccfc6", null ],
+    [ "rel", "structPnVoice.html#a0b43b0c095d5272e8b286fccecb75eb6", null ],
+    [ "seed", "structPnVoice.html#a73dddcb89bcb105eb82e0e1e01dc8a58", null ]
+];

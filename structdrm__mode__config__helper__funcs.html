@@ -97,7 +97,7 @@ $(function(){initNavTree('structdrm__mode__config__helper__funcs.html','','struc
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:a94e8e8fd46cab8dcdc8119aaea4fd870" id="r_a94e8e8fd46cab8dcdc8119aaea4fd870"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a94e8e8fd46cab8dcdc8119aaea4fd870">atomic_commit_tail</a> )(struct drm_atomic_commit *<a class="el" href="tokeniser_8c.html#a3be516b3475c638cf5ceeab7b83aecb2">state</a>)</td></tr>
-<tr class="memitem:acfd174431aa023f874027792afd30953" id="r_acfd174431aa023f874027792afd30953"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acfd174431aa023f874027792afd30953">atomic_commit_setup</a> )(struct drm_atomic_commit *<a class="el" href="tokeniser_8c.html#a3be516b3475c638cf5ceeab7b83aecb2">state</a>)</td></tr>
+<tr class="memitem:acfd174431aa023f874027792afd30953" id="r_acfd174431aa023f874027792afd30953"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acfd174431aa023f874027792afd30953">atomic_commit_setup</a> )(struct drm_atomic_commit *<a class="el" href="tokeniser_8c.html#a3be516b3475c638cf5ceeab7b83aecb2">state</a>)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>struct <a class="el" href="structdrm__mode__config__helper__funcs.html">drm_mode_config_helper_funcs</a> - global modeset helper operations</p>
@@ -110,14 +110,14 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* drm_mode_config_helper_funcs::atomic_commit_setup) (struct drm_atomic_commit *<a class="el" href="tokeniser_8c.html#a3be516b3475c638cf5ceeab7b83aecb2">state</a>)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* drm_mode_config_helper_funcs::atomic_commit_setup) (struct drm_atomic_commit *<a class="el" href="tokeniser_8c.html#a3be516b3475c638cf5ceeab7b83aecb2">state</a>)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 <p>@atomic_commit_setup:</p>
 <p>This hook is used by the default atomic_commit() hook implemented in <a class="el" href="drm__atomic__helper_8h.html#a7eb5aa5df11c29b19743b65a36368e6d">drm_atomic_helper_commit()</a> together with the nonblocking helpers (see <a class="el" href="drm__atomic__helper_8h.html#a6fb8bc367484c69d206a4bd7a3ea58cc">drm_atomic_helper_setup_commit()</a>) to extend the DRM commit setup. It is not used by the atomic helpers.</p>
 <p>This function is called at the end of <a class="el" href="drm__atomic__helper_8h.html#a6fb8bc367484c69d206a4bd7a3ea58cc">drm_atomic_helper_setup_commit()</a>, so once the commit has been properly setup across the generic DRM object states. It allows drivers to do some additional commit tracking that isn't related to a CRTC, plane or connector, tracked in a &amp;drm_private_obj structure.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that the documentation of &amp;drm_private_obj has more details on how one should implement this.</p>
+<p>Note that the documentation of &amp;drm_private_obj has more details on how one should implement this.</p>
 <p>This hook is optional. </p>
 
 </div>
@@ -135,7 +135,7 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>@atomic_commit_tail:</p>
 <p>This hook is used by the default atomic_commit() hook implemented in <a class="el" href="drm__atomic__helper_8h.html#a7eb5aa5df11c29b19743b65a36368e6d">drm_atomic_helper_commit()</a> together with the nonblocking commit helpers (see <a class="el" href="drm__atomic__helper_8h.html#a6fb8bc367484c69d206a4bd7a3ea58cc">drm_atomic_helper_setup_commit()</a> for a starting point) to implement blocking and nonblocking commits easily. It is not used by the atomic helpers</p>
-<p>This function is called when the new atomic state has already been swapped into the various state pointers. The passed in state therefore contains copies of the old/previous state. This hook should commit the new state into hardware. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that the helpers have already waited for preceding atomic commits and fences, but drivers can add more waiting calls at the start of their implementation, e.g. to wait for driver-internal request for implicit syncing, before starting to commit the update to the hardware.</p>
+<p>This function is called when the new atomic state has already been swapped into the various state pointers. The passed in state therefore contains copies of the old/previous state. This hook should commit the new state into hardware. Note that the helpers have already waited for preceding atomic commits and fences, but drivers can add more waiting calls at the start of their implementation, e.g. to wait for driver-internal request for implicit syncing, before starting to commit the update to the hardware.</p>
 <p>After the atomic update is committed to the hardware this hook needs to call <a class="el" href="drm__atomic__helper_8h.html#a0261ec9a792431495afbe7ae706de601">drm_atomic_helper_commit_hw_done()</a>. Then wait for the update to be executed by the hardware, for example using <a class="el" href="drm__atomic__helper_8h.html#ad4ff65d28e89c57e78112c7bddb84b06">drm_atomic_helper_wait_for_vblanks()</a> or <a class="el" href="drm__atomic__helper_8h.html#a4a21312bccc72a11220a38f19ff2f358">drm_atomic_helper_wait_for_flip_done()</a>, and then clean up the old framebuffers using <a class="el" href="drm__atomic__helper_8h.html#a75044f0af17a8bcb3fe58825ca40b83b">drm_atomic_helper_cleanup_planes()</a>.</p>
 <p>When disabling a CRTC this hook <em>must</em> stall for the commit to complete. Vblank waits don't work on disabled CRTC, hence the core can't take care of this. And it also can't rely on the vblank event, since that can be signalled already when the screen shows black, which can happen much earlier than the last hardware access needed to shut off the display pipeline completely.</p>
 <p>This hook is optional, the default implementation is <a class="el" href="drm__atomic__helper_8h.html#a89f47ece6edd4d7c53f3ed5e83b3a12e">drm_atomic_helper_commit_tail()</a>. </p>

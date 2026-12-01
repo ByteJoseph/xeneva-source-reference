@@ -15,6 +15,8 @@ var nmdapha_8h =
     [ "NAMDAPHA_COLOR_LIGHT", "nmdapha_8h.html#afdaffa6e8067fdf174342f1d46d2b69b", null ],
     [ "NAMDAPHA_FOCUSED_BUTTON_DARK", "nmdapha_8h.html#ac974487ca8509eb6654a53d567002056", null ],
     [ "NAMDAPHA_FOCUSED_BUTTON_LIGHT", "nmdapha_8h.html#a1d3320b4dbf0f44cc71f6b3f17ca0e7c", null ],
+    [ "NAMDAPHA_SCROLL_ARROW_PAD", "nmdapha_8h.html#a7d7ccb1378eb4396141741512bd5442d", null ],
+    [ "NAMDAPHA_SCROLL_ARROW_W", "nmdapha_8h.html#ae6336f1a9f65817526b49b710de957bf", null ],
     [ "NAMDAPHA_TASKLET_AUDIO", "nmdapha_8h.html#a6b96f99fffc5b11aa4a37835520da2cf", null ],
     [ "NAMDAPHA_TASKLET_GEOLOCATION", "nmdapha_8h.html#a2c955a2ce06eb477780bad6491c447a5", null ],
     [ "NAMDAPHA_TASKLET_WEATHER", "nmdapha_8h.html#a74be76550b79889f00b094947e27ee3d", null ],

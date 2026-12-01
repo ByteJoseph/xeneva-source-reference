@@ -110,15 +110,15 @@ $(function(){initNavTree('u-normalize-internal_8h_source.html','',''); });
 <div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
 <div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a> *</div>
 <div class="foldopen" id="foldopen00019" data-start="{" data-end="}">
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="u-normalize-internal_8h.html#ae873313029126e7c429e1eb3b6355b01">   19</a></span><a class="code hl_define" href="u32-normalize_8c.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> (<a class="code hl_typedef" href="uninorm_8h.html#ab778904c522a341d203c38d9aa099be4">uninorm_t</a> nf, <span class="keyword">const</span> <a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a> *s, <span class="keywordtype">size_t</span> n,</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="u-normalize-internal_8h.html#ae873313029126e7c429e1eb3b6355b01">   19</a></span><a class="code hl_define" href="u32-normalize_8c.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> (<a class="code hl_typedef" href="uninorm_8h.html#ab778904c522a341d203c38d9aa099be4">uninorm_t</a> nf, <span class="keyword">const</span> <a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a> *<a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a>, <span class="keywordtype">size_t</span> n,</div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>      <a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a> *resultbuf, <span class="keywordtype">size_t</span> *lengthp)</div>
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>{</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>  int (*decomposer) (<a class="code hl_typedef" href="unitypes_8h.html#a506ec699bde6f8d26bc0f3666b7522f5">ucs4_t</a> uc, <a class="code hl_typedef" href="unitypes_8h.html#a506ec699bde6f8d26bc0f3666b7522f5">ucs4_t</a> *decomposition) = nf-&gt;<a class="code hl_variable" href="structunicode__normalization__form.html#ad485f48baf4ac8087afee2cbe73bc937">decomposer</a>;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>  <a class="code hl_variable" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> (*decomposer) (<a class="code hl_typedef" href="unitypes_8h.html#a506ec699bde6f8d26bc0f3666b7522f5">ucs4_t</a> uc, <a class="code hl_typedef" href="unitypes_8h.html#a506ec699bde6f8d26bc0f3666b7522f5">ucs4_t</a> *decomposition) = nf-&gt;<a class="code hl_variable" href="structunicode__normalization__form.html#ad485f48baf4ac8087afee2cbe73bc937">decomposer</a>;</div>
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>  <a class="code hl_typedef" href="unitypes_8h.html#a506ec699bde6f8d26bc0f3666b7522f5">ucs4_t</a> (*composer) (<a class="code hl_typedef" href="unitypes_8h.html#a506ec699bde6f8d26bc0f3666b7522f5">ucs4_t</a> uc1, <a class="code hl_typedef" href="unitypes_8h.html#a506ec699bde6f8d26bc0f3666b7522f5">ucs4_t</a> uc2) = nf-&gt;<a class="code hl_variable" href="structunicode__normalization__form.html#a4833c9cacbc6043b22fb6ec2caf12059">composer</a>;</div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>  <span class="comment">/* The result being accumulated.  */</span></div>
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  <a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a> *result;</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>  <span class="keywordtype">size_t</span> length;</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>  <span class="keywordtype">size_t</span> <a class="code hl_variable" href="riscv_8c.html#ac94dc16b22556ba5fa815655f27442da">length</a>;</div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>  <span class="keywordtype">size_t</span> allocated;</div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>  <span class="comment">/* The buffer for sorting.  */</span></div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="preprocessor">  #define SORTBUF_PREALLOCATED 64</span></div>
@@ -138,7 +138,7 @@ $(function(){initNavTree('u-normalize-internal_8h_source.html','',''); });
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>      result = resultbuf;</div>
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>      allocated = *lengthp;</div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    }</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  length = 0;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  <a class="code hl_variable" href="riscv_8c.html#ac94dc16b22556ba5fa815655f27442da">length</a> = 0;</div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>  <span class="comment">/* Initialize the buffer for sorting.  */</span></div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>  sortbuf = sortbuf_preallocated;</div>
@@ -146,19 +146,19 @@ $(function(){initNavTree('u-normalize-internal_8h_source.html','',''); });
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>  sortbuf_count = 0;</div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>  {</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <span class="keyword">const</span> <a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a> *s_end = s + n;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <span class="keyword">const</span> <a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a> *s_end = <a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a> + n;</div>
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keywordflow">for</span> (;;)</div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>      {</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>        <span class="keywordtype">int</span> count;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>        <span class="keywordtype">int</span> <a class="code hl_variable" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>;</div>
 <div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>        <a class="code hl_typedef" href="unitypes_8h.html#a506ec699bde6f8d26bc0f3666b7522f5">ucs4_t</a> decomposed[<a class="code hl_define" href="uninorm_8h.html#a1feff047f0911487cfba07801c8f29fc">UC_DECOMPOSITION_MAX_LENGTH</a>];</div>
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>        <span class="keywordtype">int</span> decomposed_count;</div>
 <div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        <span class="keywordtype">int</span> i;</div>
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span> </div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        <span class="keywordflow">if</span> (s &lt; s_end)</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a> &lt; s_end)</div>
 <div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>          {</div>
 <div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>            <span class="comment">/* Fetch the next character.  */</span></div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>            count = <a class="code hl_define" href="u32-normalize_8c.html#a092611e23ab4c51118262c4e07af2d89">U_MBTOUC_UNSAFE</a> (&amp;decomposed[0], s, s_end - s);</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>            <a class="code hl_variable" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a> = <a class="code hl_define" href="u32-normalize_8c.html#a092611e23ab4c51118262c4e07af2d89">U_MBTOUC_UNSAFE</a> (&amp;decomposed[0], <a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a>, s_end - <a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a>);</div>
 <div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>            decomposed_count = 1;</div>
 <div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
 <div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>            <span class="comment">/* Decompose it, recursively.</span></div>
@@ -186,14 +186,14 @@ $(function(){initNavTree('u-normalize-internal_8h_source.html','',''); });
 <div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>                      <span class="keywordtype">int</span> shift = curr_decomposed_count - 1;</div>
 <div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span> </div>
 <div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>                      <span class="keywordflow">if</span> (shift &lt; 0)</div>
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>                        <a class="code hl_function" href="stdlib_8h.html#ab1049288eb50f5379bfc7bdda857444f">abort</a> ();</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>                        <a class="code hl_function" href="Libs_2XEClib_2includes_2stdlib_8h.html#ab1049288eb50f5379bfc7bdda857444f">abort</a> ();</div>
 <div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>                      <span class="keywordflow">if</span> (shift &gt; 0)</div>
 <div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>                        {</div>
 <div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>                          <span class="keywordtype">int</span> j;</div>
 <div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span> </div>
 <div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>                          decomposed_count += shift;</div>
 <div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>                          <span class="keywordflow">if</span> (decomposed_count &gt; <a class="code hl_define" href="uninorm_8h.html#a1feff047f0911487cfba07801c8f29fc">UC_DECOMPOSITION_MAX_LENGTH</a>)</div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>                            <a class="code hl_function" href="stdlib_8h.html#ab1049288eb50f5379bfc7bdda857444f">abort</a> ();</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>                            <a class="code hl_function" href="Libs_2XEClib_2includes_2stdlib_8h.html#ab1049288eb50f5379bfc7bdda857444f">abort</a> ();</div>
 <div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>                          <span class="keywordflow">for</span> (j = decomposed_count - 1 - shift; j &gt; curr; j--)</div>
 <div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>                            decomposed[j + shift] = decomposed[j];</div>
 <div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>                        }</div>
@@ -210,7 +210,7 @@ $(function(){initNavTree('u-normalize-internal_8h_source.html','',''); });
 <div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>          }</div>
 <div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>        <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>          {</div>
-<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>            count = 0;</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>            <a class="code hl_variable" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a> = 0;</div>
 <div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>            decomposed_count = 0;</div>
 <div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>          }</div>
 <div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span> </div>
@@ -220,7 +220,7 @@ $(function(){initNavTree('u-normalize-internal_8h_source.html','',''); });
 <div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>            <a class="code hl_typedef" href="unitypes_8h.html#a506ec699bde6f8d26bc0f3666b7522f5">ucs4_t</a> uc;</div>
 <div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>            <span class="keywordtype">int</span> <a class="code hl_variable" href="structucs4__with__ccc.html#ae5f344f167fb9690870c45a239eedbfc">ccc</a>;</div>
 <div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span> </div>
-<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>            <span class="keywordflow">if</span> (s &lt; s_end)</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a> &lt; s_end)</div>
 <div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>              {</div>
 <div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>                <span class="comment">/* Fetch the next character from the decomposition.  */</span></div>
 <div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>                <span class="keywordflow">if</span> (i == decomposed_count)</div>
@@ -289,7 +289,7 @@ $(function(){initNavTree('u-normalize-internal_8h_source.html','',''); });
 <div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>                              }</div>
 <div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>                            j++;</div>
 <div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>                          }</div>
-<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>                        <span class="keywordflow">if</span> (s &lt; s_end &amp;&amp; sortbuf_count == 1)</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>                        <span class="keywordflow">if</span> (<a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a> &lt; s_end &amp;&amp; sortbuf_count == 1)</div>
 <div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>                          {</div>
 <div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>                            <a class="code hl_typedef" href="unitypes_8h.html#a506ec699bde6f8d26bc0f3666b7522f5">ucs4_t</a> combined =</div>
 <div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>                              composer (sortbuf[0].<a class="code hl_struct" href="structcode.html">code</a>, uc);</div>
@@ -311,10 +311,10 @@ $(function(){initNavTree('u-normalize-internal_8h_source.html','',''); });
 <div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>                    <a class="code hl_typedef" href="unitypes_8h.html#a506ec699bde6f8d26bc0f3666b7522f5">ucs4_t</a> muc = sortbuf[j].<a class="code hl_variable" href="structucs4__with__ccc.html#ae8229dd95b749adfe2803f42f26ed449">code</a>;</div>
 <div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span> </div>
 <div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>                    <span class="comment">/* Append muc to the result accumulator.  */</span></div>
-<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>                    <span class="keywordflow">if</span> (length &lt; allocated)</div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>                    <span class="keywordflow">if</span> (<a class="code hl_variable" href="riscv_8c.html#ac94dc16b22556ba5fa815655f27442da">length</a> &lt; allocated)</div>
 <div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>                      {</div>
 <div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>                        <span class="keywordtype">int</span> ret =</div>
-<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>                          <a class="code hl_define" href="u32-normalize_8c.html#ae6dbcad13c8760a53345652a3fe67486">U_UCTOMB</a> (result + length, muc, allocated - length);</div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>                          <a class="code hl_define" href="u32-normalize_8c.html#ae6dbcad13c8760a53345652a3fe67486">U_UCTOMB</a> (result + <a class="code hl_variable" href="riscv_8c.html#ac94dc16b22556ba5fa815655f27442da">length</a>, muc, allocated - <a class="code hl_variable" href="riscv_8c.html#ac94dc16b22556ba5fa815655f27442da">length</a>);</div>
 <div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>                        <span class="keywordflow">if</span> (ret == -1)</div>
 <div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>                          {</div>
 <div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>                            <a class="code hl_define" href="dlmalloc_8c.html#ab03f640d90fbc5bcb75285d08a0f25ed">errno</a> = <a class="code hl_define" href="acclib_8h.html#a2d1678d5a7cc8ce499643f3b8957def4">EINVAL</a>;</div>
@@ -322,7 +322,7 @@ $(function(){initNavTree('u-normalize-internal_8h_source.html','',''); });
 <div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>                          }</div>
 <div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>                        <span class="keywordflow">if</span> (ret &gt;= 0)</div>
 <div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span>                          {</div>
-<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>                            length += ret;</div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>                            <a class="code hl_variable" href="riscv_8c.html#ac94dc16b22556ba5fa815655f27442da">length</a> += ret;</div>
 <div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>                            <span class="keywordflow">goto</span> done_appending;</div>
 <div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>                          }</div>
 <div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>                      }</div>
@@ -332,7 +332,7 @@ $(function(){initNavTree('u-normalize-internal_8h_source.html','',''); });
 <div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span>                      <span class="keywordflow">if</span> (new_allocated &lt; 64)</div>
 <div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span>                        new_allocated = 64;</div>
 <div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span>                      <span class="keywordflow">if</span> (new_allocated &lt; old_allocated) <span class="comment">/* integer overflow? */</span></div>
-<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span>                        <a class="code hl_function" href="stdlib_8h.html#ab1049288eb50f5379bfc7bdda857444f">abort</a> ();</div>
+<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span>                        <a class="code hl_function" href="Libs_2XEClib_2includes_2stdlib_8h.html#ab1049288eb50f5379bfc7bdda857444f">abort</a> ();</div>
 <div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>                      {</div>
 <div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>                        <a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a> *larger_result;</div>
 <div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>                        <span class="keywordflow">if</span> (result == <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>)</div>
@@ -354,7 +354,7 @@ $(function(){initNavTree('u-normalize-internal_8h_source.html','',''); });
 <div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>                                <a class="code hl_define" href="dlmalloc_8c.html#ab03f640d90fbc5bcb75285d08a0f25ed">errno</a> = <a class="code hl_define" href="acclib_8h.html#a6a05c923dad0c1208043e9c20a58c8e5">ENOMEM</a>;</div>
 <div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span>                                <span class="keywordflow">goto</span> fail;</div>
 <div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span>                              }</div>
-<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span>                            <a class="code hl_define" href="u32-normalize_8c.html#adbb8f2e374e529ce804897f8cdf18716">U_CPY</a> (larger_result, resultbuf, length);</div>
+<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span>                            <a class="code hl_define" href="u32-normalize_8c.html#adbb8f2e374e529ce804897f8cdf18716">U_CPY</a> (larger_result, resultbuf, <a class="code hl_variable" href="riscv_8c.html#ac94dc16b22556ba5fa815655f27442da">length</a>);</div>
 <div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span>                          }</div>
 <div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span>                        <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>                          {</div>
@@ -370,15 +370,15 @@ $(function(){initNavTree('u-normalize-internal_8h_source.html','',''); });
 <div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>                        allocated = new_allocated;</div>
 <div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>                        {</div>
 <div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span>                          <span class="keywordtype">int</span> ret =</div>
-<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>                            <a class="code hl_define" href="u32-normalize_8c.html#ae6dbcad13c8760a53345652a3fe67486">U_UCTOMB</a> (result + length, muc, allocated - length);</div>
+<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>                            <a class="code hl_define" href="u32-normalize_8c.html#ae6dbcad13c8760a53345652a3fe67486">U_UCTOMB</a> (result + <a class="code hl_variable" href="riscv_8c.html#ac94dc16b22556ba5fa815655f27442da">length</a>, muc, allocated - <a class="code hl_variable" href="riscv_8c.html#ac94dc16b22556ba5fa815655f27442da">length</a>);</div>
 <div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>                          <span class="keywordflow">if</span> (ret == -1)</div>
 <div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>                            {</div>
 <div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>                              <a class="code hl_define" href="dlmalloc_8c.html#ab03f640d90fbc5bcb75285d08a0f25ed">errno</a> = <a class="code hl_define" href="acclib_8h.html#a2d1678d5a7cc8ce499643f3b8957def4">EINVAL</a>;</div>
 <div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>                              <span class="keywordflow">goto</span> fail;</div>
 <div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>                            }</div>
 <div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>                          <span class="keywordflow">if</span> (ret &lt; 0)</div>
-<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>                            <a class="code hl_function" href="stdlib_8h.html#ab1049288eb50f5379bfc7bdda857444f">abort</a> ();</div>
-<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>                          length += ret;</div>
+<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>                            <a class="code hl_function" href="Libs_2XEClib_2includes_2stdlib_8h.html#ab1049288eb50f5379bfc7bdda857444f">abort</a> ();</div>
+<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>                          <a class="code hl_variable" href="riscv_8c.html#ac94dc16b22556ba5fa815655f27442da">length</a> += ret;</div>
 <div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span>                          <span class="keywordflow">goto</span> done_appending;</div>
 <div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>                        }</div>
 <div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>                      }</div>
@@ -390,7 +390,7 @@ $(function(){initNavTree('u-normalize-internal_8h_source.html','',''); });
 <div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span>                sortbuf_count = 0;</div>
 <div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>              }</div>
 <div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span> </div>
-<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>            <span class="keywordflow">if</span> (!(s &lt; s_end))</div>
+<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>            <span class="keywordflow">if</span> (!(<a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a> &lt; s_end))</div>
 <div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>              <span class="comment">/* End of string reached.  */</span></div>
 <div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>              <span class="keywordflow">break</span>;</div>
 <div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span> </div>
@@ -401,7 +401,7 @@ $(function(){initNavTree('u-normalize-internal_8h_source.html','',''); });
 <div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span> </div>
 <div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>                sortbuf_allocated = 2 * sortbuf_allocated;</div>
 <div class="line"><a id="l00309" name="l00309"></a><span class="lineno">  309</span>                <span class="keywordflow">if</span> (sortbuf_allocated &lt; sortbuf_count) <span class="comment">/* integer overflow? */</span></div>
-<div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span>                  <a class="code hl_function" href="stdlib_8h.html#ab1049288eb50f5379bfc7bdda857444f">abort</a> ();</div>
+<div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span>                  <a class="code hl_function" href="Libs_2XEClib_2includes_2stdlib_8h.html#ab1049288eb50f5379bfc7bdda857444f">abort</a> ();</div>
 <div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span>                new_sortbuf =</div>
 <div class="line"><a id="l00312" name="l00312"></a><span class="lineno">  312</span>                  (<span class="keyword">struct </span><a class="code hl_struct" href="structucs4__with__ccc.html">ucs4_with_ccc</a> *) <a class="code hl_define" href="quickjs_8c.html#a6bb12c9cae32ecd32a4584a86c4c6c99">malloc</a> (2 * sortbuf_allocated * <span class="keyword">sizeof</span> (<span class="keyword">struct</span> <a class="code hl_struct" href="structucs4__with__ccc.html">ucs4_with_ccc</a>));</div>
 <div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span>                <span class="keywordflow">if</span> (new_sortbuf == <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>)</div>
@@ -409,7 +409,7 @@ $(function(){initNavTree('u-normalize-internal_8h_source.html','',''); });
 <div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span>                    <a class="code hl_define" href="dlmalloc_8c.html#ab03f640d90fbc5bcb75285d08a0f25ed">errno</a> = <a class="code hl_define" href="acclib_8h.html#a6a05c923dad0c1208043e9c20a58c8e5">ENOMEM</a>;</div>
 <div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>                    <span class="keywordflow">goto</span> fail;</div>
 <div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span>                  }</div>
-<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>                <a class="code hl_function" href="kernel__exports_8c.html#adc3b1e0cfaf8284eaf41e372a25b255f">memcpy</a> (new_sortbuf, sortbuf,</div>
+<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>                <a class="code hl_define" href="atomic_8c.html#a30c75e139b07107ef1c8d3f8490aee7d">memcpy</a> (new_sortbuf, sortbuf,</div>
 <div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span>                        sortbuf_count * <span class="keyword">sizeof</span> (<span class="keyword">struct</span> <a class="code hl_struct" href="structucs4__with__ccc.html">ucs4_with_ccc</a>));</div>
 <div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>                <span class="keywordflow">if</span> (sortbuf != sortbuf_preallocated)</div>
 <div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>                  <a class="code hl_define" href="quickjs_8c.html#a9d4b5df3530d1bc733070a4669ba6ebc">free</a> (sortbuf);</div>
@@ -422,15 +422,15 @@ $(function(){initNavTree('u-normalize-internal_8h_source.html','',''); });
 <div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span>            i++;</div>
 <div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span>          }</div>
 <div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span> </div>
-<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>        <span class="keywordflow">if</span> (!(s &lt; s_end))</div>
+<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>        <span class="keywordflow">if</span> (!(<a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a> &lt; s_end))</div>
 <div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span>          <span class="comment">/* End of string reached.  */</span></div>
 <div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span>          <span class="keywordflow">break</span>;</div>
 <div class="line"><a id="l00334" name="l00334"></a><span class="lineno">  334</span> </div>
-<div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span>        s += count;</div>
+<div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span>        <a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a> += <a class="code hl_variable" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>;</div>
 <div class="line"><a id="l00336" name="l00336"></a><span class="lineno">  336</span>      }</div>
 <div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span>  }</div>
 <div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span> </div>
-<div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span>  <span class="keywordflow">if</span> (length == 0)</div>
+<div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span>  <span class="keywordflow">if</span> (<a class="code hl_variable" href="riscv_8c.html#ac94dc16b22556ba5fa815655f27442da">length</a> == 0)</div>
 <div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span>    {</div>
 <div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span>      <span class="keywordflow">if</span> (result == <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>)</div>
 <div class="line"><a id="l00342" name="l00342"></a><span class="lineno">  342</span>        {</div>
@@ -443,22 +443,22 @@ $(function(){initNavTree('u-normalize-internal_8h_source.html','',''); });
 <div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span>            }</div>
 <div class="line"><a id="l00350" name="l00350"></a><span class="lineno">  350</span>        }</div>
 <div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span>    }</div>
-<div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span>  <span class="keywordflow">else</span> <span class="keywordflow">if</span> (result != resultbuf &amp;&amp; length &lt; allocated)</div>
+<div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span>  <span class="keywordflow">else</span> <span class="keywordflow">if</span> (result != resultbuf &amp;&amp; <a class="code hl_variable" href="riscv_8c.html#ac94dc16b22556ba5fa815655f27442da">length</a> &lt; allocated)</div>
 <div class="line"><a id="l00353" name="l00353"></a><span class="lineno">  353</span>    {</div>
 <div class="line"><a id="l00354" name="l00354"></a><span class="lineno">  354</span>      <span class="comment">/* Shrink the allocated memory if possible.  */</span></div>
 <div class="line"><a id="l00355" name="l00355"></a><span class="lineno">  355</span>      <a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a> *memory;</div>
 <div class="line"><a id="l00356" name="l00356"></a><span class="lineno">  356</span> </div>
-<div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span>      memory = (<a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a> *) <a class="code hl_define" href="quickjs_8c.html#a469b126e215a28c66c593b1c53a8717c">realloc</a> (result, length * <span class="keyword">sizeof</span> (<a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a>));</div>
+<div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span>      memory = (<a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a> *) <a class="code hl_define" href="quickjs_8c.html#a469b126e215a28c66c593b1c53a8717c">realloc</a> (result, <a class="code hl_variable" href="riscv_8c.html#ac94dc16b22556ba5fa815655f27442da">length</a> * <span class="keyword">sizeof</span> (<a class="code hl_define" href="u32-normalize_8c.html#a0079cc4909964ed0d782c06b1753ce14">UNIT</a>));</div>
 <div class="line"><a id="l00358" name="l00358"></a><span class="lineno">  358</span>      <span class="keywordflow">if</span> (memory != <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>)</div>
 <div class="line"><a id="l00359" name="l00359"></a><span class="lineno">  359</span>        result = memory;</div>
 <div class="line"><a id="l00360" name="l00360"></a><span class="lineno">  360</span>    }</div>
 <div class="line"><a id="l00361" name="l00361"></a><span class="lineno">  361</span> </div>
 <div class="line"><a id="l00362" name="l00362"></a><span class="lineno">  362</span>  <span class="keywordflow">if</span> (sortbuf_count &gt; 0)</div>
-<div class="line"><a id="l00363" name="l00363"></a><span class="lineno">  363</span>    <a class="code hl_function" href="stdlib_8h.html#ab1049288eb50f5379bfc7bdda857444f">abort</a> ();</div>
+<div class="line"><a id="l00363" name="l00363"></a><span class="lineno">  363</span>    <a class="code hl_function" href="Libs_2XEClib_2includes_2stdlib_8h.html#ab1049288eb50f5379bfc7bdda857444f">abort</a> ();</div>
 <div class="line"><a id="l00364" name="l00364"></a><span class="lineno">  364</span>  <span class="keywordflow">if</span> (sortbuf != sortbuf_preallocated)</div>
 <div class="line"><a id="l00365" name="l00365"></a><span class="lineno">  365</span>    <a class="code hl_define" href="quickjs_8c.html#a9d4b5df3530d1bc733070a4669ba6ebc">free</a> (sortbuf);</div>
 <div class="line"><a id="l00366" name="l00366"></a><span class="lineno">  366</span> </div>
-<div class="line"><a id="l00367" name="l00367"></a><span class="lineno">  367</span>  *lengthp = length;</div>
+<div class="line"><a id="l00367" name="l00367"></a><span class="lineno">  367</span>  *lengthp = <a class="code hl_variable" href="riscv_8c.html#ac94dc16b22556ba5fa815655f27442da">length</a>;</div>
 <div class="line"><a id="l00368" name="l00368"></a><span class="lineno">  368</span>  <span class="keywordflow">return</span> result;</div>
 <div class="line"><a id="l00369" name="l00369"></a><span class="lineno">  369</span> </div>
 <div class="line"><a id="l00370" name="l00370"></a><span class="lineno">  370</span> fail:</div>
@@ -473,16 +473,20 @@ $(function(){initNavTree('u-normalize-internal_8h_source.html','',''); });
 <div class="line"><a id="l00379" name="l00379"></a><span class="lineno">  379</span>  <span class="keywordflow">return</span> <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a id="l00380" name="l00380"></a><span class="lineno">  380</span>}</div>
 </div>
+<div class="ttc" id="aLibs_2XEClib_2includes_2stdlib_8h_html_ab1049288eb50f5379bfc7bdda857444f"><div class="ttname"><a href="Libs_2XEClib_2includes_2stdlib_8h.html#ab1049288eb50f5379bfc7bdda857444f">abort</a></div><div class="ttdeci">XE_LIB void abort(void)</div><div class="ttdef"><b>Definition</b> stdlib.cpp:415</div></div>
+<div class="ttc" id="aProcess_2handctl_2main_8c_html_ad43c3812e6d13e0518d9f8b8f463ffcf"><div class="ttname"><a href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a></div><div class="ttdeci">int count</div><div class="ttdef"><b>Definition</b> main.c:83</div></div>
 <div class="ttc" id="aacclib_8h_html_a2d1678d5a7cc8ce499643f3b8957def4"><div class="ttname"><a href="acclib_8h.html#a2d1678d5a7cc8ce499643f3b8957def4">EINVAL</a></div><div class="ttdeci">#define EINVAL</div><div class="ttdef"><b>Definition</b> acclib.h:198</div></div>
 <div class="ttc" id="aacclib_8h_html_a6a05c923dad0c1208043e9c20a58c8e5"><div class="ttname"><a href="acclib_8h.html#a6a05c923dad0c1208043e9c20a58c8e5">ENOMEM</a></div><div class="ttdeci">#define ENOMEM</div><div class="ttdef"><b>Definition</b> acclib.h:192</div></div>
 <div class="ttc" id="aactypes_8h_html_a070d2ce7b6bb7e5c05602aa8c308d0c4"><div class="ttname"><a href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a></div><div class="ttdeci">#define NULL</div><div class="ttdef"><b>Definition</b> actypes.h:561</div></div>
+<div class="ttc" id="aatomic_8c_html_a30c75e139b07107ef1c8d3f8490aee7d"><div class="ttname"><a href="atomic_8c.html#a30c75e139b07107ef1c8d3f8490aee7d">memcpy</a></div><div class="ttdeci">#define memcpy</div><div class="ttdef"><b>Definition</b> atomic.c:33</div></div>
 <div class="ttc" id="adecompose-internal_8h_html_a0823019a21d8ddd6980ceca0f9615968"><div class="ttname"><a href="decompose-internal_8h.html#a0823019a21d8ddd6980ceca0f9615968">gl_uninorm_decompose_merge_sort_inplace</a></div><div class="ttdeci">void gl_uninorm_decompose_merge_sort_inplace(struct ucs4_with_ccc *src, size_t n, struct ucs4_with_ccc *tmp)</div></div>
 <div class="ttc" id="adlmalloc_8c_html_ab03f640d90fbc5bcb75285d08a0f25ed"><div class="ttname"><a href="dlmalloc_8c.html#ab03f640d90fbc5bcb75285d08a0f25ed">errno</a></div><div class="ttdeci">#define errno</div><div class="ttdef"><b>Definition</b> dlmalloc.c:616</div></div>
-<div class="ttc" id="akernel__exports_8c_html_adc3b1e0cfaf8284eaf41e372a25b255f"><div class="ttname"><a href="kernel__exports_8c.html#adc3b1e0cfaf8284eaf41e372a25b255f">memcpy</a></div><div class="ttdeci">void memcpy(void)</div></div>
+<div class="ttc" id="ahb-wasm-api_8h_html_acd57c8d8c362b440883cc0892afc7199"><div class="ttname"><a href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a></div><div class="ttdeci">codepoint_t char * s</div><div class="ttdef"><b>Definition</b> hb-wasm-api.h:236</div></div>
+<div class="ttc" id="ahb-wasm-api_8h_html_ae5ddf38bc47713b2bcad41253d69d372"><div class="ttname"><a href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></div><div class="ttdeci">unsigned int</div><div class="ttdef"><b>Definition</b> hb-wasm-api.h:182</div></div>
 <div class="ttc" id="aquickjs_8c_html_a469b126e215a28c66c593b1c53a8717c"><div class="ttname"><a href="quickjs_8c.html#a469b126e215a28c66c593b1c53a8717c">realloc</a></div><div class="ttdeci">#define realloc(p, s)</div><div class="ttdef"><b>Definition</b> quickjs.c:2292</div></div>
 <div class="ttc" id="aquickjs_8c_html_a6bb12c9cae32ecd32a4584a86c4c6c99"><div class="ttname"><a href="quickjs_8c.html#a6bb12c9cae32ecd32a4584a86c4c6c99">malloc</a></div><div class="ttdeci">#define malloc(s)</div><div class="ttdef"><b>Definition</b> quickjs.c:2290</div></div>
 <div class="ttc" id="aquickjs_8c_html_a9d4b5df3530d1bc733070a4669ba6ebc"><div class="ttname"><a href="quickjs_8c.html#a9d4b5df3530d1bc733070a4669ba6ebc">free</a></div><div class="ttdeci">#define free(p)</div><div class="ttdef"><b>Definition</b> quickjs.c:2291</div></div>
-<div class="ttc" id="astdlib_8h_html_ab1049288eb50f5379bfc7bdda857444f"><div class="ttname"><a href="stdlib_8h.html#ab1049288eb50f5379bfc7bdda857444f">abort</a></div><div class="ttdeci">XE_LIB void abort(void)</div><div class="ttdef"><b>Definition</b> stdlib.cpp:415</div></div>
+<div class="ttc" id="ariscv_8c_html_ac94dc16b22556ba5fa815655f27442da"><div class="ttname"><a href="riscv_8c.html#ac94dc16b22556ba5fa815655f27442da">length</a></div><div class="ttdeci">unsigned length</div><div class="ttdef"><b>Definition</b> riscv.c:13</div></div>
 <div class="ttc" id="astructcode_html"><div class="ttname"><a href="structcode.html">code</a></div><div class="ttdef"><b>Definition</b> inftrees.h:24</div></div>
 <div class="ttc" id="astructucs4__with__ccc_html"><div class="ttname"><a href="structucs4__with__ccc.html">ucs4_with_ccc</a></div><div class="ttdef"><b>Definition</b> decompose-internal.h:33</div></div>
 <div class="ttc" id="astructucs4__with__ccc_html_ae5f344f167fb9690870c45a239eedbfc"><div class="ttname"><a href="structucs4__with__ccc.html#ae5f344f167fb9690870c45a239eedbfc">ucs4_with_ccc::ccc</a></div><div class="ttdeci">int ccc</div><div class="ttdef"><b>Definition</b> decompose-internal.h:35</div></div>

@@ -23,5 +23,6 @@ var searchData=
   ['kthread_5fdelayed_5fwork_20',['kthread_delayed_work',['../structkthread__delayed__work.html',1,'']]],
   ['kthread_5fwork_21',['kthread_work',['../structkthread__work.html',1,'']]],
   ['kthread_5fworker_22',['kthread_worker',['../structkthread__worker.html',1,'']]],
-  ['kuid_5ft_23',['kuid_t',['../structkuid__t.html',1,'']]]
+  ['kuid_5ft_23',['kuid_t',['../structkuid__t.html',1,'']]],
+  ['kx_5fdev_5ft_24',['kx_dev_t',['../structkx__dev__t.html',1,'']]]
 ];

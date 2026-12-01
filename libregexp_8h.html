@@ -128,7 +128,7 @@ Macros</h2></td></tr>
 <tr class="memitem:a636dfe758b985a87d43a344bbf9564cd" id="r_a636dfe758b985a87d43a344bbf9564cd"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a636dfe758b985a87d43a344bbf9564cd">LRE_FLAG_DOTALL</a>&#160;&#160;&#160;(1 &lt;&lt; 3)</td></tr>
 <tr class="memitem:ab05f28b8bb8b565301577cd7c73ee300" id="r_ab05f28b8bb8b565301577cd7c73ee300"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab05f28b8bb8b565301577cd7c73ee300">LRE_FLAG_UNICODE</a>&#160;&#160;&#160;(1 &lt;&lt; 4)</td></tr>
 <tr class="memitem:af37f27679d79edb2df297909d77a64e3" id="r_af37f27679d79edb2df297909d77a64e3"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af37f27679d79edb2df297909d77a64e3">LRE_FLAG_STICKY</a>&#160;&#160;&#160;(1 &lt;&lt; 5)</td></tr>
-<tr class="memitem:a5466cfe89ccde5d61f4cd55b7636c691" id="r_a5466cfe89ccde5d61f4cd55b7636c691"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5466cfe89ccde5d61f4cd55b7636c691">LRE_FLAG_INDICES</a>&#160;&#160;&#160;(1 &lt;&lt; 6) /* Unused by libregexp, just recorded. */</td></tr>
+<tr class="memitem:a5466cfe89ccde5d61f4cd55b7636c691" id="r_a5466cfe89ccde5d61f4cd55b7636c691"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5466cfe89ccde5d61f4cd55b7636c691">LRE_FLAG_INDICES</a>&#160;&#160;&#160;(1 &lt;&lt; 6) /* <a class="el" href="truncxfbf2_8c.html#add083ee1f195b9fc8297a74d72002dfe">Unused</a> by libregexp, just recorded. */</td></tr>
 <tr class="memitem:a5d199f9ba018ce38455275ed082e0e81" id="r_a5d199f9ba018ce38455275ed082e0e81"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5d199f9ba018ce38455275ed082e0e81">LRE_FLAG_NAMED_GROUPS</a>&#160;&#160;&#160;(1 &lt;&lt; 7) /* named groups are present in the regexp */</td></tr>
 <tr class="memitem:ad24510cb2a41a5cfef3d990930244da7" id="r_ad24510cb2a41a5cfef3d990930244da7"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad24510cb2a41a5cfef3d990930244da7">LRE_FLAG_UNICODE_SETS</a>&#160;&#160;&#160;(1 &lt;&lt; 8)</td></tr>
 <tr class="memitem:a69600ef1a476174372f49c5471cf4945" id="r_a69600ef1a476174372f49c5471cf4945"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a69600ef1a476174372f49c5471cf4945">LRE_RET_MEMORY_ERROR</a>&#160;&#160;&#160;(-1)</td></tr>
@@ -137,16 +137,16 @@ Macros</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a8b58f1abadedd8529f6d31867fe98248" id="r_a8b58f1abadedd8529f6d31867fe98248"><td class="memItemLeft" align="right" valign="top"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8b58f1abadedd8529f6d31867fe98248">lre_compile</a> (int *plen, char *error_msg, int error_msg_size, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *buf, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> buf_len, int re_flags, void *opaque)</td></tr>
-<tr class="memitem:afac59330abf9941120b13b0dfc4d3fbc" id="r_afac59330abf9941120b13b0dfc4d3fbc"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afac59330abf9941120b13b0dfc4d3fbc">lre_get_alloc_count</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *bc_buf)</td></tr>
-<tr class="memitem:a901e8c0ab6941f09e79fc9d8a9494717" id="r_a901e8c0ab6941f09e79fc9d8a9494717"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a901e8c0ab6941f09e79fc9d8a9494717">lre_get_capture_count</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *bc_buf)</td></tr>
-<tr class="memitem:a3bf39330d9dde9c1c41f1a73504a7386" id="r_a3bf39330d9dde9c1c41f1a73504a7386"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3bf39330d9dde9c1c41f1a73504a7386">lre_get_flags</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *bc_buf)</td></tr>
+<tr class="memitem:a8b58f1abadedd8529f6d31867fe98248" id="r_a8b58f1abadedd8529f6d31867fe98248"><td class="memItemLeft" align="right" valign="top"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8b58f1abadedd8529f6d31867fe98248">lre_compile</a> (<a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *plen, char *error_msg, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> error_msg_size, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *buf, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> buf_len, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> re_flags, void *opaque)</td></tr>
+<tr class="memitem:afac59330abf9941120b13b0dfc4d3fbc" id="r_afac59330abf9941120b13b0dfc4d3fbc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afac59330abf9941120b13b0dfc4d3fbc">lre_get_alloc_count</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *bc_buf)</td></tr>
+<tr class="memitem:a901e8c0ab6941f09e79fc9d8a9494717" id="r_a901e8c0ab6941f09e79fc9d8a9494717"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a901e8c0ab6941f09e79fc9d8a9494717">lre_get_capture_count</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *bc_buf)</td></tr>
+<tr class="memitem:a3bf39330d9dde9c1c41f1a73504a7386" id="r_a3bf39330d9dde9c1c41f1a73504a7386"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3bf39330d9dde9c1c41f1a73504a7386">lre_get_flags</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *bc_buf)</td></tr>
 <tr class="memitem:a5376d5c5fe37e0f343e42b833280d580" id="r_a5376d5c5fe37e0f343e42b833280d580"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5376d5c5fe37e0f343e42b833280d580">lre_get_groupnames</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *bc_buf)</td></tr>
-<tr class="memitem:a55d8c60c9c812ae3e3e23e608b830ce3" id="r_a55d8c60c9c812ae3e3e23e608b830ce3"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a55d8c60c9c812ae3e3e23e608b830ce3">lre_exec</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> **capture, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *bc_buf, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *cbuf, int cindex, int clen, int cbuf_type, void *opaque)</td></tr>
-<tr class="memitem:adca92c15688d39a0e06cd92f870d25d2" id="r_adca92c15688d39a0e06cd92f870d25d2"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adca92c15688d39a0e06cd92f870d25d2">lre_parse_escape</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> **pp, int allow_utf16)</td></tr>
-<tr class="memitem:afa560798fdfb8434e5a8fe8ced87cbd7" id="r_afa560798fdfb8434e5a8fe8ced87cbd7"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afa560798fdfb8434e5a8fe8ced87cbd7">lre_check_stack_overflow</a> (void *opaque, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> alloca_size)</td></tr>
-<tr class="memitem:a63ddcd8c4f15f8ba753c02fe94a08bd0" id="r_a63ddcd8c4f15f8ba753c02fe94a08bd0"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63ddcd8c4f15f8ba753c02fe94a08bd0">lre_check_timeout</a> (void *opaque)</td></tr>
-<tr class="memitem:a8e594725cae78546e413c79ea96a8b54" id="r_a8e594725cae78546e413c79ea96a8b54"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8e594725cae78546e413c79ea96a8b54">lre_realloc</a> (void *opaque, void *ptr, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="drm__bridge_8h.html#a854352f53b148adc24983a58a1866d66">size</a>)</td></tr>
+<tr class="memitem:a55d8c60c9c812ae3e3e23e608b830ce3" id="r_a55d8c60c9c812ae3e3e23e608b830ce3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a55d8c60c9c812ae3e3e23e608b830ce3">lre_exec</a> (<a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> **capture, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *bc_buf, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *cbuf, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> cindex, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> clen, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> cbuf_type, void *opaque)</td></tr>
+<tr class="memitem:adca92c15688d39a0e06cd92f870d25d2" id="r_adca92c15688d39a0e06cd92f870d25d2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adca92c15688d39a0e06cd92f870d25d2">lre_parse_escape</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> **pp, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> allow_utf16)</td></tr>
+<tr class="memitem:afa560798fdfb8434e5a8fe8ced87cbd7" id="r_afa560798fdfb8434e5a8fe8ced87cbd7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afa560798fdfb8434e5a8fe8ced87cbd7">lre_check_stack_overflow</a> (void *opaque, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> alloca_size)</td></tr>
+<tr class="memitem:a63ddcd8c4f15f8ba753c02fe94a08bd0" id="r_a63ddcd8c4f15f8ba753c02fe94a08bd0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63ddcd8c4f15f8ba753c02fe94a08bd0">lre_check_timeout</a> (void *opaque)</td></tr>
+<tr class="memitem:a8e594725cae78546e413c79ea96a8b54" id="r_a8e594725cae78546e413c79ea96a8b54"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8e594725cae78546e413c79ea96a8b54">lre_realloc</a> (void *opaque, void *ptr, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a>)</td></tr>
 </table>
 <a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
 <a id="a636dfe758b985a87d43a344bbf9564cd" name="a636dfe758b985a87d43a344bbf9564cd"></a>
@@ -198,7 +198,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define LRE_FLAG_INDICES&#160;&#160;&#160;(1 &lt;&lt; 6) /* Unused by libregexp, just recorded. */</td>
+          <td class="memname">#define LRE_FLAG_INDICES&#160;&#160;&#160;(1 &lt;&lt; 6) /* <a class="el" href="truncxfbf2_8c.html#add083ee1f195b9fc8297a74d72002dfe">Unused</a> by libregexp, just recorded. */</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -325,7 +325,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int lre_check_stack_overflow </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> lre_check_stack_overflow </td>
           <td>(</td>
           <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>opaque</em></span>, </td>
         </tr>
@@ -346,7 +346,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int lre_check_timeout </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> lre_check_timeout </td>
           <td>(</td>
           <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>opaque</em></span></td><td>)</td>
           <td></td>
@@ -365,7 +365,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> * lre_compile </td>
           <td>(</td>
-          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>plen</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>plen</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -375,7 +375,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>error_msg_size</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>error_msg_size</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -390,7 +390,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>re_flags</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>re_flags</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -409,7 +409,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int lre_exec </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> lre_exec </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> **</td>          <td class="paramname"><span class="paramname"><em>capture</em></span>, </td>
         </tr>
@@ -426,17 +426,17 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>cindex</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>cindex</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>clen</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>clen</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>cbuf_type</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>cbuf_type</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -455,7 +455,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int lre_get_alloc_count </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> lre_get_alloc_count </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *</td>          <td class="paramname"><span class="paramname"><em>bc_buf</em></span></td><td>)</td>
           <td></td>
@@ -472,7 +472,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int lre_get_capture_count </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> lre_get_capture_count </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *</td>          <td class="paramname"><span class="paramname"><em>bc_buf</em></span></td><td>)</td>
           <td></td>
@@ -489,7 +489,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int lre_get_flags </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> lre_get_flags </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *</td>          <td class="paramname"><span class="paramname"><em>bc_buf</em></span></td><td>)</td>
           <td></td>
@@ -523,14 +523,14 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int lre_parse_escape </td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> lre_parse_escape </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> **</td>          <td class="paramname"><span class="paramname"><em>pp</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>allow_utf16</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>allow_utf16</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">

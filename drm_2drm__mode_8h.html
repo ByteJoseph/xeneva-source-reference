@@ -962,7 +962,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>DRM_MODE_ATOMIC_NONBLOCK</p>
-<p>Do not block while applying the atomic commit. The &amp;DRM_IOCTL_MODE_ATOMIC IOCTL returns immediately instead of waiting for the changes to be applied in hardware. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a>, the driver will still check that the update can be applied before retuning. </p>
+<p>Do not block while applying the atomic commit. The &amp;DRM_IOCTL_MODE_ATOMIC IOCTL returns immediately instead of waiting for the changes to be applied in hardware. Note, the driver will still check that the update can be applied before retuning. </p>
 
 </div>
 </div>
@@ -2423,7 +2423,7 @@ Macros</h2></td></tr>
 <p>DRM_MODE_PAGE_FLIP_ASYNC</p>
 <p>Request that the page-flip is performed as soon as possible, ie. with no delay due to waiting for vblank. This may cause tearing to be visible on the screen.</p>
 <p>When used with atomic uAPI, the driver will return an error if the hardware doesn't support performing an asynchronous page-flip for this update. User-space should handle this, e.g. by falling back to a regular page-flip.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a>, some hardware might need to perform one last synchronous page-flip before being able to switch to asynchronous page-flips. As an exception, the driver will return success even though that first page-flip is not asynchronous. </p>
+<p>Note, some hardware might need to perform one last synchronous page-flip before being able to switch to asynchronous page-flips. As an exception, the driver will return success even though that first page-flip is not asynchronous. </p>
 
 </div>
 </div>

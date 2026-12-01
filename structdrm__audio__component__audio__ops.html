@@ -97,9 +97,9 @@ $(function(){initNavTree('structdrm__audio__component__audio__ops.html','','stru
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:a111464eef8734fe2bf7b43b16d807922" id="r_a111464eef8734fe2bf7b43b16d807922"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a111464eef8734fe2bf7b43b16d807922">audio_ptr</a></td></tr>
-<tr class="memitem:a02fb3477f26fce062ba06bf34bd93363" id="r_a02fb3477f26fce062ba06bf34bd93363"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a02fb3477f26fce062ba06bf34bd93363">pin_eld_notify</a> )(void *<a class="el" href="#a111464eef8734fe2bf7b43b16d807922">audio_ptr</a>, int port, int pipe)</td></tr>
-<tr class="memitem:a61c11e3088ce91c21d5813a568bfd000" id="r_a61c11e3088ce91c21d5813a568bfd000"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a61c11e3088ce91c21d5813a568bfd000">pin2port</a> )(void *<a class="el" href="#a111464eef8734fe2bf7b43b16d807922">audio_ptr</a>, int pin)</td></tr>
-<tr class="memitem:afe3b56105bed17ffa3427cbe850fdce5" id="r_afe3b56105bed17ffa3427cbe850fdce5"><td class="memItemLeft" align="right" valign="top">int(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe3b56105bed17ffa3427cbe850fdce5">master_bind</a> )(struct <a class="el" href="structdevice.html">device</a> *<a class="el" href="drm__print_8h.html#a1572ef5e3355461e391f0d510070cd36">dev</a>, struct <a class="el" href="structdrm__audio__component.html">drm_audio_component</a> *)</td></tr>
+<tr class="memitem:a02fb3477f26fce062ba06bf34bd93363" id="r_a02fb3477f26fce062ba06bf34bd93363"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a02fb3477f26fce062ba06bf34bd93363">pin_eld_notify</a> )(void *<a class="el" href="#a111464eef8734fe2bf7b43b16d807922">audio_ptr</a>, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> port, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> pipe)</td></tr>
+<tr class="memitem:a61c11e3088ce91c21d5813a568bfd000" id="r_a61c11e3088ce91c21d5813a568bfd000"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a61c11e3088ce91c21d5813a568bfd000">pin2port</a> )(void *<a class="el" href="#a111464eef8734fe2bf7b43b16d807922">audio_ptr</a>, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> pin)</td></tr>
+<tr class="memitem:afe3b56105bed17ffa3427cbe850fdce5" id="r_afe3b56105bed17ffa3427cbe850fdce5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe3b56105bed17ffa3427cbe850fdce5">master_bind</a> )(struct <a class="el" href="structdevice.html">device</a> *<a class="el" href="drm__print_8h.html#a1572ef5e3355461e391f0d510070cd36">dev</a>, struct <a class="el" href="structdrm__audio__component.html">drm_audio_component</a> *)</td></tr>
 <tr class="memitem:a3c0a2c0d49a12389ef852e2e62a31429" id="r_a3c0a2c0d49a12389ef852e2e62a31429"><td class="memItemLeft" align="right" valign="top">void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3c0a2c0d49a12389ef852e2e62a31429">master_unbind</a> )(struct <a class="el" href="structdevice.html">device</a> *<a class="el" href="drm__print_8h.html#a1572ef5e3355461e391f0d510070cd36">dev</a>, struct <a class="el" href="structdrm__audio__component.html">drm_audio_component</a> *)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
@@ -127,7 +127,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* drm_audio_component_audio_ops::master_bind) (struct <a class="el" href="structdevice.html">device</a> *<a class="el" href="drm__print_8h.html#a1572ef5e3355461e391f0d510070cd36">dev</a>, struct <a class="el" href="structdrm__audio__component.html">drm_audio_component</a> *)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* drm_audio_component_audio_ops::master_bind) (struct <a class="el" href="structdevice.html">device</a> *<a class="el" href="drm__print_8h.html#a1572ef5e3355461e391f0d510070cd36">dev</a>, struct <a class="el" href="structdrm__audio__component.html">drm_audio_component</a> *)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -159,7 +159,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int(* drm_audio_component_audio_ops::pin2port) (void *<a class="el" href="#a111464eef8734fe2bf7b43b16d807922">audio_ptr</a>, int pin)</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(* drm_audio_component_audio_ops::pin2port) (void *<a class="el" href="#a111464eef8734fe2bf7b43b16d807922">audio_ptr</a>, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> pin)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -175,7 +175,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void(* drm_audio_component_audio_ops::pin_eld_notify) (void *<a class="el" href="#a111464eef8734fe2bf7b43b16d807922">audio_ptr</a>, int port, int pipe)</td>
+          <td class="memname">void(* drm_audio_component_audio_ops::pin_eld_notify) (void *<a class="el" href="#a111464eef8734fe2bf7b43b16d807922">audio_ptr</a>, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> port, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> pipe)</td>
         </tr>
       </table>
 </div><div class="memdoc">

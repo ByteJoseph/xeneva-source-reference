@@ -156,11 +156,11 @@ Macros</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a8c41c149b77a4807115b19c2af858558" id="r_a8c41c149b77a4807115b19c2af858558"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8c41c149b77a4807115b19c2af858558">mbedtls_strerror</a> (int errnum, char *buffer, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> buflen)</td></tr>
+<tr class="memitem:a8c41c149b77a4807115b19c2af858558" id="r_a8c41c149b77a4807115b19c2af858558"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8c41c149b77a4807115b19c2af858558">mbedtls_strerror</a> (<a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> errnum, char *<a class="el" href="hb-wasm-api_8h.html#a38acb51b2a63fccbafac9c0afca0c1b9">buffer</a>, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> buflen)</td></tr>
 <tr class="memdesc:a8c41c149b77a4807115b19c2af858558"><td class="mdescLeft">&#160;</td><td class="mdescRight">Translate an Mbed TLS error code into a string representation. The result is truncated if necessary and always includes a terminating null byte.  <br /></td></tr>
-<tr class="memitem:a68f4a90105b06d738d6048640393daf4" id="r_a68f4a90105b06d738d6048640393daf4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a68f4a90105b06d738d6048640393daf4">mbedtls_high_level_strerr</a> (int error_code)</td></tr>
+<tr class="memitem:a68f4a90105b06d738d6048640393daf4" id="r_a68f4a90105b06d738d6048640393daf4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a68f4a90105b06d738d6048640393daf4">mbedtls_high_level_strerr</a> (<a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> error_code)</td></tr>
 <tr class="memdesc:a68f4a90105b06d738d6048640393daf4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Translate the high-level part of an Mbed TLS error code into a string representation.  <br /></td></tr>
-<tr class="memitem:a425bad49871698ee3ce197a8eb4d8284" id="r_a425bad49871698ee3ce197a8eb4d8284"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a425bad49871698ee3ce197a8eb4d8284">mbedtls_low_level_strerr</a> (int error_code)</td></tr>
+<tr class="memitem:a425bad49871698ee3ce197a8eb4d8284" id="r_a425bad49871698ee3ce197a8eb4d8284"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a425bad49871698ee3ce197a8eb4d8284">mbedtls_low_level_strerr</a> (<a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> error_code)</td></tr>
 <tr class="memdesc:a425bad49871698ee3ce197a8eb4d8284"><td class="mdescLeft">&#160;</td><td class="mdescRight">Translate the low-level part of an Mbed TLS error code into a string representation.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
@@ -196,7 +196,7 @@ Functions</h2></td></tr>
 <p>Currently we try to keep all error codes within the negative space of 16 bits signed integers to support all platforms (-0x0001 - -0x7FFF). In addition we'd like to give two layers of information on the error if possible.</p>
 <p>For that purpose the error codes are segmented in the following manner:</p>
 <p>16 bit error code bit-segmentation</p>
-<p>1 bit - Unused (sign bit) 3 bits - High level module ID 5 bits - Module-dependent error code 7 bits - Low level module errors</p>
+<p>1 bit - <a class="el" href="truncxfbf2_8c.html#add083ee1f195b9fc8297a74d72002dfe">Unused</a> (sign bit) 3 bits - High level module ID 5 bits - Module-dependent error code 7 bits - Low level module errors</p>
 <p>For historical reasons, low-level error codes are divided in even and odd, even codes were assigned first, and -1 is reserved for other errors.</p>
 <p>Low-level module errors (0x0002-0x007E, 0x0001-0x007F)</p>
 <p>Module Nr Codes assigned ERROR 2 0x006E 0x0001 MPI 7 0x0002-0x0010 GCM 3 0x0012-0x0016 0x0013-0x0013 THREADING 3 0x001A-0x001E AES 5 0x0020-0x0022 0x0021-0x0025 CAMELLIA 3 0x0024-0x0026 0x0027-0x0027 BASE64 2 0x002A-0x002C OID 1 0x002E-0x002E 0x000B-0x000B PADLOCK 1 0x0030-0x0030 DES 2 0x0032-0x0032 0x0033-0x0033 CTR_DBRG 4 0x0034-0x003A ENTROPY 3 0x003C-0x0040 0x003D-0x003F NET 13 0x0042-0x0052 0x0043-0x0049 ARIA 4 0x0058-0x005E ASN1 7 0x0060-0x006C CMAC 1 0x007A-0x007A PBKDF2 1 0x007C-0x007C HMAC_DRBG 4 0x0003-0x0009 CCM 3 0x000D-0x0011 MD5 1 0x002F-0x002F RIPEMD160 1 0x0031-0x0031 SHA1 1 0x0035-0x0035 0x0073-0x0073 SHA256 1 0x0037-0x0037 0x0074-0x0074 SHA512 1 0x0039-0x0039 0x0075-0x0075 SHA-3 1 0x0076-0x0076 CHACHA20 3 0x0051-0x0055 POLY1305 3 0x0057-0x005B CHACHAPOLY 2 0x0054-0x0056 PLATFORM 2 0x0070-0x0072 LMS 5 0x0011-0x0019</p>
@@ -271,7 +271,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char * mbedtls_high_level_strerr </td>
           <td>(</td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>error_code</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>error_code</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -298,7 +298,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char * mbedtls_low_level_strerr </td>
           <td>(</td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>error_code</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>error_code</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -325,7 +325,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname">void mbedtls_strerror </td>
           <td>(</td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>errnum</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>errnum</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>

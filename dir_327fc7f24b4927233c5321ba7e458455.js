@@ -17,6 +17,7 @@ var dir_327fc7f24b4927233c5321ba7e458455 =
     [ "Usb", "dir_d392868432b8a8fd930a19af9b8d7e40.html", "dir_d392868432b8a8fd930a19af9b8d7e40" ],
     [ "aucon.c", "aucon_8c.html", "aucon_8c" ],
     [ "audrv.c", "audrv_8c.html", "audrv_8c" ],
+    [ "bootdiag.c", "bootdiag_8c.html", "bootdiag_8c" ],
     [ "circbuf.c", "circbuf_8c.html", "circbuf_8c" ],
     [ "clean.c", "clean_8c.html", "clean_8c" ],
     [ "ctype.c", "KernelAA64_2ctype_8c.html", "KernelAA64_2ctype_8c" ],

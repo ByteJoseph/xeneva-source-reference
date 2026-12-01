@@ -6,6 +6,7 @@ var struct__NamdaphaButton__ =
     [ "drawNamdaphaButton", "struct__NamdaphaButton__.html#a2a575bb01c2574e075b95b18bebf092e", null ],
     [ "focused", "struct__NamdaphaButton__.html#a078b19f24f746162cae32a6288349053", null ],
     [ "h", "struct__NamdaphaButton__.html#acc3c60dd8ef7817abc97c518e0e45623", null ],
+    [ "hidden", "struct__NamdaphaButton__.html#ab8b29466096ade14482af3fea4878dc5", null ],
     [ "hover", "struct__NamdaphaButton__.html#ac3f45b4afb09372422305f52d6ef38e8", null ],
     [ "hover_painted", "struct__NamdaphaButton__.html#a595b487c397feb8889b965bb305468c0", null ],
     [ "kill_focus", "struct__NamdaphaButton__.html#a0d2a7bbf094d92ea11b262d791190c72", null ],

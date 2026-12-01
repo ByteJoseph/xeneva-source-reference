@@ -299,8 +299,8 @@ Macros</h2></td></tr>
 <tr class="memitem:a412ccb84010f7770330744930022a525" id="r_a412ccb84010f7770330744930022a525"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a412ccb84010f7770330744930022a525">PCI_SUBCLASS_DPIO</a>&#160;&#160;&#160;0x00</td></tr>
 <tr class="memitem:aed15b59e4cf555365117eaffe6218a83" id="r_aed15b59e4cf555365117eaffe6218a83"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aed15b59e4cf555365117eaffe6218a83">PCI_SUBCLASS_DPIO_OTHER</a>&#160;&#160;&#160;0x80</td></tr>
 <tr class="memitem:a4650efa7d54067919509bcae8b503e2f" id="r_a4650efa7d54067919509bcae8b503e2f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4650efa7d54067919509bcae8b503e2f">IS_CLASS1</a>(_p,  c)</td></tr>
-<tr class="memitem:a4ecf8c666efc5c39da8fb81f0100ba2c" id="r_a4ecf8c666efc5c39da8fb81f0100ba2c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4ecf8c666efc5c39da8fb81f0100ba2c">IS_CLASS2</a>(_p,  c,  s)</td></tr>
-<tr class="memitem:a8b908b8881d035c99a082f0efd5e7e31" id="r_a8b908b8881d035c99a082f0efd5e7e31"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8b908b8881d035c99a082f0efd5e7e31">IS_CLASS3</a>(_p,  c,  s,  p)</td></tr>
+<tr class="memitem:a4ecf8c666efc5c39da8fb81f0100ba2c" id="r_a4ecf8c666efc5c39da8fb81f0100ba2c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4ecf8c666efc5c39da8fb81f0100ba2c">IS_CLASS2</a>(_p,  c,  <a class="el" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a>)</td></tr>
+<tr class="memitem:a8b908b8881d035c99a082f0efd5e7e31" id="r_a8b908b8881d035c99a082f0efd5e7e31"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8b908b8881d035c99a082f0efd5e7e31">IS_CLASS3</a>(_p,  c,  <a class="el" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a>,  p)</td></tr>
 <tr class="memitem:a497e4f8f85ab4e1002e2ae0e5786483d" id="r_a497e4f8f85ab4e1002e2ae0e5786483d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a497e4f8f85ab4e1002e2ae0e5786483d">IS_PCI_DISPLAY</a>(_p)</td></tr>
 <tr class="memitem:aa3f4f784cf6b959ff635cdf1d7d61638" id="r_aa3f4f784cf6b959ff635cdf1d7d61638"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3f4f784cf6b959ff635cdf1d7d61638">IS_PCI_VGA</a>(_p)</td></tr>
 <tr class="memitem:ad92ed53f04dbacf2bb66809b2c58401f" id="r_ad92ed53f04dbacf2bb66809b2c58401f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad92ed53f04dbacf2bb66809b2c58401f">IS_PCI_8514</a>(_p)</td></tr>
@@ -1270,12 +1270,13 @@ Macros</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>s</em></span>&#160;)</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em><a class="el" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a></em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">(<a class="code hl_define" href="#a4650efa7d54067919509bcae8b503e2f">IS_CLASS1</a> (_p, c) &amp;&amp; ((_p)-&gt;Hdr.ClassCode[1] == (s)))</div>
+<b>Value:</b><div class="fragment"><div class="line">(<a class="code hl_define" href="#a4650efa7d54067919509bcae8b503e2f">IS_CLASS1</a> (_p, c) &amp;&amp; ((_p)-&gt;Hdr.ClassCode[1] == (<a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a>)))</div>
 <div class="ttc" id="aPci22_8h_html_a4650efa7d54067919509bcae8b503e2f"><div class="ttname"><a href="#a4650efa7d54067919509bcae8b503e2f">IS_CLASS1</a></div><div class="ttdeci">#define IS_CLASS1(_p, c)</div><div class="ttdef"><b>Definition</b> Pci22.h:317</div></div>
+<div class="ttc" id="ahb-wasm-api_8h_html_acd57c8d8c362b440883cc0892afc7199"><div class="ttname"><a href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a></div><div class="ttdeci">codepoint_t char * s</div><div class="ttdef"><b>Definition</b> hb-wasm-api.h:236</div></div>
 </div><!-- fragment --><p>Macro that checks whether the Base Class code and Sub-Class code of device matched.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -1314,7 +1315,7 @@ Macros</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>s</em></span>, </td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em><a class="el" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -1323,7 +1324,7 @@ Macros</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">(<a class="code hl_define" href="#a4ecf8c666efc5c39da8fb81f0100ba2c">IS_CLASS2</a> (_p, c, s) &amp;&amp; ((_p)-&gt;Hdr.ClassCode[0] == (p)))</div>
+<b>Value:</b><div class="fragment"><div class="line">(<a class="code hl_define" href="#a4ecf8c666efc5c39da8fb81f0100ba2c">IS_CLASS2</a> (_p, c, <a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a>) &amp;&amp; ((_p)-&gt;Hdr.ClassCode[0] == (p)))</div>
 <div class="ttc" id="aPci22_8h_html_a4ecf8c666efc5c39da8fb81f0100ba2c"><div class="ttname"><a href="#a4ecf8c666efc5c39da8fb81f0100ba2c">IS_CLASS2</a></div><div class="ttdeci">#define IS_CLASS2(_p, c, s)</div><div class="ttdef"><b>Definition</b> Pci22.h:329</div></div>
 </div><!-- fragment --><p>Macro that checks whether the Base Class code, Sub-Class code and Interface code of device matched.</p>
 <dl class="params"><dt>Parameters</dt><dd>

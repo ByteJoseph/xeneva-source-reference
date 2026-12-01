@@ -124,6 +124,8 @@ Macros</h2></td></tr>
 <tr class="memitem:a10a6f24e27847a0f11935d29ac4cbc7c" id="r_a10a6f24e27847a0f11935d29ac4cbc7c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a10a6f24e27847a0f11935d29ac4cbc7c">PTE_USER_NOT_EXECUTABLE</a>&#160;&#160;&#160;(1<a class="el" href="vdso_2const_8h.html#ae7289206560e57188eb393096c91e575">ULL</a> &lt;&lt; 54)</td></tr>
 <tr class="memitem:a96ea02e2aabb13479f807a1851d978f8" id="r_a96ea02e2aabb13479f807a1851d978f8"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a96ea02e2aabb13479f807a1851d978f8">PTE_KERNEL_NOT_EXECUTABLE</a>&#160;&#160;&#160;(1<a class="el" href="vdso_2const_8h.html#ae7289206560e57188eb393096c91e575">ULL</a> &lt;&lt; 53)</td></tr>
 <tr class="memitem:a19b3105dc6878be0652b9fefdca823ce" id="r_a19b3105dc6878be0652b9fefdca823ce"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a19b3105dc6878be0652b9fefdca823ce">PTE_NORMAL_MEM</a>&#160;&#160;&#160;<a class="el" href="#a9efb63079a9c6d8e3c7b7c074f06ccc7">PTE_ATTR_IDX_1</a></td></tr>
+<tr class="memitem:a7d53a049e7ff737ae1d04c27c04da749" id="r_a7d53a049e7ff737ae1d04c27c04da749"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7d53a049e7ff737ae1d04c27c04da749">PTE_NG</a>&#160;&#160;&#160;(1<a class="el" href="vdso_2const_8h.html#ae7289206560e57188eb393096c91e575">ULL</a> &lt;&lt; 11)</td></tr>
+<tr class="memitem:a3c9829b52bffdadaf6fb3ebb7366c112" id="r_a3c9829b52bffdadaf6fb3ebb7366c112"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3c9829b52bffdadaf6fb3ebb7366c112">PTE_CONT</a>&#160;&#160;&#160;(1<a class="el" href="vdso_2const_8h.html#ae7289206560e57188eb393096c91e575">ULL</a> &lt;&lt; 52)</td></tr>
 <tr class="memitem:aa53e213aed0f4cd68c377279542b1b14" id="r_aa53e213aed0f4cd68c377279542b1b14"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa53e213aed0f4cd68c377279542b1b14">PTE_DEVICE_MEM</a>&#160;&#160;&#160;<a class="el" href="#ab2286eb72eeae5deeac73dfed92947b7">PTE_ATTR_IDX_0</a></td></tr>
 <tr class="memitem:aee5ccea259c0918aabac42ac9e461b80" id="r_aee5ccea259c0918aabac42ac9e461b80"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aee5ccea259c0918aabac42ac9e461b80">PTE_NORMAL_NON_CACHEABLE</a>&#160;&#160;&#160;(2<a class="el" href="vdso_2const_8h.html#ae7289206560e57188eb393096c91e575">ULL</a> &lt;&lt; 2)</td></tr>
 <tr class="memitem:ae0e8c435fc96b6443853393b2bf86e0a" id="r_ae0e8c435fc96b6443853393b2bf86e0a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0e8c435fc96b6443853393b2bf86e0a">PHYSICAL_MEM_BASE</a>&#160;&#160;&#160;0xFFFF800000000000</td></tr>
@@ -144,6 +146,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a376137ed2daef150fde7ca6946007709" id="r_a376137ed2daef150fde7ca6946007709"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a376137ed2daef150fde7ca6946007709">AuVmmngrInitialize</a> ()</td></tr>
 <tr class="memdesc:a376137ed2daef150fde7ca6946007709"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuVmmngrInitialize &ndash; initialize the virtual memory manager.  <br /></td></tr>
 <tr class="memitem:a0f3c561ec38bb8d9cabb6155e8a7d3e6" id="r_a0f3c561ec38bb8d9cabb6155e8a7d3e6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> AuVPage *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f3c561ec38bb8d9cabb6155e8a7d3e6">AuVmmngrGetPage</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> virt_addr, <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> <a class="el" href="Drivers_2virtio_8h.html#a04a0bd666e371f3fab92b8d0ef5dbdb0">flags</a>, <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> <a class="el" href="treebuilder_8c.html#a2aa8bc6e431cc1e0cc602ac69a419095">mode</a>)</td></tr>
+<tr class="memdesc:a0f3c561ec38bb8d9cabb6155e8a7d3e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuVmmngrGetPage &ndash; the page table entry of a virtual address.  <br /></td></tr>
 <tr class="memitem:a33760598636476e69330d16982acaa4e" id="r_a33760598636476e69330d16982acaa4e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a33760598636476e69330d16982acaa4e">AuMapPage</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> phys_addr, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> virt_addr, <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> attrib)</td></tr>
 <tr class="memdesc:a33760598636476e69330d16982acaa4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuMapPage &ndash; Maps a virtual page to physical frame.  <br /></td></tr>
 <tr class="memitem:a3cda247205805f2306bd3b7896bfc229" id="r_a3cda247205805f2306bd3b7896bfc229"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3cda247205805f2306bd3b7896bfc229">AuMapPageEx</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> *pml4i, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> phys_addr, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> virt_addr, <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> attrib)</td></tr>
@@ -152,7 +155,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:a8274f1f82fe47bfaff91432966b368bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuMapMMIO &ndash; Maps Memory Mapped I/O addresses.  <br /></td></tr>
 <tr class="memitem:a9201f0640eb0ab1c17f96c28f1595a94" id="r_a9201f0640eb0ab1c17f96c28f1595a94"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9201f0640eb0ab1c17f96c28f1595a94">AuGetFreePage</a> (<a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> user, void *ptr)</td></tr>
 <tr class="memdesc:a9201f0640eb0ab1c17f96c28f1595a94"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuGetFreePage &ndash; Checks for free page.  <br /></td></tr>
-<tr class="memitem:a150a5d70992648269dfaeb91ade45a80" id="r_a150a5d70992648269dfaeb91ade45a80"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a150a5d70992648269dfaeb91ade45a80">AuFreePages</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> virt_addr, <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> free_physical, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> s)</td></tr>
+<tr class="memitem:a150a5d70992648269dfaeb91ade45a80" id="r_a150a5d70992648269dfaeb91ade45a80"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a150a5d70992648269dfaeb91ade45a80">AuFreePages</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> virt_addr, <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> free_physical, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a>)</td></tr>
 <tr class="memdesc:a150a5d70992648269dfaeb91ade45a80"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuFreePages &ndash; frees up contiguous pages.  <br /></td></tr>
 <tr class="memitem:a7563accf06a23f2598920f85a0a551ba" id="r_a7563accf06a23f2598920f85a0a551ba"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7563accf06a23f2598920f85a0a551ba">AuUpdatePageFlags</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> virt_addr, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> <a class="el" href="Drivers_2virtio_8h.html#a04a0bd666e371f3fab92b8d0ef5dbdb0">flags</a>)</td></tr>
 <tr class="memdesc:a7563accf06a23f2598920f85a0a551ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuFreePages &ndash; frees up contiguous pages.  <br /></td></tr>
@@ -164,6 +167,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:ae4166634d1f9286138a76fc2b0c93278"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuCreateVirtualAddressSpace &ndash; create a new virtual address space.  <br /></td></tr>
 <tr class="memitem:a5db963ded3fa8d6ccef498aba21567e3" id="r_a5db963ded3fa8d6ccef498aba21567e3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2aurora_8h.html#a3607dee4064d4867f4eb5504d6eca568">AU_EXTERN</a> <a class="el" href="BaseHdr_2aurora_8h.html#acfdff3168eaddc756d25f28912d94e28">AU_EXPORT</a> <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5db963ded3fa8d6ccef498aba21567e3">AuGetRootPageTable</a> ()</td></tr>
 <tr class="memitem:a3d90d2a075e51c9ac94125be430514bd" id="r_a3d90d2a075e51c9ac94125be430514bd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d90d2a075e51c9ac94125be430514bd">AuVmmngrBootFree</a> ()</td></tr>
+<tr class="memdesc:a3d90d2a075e51c9ac94125be430514bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuVmmngrBootFree &ndash; drop the loader's identity map (the lower half of the boot root).  <br /></td></tr>
 <tr class="memitem:aef0ac93079066090068cdc18d04acf30" id="r_aef0ac93079066090068cdc18d04acf30"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef0ac93079066090068cdc18d04acf30">AuVmmngrCloneAddressSpace</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> *destcr3, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> *srccr3)</td></tr>
 <tr class="memdesc:aef0ac93079066090068cdc18d04acf30"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuVmmngrCloneAddressSpace &ndash; clones a given address space.  <br /></td></tr>
 <tr class="memitem:a7a569aba7b3b2cef6f85d5921d68f302" id="r_a7a569aba7b3b2cef6f85d5921d68f302"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7a569aba7b3b2cef6f85d5921d68f302">AuVmmngrUserWalk</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> <a class="el" href="drm__print_8h.html#a9066b1d6817bdc657eeb9226ee55889e">va</a>, <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> <a class="el" href="acwin_8h.html#ac40a1eaac5f8dbc1eef9b944d494770c">write</a>, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> *span)</td></tr>
@@ -222,7 +226,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    (((<a class="code hl_define" href="#a7d467c1d283fdfa1f2081ba1e0d01b6e">PAGE_SIZE</a> - 1) &amp; value) ? ((value + <a class="code hl_define" href="#a7d467c1d283fdfa1f2081ba1e0d01b6e">PAGE_SIZE</a>) &amp; ~(<a class="code hl_define" href="#a7d467c1d283fdfa1f2081ba1e0d01b6e">PAGE_SIZE</a> - 1)) : value)</div>
-<div class="ttc" id="aBaseHdr_2Mm_2vmmngr_8h_html_a7d467c1d283fdfa1f2081ba1e0d01b6e"><div class="ttname"><a href="#a7d467c1d283fdfa1f2081ba1e0d01b6e">PAGE_SIZE</a></div><div class="ttdeci">#define PAGE_SIZE</div><div class="ttdef"><b>Definition</b> vmmngr.h:92</div></div>
+<div class="ttc" id="aBaseHdr_2Mm_2vmmngr_8h_html_a7d467c1d283fdfa1f2081ba1e0d01b6e"><div class="ttname"><a href="#a7d467c1d283fdfa1f2081ba1e0d01b6e">PAGE_SIZE</a></div><div class="ttdeci">#define PAGE_SIZE</div><div class="ttdef"><b>Definition</b> vmmngr.h:125</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -366,6 +370,20 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a3c9829b52bffdadaf6fb3ebb7366c112" name="a3c9829b52bffdadaf6fb3ebb7366c112"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c9829b52bffdadaf6fb3ebb7366c112">&#9670;&#160;</a></span>PTE_CONT</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define PTE_CONT&#160;&#160;&#160;(1<a class="el" href="vdso_2const_8h.html#ae7289206560e57188eb393096c91e575">ULL</a> &lt;&lt; 52)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="aa53e213aed0f4cd68c377279542b1b14" name="aa53e213aed0f4cd68c377279542b1b14"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa53e213aed0f4cd68c377279542b1b14">&#9670;&#160;</a></span>PTE_DEVICE_MEM</h2>
 
@@ -402,6 +420,20 @@ Functions</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">#define PTE_KERNEL_NOT_EXECUTABLE&#160;&#160;&#160;(1<a class="el" href="vdso_2const_8h.html#ae7289206560e57188eb393096c91e575">ULL</a> &lt;&lt; 53)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7d53a049e7ff737ae1d04c27c04da749" name="a7d53a049e7ff737ae1d04c27c04da749"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d53a049e7ff737ae1d04c27c04da749">&#9670;&#160;</a></span>PTE_NG</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define PTE_NG&#160;&#160;&#160;(1<a class="el" href="vdso_2const_8h.html#ae7289206560e57188eb393096c91e575">ULL</a> &lt;&lt; 11)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -597,7 +629,9 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>AuCreateVirtualAddressSpace &ndash; create a new virtual address space. </p>
-<dl class="section return"><dt>Returns</dt><dd>pointer to newly created address space </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>pointer to newly created address space</dd></dl>
+<p>AuCreateVirtualAddressSpace &ndash; create a new virtual address space.</p>
+<dl class="section return"><dt>Returns</dt><dd>its root (direct mapped) </dd></dl>
 
 </div>
 </div>
@@ -664,7 +698,15 @@ Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>pointer to free virtual page </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>pointer to free virtual page</dd></dl>
+<p>AuGetFreePage &ndash; Checks for free page.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">user</td><td>&ndash; look in the user half (USER_BASE_ADDRESS), else the kernel half (KERNEL_BASE_ADDRESS) </td></tr>
+    <tr><td class="paramname">ptr</td><td>&ndash; start here instead </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -690,7 +732,8 @@ Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>the physical address of respected virtual address </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>the physical address of respected virtual address</dd></dl>
+<p>AuGetPhysicalAddress &ndash; returns the physical address from a virtual address. </p>
 
 </div>
 </div>
@@ -768,7 +811,9 @@ Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>Pointer to newly mapped virtual mmio address </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>Pointer to newly mapped virtual mmio address</dd></dl>
+<p>AuMapMMIO &ndash; Maps Memory Mapped I/O addresses.</p>
+<dl class="section return"><dt>Returns</dt><dd>the virtual address of the first page </dd></dl>
 
 </div>
 </div>
@@ -805,7 +850,9 @@ Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>1 on success 0 on failure </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>1 on success 0 on failure</dd></dl>
+<p>AuMapPage &ndash; Maps a virtual page to physical frame.</p>
+<dl class="section return"><dt>Returns</dt><dd>true on success, false if no memory or the page is mapped </dd></dl>
 
 </div>
 </div>
@@ -848,7 +895,8 @@ Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>1 on success, 0 on failure </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>1 on success, 0 on failure</dd></dl>
+<p>AuMapPageEx &ndash; Maps a virtual page to physical frame in given page level. </p>
 
 </div>
 </div>
@@ -875,7 +923,14 @@ Functions</h2></td></tr>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">virt_addr</td><td>&ndash; starting virtual address </td></tr>
-    <tr><td class="paramname">flags</td><td>&ndash; flags to update </td></tr>
+    <tr><td class="paramname">flags</td><td>&ndash; flags to update</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>AuFreePages &ndash; frees up contiguous pages.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">flags</td><td>&ndash; the attribute byte encoding of AuMapPage </td></tr>
   </table>
   </dd>
 </dl>
@@ -904,6 +959,8 @@ Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>AuVmmngrBootFree &ndash; drop the loader's identity map (the lower half of the boot root). </p>
 <p>@breif AuVmmngrBootFree &ndash; free up the lower half of kernel address space </p>
 
 </div>
@@ -969,6 +1026,8 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>AuVmmngrGetPage &ndash; the page table entry of a virtual address. </p>
 <p>@breif AuVmmngrGetPage &ndash; Returns virtual page from virtual address in AuVPage format </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">virt_addr</td><td>&ndash; Virtual address </td></tr>
@@ -977,7 +1036,14 @@ Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>virtual page from virtual address in AuVPage format </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>virtual page from virtual address in AuVPage format</dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">_flags</td><td>&ndash; attributes of a page created with VIRT_GETPAGE_CREATE </td></tr>
+    <tr><td class="paramname">mode</td><td>&ndash; VIRT_GETPAGE_ONLY_RET: lookup only; VIRT_GETPAGE_CREATE: back a missing page with a zeroed frame </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -1004,6 +1070,7 @@ Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>AuVmmngrInitialize &ndash; initialize the virtual memory manager. </p>
 <p>AuVmmngrInitialize &ndash; initialize the virtual memory manager. </p>
 
 </div>
@@ -1045,7 +1112,14 @@ Functions</h2></td></tr>
   <table class="params">
     <tr><td class="paramname">va</td><td>&ndash; virtual address </td></tr>
     <tr><td class="paramname">write</td><td>&ndash; write bit </td></tr>
-    <tr><td class="paramname">span</td><td>&ndash; bytes from va to the end of mappings </td></tr>
+    <tr><td class="paramname">span</td><td>&ndash; bytes from va to the end of mappings</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>AuVMmngrUserWalk &ndash; user memory pte check function.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">span</td><td>&ndash; bytes from va to the end of the mapping that covers it </td></tr>
   </table>
   </dd>
 </dl>

@@ -161,7 +161,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a75f1946a5dcf0b9c504102d3aeb5029e" id="r_a75f1946a5dcf0b9c504102d3aeb5029e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Base_8h.html#ae30979abefc3ca8dc6f2135dc9cc40be">RETURN_STATUS</a> <a class="el" href="AArch64_2ProcessorBind_8h.html#aa3998ed6456694d79e9a45f821f379ed">EFIAPI</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75f1946a5dcf0b9c504102d3aeb5029e">S3BootScriptCompare</a> (<a class="el" href="Base_8h.html#ac2bbd6d630a06a980d9a92ddb9a49928">IN</a> <a class="el" href="actypes_8h.html#ab27e9918b538ce9d8ca692479b375b6a">UINT8</a> *Position1, <a class="el" href="Base_8h.html#ac2bbd6d630a06a980d9a92ddb9a49928">IN</a> <a class="el" href="actypes_8h.html#ab27e9918b538ce9d8ca692479b375b6a">UINT8</a> *Position2, <a class="el" href="Base_8h.html#aec78e7a9e90a406a56f859ee456e8eae">OUT</a> <a class="el" href="AArch64_2ProcessorBind_8h.html#a4a2fc3b6f740e9cca9f895579c167560">UINTN</a> *RelativePosition)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Defines library APIs used by modules to save EFI Boot Script Opcodes. These OpCode will be restored by S3 related modules. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that some of the API defined in the Library class may not be provided in the Framework version library instance, which means some of these APIs cannot be used if the underlying firmware is Framework and not PI.</p>
+<div class="textblock"><p>Defines library APIs used by modules to save EFI Boot Script Opcodes. These OpCode will be restored by S3 related modules. Note that some of the API defined in the Library class may not be provided in the Framework version library instance, which means some of these APIs cannot be used if the underlying firmware is Framework and not PI.</p>
 <p>Copyright (c) 2006 - 2018, Intel Corporation. All rights reserved.<br  />
 </p>
 <p>This program and the accompanying materials are licensed and made available under the terms and conditions of the BSD License which accompanies this distribution. The full text of the license may be found at <a href="http://opensource.org/licenses/bsd-license.php">http://opensource.org/licenses/bsd-license.php</a></p>
@@ -279,7 +279,7 @@ Functions</h2></td></tr>
 <li>Closes the specified boot script table</li>
 <li>It allocates a new memory pool to duplicate all the boot scripts in the specified table. Once this function is called, the table maintained by the library will be destroyed after it is copied into the allocated pool.</li>
 <li>Any attempts to add a script record after calling this function will cause a new table to be created by the library.</li>
-<li>The base address of the allocated pool will be returned in Address. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that after using the boot script table, the CALLER is responsible for freeing the pool that is allocated by this function.</li>
+<li>The base address of the allocated pool will be returned in Address. Note that after using the boot script table, the CALLER is responsible for freeing the pool that is allocated by this function.</li>
 </ol>
 <p>In Spec PI1.1, this EFI_BOOT_SCRIPT_SAVE_PROTOCOL.CloseTable() is retired. This API is supplied here to meet the requirements of the Framework Spec.</p>
 <p>If anyone does call CloseTable() on a real platform, then the caller is responsible for figuring out how to get the script to run on an S3 resume because the boot script maintained by the lib will be destroyed.</p>
@@ -617,7 +617,7 @@ Functions</h2></td></tr>
     <tr><td class="paramname">Address</td><td>The base address of the I/O operations. </td></tr>
     <tr><td class="paramname">Data</td><td>The comparison value used for the polling exit criteria. </td></tr>
     <tr><td class="paramname">DataMask</td><td>The mask used for the polling criteria. The bits in the bytes below Width which are zero in Data are ignored when polling the memory address. </td></tr>
-    <tr><td class="paramname">Delay</td><td>The number of 100ns units to poll. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that timer available may be of insufficient granularity, so the delay may be longer.</td></tr>
+    <tr><td class="paramname">Delay</td><td>The number of 100ns units to poll. Note that timer available may be of insufficient granularity, so the delay may be longer.</td></tr>
   </table>
   </dd>
 </dl>
@@ -931,7 +931,7 @@ Functions</h2></td></tr>
     <tr><td class="paramname">Address</td><td>The address within the PCI configuration space. </td></tr>
     <tr><td class="paramname">Data</td><td>The comparison value used for the polling exit criteria. </td></tr>
     <tr><td class="paramname">DataMask</td><td>Mask used for the polling criteria. The bits in the bytes below Width which are zero in Data are ignored when polling the memory address </td></tr>
-    <tr><td class="paramname">Delay</td><td>The number of 100ns units to poll. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that timer available may be of insufficient granularity so the delay may be longer.</td></tr>
+    <tr><td class="paramname">Delay</td><td>The number of 100ns units to poll. Note that timer available may be of insufficient granularity so the delay may be longer.</td></tr>
   </table>
   </dd>
 </dl>
@@ -1190,7 +1190,7 @@ Functions</h2></td></tr>
     <tr><td class="paramname">Address</td><td>The address within the PCI configuration space. </td></tr>
     <tr><td class="paramname">Data</td><td>The comparison value used for the polling exit criteria. </td></tr>
     <tr><td class="paramname">DataMask</td><td>Mask used for the polling criteria. The bits in the bytes below Width which are zero in Data are ignored when polling the memory address. </td></tr>
-    <tr><td class="paramname">Delay</td><td>The number of 100ns units to poll. <a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that timer available may be of insufficient granularity, so the delay may be longer.</td></tr>
+    <tr><td class="paramname">Delay</td><td>The number of 100ns units to poll. Note that timer available may be of insufficient granularity, so the delay may be longer.</td></tr>
   </table>
   </dd>
 </dl>

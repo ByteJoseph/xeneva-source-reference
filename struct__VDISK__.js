@@ -14,8 +14,10 @@ var struct__VDISK__ =
     [ "online", "struct__VDISK__.html#aa18979eb15502aa710e1282c8072e23e", null ],
     [ "part_guid", "struct__VDISK__.html#abab76060405d12dbd7470df01848b075", null ],
     [ "part_unique_guid", "struct__VDISK__.html#abee0bbf825ad43b8b06840a638cf7f3e", null ],
+    [ "PollIO", "struct__VDISK__.html#a7854f0575231ac741be6a30adef7535c", null ],
     [ "Read", "struct__VDISK__.html#a9620b8990ca86584961bf09878af5437", null ],
     [ "serialNumber", "struct__VDISK__.html#ab4eb5dc5593952b201650c8f046b02d3", null ],
     [ "startingLBA", "struct__VDISK__.html#addfcdb7ba494c4cc7dc058d77385130d", null ],
+    [ "SubmitRead", "struct__VDISK__.html#aaa44d4a90ef80b6964c70742a8c1a6e1", null ],
     [ "Write", "struct__VDISK__.html#ae2c8e38b4d2551ba9d47822ec2d9bc5f", null ]
 ];

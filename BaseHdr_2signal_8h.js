@@ -25,8 +25,8 @@ var BaseHdr_2signal_8h =
       [ "SIGTTIN", "BaseHdr_2signal_8h.html#a5c3ec84f70f0659462126f145b94f674aa11505f2d0871e25ef841cb5bf11ae75", null ],
       [ "SIGTTOU", "BaseHdr_2signal_8h.html#a5c3ec84f70f0659462126f145b94f674a01861162fed67e3e8a3937a1341b3863", null ]
     ] ],
-    [ "AuAllocSignal", "BaseHdr_2signal_8h.html#ab8919beddd8dd26f866976a13f848a5c", null ],
-    [ "AuSignalDeliver", "BaseHdr_2signal_8h.html#af66d3c1feab0c89c1332a0d11f75b185", null ],
-    [ "AuSignalDispatch", "BaseHdr_2signal_8h.html#a1863f8f709feebc9c78500fb7135e653", null ],
-    [ "AuSignalInitializeTrampoline", "BaseHdr_2signal_8h.html#abc48a2c1b61293da94e135cc17d26e00", null ]
+    [ "AuAllocSignal", "BaseHdr_2signal_8h.html#a18372537c6db3cdda033052ef5b6a781", null ],
+    [ "AuSignalDeliver", "BaseHdr_2signal_8h.html#a513f00baa040373c872f4df4d979a9d8", null ],
+    [ "AuSignalDispatch", "BaseHdr_2signal_8h.html#a86fd472fcaf7b5a9d248af0a2fd393f5", null ],
+    [ "AuSignalInitializeTrampoline", "BaseHdr_2signal_8h.html#a3c09b5a5e976c015ea67f52da5b9395c", null ]
 ];

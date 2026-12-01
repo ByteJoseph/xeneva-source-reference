@@ -1,0 +1,25 @@
+var struct__x64__regs__ =
+[
+    [ "cs", "struct__x64__regs__.html#a0b917641bf155f92dd38b3993766e224", null ],
+    [ "error", "struct__x64__regs__.html#a986b2a1816a97b65ce359a9aa9b70ef2", null ],
+    [ "r10", "struct__x64__regs__.html#ad72ee82fd8624a0379b9b6b1783e3e3b", null ],
+    [ "r11", "struct__x64__regs__.html#af2e1c3fffe0e9cd71f1bbda923c504f8", null ],
+    [ "r12", "struct__x64__regs__.html#a837b083b626ee883f0a89db6944ba149", null ],
+    [ "r13", "struct__x64__regs__.html#a1a650f21d979bea0ae40b39d432bc1f8", null ],
+    [ "r14", "struct__x64__regs__.html#a949e273fed204c960504217b51277209", null ],
+    [ "r15", "struct__x64__regs__.html#a2a798fa0a1f534f19362dfee446a31c8", null ],
+    [ "r8", "struct__x64__regs__.html#ad91224ba3dc7c17a4193499b00321d7c", null ],
+    [ "r9", "struct__x64__regs__.html#a6433cf0a734d05e3da01173c201f6e46", null ],
+    [ "rax", "struct__x64__regs__.html#abc7e859edb6188fe8d56b4fea9d26016", null ],
+    [ "rbp", "struct__x64__regs__.html#ae805e4e1f6c92db2c387285d0978e21d", null ],
+    [ "rbx", "struct__x64__regs__.html#a1d79d57e4b19a60a74d0d7a1a65fe373", null ],
+    [ "rcx", "struct__x64__regs__.html#aa29b650348edc9850fa91fe888a3ffe1", null ],
+    [ "rdi", "struct__x64__regs__.html#aacdcf93f4bfc97590db7cfd1b67833ea", null ],
+    [ "rdx", "struct__x64__regs__.html#a4ee33fe0bb950535b8d22a14b69f03be", null ],
+    [ "rflags", "struct__x64__regs__.html#a0153b8a898622b72307a6be893d0212c", null ],
+    [ "rip", "struct__x64__regs__.html#a2f6459efc7fff4812b64d167382ed826", null ],
+    [ "rsi", "struct__x64__regs__.html#aa3ccc125be7f28ebf0073ea10a92eca7", null ],
+    [ "rsp", "struct__x64__regs__.html#a4d48c0a123651c85842c4c4691e3d0c2", null ],
+    [ "ss", "struct__x64__regs__.html#a1013228de518ac5598ea0300c62bf579", null ],
+    [ "vector", "struct__x64__regs__.html#ab020a5c7231a10c2f514734124bded0b", null ]
+];

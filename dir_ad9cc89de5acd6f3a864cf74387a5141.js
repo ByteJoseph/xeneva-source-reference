@@ -13,6 +13,7 @@ var dir_ad9cc89de5acd6f3a864cf74387a5141 =
     [ "main.cpp", "Process_2XELnch_2main_8cpp.html", "Process_2XELnch_2main_8cpp" ],
     [ "text.cpp", "text_8cpp.html", "text_8cpp" ],
     [ "tiles.cpp", "tiles_8cpp.html", "tiles_8cpp" ],
+    [ "wlanview.cpp", "wlanview_8cpp.html", "wlanview_8cpp" ],
     [ "xlicon.cpp", "xlicon_8cpp.html", "xlicon_8cpp" ],
     [ "xlui.cpp", "xlui_8cpp.html", "xlui_8cpp" ]
 ];

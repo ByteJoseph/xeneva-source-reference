@@ -201,10 +201,10 @@ $(function(){initNavTree('common_8h_source.html','',''); });
 <div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span><span class="preprocessor">    (!(defined(MBEDTLS_COMPILER_IS_GCC) &amp;&amp; MBEDTLS_GCC_VERSION &lt; 70300))</span></div>
 <div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>    <span class="comment">/* Old GCC versions generate a warning here, so disable the NEON path for these compilers */</span></div>
 <div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>    <span class="keywordflow">for</span> (; (i + 16) &lt;= n; i += 16) {</div>
-<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>        uint8x16_t v1 = vld1q_u8(<a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a81e02a278aaeae99b5dbef355ee6dd2f">a</a> + i);</div>
-<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>        uint8x16_t v2 = vld1q_u8(<a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a9dc54a811b75d3d05d3deff10980ca7e">b</a> + i);</div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>        uint8x16_t v1 = <a class="code hl_function" href="xe__neon_8h.html#a395aac2df0ca2e7c265bbcac516d4a05">vld1q_u8</a>(<a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a81e02a278aaeae99b5dbef355ee6dd2f">a</a> + i);</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>        uint8x16_t v2 = <a class="code hl_function" href="xe__neon_8h.html#a395aac2df0ca2e7c265bbcac516d4a05">vld1q_u8</a>(<a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a9dc54a811b75d3d05d3deff10980ca7e">b</a> + i);</div>
 <div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>        uint8x16_t x = veorq_u8(v1, v2);</div>
-<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>        vst1q_u8(r + i, x);</div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>        <a class="code hl_function" href="xe__neon_8h.html#a0235f702f5d35418f6972511c319b67a">vst1q_u8</a>(r + i, x);</div>
 <div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>    }</div>
 <div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span><span class="preprocessor">#if defined(__IAR_SYSTEMS_ICC__)</span></div>
 <div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>    <span class="comment">/* This if statement helps some compilers (e.g., IAR) optimise out the byte-by-byte tail case</span></div>
@@ -450,6 +450,8 @@ $(function(){initNavTree('common_8h_source.html','',''); });
 <div class="ttc" id="ambedtls_2build__info_8h_html"><div class="ttname"><a href="mbedtls_2build__info_8h.html">build_info.h</a></div><div class="ttdoc">Build-time configuration info.</div></div>
 <div class="ttc" id="ap__mobj_8c_html_a1bd3f5fbccb1628eb13dda4cd02633a4"><div class="ttname"><a href="p__mobj_8c.html#a1bd3f5fbccb1628eb13dda4cd02633a4">test</a></div><div class="ttdeci">int test</div><div class="ttdef"><b>Definition</b> p_mobj.c:45</div></div>
 <div class="ttc" id="astructfile_html"><div class="ttname"><a href="structfile.html">file</a></div><div class="ttdef"><b>Definition</b> fs.h:142</div></div>
+<div class="ttc" id="axe__neon_8h_html_a0235f702f5d35418f6972511c319b67a"><div class="ttname"><a href="xe__neon_8h.html#a0235f702f5d35418f6972511c319b67a">vst1q_u8</a></div><div class="ttdeci">XE_NEON_INLINE void vst1q_u8(uint8_t *p, uint8x16_t v)</div><div class="ttdef"><b>Definition</b> xe_neon.h:105</div></div>
+<div class="ttc" id="axe__neon_8h_html_a395aac2df0ca2e7c265bbcac516d4a05"><div class="ttname"><a href="xe__neon_8h.html#a395aac2df0ca2e7c265bbcac516d4a05">vld1q_u8</a></div><div class="ttdeci">XE_NEON_INLINE uint8x16_t vld1q_u8(const uint8_t *p)</div><div class="ttdef"><b>Definition</b> xe_neon.h:100</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

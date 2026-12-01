@@ -32,9 +32,10 @@ var Libs_2Chitralekha_2widgets_2window_8cpp =
     [ "ChWindowHandleFocus", "Libs_2Chitralekha_2widgets_2window_8cpp.html#ab500dbd6eb74ba2e2a29b50bccda0fe8", null ],
     [ "ChWindowHandleMouse", "Libs_2Chitralekha_2widgets_2window_8cpp.html#ab055ec3e0554c29086c7fc445a025b2d", null ],
     [ "ChWindowHandleMouseLeave", "Libs_2Chitralekha_2widgets_2window_8cpp.html#aec184954a12a8fbabf4e68fd23f334bf", null ],
-    [ "ChWindowHandleReinitBuffer", "Libs_2Chitralekha_2widgets_2window_8cpp.html#a0951f8bebe882a3cdf2ae5e9f95be15c", null ],
+    [ "ChWindowHandleReinitBuffer", "Libs_2Chitralekha_2widgets_2window_8cpp.html#abdbcf50d782b3c932308fa1b3152aaab", null ],
     [ "ChWindowHandleTouch", "Libs_2Chitralekha_2widgets_2window_8cpp.html#a3be1c00c39802906543dc3ff244fb52c", null ],
     [ "ChWindowHide", "Libs_2Chitralekha_2widgets_2window_8cpp.html#a40898f44916b13b5322ffe0d6baf1792", null ],
+    [ "ChWindowIsMaximized", "Libs_2Chitralekha_2widgets_2window_8cpp.html#a4907738af69bb59f589104c7e669959c", null ],
     [ "ChWindowMove", "Libs_2Chitralekha_2widgets_2window_8cpp.html#a37849c8b764d7bab43d91ce3dbec8da4", null ],
     [ "ChWindowPaint", "Libs_2Chitralekha_2widgets_2window_8cpp.html#ac88f0fb2d3da31eb9a776ce04428c9bf", null ],
     [ "ChWindowPaintCloseButton", "Libs_2Chitralekha_2widgets_2window_8cpp.html#ad64da99a98f3e38eb4f5f9aa86934a88", null ],
@@ -42,8 +43,10 @@ var Libs_2Chitralekha_2widgets_2window_8cpp =
     [ "ChWindowPaintMinimButton", "Libs_2Chitralekha_2widgets_2window_8cpp.html#a2695670b4731f169a26bed7406cf1973", null ],
     [ "ChWindowPaintTitlebar", "Libs_2Chitralekha_2widgets_2window_8cpp.html#a0e75e0fae3746888a77c4235326dffe6", null ],
     [ "ChWindowRegisterJump", "Libs_2Chitralekha_2widgets_2window_8cpp.html#ae8627deadc71f27eba6778f7027e61da", null ],
+    [ "ChWindowRelayoutControls", "Libs_2Chitralekha_2widgets_2window_8cpp.html#a1e005710b06608efb8a6b0acff950349", null ],
     [ "ChWindowSetFlags", "Libs_2Chitralekha_2widgets_2window_8cpp.html#a0bebf03c6548bbd1f21e856aaba0d873", null ],
     [ "ChWindowSetFocused", "Libs_2Chitralekha_2widgets_2window_8cpp.html#a973ac12e7df85af340bb8a4a41b4f98e", null ],
     [ "ChWindowSetGlassMorphism", "Libs_2Chitralekha_2widgets_2window_8cpp.html#a0a11a581955f81240d3e1f39a84f3fe7", null ],
+    [ "ChWindowToggleMaximize", "Libs_2Chitralekha_2widgets_2window_8cpp.html#ad07b19940ad8ccf4257282b5e770e6e1", null ],
     [ "ChWindowUpdate", "Libs_2Chitralekha_2widgets_2window_8cpp.html#a4526c18d5ae5ef736e48ad8135c00a5f", null ]
 ];

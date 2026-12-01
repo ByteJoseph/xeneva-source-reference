@@ -2,6 +2,7 @@ var fenv_8h =
 [
     [ "fenv_t", "structfenv__t.html", "structfenv__t" ],
     [ "FE_ALL_EXCEPT", "fenv_8h.html#a09e405b3782b934813075e48366dda9a", null ],
+    [ "FE_DFL_ENV", "fenv_8h.html#a5777a3689f7f4c555df1c643d28b5bc0", null ],
     [ "FE_DIVBYZERO", "fenv_8h.html#ab1317930189d1a14841893fb4bd9b5a0", null ],
     [ "FE_DOWNWARD", "fenv_8h.html#a5e011a345a41ad4622da05932e83536f", null ],
     [ "FE_INEXACT", "fenv_8h.html#a6e24165ff28571734b3e14530219faab", null ],
@@ -11,5 +12,16 @@ var fenv_8h =
     [ "FE_TOWARDZERO", "fenv_8h.html#ac171099e006285a9e8be5683be71591c", null ],
     [ "FE_UNDERFLOW", "fenv_8h.html#a57b80dfe7d5ce60c3c76e517fce89ffe", null ],
     [ "FE_UPWARD", "fenv_8h.html#a5aa71a164a4b4d7780570d97058890f1", null ],
-    [ "fexcept_t", "fenv_8h.html#a3b6a9f0e548217f3cece774351aca88f", null ]
+    [ "fexcept_t", "fenv_8h.html#a937835f4ba56289eacd78959ee738645", null ],
+    [ "feclearexcept", "fenv_8h.html#acb9fba805fc09a8e1fe67fba804ba930", null ],
+    [ "fegetenv", "fenv_8h.html#af59cd6c3c41f1922e70ab1a145f1158c", null ],
+    [ "fegetexceptflag", "fenv_8h.html#a1a9edc0aae2543fcd9bf40af9d685fed", null ],
+    [ "fegetround", "fenv_8h.html#acd5636a70e85c6607b97a8cfc92c46ad", null ],
+    [ "feholdexcept", "fenv_8h.html#a7d42d1a2fb536f37ef29808035b63de1", null ],
+    [ "feraiseexcept", "fenv_8h.html#a9871c33571a8b5f4e7ade4dca1a6594c", null ],
+    [ "fesetenv", "fenv_8h.html#ae80199a1d950227260d0ee344132e126", null ],
+    [ "fesetexceptflag", "fenv_8h.html#aa87c83b61d14a9a6028ee9907fccd186", null ],
+    [ "fesetround", "fenv_8h.html#a505559f3775704d21c186866c80a1d8b", null ],
+    [ "fetestexcept", "fenv_8h.html#a4b2a3161c4e013c94c74ab8babc6653e", null ],
+    [ "feupdateenv", "fenv_8h.html#a31e7d2ace0860c62094e5b3545e2a8bb", null ]
 ];

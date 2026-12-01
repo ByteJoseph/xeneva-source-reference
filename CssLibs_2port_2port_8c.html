@@ -121,7 +121,7 @@ Include dependency graph for port.c:</div>
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a638c5ba0194c2d30652bda85a8c6ab19" id="r_a638c5ba0194c2d30652bda85a8c6ab19"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a638c5ba0194c2d30652bda85a8c6ab19">ns_abort_trap</a> (void)</td></tr>
-<tr class="memitem:a9c6e69dc50a05660c53b24964c0baf6c" id="r_a9c6e69dc50a05660c53b24964c0baf6c"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c6e69dc50a05660c53b24964c0baf6c">bsearch</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *key, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *<a class="el" href="i915__drm_8h.html#affb2b44d51b78eb04cb5f01829db0281">base</a>, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> nmemb, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="drm__bridge_8h.html#a854352f53b148adc24983a58a1866d66">size</a>, int(*compar)(<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *))</td></tr>
+<tr class="memitem:a9c6e69dc50a05660c53b24964c0baf6c" id="r_a9c6e69dc50a05660c53b24964c0baf6c"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c6e69dc50a05660c53b24964c0baf6c">bsearch</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *key, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *<a class="el" href="i915__drm_8h.html#affb2b44d51b78eb04cb5f01829db0281">base</a>, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> nmemb, <a class="el" href="BaseHdr_2stdint_8h.html#a186ea1339bffb378854987065835afe3">size_t</a> <a class="el" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a>, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*compar)(<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *))</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="a9c6e69dc50a05660c53b24964c0baf6c" name="a9c6e69dc50a05660c53b24964c0baf6c"></a>
@@ -153,7 +153,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int(*</td>          <td class="paramname"><span class="paramname"><em>compar&#160;</em></span>)(<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *)&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>(*</td>          <td class="paramname"><span class="paramname"><em>compar&#160;</em></span>)(<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> void *)&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -176,7 +176,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>CssLibs port shims for XenevaOS.</p>
 <p>bsearch: used once by libparserutils (<a class="el" href="aliases_8c.html">charset/aliases.c</a>). XEClib does not provide it, so a small self-contained binary search lives here.</p>
-<p>abort trap: XEClib's <a class="el" href="stdlib_8h.html#ab1049288eb50f5379bfc7bdda857444f">abort()</a> exits silently, which makes libcss asserts undebuggable (a dead window looks "stuck"). Route port aborts through here so the serial log names the call site; resolve with llvm-objdump on the linked binary. </p>
+<p>abort trap: XEClib's <a class="el" href="Libs_2XEClib_2includes_2stdlib_8h.html#ab1049288eb50f5379bfc7bdda857444f">abort()</a> exits silently, which makes libcss asserts undebuggable (a dead window looks "stuck"). Route port aborts through here so the serial log names the call site; resolve with llvm-objdump on the linked binary. </p>
 
 </div>
 </div>

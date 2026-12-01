@@ -217,8 +217,14 @@ var searchData=
   ['numsprites_214',['NUMSPRITES',['../info_8h.html#a059c98f3565f26d03c8b4932d25458e4af370fa8b8a9e350a142c40bbd4d8f775',1,'info.h']]],
   ['numstates_215',['NUMSTATES',['../info_8h.html#a29353e95e7dd5ba27a3d1c65edc71a85af6d9a3ec5431d98df093f8c4c654f3fe',1,'info.h']]],
   ['numweapons_216',['NUMWEAPONS',['../doomdef_8h.html#a0c185b291c0d4c8937a04795c72e3918ac1b2514731853e887f684879c4de64b4',1,'doomdef.h']]],
-  ['nvmcmdflush_217',['NVMCmdFlush',['../namespace_8cpp.html#a2aa198ea92ae5f69c39d943dfdb1aadea1250580721d7051e17b311f971f32ee2',1,'namespace.cpp']]],
-  ['nvmcmdread_218',['NVMCmdRead',['../namespace_8cpp.html#a2aa198ea92ae5f69c39d943dfdb1aadea0ae6fd37c79aa056629b0f136d9f9d52',1,'namespace.cpp']]],
-  ['nvmcmdwrite_219',['NVMCmdWrite',['../namespace_8cpp.html#a2aa198ea92ae5f69c39d943dfdb1aadea27f880d4688a7845dcf2946e36ca2b69',1,'namespace.cpp']]],
-  ['nw_5fresize_220',['NW_RESIZE',['../propstrings_8h.html#a0f8bb753b17a1d46d5cc1aa61c823d75aa6edcb5b8a6a53bea383223deac0bf2b',1,'propstrings.h']]]
+  ['nvme_5fadmin_5fcreate_5fcq_217',['NVME_ADMIN_CREATE_CQ',['../nvme_8h.html#ab731cad88261b5809b2cbc2fd781425aa879c48b13e27be75d068421671008300',1,'nvme.h']]],
+  ['nvme_5fadmin_5fcreate_5fsq_218',['NVME_ADMIN_CREATE_SQ',['../nvme_8h.html#ab731cad88261b5809b2cbc2fd781425aac62b0f8484fbd3a13cb8841657232c27',1,'nvme.h']]],
+  ['nvme_5fadmin_5fdelete_5fcq_219',['NVME_ADMIN_DELETE_CQ',['../nvme_8h.html#ab731cad88261b5809b2cbc2fd781425aa1c6f5dc4080715177858490f6fc660cd',1,'nvme.h']]],
+  ['nvme_5fadmin_5fdelete_5fsq_220',['NVME_ADMIN_DELETE_SQ',['../nvme_8h.html#ab731cad88261b5809b2cbc2fd781425aad30c5b14785c54772f674bb3ecdf8905',1,'nvme.h']]],
+  ['nvme_5fadmin_5fidentify_221',['NVME_ADMIN_IDENTIFY',['../nvme_8h.html#ab731cad88261b5809b2cbc2fd781425aa2b15485041b866cbbf5e1360e4d15d89',1,'nvme.h']]],
+  ['nvme_5fadmin_5fset_5ffeatures_222',['NVME_ADMIN_SET_FEATURES',['../nvme_8h.html#ab731cad88261b5809b2cbc2fd781425aad7810ac7e2cb7d8d8421971d810ad697',1,'nvme.h']]],
+  ['nvme_5fcmd_5fflush_223',['NVME_CMD_FLUSH',['../nvme_8h.html#ae1b95b45b09f44c45ef79df9538d3595a95c9b9c84ed8581bc4a06c07611e594c',1,'nvme.h']]],
+  ['nvme_5fcmd_5fread_224',['NVME_CMD_READ',['../nvme_8h.html#ae1b95b45b09f44c45ef79df9538d3595a13421e16e166f06ef616c86258232336',1,'nvme.h']]],
+  ['nvme_5fcmd_5fwrite_225',['NVME_CMD_WRITE',['../nvme_8h.html#ae1b95b45b09f44c45ef79df9538d3595af12c69a9bdf0ad418e4a144ef5424336',1,'nvme.h']]],
+  ['nw_5fresize_226',['NW_RESIZE',['../propstrings_8h.html#a0f8bb753b17a1d46d5cc1aa61c823d75aa6edcb5b8a6a53bea383223deac0bf2b',1,'propstrings.h']]]
 ];

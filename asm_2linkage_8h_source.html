@@ -150,11 +150,15 @@ $(function(){initNavTree('asm_2linkage_8h_source.html','',''); });
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="preprocessor">    bti c ;</span></div>
 </div>
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="asm_2linkage_8h.html#af616ccdf3fe00099a9ee721efdf8d4d5">   46</a></span><span class="preprocessor">#define _THIS_IP_ ({ unsigned long __ip; asm volatile(&quot;adr %0, .&quot; : &quot;=r&quot; (__ip)); __ip; })</span></div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="asm_2linkage_8h.html#a6440973a7d024445401e46ea8df88f84">   48</a></span><span class="preprocessor">#define __bss_pgtbl __section(&quot;.bss..pgtbl&quot;) __aligned(PAGE_SIZE)</span></div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="preprocessor">#ifdef ARCH_X64</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="preprocessor">#define _THIS_IP_ ({ unsigned long long __ip; asm volatile(&quot;leaq 0(%%rip), %0&quot; : &quot;=r&quot; (__ip)); (unsigned long)__ip; })</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="preprocessor">#else</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="asm_2linkage_8h.html#af616ccdf3fe00099a9ee721efdf8d4d5">   49</a></span><span class="preprocessor">#define _THIS_IP_ ({ unsigned long __ip; asm volatile(&quot;adr %0, .&quot; : &quot;=r&quot; (__ip)); __ip; })</span></div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="asm_2linkage_8h.html#a6440973a7d024445401e46ea8df88f84">   52</a></span><span class="preprocessor">#define __bss_pgtbl __section(&quot;.bss..pgtbl&quot;) __aligned(PAGE_SIZE)</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span><span class="preprocessor">#endif</span></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

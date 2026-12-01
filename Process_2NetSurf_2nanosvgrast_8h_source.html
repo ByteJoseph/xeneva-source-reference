@@ -155,7 +155,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><span class="comment">//   stride - number of bytes per scaleline in the destination buffer</span></div>
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="Process_2NetSurf_2nanosvgrast_8h.html#a73d8a67a24e08c96ec8c2b823d8a29b2">   63</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="Libs_2Chitralekha_2nanosvgrast_8h.html#a73d8a67a24e08c96ec8c2b823d8a29b2">nsvgRasterize</a>(<a class="code hl_typedef" href="Libs_2Chitralekha_2nanosvgrast_8h.html#aff19e84b6849fa7700bb5e300f0e9048">NSVGrasterizer</a>* r,</div>
 <div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>                   <a class="code hl_struct" href="structNSVGimage.html">NSVGimage</a>* <a class="code hl_variable" href="i915__drm_8h.html#a3adfc64e23dd5089bd624248e0585a42">image</a>, <span class="keywordtype">float</span> tx, <span class="keywordtype">float</span> ty, <span class="keywordtype">float</span> scale,</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>                   <span class="keywordtype">unsigned</span> <span class="keywordtype">char</span>* dst, <span class="keywordtype">int</span> w, <span class="keywordtype">int</span> <a class="code hl_variable" href="layout_8c.html#a16611451551e3d15916bae723c3f59f7">h</a>, <span class="keywordtype">int</span> stride);</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>                   <span class="keywordtype">unsigned</span> <span class="keywordtype">char</span>* dst, <span class="keywordtype">int</span> w, <span class="keywordtype">int</span> <a class="code hl_variable" href="maibradrag_8cpp.html#a16611451551e3d15916bae723c3f59f7">h</a>, <span class="keywordtype">int</span> stride);</div>
 <div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span> </div>
 <div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="comment">// Deletes rasterizer context.</span></div>
 <div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="Process_2NetSurf_2nanosvgrast_8h.html#ae2ace40cfac53302ba8856d584872734">   68</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="Libs_2Chitralekha_2nanosvgrast_8h.html#ae2ace40cfac53302ba8856d584872734">nsvgDeleteRasterizer</a>(<a class="code hl_typedef" href="Libs_2Chitralekha_2nanosvgrast_8h.html#aff19e84b6849fa7700bb5e300f0e9048">NSVGrasterizer</a>*);</div>
@@ -170,7 +170,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="preprocessor">#ifdef NANOSVGRAST_IMPLEMENTATION</span></div>
 <div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span> </div>
 <div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span><span class="preprocessor">#include &lt;math.h&gt;</span></div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span><span class="preprocessor">#include &lt;<a class="code" href="stdlib_8h.html">stdlib.h</a>&gt;</span></div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span><span class="preprocessor">#include &lt;stdlib.h&gt;</span></div>
 <div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span><span class="preprocessor">#include &lt;string.h&gt;</span></div>
 <div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
 <div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span><span class="preprocessor">#define NSVG__SUBSAMPLES    5</span></div>
@@ -202,7 +202,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span> </div>
 <div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span><span class="keyword">typedef</span> <span class="keyword">struct </span>NSVGmemPage {</div>
 <div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> mem[NSVG__MEMPAGE_SIZE];</div>
-<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="drm__bridge_8h.html#a854352f53b148adc24983a58a1866d66">size</a>;</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a>;</div>
 <div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>    <span class="keyword">struct </span>NSVGmemPage* next;</div>
 <div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>} NSVGmemPage;</div>
 <div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span> </div>
@@ -280,13 +280,13 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>    <a class="code hl_define" href="quickjs_8c.html#a9d4b5df3530d1bc733070a4669ba6ebc">free</a>(r);</div>
 <div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>}</div>
 <div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span> </div>
-<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span><span class="keyword">static</span> NSVGmemPage* nsvg__nextPage(<a class="code hl_typedef" href="Libs_2Chitralekha_2nanosvgrast_8h.html#aff19e84b6849fa7700bb5e300f0e9048">NSVGrasterizer</a>* r, NSVGmemPage* cur)</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span><span class="keyword">static</span> NSVGmemPage* nsvg__nextPage(<a class="code hl_typedef" href="Libs_2Chitralekha_2nanosvgrast_8h.html#aff19e84b6849fa7700bb5e300f0e9048">NSVGrasterizer</a>* r, NSVGmemPage* <a class="code hl_variable" href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a>)</div>
 <div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>{</div>
 <div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>    NSVGmemPage *newp;</div>
 <div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span> </div>
 <div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>    <span class="comment">// If using existing chain, return the next page in chain</span></div>
-<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>    <span class="keywordflow">if</span> (cur != <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a> &amp;&amp; cur-&gt;next != <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
-<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>        <span class="keywordflow">return</span> cur-&gt;next;</div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a> != <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a> &amp;&amp; <a class="code hl_variable" href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a>-&gt;next != <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a>-&gt;next;</div>
 <div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>    }</div>
 <div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span> </div>
 <div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>    <span class="comment">// Alloc new page</span></div>
@@ -295,8 +295,8 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>    <a class="code hl_function" href="kernel__exports_8c.html#a7df3ac2b03b7909016fbfc0254c9e866">memset</a>(newp, 0, <span class="keyword">sizeof</span>(NSVGmemPage));</div>
 <div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span> </div>
 <div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>    <span class="comment">// Add to linked list</span></div>
-<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>    <span class="keywordflow">if</span> (cur != <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>)</div>
-<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>        cur-&gt;next = newp;</div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a> != <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>)</div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>        <a class="code hl_variable" href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a>-&gt;next = newp;</div>
 <div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>    <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>        r-&gt;pages = newp;</div>
 <div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span> </div>
@@ -313,15 +313,15 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>    r-&gt;curpage = r-&gt;pages;</div>
 <div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>}</div>
 <div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span> </div>
-<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span><span class="keyword">static</span> <span class="keywordtype">unsigned</span> <span class="keywordtype">char</span>* nsvg__alloc(<a class="code hl_typedef" href="Libs_2Chitralekha_2nanosvgrast_8h.html#aff19e84b6849fa7700bb5e300f0e9048">NSVGrasterizer</a>* r, <span class="keywordtype">int</span> <a class="code hl_variable" href="drm__bridge_8h.html#a854352f53b148adc24983a58a1866d66">size</a>)</div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span><span class="keyword">static</span> <span class="keywordtype">unsigned</span> <span class="keywordtype">char</span>* nsvg__alloc(<a class="code hl_typedef" href="Libs_2Chitralekha_2nanosvgrast_8h.html#aff19e84b6849fa7700bb5e300f0e9048">NSVGrasterizer</a>* r, <span class="keywordtype">int</span> <a class="code hl_variable" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a>)</div>
 <div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>{</div>
 <div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">char</span>* buf;</div>
-<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="drm__bridge_8h.html#a854352f53b148adc24983a58a1866d66">size</a> &gt; NSVG__MEMPAGE_SIZE) <span class="keywordflow">return</span> <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
-<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>    <span class="keywordflow">if</span> (r-&gt;curpage == <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a> || r-&gt;curpage-&gt;size+<a class="code hl_variable" href="drm__bridge_8h.html#a854352f53b148adc24983a58a1866d66">size</a> &gt; NSVG__MEMPAGE_SIZE) {</div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a> &gt; NSVG__MEMPAGE_SIZE) <span class="keywordflow">return</span> <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>    <span class="keywordflow">if</span> (r-&gt;curpage == <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a> || r-&gt;curpage-&gt;size+<a class="code hl_variable" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a> &gt; NSVG__MEMPAGE_SIZE) {</div>
 <div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>        r-&gt;curpage = nsvg__nextPage(r, r-&gt;curpage);</div>
 <div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>    }</div>
 <div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span>    buf = &amp;r-&gt;curpage-&gt;mem[r-&gt;curpage-&gt;size];</div>
-<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>    r-&gt;curpage-&gt;size += <a class="code hl_variable" href="drm__bridge_8h.html#a854352f53b148adc24983a58a1866d66">size</a>;</div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>    r-&gt;curpage-&gt;size += <a class="code hl_variable" href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a>;</div>
 <div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>    <span class="keywordflow">return</span> buf;</div>
 <div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>}</div>
 <div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span> </div>
@@ -376,7 +376,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>        <span class="keywordflow">if</span> (r-&gt;points2 == <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>    }</div>
 <div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span> </div>
-<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>    <a class="code hl_function" href="kernel__exports_8c.html#adc3b1e0cfaf8284eaf41e372a25b255f">memcpy</a>(r-&gt;points2, r-&gt;points, <span class="keyword">sizeof</span>(NSVGpoint) * r-&gt;npoints);</div>
+<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>    <a class="code hl_define" href="atomic_8c.html#a30c75e139b07107ef1c8d3f8490aee7d">memcpy</a>(r-&gt;points2, r-&gt;points, <span class="keyword">sizeof</span>(NSVGpoint) * r-&gt;npoints);</div>
 <div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>    r-&gt;npoints2 = r-&gt;npoints;</div>
 <div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span>}</div>
 <div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span> </div>
@@ -652,7 +652,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l00559" name="l00559"></a><span class="lineno">  559</span>    <span class="keywordflow">if</span> (da &lt; NSVG_PI) da += NSVG_PI*2;</div>
 <div class="line"><a id="l00560" name="l00560"></a><span class="lineno">  560</span>    <span class="keywordflow">if</span> (da &gt; NSVG_PI) da -= NSVG_PI*2;</div>
 <div class="line"><a id="l00561" name="l00561"></a><span class="lineno">  561</span> </div>
-<div class="line"><a id="l00562" name="l00562"></a><span class="lineno">  562</span>    n = (int)<a class="code hl_function" href="ceilf_8cpp.html#a8c1a8db0710bb3f25f643a0fca68fc60">ceilf</a>((nsvg__absf(da) / NSVG_PI) * (<span class="keywordtype">float</span>)ncap);</div>
+<div class="line"><a id="l00562" name="l00562"></a><span class="lineno">  562</span>    n = (<a class="code hl_variable" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>)<a class="code hl_function" href="ceilf_8cpp.html#a8c1a8db0710bb3f25f643a0fca68fc60">ceilf</a>((nsvg__absf(da) / NSVG_PI) * (<span class="keywordtype">float</span>)ncap);</div>
 <div class="line"><a id="l00563" name="l00563"></a><span class="lineno">  563</span>    <span class="keywordflow">if</span> (n &lt; 2) n = 2;</div>
 <div class="line"><a id="l00564" name="l00564"></a><span class="lineno">  564</span>    <span class="keywordflow">if</span> (n &gt; ncap) n = ncap;</div>
 <div class="line"><a id="l00565" name="l00565"></a><span class="lineno">  565</span> </div>
@@ -695,7 +695,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l00602" name="l00602"></a><span class="lineno">  602</span><span class="keyword">static</span> <span class="keywordtype">int</span> nsvg__curveDivs(<span class="keywordtype">float</span> r, <span class="keywordtype">float</span> arc, <span class="keywordtype">float</span> tol)</div>
 <div class="line"><a id="l00603" name="l00603"></a><span class="lineno">  603</span>{</div>
 <div class="line"><a id="l00604" name="l00604"></a><span class="lineno">  604</span>    <span class="keywordtype">float</span> da = <a class="code hl_function" href="acosf_8cpp.html#a983a9e1aa7568df39153ea4d8e16653b">acosf</a>(r / (r + tol)) * 2.0f;</div>
-<div class="line"><a id="l00605" name="l00605"></a><span class="lineno">  605</span>    <span class="keywordtype">int</span> divs = (int)<a class="code hl_function" href="ceilf_8cpp.html#a8c1a8db0710bb3f25f643a0fca68fc60">ceilf</a>(arc / da);</div>
+<div class="line"><a id="l00605" name="l00605"></a><span class="lineno">  605</span>    <span class="keywordtype">int</span> divs = (<a class="code hl_variable" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>)<a class="code hl_function" href="ceilf_8cpp.html#a8c1a8db0710bb3f25f643a0fca68fc60">ceilf</a>(arc / da);</div>
 <div class="line"><a id="l00606" name="l00606"></a><span class="lineno">  606</span>    <span class="keywordflow">if</span> (divs &lt; 2) divs = 2;</div>
 <div class="line"><a id="l00607" name="l00607"></a><span class="lineno">  607</span>    <span class="keywordflow">return</span> divs;</div>
 <div class="line"><a id="l00608" name="l00608"></a><span class="lineno">  608</span>}</div>
@@ -705,20 +705,20 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l00612" name="l00612"></a><span class="lineno">  612</span>    <span class="keywordtype">int</span> ncap = nsvg__curveDivs(lineWidth*0.5f, NSVG_PI, r-&gt;tessTol);    <span class="comment">// Calculate divisions per half circle.</span></div>
 <div class="line"><a id="l00613" name="l00613"></a><span class="lineno">  613</span>    NSVGpoint left = {0,0,0,0,0,0,0,0}, right = {0,0,0,0,0,0,0,0}, firstLeft = {0,0,0,0,0,0,0,0}, firstRight = {0,0,0,0,0,0,0,0};</div>
 <div class="line"><a id="l00614" name="l00614"></a><span class="lineno">  614</span>    NSVGpoint* p0, *p1;</div>
-<div class="line"><a id="l00615" name="l00615"></a><span class="lineno">  615</span>    <span class="keywordtype">int</span> j, s, e;</div>
+<div class="line"><a id="l00615" name="l00615"></a><span class="lineno">  615</span>    <span class="keywordtype">int</span> j, <a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a>, e;</div>
 <div class="line"><a id="l00616" name="l00616"></a><span class="lineno">  616</span> </div>
 <div class="line"><a id="l00617" name="l00617"></a><span class="lineno">  617</span>    <span class="comment">// Build stroke edges</span></div>
 <div class="line"><a id="l00618" name="l00618"></a><span class="lineno">  618</span>    <span class="keywordflow">if</span> (closed) {</div>
 <div class="line"><a id="l00619" name="l00619"></a><span class="lineno">  619</span>        <span class="comment">// Looping</span></div>
 <div class="line"><a id="l00620" name="l00620"></a><span class="lineno">  620</span>        p0 = &amp;points[npoints-1];</div>
 <div class="line"><a id="l00621" name="l00621"></a><span class="lineno">  621</span>        p1 = &amp;points[0];</div>
-<div class="line"><a id="l00622" name="l00622"></a><span class="lineno">  622</span>        s = 0;</div>
+<div class="line"><a id="l00622" name="l00622"></a><span class="lineno">  622</span>        <a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a> = 0;</div>
 <div class="line"><a id="l00623" name="l00623"></a><span class="lineno">  623</span>        e = npoints;</div>
 <div class="line"><a id="l00624" name="l00624"></a><span class="lineno">  624</span>    } <span class="keywordflow">else</span> {</div>
 <div class="line"><a id="l00625" name="l00625"></a><span class="lineno">  625</span>        <span class="comment">// Add cap</span></div>
 <div class="line"><a id="l00626" name="l00626"></a><span class="lineno">  626</span>        p0 = &amp;points[0];</div>
 <div class="line"><a id="l00627" name="l00627"></a><span class="lineno">  627</span>        p1 = &amp;points[1];</div>
-<div class="line"><a id="l00628" name="l00628"></a><span class="lineno">  628</span>        s = 1;</div>
+<div class="line"><a id="l00628" name="l00628"></a><span class="lineno">  628</span>        <a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a> = 1;</div>
 <div class="line"><a id="l00629" name="l00629"></a><span class="lineno">  629</span>        e = npoints-1;</div>
 <div class="line"><a id="l00630" name="l00630"></a><span class="lineno">  630</span>    }</div>
 <div class="line"><a id="l00631" name="l00631"></a><span class="lineno">  631</span> </div>
@@ -739,7 +739,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l00646" name="l00646"></a><span class="lineno">  646</span>            nsvg__roundCap(r, &amp;left, &amp;right, p0, dx, dy, lineWidth, ncap, 0);</div>
 <div class="line"><a id="l00647" name="l00647"></a><span class="lineno">  647</span>    }</div>
 <div class="line"><a id="l00648" name="l00648"></a><span class="lineno">  648</span> </div>
-<div class="line"><a id="l00649" name="l00649"></a><span class="lineno">  649</span>    <span class="keywordflow">for</span> (j = s; j &lt; e; ++j) {</div>
+<div class="line"><a id="l00649" name="l00649"></a><span class="lineno">  649</span>    <span class="keywordflow">for</span> (j = <a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a>; j &lt; e; ++j) {</div>
 <div class="line"><a id="l00650" name="l00650"></a><span class="lineno">  650</span>        <span class="keywordflow">if</span> (p1-&gt;flags &amp; NSVG_PT_CORNER) {</div>
 <div class="line"><a id="l00651" name="l00651"></a><span class="lineno">  651</span>            <span class="keywordflow">if</span> (lineJoin == <a class="code hl_enumvalue" href="Libs_2Chitralekha_2nanosvg_8h.html#af940ce6fa97441064aa862955f93772da6865450ca382145f33f003b65f84b91c">NSVG_JOIN_ROUND</a>)</div>
 <div class="line"><a id="l00652" name="l00652"></a><span class="lineno">  652</span>                nsvg__roundJoin(r, &amp;left, &amp;right, p0, p1, lineWidth, ncap);</div>
@@ -863,7 +863,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l00770" name="l00770"></a><span class="lineno">  770</span>        <span class="keywordflow">if</span> (<a class="code hl_enumeration" href="bytecode_8h.html#a45cde9abb508c62d67c3bb2b9bf566a5">shape</a>-&gt;strokeDashCount &gt; 0) {</div>
 <div class="line"><a id="l00771" name="l00771"></a><span class="lineno">  771</span>            <span class="keywordtype">int</span> idash = 0, dashState = 1;</div>
 <div class="line"><a id="l00772" name="l00772"></a><span class="lineno">  772</span>            <span class="keywordtype">float</span> totalDist = 0, dashLen, allDashLen, dashOffset;</div>
-<div class="line"><a id="l00773" name="l00773"></a><span class="lineno">  773</span>            NSVGpoint cur;</div>
+<div class="line"><a id="l00773" name="l00773"></a><span class="lineno">  773</span>            NSVGpoint <a class="code hl_variable" href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a>;</div>
 <div class="line"><a id="l00774" name="l00774"></a><span class="lineno">  774</span> </div>
 <div class="line"><a id="l00775" name="l00775"></a><span class="lineno">  775</span>            <span class="keywordflow">if</span> (closed)</div>
 <div class="line"><a id="l00776" name="l00776"></a><span class="lineno">  776</span>                nsvg__appendPathPoint(r, r-&gt;points[0]);</div>
@@ -872,8 +872,8 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l00779" name="l00779"></a><span class="lineno">  779</span>            nsvg__duplicatePoints(r);</div>
 <div class="line"><a id="l00780" name="l00780"></a><span class="lineno">  780</span> </div>
 <div class="line"><a id="l00781" name="l00781"></a><span class="lineno">  781</span>            r-&gt;npoints = 0;</div>
-<div class="line"><a id="l00782" name="l00782"></a><span class="lineno">  782</span>            cur = r-&gt;points2[0];</div>
-<div class="line"><a id="l00783" name="l00783"></a><span class="lineno">  783</span>            nsvg__appendPathPoint(r, cur);</div>
+<div class="line"><a id="l00782" name="l00782"></a><span class="lineno">  782</span>            <a class="code hl_variable" href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a> = r-&gt;points2[0];</div>
+<div class="line"><a id="l00783" name="l00783"></a><span class="lineno">  783</span>            nsvg__appendPathPoint(r, <a class="code hl_variable" href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a>);</div>
 <div class="line"><a id="l00784" name="l00784"></a><span class="lineno">  784</span> </div>
 <div class="line"><a id="l00785" name="l00785"></a><span class="lineno">  785</span>            <span class="comment">// Figure out dash offset.</span></div>
 <div class="line"><a id="l00786" name="l00786"></a><span class="lineno">  786</span>            allDashLen = 0;</div>
@@ -893,15 +893,15 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l00800" name="l00800"></a><span class="lineno">  800</span>            dashLen = (<a class="code hl_enumeration" href="bytecode_8h.html#a45cde9abb508c62d67c3bb2b9bf566a5">shape</a>-&gt;strokeDashArray[idash] - dashOffset) * scale;</div>
 <div class="line"><a id="l00801" name="l00801"></a><span class="lineno">  801</span> </div>
 <div class="line"><a id="l00802" name="l00802"></a><span class="lineno">  802</span>            <span class="keywordflow">for</span> (j = 1; j &lt; r-&gt;npoints2; ) {</div>
-<div class="line"><a id="l00803" name="l00803"></a><span class="lineno">  803</span>                <span class="keywordtype">float</span> dx = r-&gt;points2[j].x - cur.x;</div>
-<div class="line"><a id="l00804" name="l00804"></a><span class="lineno">  804</span>                <span class="keywordtype">float</span> dy = r-&gt;points2[j].y - cur.y;</div>
+<div class="line"><a id="l00803" name="l00803"></a><span class="lineno">  803</span>                <span class="keywordtype">float</span> dx = r-&gt;points2[j].x - <a class="code hl_variable" href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a>.x;</div>
+<div class="line"><a id="l00804" name="l00804"></a><span class="lineno">  804</span>                <span class="keywordtype">float</span> dy = r-&gt;points2[j].y - <a class="code hl_variable" href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a>.y;</div>
 <div class="line"><a id="l00805" name="l00805"></a><span class="lineno">  805</span>                <span class="keywordtype">float</span> dist = <a class="code hl_function" href="Libs_2XEClib_2includes_2math_8h.html#a9fe8e8b13d961cf1929a10247ef577e7">sqrtf</a>(dx*dx + dy*dy);</div>
 <div class="line"><a id="l00806" name="l00806"></a><span class="lineno">  806</span> </div>
 <div class="line"><a id="l00807" name="l00807"></a><span class="lineno">  807</span>                <span class="keywordflow">if</span> ((totalDist + dist) &gt; dashLen) {</div>
 <div class="line"><a id="l00808" name="l00808"></a><span class="lineno">  808</span>                    <span class="comment">// Calculate intermediate point</span></div>
 <div class="line"><a id="l00809" name="l00809"></a><span class="lineno">  809</span>                    <span class="keywordtype">float</span> <a class="code hl_define" href="libunicode_8c.html#a2530554172d8629149ec56816eeaa947">d</a> = (dashLen - totalDist) / dist;</div>
-<div class="line"><a id="l00810" name="l00810"></a><span class="lineno">  810</span>                    <span class="keywordtype">float</span> x = cur.x + dx * <a class="code hl_define" href="libunicode_8c.html#a2530554172d8629149ec56816eeaa947">d</a>;</div>
-<div class="line"><a id="l00811" name="l00811"></a><span class="lineno">  811</span>                    <span class="keywordtype">float</span> y = cur.y + dy * <a class="code hl_define" href="libunicode_8c.html#a2530554172d8629149ec56816eeaa947">d</a>;</div>
+<div class="line"><a id="l00810" name="l00810"></a><span class="lineno">  810</span>                    <span class="keywordtype">float</span> x = <a class="code hl_variable" href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a>.x + dx * <a class="code hl_define" href="libunicode_8c.html#a2530554172d8629149ec56816eeaa947">d</a>;</div>
+<div class="line"><a id="l00811" name="l00811"></a><span class="lineno">  811</span>                    <span class="keywordtype">float</span> y = <a class="code hl_variable" href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a>.y + dy * <a class="code hl_define" href="libunicode_8c.html#a2530554172d8629149ec56816eeaa947">d</a>;</div>
 <div class="line"><a id="l00812" name="l00812"></a><span class="lineno">  812</span>                    nsvg__addPathPoint(r, x, y, NSVG_PT_CORNER);</div>
 <div class="line"><a id="l00813" name="l00813"></a><span class="lineno">  813</span> </div>
 <div class="line"><a id="l00814" name="l00814"></a><span class="lineno">  814</span>                    <span class="comment">// Stroke</span></div>
@@ -914,16 +914,16 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l00821" name="l00821"></a><span class="lineno">  821</span>                    idash = (idash+1) % <a class="code hl_enumeration" href="bytecode_8h.html#a45cde9abb508c62d67c3bb2b9bf566a5">shape</a>-&gt;strokeDashCount;</div>
 <div class="line"><a id="l00822" name="l00822"></a><span class="lineno">  822</span>                    dashLen = <a class="code hl_enumeration" href="bytecode_8h.html#a45cde9abb508c62d67c3bb2b9bf566a5">shape</a>-&gt;strokeDashArray[idash] * scale;</div>
 <div class="line"><a id="l00823" name="l00823"></a><span class="lineno">  823</span>                    <span class="comment">// Restart</span></div>
-<div class="line"><a id="l00824" name="l00824"></a><span class="lineno">  824</span>                    cur.x = x;</div>
-<div class="line"><a id="l00825" name="l00825"></a><span class="lineno">  825</span>                    cur.y = y;</div>
-<div class="line"><a id="l00826" name="l00826"></a><span class="lineno">  826</span>                    cur.flags = NSVG_PT_CORNER;</div>
+<div class="line"><a id="l00824" name="l00824"></a><span class="lineno">  824</span>                    <a class="code hl_variable" href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a>.x = x;</div>
+<div class="line"><a id="l00825" name="l00825"></a><span class="lineno">  825</span>                    <a class="code hl_variable" href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a>.y = y;</div>
+<div class="line"><a id="l00826" name="l00826"></a><span class="lineno">  826</span>                    <a class="code hl_variable" href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a>.flags = NSVG_PT_CORNER;</div>
 <div class="line"><a id="l00827" name="l00827"></a><span class="lineno">  827</span>                    totalDist = 0.0f;</div>
 <div class="line"><a id="l00828" name="l00828"></a><span class="lineno">  828</span>                    r-&gt;npoints = 0;</div>
-<div class="line"><a id="l00829" name="l00829"></a><span class="lineno">  829</span>                    nsvg__appendPathPoint(r, cur);</div>
+<div class="line"><a id="l00829" name="l00829"></a><span class="lineno">  829</span>                    nsvg__appendPathPoint(r, <a class="code hl_variable" href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a>);</div>
 <div class="line"><a id="l00830" name="l00830"></a><span class="lineno">  830</span>                } <span class="keywordflow">else</span> {</div>
 <div class="line"><a id="l00831" name="l00831"></a><span class="lineno">  831</span>                    totalDist += dist;</div>
-<div class="line"><a id="l00832" name="l00832"></a><span class="lineno">  832</span>                    cur = r-&gt;points2[j];</div>
-<div class="line"><a id="l00833" name="l00833"></a><span class="lineno">  833</span>                    nsvg__appendPathPoint(r, cur);</div>
+<div class="line"><a id="l00832" name="l00832"></a><span class="lineno">  832</span>                    <a class="code hl_variable" href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a> = r-&gt;points2[j];</div>
+<div class="line"><a id="l00833" name="l00833"></a><span class="lineno">  833</span>                    nsvg__appendPathPoint(r, <a class="code hl_variable" href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a>);</div>
 <div class="line"><a id="l00834" name="l00834"></a><span class="lineno">  834</span>                    j++;</div>
 <div class="line"><a id="l00835" name="l00835"></a><span class="lineno">  835</span>                }</div>
 <div class="line"><a id="l00836" name="l00836"></a><span class="lineno">  836</span>            }</div>
@@ -968,10 +968,10 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l00875" name="l00875"></a><span class="lineno">  875</span><span class="comment">//  STBTT_assert(e-&gt;y0 &lt;= start_point);</span></div>
 <div class="line"><a id="l00876" name="l00876"></a><span class="lineno">  876</span>    <span class="comment">// round dx down to avoid going too far</span></div>
 <div class="line"><a id="l00877" name="l00877"></a><span class="lineno">  877</span>    <span class="keywordflow">if</span> (dxdy &lt; 0)</div>
-<div class="line"><a id="l00878" name="l00878"></a><span class="lineno">  878</span>        z-&gt;dx = (int)(-nsvg__roundf(NSVG__FIX * -dxdy));</div>
+<div class="line"><a id="l00878" name="l00878"></a><span class="lineno">  878</span>        z-&gt;dx = (<a class="code hl_variable" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>)(-nsvg__roundf(NSVG__FIX * -dxdy));</div>
 <div class="line"><a id="l00879" name="l00879"></a><span class="lineno">  879</span>    <span class="keywordflow">else</span></div>
-<div class="line"><a id="l00880" name="l00880"></a><span class="lineno">  880</span>        z-&gt;dx = (int)nsvg__roundf(NSVG__FIX * dxdy);</div>
-<div class="line"><a id="l00881" name="l00881"></a><span class="lineno">  881</span>    z-&gt;x = (int)nsvg__roundf(NSVG__FIX * (e-&gt;x0 + dxdy * (startPoint - e-&gt;y0)));</div>
+<div class="line"><a id="l00880" name="l00880"></a><span class="lineno">  880</span>        z-&gt;dx = (<a class="code hl_variable" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>)nsvg__roundf(NSVG__FIX * dxdy);</div>
+<div class="line"><a id="l00881" name="l00881"></a><span class="lineno">  881</span>    z-&gt;x = (<a class="code hl_variable" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>)nsvg__roundf(NSVG__FIX * (e-&gt;x0 + dxdy * (startPoint - e-&gt;y0)));</div>
 <div class="line"><a id="l00882" name="l00882"></a><span class="lineno">  882</span><span class="comment">//  z-&gt;x -= off_x * FIX;</span></div>
 <div class="line"><a id="l00883" name="l00883"></a><span class="lineno">  883</span>    z-&gt;ey = e-&gt;y1;</div>
 <div class="line"><a id="l00884" name="l00884"></a><span class="lineno">  884</span>    z-&gt;next = 0;</div>
@@ -1058,12 +1058,12 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l00965" name="l00965"></a><span class="lineno">  965</span> </div>
 <div class="line"><a id="l00966" name="l00966"></a><span class="lineno">  966</span><span class="keyword">static</span> <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> nsvg__RGBA(<span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> r, <span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> g, <span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> <a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a9dc54a811b75d3d05d3deff10980ca7e">b</a>, <span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> <a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a81e02a278aaeae99b5dbef355ee6dd2f">a</a>)</div>
 <div class="line"><a id="l00967" name="l00967"></a><span class="lineno">  967</span>{</div>
-<div class="line"><a id="l00968" name="l00968"></a><span class="lineno">  968</span>    <span class="keywordflow">return</span> ((<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span>)r) | ((<span class="keywordtype">unsigned</span> int)g &lt;&lt; 8) | ((<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span>)<a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a9dc54a811b75d3d05d3deff10980ca7e">b</a> &lt;&lt; 16) | ((<span class="keywordtype">unsigned</span> int)<a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a81e02a278aaeae99b5dbef355ee6dd2f">a</a> &lt;&lt; 24);</div>
+<div class="line"><a id="l00968" name="l00968"></a><span class="lineno">  968</span>    <span class="keywordflow">return</span> ((<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span>)r) | ((<span class="keywordtype">unsigned</span> <a class="code hl_variable" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>)g &lt;&lt; 8) | ((<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span>)<a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a9dc54a811b75d3d05d3deff10980ca7e">b</a> &lt;&lt; 16) | ((<span class="keywordtype">unsigned</span> <a class="code hl_variable" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>)<a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a81e02a278aaeae99b5dbef355ee6dd2f">a</a> &lt;&lt; 24);</div>
 <div class="line"><a id="l00969" name="l00969"></a><span class="lineno">  969</span>}</div>
 <div class="line"><a id="l00970" name="l00970"></a><span class="lineno">  970</span> </div>
 <div class="line"><a id="l00971" name="l00971"></a><span class="lineno">  971</span><span class="keyword">static</span> <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> nsvg__lerpRGBA(<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> c0, <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> c1, <span class="keywordtype">float</span> u)</div>
 <div class="line"><a id="l00972" name="l00972"></a><span class="lineno">  972</span>{</div>
-<div class="line"><a id="l00973" name="l00973"></a><span class="lineno">  973</span>    <span class="keywordtype">int</span> iu = (int)(nsvg__clampf(u, 0.0f, 1.0f) * 256.0f);</div>
+<div class="line"><a id="l00973" name="l00973"></a><span class="lineno">  973</span>    <span class="keywordtype">int</span> iu = (<a class="code hl_variable" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>)(nsvg__clampf(u, 0.0f, 1.0f) * 256.0f);</div>
 <div class="line"><a id="l00974" name="l00974"></a><span class="lineno">  974</span>    <span class="keywordtype">int</span> r = (((c0) &amp; 0xff)*(256-iu) + (((c1) &amp; 0xff)*iu)) &gt;&gt; 8;</div>
 <div class="line"><a id="l00975" name="l00975"></a><span class="lineno">  975</span>    <span class="keywordtype">int</span> g = (((c0&gt;&gt;8) &amp; 0xff)*(256-iu) + (((c1&gt;&gt;8) &amp; 0xff)*iu)) &gt;&gt; 8;</div>
 <div class="line"><a id="l00976" name="l00976"></a><span class="lineno">  976</span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a9dc54a811b75d3d05d3deff10980ca7e">b</a> = (((c0&gt;&gt;16) &amp; 0xff)*(256-iu) + (((c1&gt;&gt;16) &amp; 0xff)*iu)) &gt;&gt; 8;</div>
@@ -1073,7 +1073,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l00980" name="l00980"></a><span class="lineno">  980</span> </div>
 <div class="line"><a id="l00981" name="l00981"></a><span class="lineno">  981</span><span class="keyword">static</span> <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> nsvg__applyOpacity(<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> c, <span class="keywordtype">float</span> u)</div>
 <div class="line"><a id="l00982" name="l00982"></a><span class="lineno">  982</span>{</div>
-<div class="line"><a id="l00983" name="l00983"></a><span class="lineno">  983</span>    <span class="keywordtype">int</span> iu = (int)(nsvg__clampf(u, 0.0f, 1.0f) * 256.0f);</div>
+<div class="line"><a id="l00983" name="l00983"></a><span class="lineno">  983</span>    <span class="keywordtype">int</span> iu = (<a class="code hl_variable" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>)(nsvg__clampf(u, 0.0f, 1.0f) * 256.0f);</div>
 <div class="line"><a id="l00984" name="l00984"></a><span class="lineno">  984</span>    <span class="keywordtype">int</span> r = (c) &amp; 0xff;</div>
 <div class="line"><a id="l00985" name="l00985"></a><span class="lineno">  985</span>    <span class="keywordtype">int</span> g = (c&gt;&gt;8) &amp; 0xff;</div>
 <div class="line"><a id="l00986" name="l00986"></a><span class="lineno">  986</span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a9dc54a811b75d3d05d3deff10980ca7e">b</a> = (c&gt;&gt;16) &amp; 0xff;</div>
@@ -1086,7 +1086,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l00993" name="l00993"></a><span class="lineno">  993</span>    <span class="keywordflow">return</span> ((x+1) * 257) &gt;&gt; 16;</div>
 <div class="line"><a id="l00994" name="l00994"></a><span class="lineno">  994</span>}</div>
 <div class="line"><a id="l00995" name="l00995"></a><span class="lineno">  995</span> </div>
-<div class="line"><a id="l00996" name="l00996"></a><span class="lineno">  996</span><span class="keyword">static</span> <span class="keywordtype">void</span> nsvg__scanlineSolid(<span class="keywordtype">unsigned</span> <span class="keywordtype">char</span>* dst, <span class="keywordtype">int</span> count, <span class="keywordtype">unsigned</span> <span class="keywordtype">char</span>* cover, <span class="keywordtype">int</span> x, <span class="keywordtype">int</span> y,</div>
+<div class="line"><a id="l00996" name="l00996"></a><span class="lineno">  996</span><span class="keyword">static</span> <span class="keywordtype">void</span> nsvg__scanlineSolid(<span class="keywordtype">unsigned</span> <span class="keywordtype">char</span>* dst, <span class="keywordtype">int</span> <a class="code hl_variable" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>, <span class="keywordtype">unsigned</span> <span class="keywordtype">char</span>* cover, <span class="keywordtype">int</span> x, <span class="keywordtype">int</span> y,</div>
 <div class="line"><a id="l00997" name="l00997"></a><span class="lineno">  997</span>                                <span class="keywordtype">float</span> tx, <span class="keywordtype">float</span> ty, <span class="keywordtype">float</span> scale, NSVGcachedPaint* cache)</div>
 <div class="line"><a id="l00998" name="l00998"></a><span class="lineno">  998</span>{</div>
 <div class="line"><a id="l00999" name="l00999"></a><span class="lineno">  999</span> </div>
@@ -1097,7 +1097,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01004" name="l01004"></a><span class="lineno"> 1004</span>        cb = (cache-&gt;colors[0] &gt;&gt; 16) &amp; 0xff;</div>
 <div class="line"><a id="l01005" name="l01005"></a><span class="lineno"> 1005</span>        ca = (cache-&gt;colors[0] &gt;&gt; 24) &amp; 0xff;</div>
 <div class="line"><a id="l01006" name="l01006"></a><span class="lineno"> 1006</span> </div>
-<div class="line"><a id="l01007" name="l01007"></a><span class="lineno"> 1007</span>        <span class="keywordflow">for</span> (i = 0; i &lt; count; i++) {</div>
+<div class="line"><a id="l01007" name="l01007"></a><span class="lineno"> 1007</span>        <span class="keywordflow">for</span> (i = 0; i &lt; <a class="code hl_variable" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>; i++) {</div>
 <div class="line"><a id="l01008" name="l01008"></a><span class="lineno"> 1008</span>            <span class="keywordtype">int</span> r,g,<a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a9dc54a811b75d3d05d3deff10980ca7e">b</a>;</div>
 <div class="line"><a id="l01009" name="l01009"></a><span class="lineno"> 1009</span>            <span class="keywordtype">int</span> <a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a81e02a278aaeae99b5dbef355ee6dd2f">a</a> = nsvg__div255((<span class="keywordtype">int</span>)cover[0] * ca);</div>
 <div class="line"><a id="l01010" name="l01010"></a><span class="lineno"> 1010</span>            <span class="keywordtype">int</span> ia = 255 - <a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a81e02a278aaeae99b5dbef355ee6dd2f">a</a>;</div>
@@ -1132,10 +1132,10 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01039" name="l01039"></a><span class="lineno"> 1039</span>        fy = ((float)y - ty) / scale;</div>
 <div class="line"><a id="l01040" name="l01040"></a><span class="lineno"> 1040</span>        dx = 1.0f / scale;</div>
 <div class="line"><a id="l01041" name="l01041"></a><span class="lineno"> 1041</span> </div>
-<div class="line"><a id="l01042" name="l01042"></a><span class="lineno"> 1042</span>        <span class="keywordflow">for</span> (i = 0; i &lt; count; i++) {</div>
+<div class="line"><a id="l01042" name="l01042"></a><span class="lineno"> 1042</span>        <span class="keywordflow">for</span> (i = 0; i &lt; <a class="code hl_variable" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>; i++) {</div>
 <div class="line"><a id="l01043" name="l01043"></a><span class="lineno"> 1043</span>            <span class="keywordtype">int</span> r,g,<a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a9dc54a811b75d3d05d3deff10980ca7e">b</a>,<a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a81e02a278aaeae99b5dbef355ee6dd2f">a</a>,ia;</div>
 <div class="line"><a id="l01044" name="l01044"></a><span class="lineno"> 1044</span>            gy = fx*t[1] + fy*t[3] + t[5];</div>
-<div class="line"><a id="l01045" name="l01045"></a><span class="lineno"> 1045</span>            c = cache-&gt;colors[(int)nsvg__clampf(gy*255.0f, 0, 255.0f)];</div>
+<div class="line"><a id="l01045" name="l01045"></a><span class="lineno"> 1045</span>            c = cache-&gt;colors[(<a class="code hl_variable" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>)nsvg__clampf(gy*255.0f, 0, 255.0f)];</div>
 <div class="line"><a id="l01046" name="l01046"></a><span class="lineno"> 1046</span>            cr = (c) &amp; 0xff;</div>
 <div class="line"><a id="l01047" name="l01047"></a><span class="lineno"> 1047</span>            cg = (c &gt;&gt; 8) &amp; 0xff;</div>
 <div class="line"><a id="l01048" name="l01048"></a><span class="lineno"> 1048</span>            cb = (c &gt;&gt; 16) &amp; 0xff;</div>
@@ -1177,12 +1177,12 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01084" name="l01084"></a><span class="lineno"> 1084</span>        fy = ((float)y - ty) / scale;</div>
 <div class="line"><a id="l01085" name="l01085"></a><span class="lineno"> 1085</span>        dx = 1.0f / scale;</div>
 <div class="line"><a id="l01086" name="l01086"></a><span class="lineno"> 1086</span> </div>
-<div class="line"><a id="l01087" name="l01087"></a><span class="lineno"> 1087</span>        <span class="keywordflow">for</span> (i = 0; i &lt; count; i++) {</div>
+<div class="line"><a id="l01087" name="l01087"></a><span class="lineno"> 1087</span>        <span class="keywordflow">for</span> (i = 0; i &lt; <a class="code hl_variable" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>; i++) {</div>
 <div class="line"><a id="l01088" name="l01088"></a><span class="lineno"> 1088</span>            <span class="keywordtype">int</span> r,g,<a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a9dc54a811b75d3d05d3deff10980ca7e">b</a>,<a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a81e02a278aaeae99b5dbef355ee6dd2f">a</a>,ia;</div>
 <div class="line"><a id="l01089" name="l01089"></a><span class="lineno"> 1089</span>            gx = fx*t[0] + fy*t[2] + t[4];</div>
 <div class="line"><a id="l01090" name="l01090"></a><span class="lineno"> 1090</span>            gy = fx*t[1] + fy*t[3] + t[5];</div>
 <div class="line"><a id="l01091" name="l01091"></a><span class="lineno"> 1091</span>            gd = <a class="code hl_function" href="Libs_2XEClib_2includes_2math_8h.html#a9fe8e8b13d961cf1929a10247ef577e7">sqrtf</a>(gx*gx + gy*gy);</div>
-<div class="line"><a id="l01092" name="l01092"></a><span class="lineno"> 1092</span>            c = cache-&gt;colors[(int)nsvg__clampf(gd*255.0f, 0, 255.0f)];</div>
+<div class="line"><a id="l01092" name="l01092"></a><span class="lineno"> 1092</span>            c = cache-&gt;colors[(<a class="code hl_variable" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>)nsvg__clampf(gd*255.0f, 0, 255.0f)];</div>
 <div class="line"><a id="l01093" name="l01093"></a><span class="lineno"> 1093</span>            cr = (c) &amp; 0xff;</div>
 <div class="line"><a id="l01094" name="l01094"></a><span class="lineno"> 1094</span>            cg = (c &gt;&gt; 8) &amp; 0xff;</div>
 <div class="line"><a id="l01095" name="l01095"></a><span class="lineno"> 1095</span>            cb = (c &gt;&gt; 16) &amp; 0xff;</div>
@@ -1216,8 +1216,8 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01123" name="l01123"></a><span class="lineno"> 1123</span> </div>
 <div class="line"><a id="l01124" name="l01124"></a><span class="lineno"> 1124</span><span class="keyword">static</span> <span class="keywordtype">void</span> nsvg__rasterizeSortedEdges(<a class="code hl_typedef" href="Libs_2Chitralekha_2nanosvgrast_8h.html#aff19e84b6849fa7700bb5e300f0e9048">NSVGrasterizer</a> *r, <span class="keywordtype">float</span> tx, <span class="keywordtype">float</span> ty, <span class="keywordtype">float</span> scale, NSVGcachedPaint* cache, <span class="keywordtype">char</span> fillRule)</div>
 <div class="line"><a id="l01125" name="l01125"></a><span class="lineno"> 1125</span>{</div>
-<div class="line"><a id="l01126" name="l01126"></a><span class="lineno"> 1126</span>    NSVGactiveEdge *active = <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
-<div class="line"><a id="l01127" name="l01127"></a><span class="lineno"> 1127</span>    <span class="keywordtype">int</span> y, s;</div>
+<div class="line"><a id="l01126" name="l01126"></a><span class="lineno"> 1126</span>    NSVGactiveEdge *<a class="code hl_variable" href="maibradrag_8cpp.html#a03c996f9fcf0e10baeb3e700be0c409a">active</a> = <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
+<div class="line"><a id="l01127" name="l01127"></a><span class="lineno"> 1127</span>    <span class="keywordtype">int</span> y, <a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a>;</div>
 <div class="line"><a id="l01128" name="l01128"></a><span class="lineno"> 1128</span>    <span class="keywordtype">int</span> e = 0;</div>
 <div class="line"><a id="l01129" name="l01129"></a><span class="lineno"> 1129</span>    <span class="keywordtype">int</span> maxWeight = (255 / NSVG__SUBSAMPLES);  <span class="comment">// weight per vertical scanline</span></div>
 <div class="line"><a id="l01130" name="l01130"></a><span class="lineno"> 1130</span>    <span class="keywordtype">int</span> xmin, xmax;</div>
@@ -1226,10 +1226,10 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01133" name="l01133"></a><span class="lineno"> 1133</span>        <a class="code hl_function" href="kernel__exports_8c.html#a7df3ac2b03b7909016fbfc0254c9e866">memset</a>(r-&gt;scanline, 0, r-&gt;width);</div>
 <div class="line"><a id="l01134" name="l01134"></a><span class="lineno"> 1134</span>        xmin = r-&gt;width;</div>
 <div class="line"><a id="l01135" name="l01135"></a><span class="lineno"> 1135</span>        xmax = 0;</div>
-<div class="line"><a id="l01136" name="l01136"></a><span class="lineno"> 1136</span>        <span class="keywordflow">for</span> (s = 0; s &lt; NSVG__SUBSAMPLES; ++s) {</div>
+<div class="line"><a id="l01136" name="l01136"></a><span class="lineno"> 1136</span>        <span class="keywordflow">for</span> (<a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a> = 0; <a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a> &lt; NSVG__SUBSAMPLES; ++<a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a>) {</div>
 <div class="line"><a id="l01137" name="l01137"></a><span class="lineno"> 1137</span>            <span class="comment">// find center of pixel for this scanline</span></div>
-<div class="line"><a id="l01138" name="l01138"></a><span class="lineno"> 1138</span>            <span class="keywordtype">float</span> scany = (float)(y*NSVG__SUBSAMPLES + s) + 0.5f;</div>
-<div class="line"><a id="l01139" name="l01139"></a><span class="lineno"> 1139</span>            NSVGactiveEdge **step = &amp;active;</div>
+<div class="line"><a id="l01138" name="l01138"></a><span class="lineno"> 1138</span>            <span class="keywordtype">float</span> scany = (float)(y*NSVG__SUBSAMPLES + <a class="code hl_variable" href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a>) + 0.5f;</div>
+<div class="line"><a id="l01139" name="l01139"></a><span class="lineno"> 1139</span>            NSVGactiveEdge **step = &amp;<a class="code hl_variable" href="maibradrag_8cpp.html#a03c996f9fcf0e10baeb3e700be0c409a">active</a>;</div>
 <div class="line"><a id="l01140" name="l01140"></a><span class="lineno"> 1140</span> </div>
 <div class="line"><a id="l01141" name="l01141"></a><span class="lineno"> 1141</span>            <span class="comment">// update all active edges;</span></div>
 <div class="line"><a id="l01142" name="l01142"></a><span class="lineno"> 1142</span>            <span class="comment">// remove all active edges that terminate before the center of this scanline</span></div>
@@ -1248,7 +1248,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01155" name="l01155"></a><span class="lineno"> 1155</span>            <span class="comment">// resort the list if needed</span></div>
 <div class="line"><a id="l01156" name="l01156"></a><span class="lineno"> 1156</span>            <span class="keywordflow">for</span> (;;) {</div>
 <div class="line"><a id="l01157" name="l01157"></a><span class="lineno"> 1157</span>                <span class="keywordtype">int</span> changed = 0;</div>
-<div class="line"><a id="l01158" name="l01158"></a><span class="lineno"> 1158</span>                step = &amp;active;</div>
+<div class="line"><a id="l01158" name="l01158"></a><span class="lineno"> 1158</span>                step = &amp;<a class="code hl_variable" href="maibradrag_8cpp.html#a03c996f9fcf0e10baeb3e700be0c409a">active</a>;</div>
 <div class="line"><a id="l01159" name="l01159"></a><span class="lineno"> 1159</span>                <span class="keywordflow">while</span> (*step &amp;&amp; (*step)-&gt;next) {</div>
 <div class="line"><a id="l01160" name="l01160"></a><span class="lineno"> 1160</span>                    <span class="keywordflow">if</span> ((*step)-&gt;x &gt; (*step)-&gt;next-&gt;x) {</div>
 <div class="line"><a id="l01161" name="l01161"></a><span class="lineno"> 1161</span>                        NSVGactiveEdge* t = *step;</div>
@@ -1269,15 +1269,15 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01176" name="l01176"></a><span class="lineno"> 1176</span>                    NSVGactiveEdge* z = nsvg__addActive(r, &amp;r-&gt;edges[e], scany);</div>
 <div class="line"><a id="l01177" name="l01177"></a><span class="lineno"> 1177</span>                    <span class="keywordflow">if</span> (z == <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">break</span>;</div>
 <div class="line"><a id="l01178" name="l01178"></a><span class="lineno"> 1178</span>                    <span class="comment">// find insertion point</span></div>
-<div class="line"><a id="l01179" name="l01179"></a><span class="lineno"> 1179</span>                    <span class="keywordflow">if</span> (active == <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
-<div class="line"><a id="l01180" name="l01180"></a><span class="lineno"> 1180</span>                        active = z;</div>
-<div class="line"><a id="l01181" name="l01181"></a><span class="lineno"> 1181</span>                    } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (z-&gt;x &lt; active-&gt;x) {</div>
+<div class="line"><a id="l01179" name="l01179"></a><span class="lineno"> 1179</span>                    <span class="keywordflow">if</span> (<a class="code hl_variable" href="maibradrag_8cpp.html#a03c996f9fcf0e10baeb3e700be0c409a">active</a> == <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
+<div class="line"><a id="l01180" name="l01180"></a><span class="lineno"> 1180</span>                        <a class="code hl_variable" href="maibradrag_8cpp.html#a03c996f9fcf0e10baeb3e700be0c409a">active</a> = z;</div>
+<div class="line"><a id="l01181" name="l01181"></a><span class="lineno"> 1181</span>                    } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (z-&gt;x &lt; <a class="code hl_variable" href="maibradrag_8cpp.html#a03c996f9fcf0e10baeb3e700be0c409a">active</a>-&gt;x) {</div>
 <div class="line"><a id="l01182" name="l01182"></a><span class="lineno"> 1182</span>                        <span class="comment">// insert at front</span></div>
-<div class="line"><a id="l01183" name="l01183"></a><span class="lineno"> 1183</span>                        z-&gt;next = active;</div>
-<div class="line"><a id="l01184" name="l01184"></a><span class="lineno"> 1184</span>                        active = z;</div>
+<div class="line"><a id="l01183" name="l01183"></a><span class="lineno"> 1183</span>                        z-&gt;next = <a class="code hl_variable" href="maibradrag_8cpp.html#a03c996f9fcf0e10baeb3e700be0c409a">active</a>;</div>
+<div class="line"><a id="l01184" name="l01184"></a><span class="lineno"> 1184</span>                        <a class="code hl_variable" href="maibradrag_8cpp.html#a03c996f9fcf0e10baeb3e700be0c409a">active</a> = z;</div>
 <div class="line"><a id="l01185" name="l01185"></a><span class="lineno"> 1185</span>                    } <span class="keywordflow">else</span> {</div>
 <div class="line"><a id="l01186" name="l01186"></a><span class="lineno"> 1186</span>                        <span class="comment">// find thing to insert AFTER</span></div>
-<div class="line"><a id="l01187" name="l01187"></a><span class="lineno"> 1187</span>                        NSVGactiveEdge* p = active;</div>
+<div class="line"><a id="l01187" name="l01187"></a><span class="lineno"> 1187</span>                        NSVGactiveEdge* p = <a class="code hl_variable" href="maibradrag_8cpp.html#a03c996f9fcf0e10baeb3e700be0c409a">active</a>;</div>
 <div class="line"><a id="l01188" name="l01188"></a><span class="lineno"> 1188</span>                        <span class="keywordflow">while</span> (p-&gt;next &amp;&amp; p-&gt;next-&gt;x &lt; z-&gt;x)</div>
 <div class="line"><a id="l01189" name="l01189"></a><span class="lineno"> 1189</span>                            p = p-&gt;next;</div>
 <div class="line"><a id="l01190" name="l01190"></a><span class="lineno"> 1190</span>                        <span class="comment">// at this point, p-&gt;next-&gt;x is NOT &lt; z-&gt;x</span></div>
@@ -1289,8 +1289,8 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01196" name="l01196"></a><span class="lineno"> 1196</span>            }</div>
 <div class="line"><a id="l01197" name="l01197"></a><span class="lineno"> 1197</span> </div>
 <div class="line"><a id="l01198" name="l01198"></a><span class="lineno"> 1198</span>            <span class="comment">// now process all active edges in non-zero fashion</span></div>
-<div class="line"><a id="l01199" name="l01199"></a><span class="lineno"> 1199</span>            <span class="keywordflow">if</span> (active != <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>)</div>
-<div class="line"><a id="l01200" name="l01200"></a><span class="lineno"> 1200</span>                nsvg__fillActiveEdges(r-&gt;scanline, r-&gt;width, active, maxWeight, &amp;xmin, &amp;xmax, fillRule);</div>
+<div class="line"><a id="l01199" name="l01199"></a><span class="lineno"> 1199</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="maibradrag_8cpp.html#a03c996f9fcf0e10baeb3e700be0c409a">active</a> != <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>)</div>
+<div class="line"><a id="l01200" name="l01200"></a><span class="lineno"> 1200</span>                nsvg__fillActiveEdges(r-&gt;scanline, r-&gt;width, <a class="code hl_variable" href="maibradrag_8cpp.html#a03c996f9fcf0e10baeb3e700be0c409a">active</a>, maxWeight, &amp;xmin, &amp;xmax, fillRule);</div>
 <div class="line"><a id="l01201" name="l01201"></a><span class="lineno"> 1201</span>        }</div>
 <div class="line"><a id="l01202" name="l01202"></a><span class="lineno"> 1202</span>        <span class="comment">// Blit</span></div>
 <div class="line"><a id="l01203" name="l01203"></a><span class="lineno"> 1203</span>        <span class="keywordflow">if</span> (xmin &lt; 0) xmin = 0;</div>
@@ -1302,12 +1302,12 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01209" name="l01209"></a><span class="lineno"> 1209</span> </div>
 <div class="line"><a id="l01210" name="l01210"></a><span class="lineno"> 1210</span>}</div>
 <div class="line"><a id="l01211" name="l01211"></a><span class="lineno"> 1211</span> </div>
-<div class="line"><a id="l01212" name="l01212"></a><span class="lineno"> 1212</span><span class="keyword">static</span> <span class="keywordtype">void</span> nsvg__unpremultiplyAlpha(<span class="keywordtype">unsigned</span> <span class="keywordtype">char</span>* <a class="code hl_variable" href="i915__drm_8h.html#a3adfc64e23dd5089bd624248e0585a42">image</a>, <span class="keywordtype">int</span> w, <span class="keywordtype">int</span> <a class="code hl_variable" href="layout_8c.html#a16611451551e3d15916bae723c3f59f7">h</a>, <span class="keywordtype">int</span> stride)</div>
+<div class="line"><a id="l01212" name="l01212"></a><span class="lineno"> 1212</span><span class="keyword">static</span> <span class="keywordtype">void</span> nsvg__unpremultiplyAlpha(<span class="keywordtype">unsigned</span> <span class="keywordtype">char</span>* <a class="code hl_variable" href="i915__drm_8h.html#a3adfc64e23dd5089bd624248e0585a42">image</a>, <span class="keywordtype">int</span> w, <span class="keywordtype">int</span> <a class="code hl_variable" href="maibradrag_8cpp.html#a16611451551e3d15916bae723c3f59f7">h</a>, <span class="keywordtype">int</span> stride)</div>
 <div class="line"><a id="l01213" name="l01213"></a><span class="lineno"> 1213</span>{</div>
 <div class="line"><a id="l01214" name="l01214"></a><span class="lineno"> 1214</span>    <span class="keywordtype">int</span> x,y;</div>
 <div class="line"><a id="l01215" name="l01215"></a><span class="lineno"> 1215</span> </div>
 <div class="line"><a id="l01216" name="l01216"></a><span class="lineno"> 1216</span>    <span class="comment">// Unpremultiply</span></div>
-<div class="line"><a id="l01217" name="l01217"></a><span class="lineno"> 1217</span>    <span class="keywordflow">for</span> (y = 0; y &lt; <a class="code hl_variable" href="layout_8c.html#a16611451551e3d15916bae723c3f59f7">h</a>; y++) {</div>
+<div class="line"><a id="l01217" name="l01217"></a><span class="lineno"> 1217</span>    <span class="keywordflow">for</span> (y = 0; y &lt; <a class="code hl_variable" href="maibradrag_8cpp.html#a16611451551e3d15916bae723c3f59f7">h</a>; y++) {</div>
 <div class="line"><a id="l01218" name="l01218"></a><span class="lineno"> 1218</span>        <span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> *row = &amp;<a class="code hl_variable" href="i915__drm_8h.html#a3adfc64e23dd5089bd624248e0585a42">image</a>[y*stride];</div>
 <div class="line"><a id="l01219" name="l01219"></a><span class="lineno"> 1219</span>        <span class="keywordflow">for</span> (x = 0; x &lt; w; x++) {</div>
 <div class="line"><a id="l01220" name="l01220"></a><span class="lineno"> 1220</span>            <span class="keywordtype">int</span> r = row[0], g = row[1], <a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a9dc54a811b75d3d05d3deff10980ca7e">b</a> = row[2], <a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a81e02a278aaeae99b5dbef355ee6dd2f">a</a> = row[3];</div>
@@ -1321,7 +1321,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01228" name="l01228"></a><span class="lineno"> 1228</span>    }</div>
 <div class="line"><a id="l01229" name="l01229"></a><span class="lineno"> 1229</span> </div>
 <div class="line"><a id="l01230" name="l01230"></a><span class="lineno"> 1230</span>    <span class="comment">// Defringe</span></div>
-<div class="line"><a id="l01231" name="l01231"></a><span class="lineno"> 1231</span>    <span class="keywordflow">for</span> (y = 0; y &lt; <a class="code hl_variable" href="layout_8c.html#a16611451551e3d15916bae723c3f59f7">h</a>; y++) {</div>
+<div class="line"><a id="l01231" name="l01231"></a><span class="lineno"> 1231</span>    <span class="keywordflow">for</span> (y = 0; y &lt; <a class="code hl_variable" href="maibradrag_8cpp.html#a16611451551e3d15916bae723c3f59f7">h</a>; y++) {</div>
 <div class="line"><a id="l01232" name="l01232"></a><span class="lineno"> 1232</span>        <span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> *row = &amp;<a class="code hl_variable" href="i915__drm_8h.html#a3adfc64e23dd5089bd624248e0585a42">image</a>[y*stride];</div>
 <div class="line"><a id="l01233" name="l01233"></a><span class="lineno"> 1233</span>        <span class="keywordflow">for</span> (x = 0; x &lt; w; x++) {</div>
 <div class="line"><a id="l01234" name="l01234"></a><span class="lineno"> 1234</span>            <span class="keywordtype">int</span> r = 0, g = 0, <a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a9dc54a811b75d3d05d3deff10980ca7e">b</a> = 0, <a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a81e02a278aaeae99b5dbef355ee6dd2f">a</a> = row[3], n = 0;</div>
@@ -1344,7 +1344,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01251" name="l01251"></a><span class="lineno"> 1251</span>                    <a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a9dc54a811b75d3d05d3deff10980ca7e">b</a> += row[-stride+2];</div>
 <div class="line"><a id="l01252" name="l01252"></a><span class="lineno"> 1252</span>                    n++;</div>
 <div class="line"><a id="l01253" name="l01253"></a><span class="lineno"> 1253</span>                }</div>
-<div class="line"><a id="l01254" name="l01254"></a><span class="lineno"> 1254</span>                <span class="keywordflow">if</span> (y+1 &lt; <a class="code hl_variable" href="layout_8c.html#a16611451551e3d15916bae723c3f59f7">h</a> &amp;&amp; row[stride+3] != 0) {</div>
+<div class="line"><a id="l01254" name="l01254"></a><span class="lineno"> 1254</span>                <span class="keywordflow">if</span> (y+1 &lt; <a class="code hl_variable" href="maibradrag_8cpp.html#a16611451551e3d15916bae723c3f59f7">h</a> &amp;&amp; row[stride+3] != 0) {</div>
 <div class="line"><a id="l01255" name="l01255"></a><span class="lineno"> 1255</span>                    r += row[stride];</div>
 <div class="line"><a id="l01256" name="l01256"></a><span class="lineno"> 1256</span>                    g += row[stride+1];</div>
 <div class="line"><a id="l01257" name="l01257"></a><span class="lineno"> 1257</span>                    <a class="code hl_variable" href="Process_2NetSurf_2main_8cpp.html#a9dc54a811b75d3d05d3deff10980ca7e">b</a> += row[stride+2];</div>
@@ -1367,17 +1367,17 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01274" name="l01274"></a><span class="lineno"> 1274</span>    <span class="keywordtype">int</span> i, j;</div>
 <div class="line"><a id="l01275" name="l01275"></a><span class="lineno"> 1275</span>    <a class="code hl_struct" href="structNSVGgradient.html">NSVGgradient</a>* grad;</div>
 <div class="line"><a id="l01276" name="l01276"></a><span class="lineno"> 1276</span> </div>
-<div class="line"><a id="l01277" name="l01277"></a><span class="lineno"> 1277</span>    cache-&gt;type = paint-&gt;<a class="code hl_variable" href="structNSVGpaint.html#ac7050715ee54a95b00efe369107c25f3">type</a>;</div>
+<div class="line"><a id="l01277" name="l01277"></a><span class="lineno"> 1277</span>    cache-&gt;type = paint-&gt;type;</div>
 <div class="line"><a id="l01278" name="l01278"></a><span class="lineno"> 1278</span> </div>
-<div class="line"><a id="l01279" name="l01279"></a><span class="lineno"> 1279</span>    <span class="keywordflow">if</span> (paint-&gt;<a class="code hl_variable" href="structNSVGpaint.html#ac7050715ee54a95b00efe369107c25f3">type</a> == <a class="code hl_enumvalue" href="Libs_2Chitralekha_2nanosvg_8h.html#a4aece070768ae0c9f7fdd9527edf6504aa66c737a390d8955111e3bdbd4eeeaae">NSVG_PAINT_COLOR</a>) {</div>
-<div class="line"><a id="l01280" name="l01280"></a><span class="lineno"> 1280</span>        cache-&gt;colors[0] = nsvg__applyOpacity(paint-&gt;<a class="code hl_variable" href="structNSVGpaint.html#a5efac6877bc96d83d6a80f0c081a7286">color</a>, opacity);</div>
+<div class="line"><a id="l01279" name="l01279"></a><span class="lineno"> 1279</span>    <span class="keywordflow">if</span> (paint-&gt;type == <a class="code hl_enumvalue" href="Libs_2Chitralekha_2nanosvg_8h.html#a4aece070768ae0c9f7fdd9527edf6504aa66c737a390d8955111e3bdbd4eeeaae">NSVG_PAINT_COLOR</a>) {</div>
+<div class="line"><a id="l01280" name="l01280"></a><span class="lineno"> 1280</span>        cache-&gt;colors[0] = nsvg__applyOpacity(paint-&gt;color, opacity);</div>
 <div class="line"><a id="l01281" name="l01281"></a><span class="lineno"> 1281</span>        <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l01282" name="l01282"></a><span class="lineno"> 1282</span>    }</div>
 <div class="line"><a id="l01283" name="l01283"></a><span class="lineno"> 1283</span> </div>
-<div class="line"><a id="l01284" name="l01284"></a><span class="lineno"> 1284</span>    grad = paint-&gt;<a class="code hl_variable" href="structNSVGpaint.html#ac0c406cd769a715148aa1aecd63816bf">gradient</a>;</div>
+<div class="line"><a id="l01284" name="l01284"></a><span class="lineno"> 1284</span>    grad = paint-&gt;gradient;</div>
 <div class="line"><a id="l01285" name="l01285"></a><span class="lineno"> 1285</span> </div>
 <div class="line"><a id="l01286" name="l01286"></a><span class="lineno"> 1286</span>    cache-&gt;spread = grad-&gt;<a class="code hl_variable" href="structNSVGgradient.html#ad0ca9ce76308864dbb28c25a9746ec78">spread</a>;</div>
-<div class="line"><a id="l01287" name="l01287"></a><span class="lineno"> 1287</span>    <a class="code hl_function" href="kernel__exports_8c.html#adc3b1e0cfaf8284eaf41e372a25b255f">memcpy</a>(cache-&gt;xform, grad-&gt;<a class="code hl_variable" href="structNSVGgradient.html#a4f4ba019cf5bbb983a0d7ceb5634c1ad">xform</a>, <span class="keyword">sizeof</span>(<span class="keywordtype">float</span>)*6);</div>
+<div class="line"><a id="l01287" name="l01287"></a><span class="lineno"> 1287</span>    <a class="code hl_define" href="atomic_8c.html#a30c75e139b07107ef1c8d3f8490aee7d">memcpy</a>(cache-&gt;xform, grad-&gt;<a class="code hl_variable" href="structNSVGgradient.html#a4f4ba019cf5bbb983a0d7ceb5634c1ad">xform</a>, <span class="keyword">sizeof</span>(<span class="keywordtype">float</span>)*6);</div>
 <div class="line"><a id="l01288" name="l01288"></a><span class="lineno"> 1288</span> </div>
 <div class="line"><a id="l01289" name="l01289"></a><span class="lineno"> 1289</span>    <span class="keywordflow">if</span> (grad-&gt;<a class="code hl_variable" href="structNSVGgradient.html#ac9e36f37d0cb087a0e599d966956f212">nstops</a> == 0) {</div>
 <div class="line"><a id="l01290" name="l01290"></a><span class="lineno"> 1290</span>        <span class="keywordflow">for</span> (i = 0; i &lt; 256; i++)</div>
@@ -1389,13 +1389,13 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01296" name="l01296"></a><span class="lineno"> 1296</span>    } <span class="keywordflow">else</span> {</div>
 <div class="line"><a id="l01297" name="l01297"></a><span class="lineno"> 1297</span>        <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> ca, cb = 0;</div>
 <div class="line"><a id="l01298" name="l01298"></a><span class="lineno"> 1298</span>        <span class="keywordtype">float</span> ua, ub, du, u;</div>
-<div class="line"><a id="l01299" name="l01299"></a><span class="lineno"> 1299</span>        <span class="keywordtype">int</span> ia, ib, count;</div>
+<div class="line"><a id="l01299" name="l01299"></a><span class="lineno"> 1299</span>        <span class="keywordtype">int</span> ia, ib, <a class="code hl_variable" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>;</div>
 <div class="line"><a id="l01300" name="l01300"></a><span class="lineno"> 1300</span> </div>
 <div class="line"><a id="l01301" name="l01301"></a><span class="lineno"> 1301</span>        ca = nsvg__applyOpacity(grad-&gt;<a class="code hl_variable" href="structNSVGgradient.html#a54816eaf2984f175a4593a3cf70493ab">stops</a>[0].<a class="code hl_variable" href="structNSVGgradientStop.html#ab27a56ac1f6bbf9e60d8b6247c1a9cc8">color</a>, opacity);</div>
 <div class="line"><a id="l01302" name="l01302"></a><span class="lineno"> 1302</span>        ua = nsvg__clampf(grad-&gt;<a class="code hl_variable" href="structNSVGgradient.html#a54816eaf2984f175a4593a3cf70493ab">stops</a>[0].<a class="code hl_variable" href="structNSVGgradientStop.html#af6bb631bbcac76b8217595e3ad3ae979">offset</a>, 0, 1);</div>
 <div class="line"><a id="l01303" name="l01303"></a><span class="lineno"> 1303</span>        ub = nsvg__clampf(grad-&gt;<a class="code hl_variable" href="structNSVGgradient.html#a54816eaf2984f175a4593a3cf70493ab">stops</a>[grad-&gt;<a class="code hl_variable" href="structNSVGgradient.html#ac9e36f37d0cb087a0e599d966956f212">nstops</a>-1].<a class="code hl_variable" href="structNSVGgradientStop.html#af6bb631bbcac76b8217595e3ad3ae979">offset</a>, ua, 1);</div>
-<div class="line"><a id="l01304" name="l01304"></a><span class="lineno"> 1304</span>        ia = (int)(ua * 255.0f);</div>
-<div class="line"><a id="l01305" name="l01305"></a><span class="lineno"> 1305</span>        ib = (int)(ub * 255.0f);</div>
+<div class="line"><a id="l01304" name="l01304"></a><span class="lineno"> 1304</span>        ia = (<a class="code hl_variable" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>)(ua * 255.0f);</div>
+<div class="line"><a id="l01305" name="l01305"></a><span class="lineno"> 1305</span>        ib = (<a class="code hl_variable" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>)(ub * 255.0f);</div>
 <div class="line"><a id="l01306" name="l01306"></a><span class="lineno"> 1306</span>        <span class="keywordflow">for</span> (i = 0; i &lt; ia; i++) {</div>
 <div class="line"><a id="l01307" name="l01307"></a><span class="lineno"> 1307</span>            cache-&gt;colors[i] = ca;</div>
 <div class="line"><a id="l01308" name="l01308"></a><span class="lineno"> 1308</span>        }</div>
@@ -1405,13 +1405,13 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01312" name="l01312"></a><span class="lineno"> 1312</span>            cb = nsvg__applyOpacity(grad-&gt;<a class="code hl_variable" href="structNSVGgradient.html#a54816eaf2984f175a4593a3cf70493ab">stops</a>[i+1].<a class="code hl_variable" href="structNSVGgradientStop.html#ab27a56ac1f6bbf9e60d8b6247c1a9cc8">color</a>, opacity);</div>
 <div class="line"><a id="l01313" name="l01313"></a><span class="lineno"> 1313</span>            ua = nsvg__clampf(grad-&gt;<a class="code hl_variable" href="structNSVGgradient.html#a54816eaf2984f175a4593a3cf70493ab">stops</a>[i].<a class="code hl_variable" href="structNSVGgradientStop.html#af6bb631bbcac76b8217595e3ad3ae979">offset</a>, 0, 1);</div>
 <div class="line"><a id="l01314" name="l01314"></a><span class="lineno"> 1314</span>            ub = nsvg__clampf(grad-&gt;<a class="code hl_variable" href="structNSVGgradient.html#a54816eaf2984f175a4593a3cf70493ab">stops</a>[i+1].<a class="code hl_variable" href="structNSVGgradientStop.html#af6bb631bbcac76b8217595e3ad3ae979">offset</a>, 0, 1);</div>
-<div class="line"><a id="l01315" name="l01315"></a><span class="lineno"> 1315</span>            ia = (int)(ua * 255.0f);</div>
-<div class="line"><a id="l01316" name="l01316"></a><span class="lineno"> 1316</span>            ib = (int)(ub * 255.0f);</div>
-<div class="line"><a id="l01317" name="l01317"></a><span class="lineno"> 1317</span>            count = ib - ia;</div>
-<div class="line"><a id="l01318" name="l01318"></a><span class="lineno"> 1318</span>            <span class="keywordflow">if</span> (count &lt;= 0) <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l01315" name="l01315"></a><span class="lineno"> 1315</span>            ia = (<a class="code hl_variable" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>)(ua * 255.0f);</div>
+<div class="line"><a id="l01316" name="l01316"></a><span class="lineno"> 1316</span>            ib = (<a class="code hl_variable" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>)(ub * 255.0f);</div>
+<div class="line"><a id="l01317" name="l01317"></a><span class="lineno"> 1317</span>            <a class="code hl_variable" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a> = ib - ia;</div>
+<div class="line"><a id="l01318" name="l01318"></a><span class="lineno"> 1318</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a> &lt;= 0) <span class="keywordflow">continue</span>;</div>
 <div class="line"><a id="l01319" name="l01319"></a><span class="lineno"> 1319</span>            u = 0;</div>
-<div class="line"><a id="l01320" name="l01320"></a><span class="lineno"> 1320</span>            du = 1.0f / (float)count;</div>
-<div class="line"><a id="l01321" name="l01321"></a><span class="lineno"> 1321</span>            <span class="keywordflow">for</span> (j = 0; j &lt; count; j++) {</div>
+<div class="line"><a id="l01320" name="l01320"></a><span class="lineno"> 1320</span>            du = 1.0f / (float)<a class="code hl_variable" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>;</div>
+<div class="line"><a id="l01321" name="l01321"></a><span class="lineno"> 1321</span>            <span class="keywordflow">for</span> (j = 0; j &lt; <a class="code hl_variable" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>; j++) {</div>
 <div class="line"><a id="l01322" name="l01322"></a><span class="lineno"> 1322</span>                cache-&gt;colors[ia+j] = nsvg__lerpRGBA(ca,cb,u);</div>
 <div class="line"><a id="l01323" name="l01323"></a><span class="lineno"> 1323</span>                u += du;</div>
 <div class="line"><a id="l01324" name="l01324"></a><span class="lineno"> 1324</span>            }</div>
@@ -1467,7 +1467,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01374" name="l01374"></a><span class="lineno"> 1374</span> </div>
 <div class="line"><a id="l01375" name="l01375"></a><span class="lineno"> 1375</span><span class="keywordtype">void</span> <a class="code hl_function" href="Libs_2Chitralekha_2nanosvgrast_8h.html#a73d8a67a24e08c96ec8c2b823d8a29b2">nsvgRasterize</a>(<a class="code hl_typedef" href="Libs_2Chitralekha_2nanosvgrast_8h.html#aff19e84b6849fa7700bb5e300f0e9048">NSVGrasterizer</a>* r,</div>
 <div class="line"><a id="l01376" name="l01376"></a><span class="lineno"> 1376</span>                   <a class="code hl_struct" href="structNSVGimage.html">NSVGimage</a>* <a class="code hl_variable" href="i915__drm_8h.html#a3adfc64e23dd5089bd624248e0585a42">image</a>, <span class="keywordtype">float</span> tx, <span class="keywordtype">float</span> ty, <span class="keywordtype">float</span> scale,</div>
-<div class="line"><a id="l01377" name="l01377"></a><span class="lineno"> 1377</span>                   <span class="keywordtype">unsigned</span> <span class="keywordtype">char</span>* dst, <span class="keywordtype">int</span> w, <span class="keywordtype">int</span> <a class="code hl_variable" href="layout_8c.html#a16611451551e3d15916bae723c3f59f7">h</a>, <span class="keywordtype">int</span> stride)</div>
+<div class="line"><a id="l01377" name="l01377"></a><span class="lineno"> 1377</span>                   <span class="keywordtype">unsigned</span> <span class="keywordtype">char</span>* dst, <span class="keywordtype">int</span> w, <span class="keywordtype">int</span> <a class="code hl_variable" href="maibradrag_8cpp.html#a16611451551e3d15916bae723c3f59f7">h</a>, <span class="keywordtype">int</span> stride)</div>
 <div class="line"><a id="l01378" name="l01378"></a><span class="lineno"> 1378</span>{</div>
 <div class="line"><a id="l01379" name="l01379"></a><span class="lineno"> 1379</span>    <a class="code hl_struct" href="structNSVGshape.html">NSVGshape</a> *<a class="code hl_enumeration" href="bytecode_8h.html#a45cde9abb508c62d67c3bb2b9bf566a5">shape</a> = <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a id="l01380" name="l01380"></a><span class="lineno"> 1380</span>    NSVGedge *e = <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
@@ -1478,7 +1478,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01385" name="l01385"></a><span class="lineno"> 1385</span> </div>
 <div class="line"><a id="l01386" name="l01386"></a><span class="lineno"> 1386</span>    r-&gt;bitmap = dst;</div>
 <div class="line"><a id="l01387" name="l01387"></a><span class="lineno"> 1387</span>    r-&gt;width = w;</div>
-<div class="line"><a id="l01388" name="l01388"></a><span class="lineno"> 1388</span>    r-&gt;height = <a class="code hl_variable" href="layout_8c.html#a16611451551e3d15916bae723c3f59f7">h</a>;</div>
+<div class="line"><a id="l01388" name="l01388"></a><span class="lineno"> 1388</span>    r-&gt;height = <a class="code hl_variable" href="maibradrag_8cpp.html#a16611451551e3d15916bae723c3f59f7">h</a>;</div>
 <div class="line"><a id="l01389" name="l01389"></a><span class="lineno"> 1389</span>    r-&gt;stride = stride;</div>
 <div class="line"><a id="l01390" name="l01390"></a><span class="lineno"> 1390</span> </div>
 <div class="line"><a id="l01391" name="l01391"></a><span class="lineno"> 1391</span>    <span class="keywordflow">if</span> (w &gt; r-&gt;cscanline) {</div>
@@ -1487,7 +1487,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01394" name="l01394"></a><span class="lineno"> 1394</span>        <span class="keywordflow">if</span> (r-&gt;scanline == <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l01395" name="l01395"></a><span class="lineno"> 1395</span>    }</div>
 <div class="line"><a id="l01396" name="l01396"></a><span class="lineno"> 1396</span> </div>
-<div class="line"><a id="l01397" name="l01397"></a><span class="lineno"> 1397</span>    <span class="keywordflow">for</span> (i = 0; i &lt; <a class="code hl_variable" href="layout_8c.html#a16611451551e3d15916bae723c3f59f7">h</a>; i++)</div>
+<div class="line"><a id="l01397" name="l01397"></a><span class="lineno"> 1397</span>    <span class="keywordflow">for</span> (i = 0; i &lt; <a class="code hl_variable" href="maibradrag_8cpp.html#a16611451551e3d15916bae723c3f59f7">h</a>; i++)</div>
 <div class="line"><a id="l01398" name="l01398"></a><span class="lineno"> 1398</span>        <a class="code hl_function" href="kernel__exports_8c.html#a7df3ac2b03b7909016fbfc0254c9e866">memset</a>(&amp;dst[i*stride], 0, w*4);</div>
 <div class="line"><a id="l01399" name="l01399"></a><span class="lineno"> 1399</span> </div>
 <div class="line"><a id="l01400" name="l01400"></a><span class="lineno"> 1400</span>    <span class="keywordflow">for</span> (<a class="code hl_enumeration" href="bytecode_8h.html#a45cde9abb508c62d67c3bb2b9bf566a5">shape</a> = <a class="code hl_variable" href="i915__drm_8h.html#a3adfc64e23dd5089bd624248e0585a42">image</a>-&gt;shapes; <a class="code hl_enumeration" href="bytecode_8h.html#a45cde9abb508c62d67c3bb2b9bf566a5">shape</a> != <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>; <a class="code hl_enumeration" href="bytecode_8h.html#a45cde9abb508c62d67c3bb2b9bf566a5">shape</a> = <a class="code hl_enumeration" href="bytecode_8h.html#a45cde9abb508c62d67c3bb2b9bf566a5">shape</a>-&gt;next) {</div>
@@ -1515,7 +1515,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01422" name="l01422"></a><span class="lineno"> 1422</span> </div>
 <div class="line"><a id="l01423" name="l01423"></a><span class="lineno"> 1423</span>                <span class="comment">// Rasterize edges</span></div>
 <div class="line"><a id="l01424" name="l01424"></a><span class="lineno"> 1424</span>                <span class="keywordflow">if</span> (r-&gt;nedges != 0)</div>
-<div class="line"><a id="l01425" name="l01425"></a><span class="lineno"> 1425</span>                    <a class="code hl_function" href="stdlib_8h.html#aca33f3ecbd34d75021a3ced706e93068">qsort</a>(r-&gt;edges, r-&gt;nedges, <span class="keyword">sizeof</span>(NSVGedge), nsvg__cmpEdge);</div>
+<div class="line"><a id="l01425" name="l01425"></a><span class="lineno"> 1425</span>                    <a class="code hl_function" href="Libs_2XEClib_2includes_2stdlib_8h.html#aca33f3ecbd34d75021a3ced706e93068">qsort</a>(r-&gt;edges, r-&gt;nedges, <span class="keyword">sizeof</span>(NSVGedge), nsvg__cmpEdge);</div>
 <div class="line"><a id="l01426" name="l01426"></a><span class="lineno"> 1426</span> </div>
 <div class="line"><a id="l01427" name="l01427"></a><span class="lineno"> 1427</span>                <span class="comment">// now, traverse the scanlines and find the intersections on each scanline, use non-zero rule</span></div>
 <div class="line"><a id="l01428" name="l01428"></a><span class="lineno"> 1428</span>                nsvg__initPaint(&amp;cache, &amp;<a class="code hl_enumeration" href="bytecode_8h.html#a45cde9abb508c62d67c3bb2b9bf566a5">shape</a>-&gt;fill, <a class="code hl_enumeration" href="bytecode_8h.html#a45cde9abb508c62d67c3bb2b9bf566a5">shape</a>-&gt;opacity);</div>
@@ -1542,7 +1542,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01449" name="l01449"></a><span class="lineno"> 1449</span> </div>
 <div class="line"><a id="l01450" name="l01450"></a><span class="lineno"> 1450</span>                <span class="comment">// Rasterize edges</span></div>
 <div class="line"><a id="l01451" name="l01451"></a><span class="lineno"> 1451</span>                <span class="keywordflow">if</span> (r-&gt;nedges != 0)</div>
-<div class="line"><a id="l01452" name="l01452"></a><span class="lineno"> 1452</span>                    <a class="code hl_function" href="stdlib_8h.html#aca33f3ecbd34d75021a3ced706e93068">qsort</a>(r-&gt;edges, r-&gt;nedges, <span class="keyword">sizeof</span>(NSVGedge), nsvg__cmpEdge);</div>
+<div class="line"><a id="l01452" name="l01452"></a><span class="lineno"> 1452</span>                    <a class="code hl_function" href="Libs_2XEClib_2includes_2stdlib_8h.html#aca33f3ecbd34d75021a3ced706e93068">qsort</a>(r-&gt;edges, r-&gt;nedges, <span class="keyword">sizeof</span>(NSVGedge), nsvg__cmpEdge);</div>
 <div class="line"><a id="l01453" name="l01453"></a><span class="lineno"> 1453</span> </div>
 <div class="line"><a id="l01454" name="l01454"></a><span class="lineno"> 1454</span>                <span class="comment">// now, traverse the scanlines and find the intersections on each scanline, use non-zero rule</span></div>
 <div class="line"><a id="l01455" name="l01455"></a><span class="lineno"> 1455</span>                nsvg__initPaint(&amp;cache, &amp;<a class="code hl_enumeration" href="bytecode_8h.html#a45cde9abb508c62d67c3bb2b9bf566a5">shape</a>-&gt;stroke, <a class="code hl_enumeration" href="bytecode_8h.html#a45cde9abb508c62d67c3bb2b9bf566a5">shape</a>-&gt;opacity);</div>
@@ -1552,7 +1552,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="line"><a id="l01459" name="l01459"></a><span class="lineno"> 1459</span>        }</div>
 <div class="line"><a id="l01460" name="l01460"></a><span class="lineno"> 1460</span>    }</div>
 <div class="line"><a id="l01461" name="l01461"></a><span class="lineno"> 1461</span> </div>
-<div class="line"><a id="l01462" name="l01462"></a><span class="lineno"> 1462</span>    nsvg__unpremultiplyAlpha(dst, w, <a class="code hl_variable" href="layout_8c.html#a16611451551e3d15916bae723c3f59f7">h</a>, stride);</div>
+<div class="line"><a id="l01462" name="l01462"></a><span class="lineno"> 1462</span>    nsvg__unpremultiplyAlpha(dst, w, <a class="code hl_variable" href="maibradrag_8cpp.html#a16611451551e3d15916bae723c3f59f7">h</a>, stride);</div>
 <div class="line"><a id="l01463" name="l01463"></a><span class="lineno"> 1463</span> </div>
 <div class="line"><a id="l01464" name="l01464"></a><span class="lineno"> 1464</span>    r-&gt;bitmap = <a class="code hl_define" href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a id="l01465" name="l01465"></a><span class="lineno"> 1465</span>    r-&gt;width = 0;</div>
@@ -1582,37 +1582,40 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="ttc" id="aLibs_2Chitralekha_2nanosvgrast_8h_html_a73d8a67a24e08c96ec8c2b823d8a29b2"><div class="ttname"><a href="Libs_2Chitralekha_2nanosvgrast_8h.html#a73d8a67a24e08c96ec8c2b823d8a29b2">nsvgRasterize</a></div><div class="ttdeci">void nsvgRasterize(NSVGrasterizer *r, NSVGimage *image, float tx, float ty, float scale, unsigned char *dst, int w, int h, int stride)</div></div>
 <div class="ttc" id="aLibs_2Chitralekha_2nanosvgrast_8h_html_ae2ace40cfac53302ba8856d584872734"><div class="ttname"><a href="Libs_2Chitralekha_2nanosvgrast_8h.html#ae2ace40cfac53302ba8856d584872734">nsvgDeleteRasterizer</a></div><div class="ttdeci">void nsvgDeleteRasterizer(NSVGrasterizer *)</div></div>
 <div class="ttc" id="aLibs_2Chitralekha_2nanosvgrast_8h_html_aff19e84b6849fa7700bb5e300f0e9048"><div class="ttname"><a href="Libs_2Chitralekha_2nanosvgrast_8h.html#aff19e84b6849fa7700bb5e300f0e9048">NSVGrasterizer</a></div><div class="ttdeci">struct NSVGrasterizer NSVGrasterizer</div><div class="ttdef"><b>Definition</b> nanosvgrast.h:36</div></div>
-<div class="ttc" id="aLibs_2XEClib_2includes_2math_8h_html_a2e1baae9134e580910322362dc23290e"><div class="ttname"><a href="Libs_2XEClib_2includes_2math_8h.html#a2e1baae9134e580910322362dc23290e">isnan</a></div><div class="ttdeci">#define isnan(x)</div><div class="ttdef"><b>Definition</b> math.h:150</div></div>
-<div class="ttc" id="aLibs_2XEClib_2includes_2math_8h_html_a7d3630c851132d142d74dadd05899ea6"><div class="ttname"><a href="Libs_2XEClib_2includes_2math_8h.html#a7d3630c851132d142d74dadd05899ea6">floorf</a></div><div class="ttdeci">XE_LIB float floorf(float)</div><div class="ttdef"><b>Definition</b> math.cpp:145</div></div>
-<div class="ttc" id="aLibs_2XEClib_2includes_2math_8h_html_a9fe8e8b13d961cf1929a10247ef577e7"><div class="ttname"><a href="Libs_2XEClib_2includes_2math_8h.html#a9fe8e8b13d961cf1929a10247ef577e7">sqrtf</a></div><div class="ttdeci">XE_LIB float sqrtf(float x)</div><div class="ttdef"><b>Definition</b> math.cpp:293</div></div>
-<div class="ttc" id="aLibs_2XEClib_2includes_2math_8h_html_ae349b1c2ed08858db90a9f99758f4051"><div class="ttname"><a href="Libs_2XEClib_2includes_2math_8h.html#ae349b1c2ed08858db90a9f99758f4051">sinf</a></div><div class="ttdeci">XE_LIB float sinf(float)</div><div class="ttdef"><b>Definition</b> math.cpp:222</div></div>
-<div class="ttc" id="aLibs_2XEClib_2includes_2math_8h_html_aeee6d36cbb33974bfce12a5a2181e889"><div class="ttname"><a href="Libs_2XEClib_2includes_2math_8h.html#aeee6d36cbb33974bfce12a5a2181e889">cosf</a></div><div class="ttdeci">XE_LIB float cosf(float)</div><div class="ttdef"><b>Definition</b> math.cpp:94</div></div>
+<div class="ttc" id="aLibs_2XEClib_2includes_2math_8h_html_a2e1baae9134e580910322362dc23290e"><div class="ttname"><a href="Libs_2XEClib_2includes_2math_8h.html#a2e1baae9134e580910322362dc23290e">isnan</a></div><div class="ttdeci">#define isnan(x)</div><div class="ttdef"><b>Definition</b> math.h:163</div></div>
+<div class="ttc" id="aLibs_2XEClib_2includes_2math_8h_html_a7d3630c851132d142d74dadd05899ea6"><div class="ttname"><a href="Libs_2XEClib_2includes_2math_8h.html#a7d3630c851132d142d74dadd05899ea6">floorf</a></div><div class="ttdeci">XE_LIB float floorf(float)</div><div class="ttdef"><b>Definition</b> math.cpp:74</div></div>
+<div class="ttc" id="aLibs_2XEClib_2includes_2math_8h_html_a9fe8e8b13d961cf1929a10247ef577e7"><div class="ttname"><a href="Libs_2XEClib_2includes_2math_8h.html#a9fe8e8b13d961cf1929a10247ef577e7">sqrtf</a></div><div class="ttdeci">XE_LIB float sqrtf(float x)</div><div class="ttdef"><b>Definition</b> math.cpp:147</div></div>
+<div class="ttc" id="aLibs_2XEClib_2includes_2math_8h_html_ae349b1c2ed08858db90a9f99758f4051"><div class="ttname"><a href="Libs_2XEClib_2includes_2math_8h.html#ae349b1c2ed08858db90a9f99758f4051">sinf</a></div><div class="ttdeci">XE_LIB float sinf(float)</div><div class="ttdef"><b>Definition</b> math.cpp:169</div></div>
+<div class="ttc" id="aLibs_2XEClib_2includes_2math_8h_html_aeee6d36cbb33974bfce12a5a2181e889"><div class="ttname"><a href="Libs_2XEClib_2includes_2math_8h.html#aeee6d36cbb33974bfce12a5a2181e889">cosf</a></div><div class="ttdeci">XE_LIB float cosf(float)</div><div class="ttdef"><b>Definition</b> math.cpp:173</div></div>
+<div class="ttc" id="aLibs_2XEClib_2includes_2stdlib_8h_html_aca33f3ecbd34d75021a3ced706e93068"><div class="ttname"><a href="Libs_2XEClib_2includes_2stdlib_8h.html#aca33f3ecbd34d75021a3ced706e93068">qsort</a></div><div class="ttdeci">XE_LIB void qsort(void *base, size_t num, size_t size, int(*comparator)(const void *, const void *))</div><div class="ttdef"><b>Definition</b> qsort.cpp:78</div></div>
 <div class="ttc" id="aLibs_2XEClib_2includes_2sys_2socket_8h_html_aee06293d6e1d808ad1a635bee90ba275"><div class="ttname"><a href="Libs_2XEClib_2includes_2sys_2socket_8h.html#aee06293d6e1d808ad1a635bee90ba275">connect</a></div><div class="ttdeci">XE_LIB int connect(int sockfd, sockaddr_ *addr, socklen_t addrlen)</div></div>
 <div class="ttc" id="aProcess_2NetSurf_2main_8cpp_html_a81e02a278aaeae99b5dbef355ee6dd2f"><div class="ttname"><a href="Process_2NetSurf_2main_8cpp.html#a81e02a278aaeae99b5dbef355ee6dd2f">a</a></div><div class="ttdeci">size_t a</div><div class="ttdef"><b>Definition</b> main.cpp:156</div></div>
 <div class="ttc" id="aProcess_2NetSurf_2main_8cpp_html_a9dc54a811b75d3d05d3deff10980ca7e"><div class="ttname"><a href="Process_2NetSurf_2main_8cpp.html#a9dc54a811b75d3d05d3deff10980ca7e">b</a></div><div class="ttdeci">size_t b</div><div class="ttdef"><b>Definition</b> main.cpp:156</div></div>
 <div class="ttc" id="aProcess_2NetSurf_2nanosvg_8h_html"><div class="ttname"><a href="Process_2NetSurf_2nanosvg_8h.html">nanosvg.h</a></div></div>
+<div class="ttc" id="aProcess_2handctl_2main_8c_html_ad43c3812e6d13e0518d9f8b8f463ffcf"><div class="ttname"><a href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a></div><div class="ttdeci">int count</div><div class="ttdef"><b>Definition</b> main.c:83</div></div>
 <div class="ttc" id="aacosf_8cpp_html_a983a9e1aa7568df39153ea4d8e16653b"><div class="ttname"><a href="acosf_8cpp.html#a983a9e1aa7568df39153ea4d8e16653b">acosf</a></div><div class="ttdeci">float acosf(float x)</div><div class="ttdef"><b>Definition</b> acosf.cpp:45</div></div>
 <div class="ttc" id="aactypes_8h_html_a070d2ce7b6bb7e5c05602aa8c308d0c4"><div class="ttname"><a href="actypes_8h.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a></div><div class="ttdeci">#define NULL</div><div class="ttdef"><b>Definition</b> actypes.h:561</div></div>
 <div class="ttc" id="aatan2f_8cpp_html_af9e5469acf7a7bf82f29d86a77f539d4"><div class="ttname"><a href="atan2f_8cpp.html#af9e5469acf7a7bf82f29d86a77f539d4">atan2f</a></div><div class="ttdeci">float atan2f(float y, float x)</div><div class="ttdef"><b>Definition</b> atan2f.cpp:35</div></div>
-<div class="ttc" id="aaudrv_8c_html_a68500bf3713e530f85d34c2ce24997d8"><div class="ttname"><a href="audrv_8c.html#a68500bf3713e530f85d34c2ce24997d8">pages</a></div><div class="ttdeci">size_t pages</div><div class="ttdef"><b>Definition</b> audrv.c:83</div></div>
+<div class="ttc" id="aatomic_8c_html_a30c75e139b07107ef1c8d3f8490aee7d"><div class="ttname"><a href="atomic_8c.html#a30c75e139b07107ef1c8d3f8490aee7d">memcpy</a></div><div class="ttdeci">#define memcpy</div><div class="ttdef"><b>Definition</b> atomic.c:33</div></div>
+<div class="ttc" id="aaudrv_8c_html_a68500bf3713e530f85d34c2ce24997d8"><div class="ttname"><a href="audrv_8c.html#a68500bf3713e530f85d34c2ce24997d8">pages</a></div><div class="ttdeci">size_t pages</div><div class="ttdef"><b>Definition</b> audrv.c:85</div></div>
 <div class="ttc" id="abytecode_8h_html_a45cde9abb508c62d67c3bb2b9bf566a5"><div class="ttname"><a href="bytecode_8h.html#a45cde9abb508c62d67c3bb2b9bf566a5">shape</a></div><div class="ttdeci">shape</div><div class="ttdef"><b>Definition</b> bytecode.h:83</div></div>
 <div class="ttc" id="aceilf_8cpp_html_a8c1a8db0710bb3f25f643a0fca68fc60"><div class="ttname"><a href="ceilf_8cpp.html#a8c1a8db0710bb3f25f643a0fca68fc60">ceilf</a></div><div class="ttdeci">float ceilf(float x)</div><div class="ttdef"><b>Definition</b> ceilf.cpp:3</div></div>
-<div class="ttc" id="adrm__bridge_8h_html_a854352f53b148adc24983a58a1866d66"><div class="ttname"><a href="drm__bridge_8h.html#a854352f53b148adc24983a58a1866d66">size</a></div><div class="ttdeci">size_t size</div><div class="ttdef"><b>Definition</b> drm_bridge.h:1299</div></div>
+<div class="ttc" id="adrm__bridge_8h_html_a20a63614485a6e8d9614a255f71630b0"><div class="ttname"><a href="drm__bridge_8h.html#a20a63614485a6e8d9614a255f71630b0">size</a></div><div class="ttdeci">size_t size</div><div class="ttdef"><b>Definition</b> drm_bridge.h:1299</div></div>
 <div class="ttc" id="adrm__print_8h_html_a4d8634ba374002ecc7800ee7e88b959f"><div class="ttname"><a href="drm__print_8h.html#a4d8634ba374002ecc7800ee7e88b959f">level</a></div><div class="ttdeci">const char * level</div><div class="ttdef"><b>Definition</b> drm_print.h:515</div></div>
 <div class="ttc" id="afmodf_8cpp_html_af17ec425baca2b5f3882a05b5e19dfb5"><div class="ttname"><a href="fmodf_8cpp.html#af17ec425baca2b5f3882a05b5e19dfb5">fmodf</a></div><div class="ttdeci">float fmodf(float x, float y)</div><div class="ttdef"><b>Definition</b> fmodf.cpp:10</div></div>
+<div class="ttc" id="ahb-wasm-api_8h_html_acd57c8d8c362b440883cc0892afc7199"><div class="ttname"><a href="hb-wasm-api_8h.html#acd57c8d8c362b440883cc0892afc7199">s</a></div><div class="ttdeci">codepoint_t char * s</div><div class="ttdef"><b>Definition</b> hb-wasm-api.h:236</div></div>
+<div class="ttc" id="ahb-wasm-api_8h_html_ae5ddf38bc47713b2bcad41253d69d372"><div class="ttname"><a href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></div><div class="ttdeci">unsigned int</div><div class="ttdef"><b>Definition</b> hb-wasm-api.h:182</div></div>
 <div class="ttc" id="ai915__drm_8h_html_a3adfc64e23dd5089bd624248e0585a42"><div class="ttname"><a href="i915__drm_8h.html#a3adfc64e23dd5089bd624248e0585a42">image</a></div><div class="ttdeci">__u64 image</div><div class="ttdef"><b>Definition</b> i915_drm.h:14</div></div>
 <div class="ttc" id="ainitial_8c_html_a7360b55975153b822efc5217b7734e6a"><div class="ttname"><a href="initial_8c.html#a7360b55975153b822efc5217b7734e6a">len</a></div><div class="ttdeci">size_t len</div><div class="ttdef"><b>Definition</b> initial.c:23</div></div>
 <div class="ttc" id="akernel__exports_8c_html_a7df3ac2b03b7909016fbfc0254c9e866"><div class="ttname"><a href="kernel__exports_8c.html#a7df3ac2b03b7909016fbfc0254c9e866">memset</a></div><div class="ttdeci">void memset(void)</div></div>
-<div class="ttc" id="akernel__exports_8c_html_adc3b1e0cfaf8284eaf41e372a25b255f"><div class="ttname"><a href="kernel__exports_8c.html#adc3b1e0cfaf8284eaf41e372a25b255f">memcpy</a></div><div class="ttdeci">void memcpy(void)</div></div>
 <div class="ttc" id="alayout_8c_html_a0a2f84ed7838f07779ae24c5a9086d33"><div class="ttname"><a href="layout_8c.html#a0a2f84ed7838f07779ae24c5a9086d33">y</a></div><div class="ttdeci">int y</div><div class="ttdef"><b>Definition</b> layout.c:118</div></div>
-<div class="ttc" id="alayout_8c_html_a16611451551e3d15916bae723c3f59f7"><div class="ttname"><a href="layout_8c.html#a16611451551e3d15916bae723c3f59f7">h</a></div><div class="ttdeci">int h</div><div class="ttdef"><b>Definition</b> layout.c:118</div></div>
 <div class="ttc" id="alayout_8c_html_a6150e0515f7202e2fb518f7206ed97dc"><div class="ttname"><a href="layout_8c.html#a6150e0515f7202e2fb518f7206ed97dc">x</a></div><div class="ttdeci">int x</div><div class="ttdef"><b>Definition</b> layout.c:118</div></div>
 <div class="ttc" id="alibunicode_8c_html_a2530554172d8629149ec56816eeaa947"><div class="ttname"><a href="libunicode_8c.html#a2530554172d8629149ec56816eeaa947">d</a></div><div class="ttdeci">#define d</div><div class="ttdef"><b>Definition</b> libunicode.c:1833</div></div>
+<div class="ttc" id="amaibradrag_8cpp_html_a03c996f9fcf0e10baeb3e700be0c409a"><div class="ttname"><a href="maibradrag_8cpp.html#a03c996f9fcf0e10baeb3e700be0c409a">active</a></div><div class="ttdeci">bool active</div><div class="ttdef"><b>Definition</b> maibradrag.cpp:96</div></div>
+<div class="ttc" id="amaibradrag_8cpp_html_a16611451551e3d15916bae723c3f59f7"><div class="ttname"><a href="maibradrag_8cpp.html#a16611451551e3d15916bae723c3f59f7">h</a></div><div class="ttdeci">int h</div><div class="ttdef"><b>Definition</b> maibradrag.cpp:101</div></div>
 <div class="ttc" id="aquickjs_8c_html_a469b126e215a28c66c593b1c53a8717c"><div class="ttname"><a href="quickjs_8c.html#a469b126e215a28c66c593b1c53a8717c">realloc</a></div><div class="ttdeci">#define realloc(p, s)</div><div class="ttdef"><b>Definition</b> quickjs.c:2292</div></div>
 <div class="ttc" id="aquickjs_8c_html_a6bb12c9cae32ecd32a4584a86c4c6c99"><div class="ttname"><a href="quickjs_8c.html#a6bb12c9cae32ecd32a4584a86c4c6c99">malloc</a></div><div class="ttdeci">#define malloc(s)</div><div class="ttdef"><b>Definition</b> quickjs.c:2290</div></div>
 <div class="ttc" id="aquickjs_8c_html_a9d4b5df3530d1bc733070a4669ba6ebc"><div class="ttname"><a href="quickjs_8c.html#a9d4b5df3530d1bc733070a4669ba6ebc">free</a></div><div class="ttdeci">#define free(p)</div><div class="ttdef"><b>Definition</b> quickjs.c:2291</div></div>
-<div class="ttc" id="astdlib_8h_html"><div class="ttname"><a href="stdlib_8h.html">stdlib.h</a></div></div>
-<div class="ttc" id="astdlib_8h_html_aca33f3ecbd34d75021a3ced706e93068"><div class="ttname"><a href="stdlib_8h.html#aca33f3ecbd34d75021a3ced706e93068">qsort</a></div><div class="ttdeci">XE_LIB void qsort(void *base, size_t num, size_t size, int(*comparator)(const void *, const void *))</div><div class="ttdef"><b>Definition</b> qsort.cpp:78</div></div>
 <div class="ttc" id="astructNSVGgradientStop_html_ab27a56ac1f6bbf9e60d8b6247c1a9cc8"><div class="ttname"><a href="structNSVGgradientStop.html#ab27a56ac1f6bbf9e60d8b6247c1a9cc8">NSVGgradientStop::color</a></div><div class="ttdeci">unsigned int color</div><div class="ttdef"><b>Definition</b> nanosvg.h:116</div></div>
 <div class="ttc" id="astructNSVGgradientStop_html_af6bb631bbcac76b8217595e3ad3ae979"><div class="ttname"><a href="structNSVGgradientStop.html#af6bb631bbcac76b8217595e3ad3ae979">NSVGgradientStop::offset</a></div><div class="ttdeci">float offset</div><div class="ttdef"><b>Definition</b> nanosvg.h:117</div></div>
 <div class="ttc" id="astructNSVGgradient_html"><div class="ttname"><a href="structNSVGgradient.html">NSVGgradient</a></div><div class="ttdef"><b>Definition</b> nanosvg.h:120</div></div>
@@ -1622,9 +1625,6 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="ttc" id="astructNSVGgradient_html_ad0ca9ce76308864dbb28c25a9746ec78"><div class="ttname"><a href="structNSVGgradient.html#ad0ca9ce76308864dbb28c25a9746ec78">NSVGgradient::spread</a></div><div class="ttdeci">char spread</div><div class="ttdef"><b>Definition</b> nanosvg.h:122</div></div>
 <div class="ttc" id="astructNSVGimage_html"><div class="ttname"><a href="structNSVGimage.html">NSVGimage</a></div><div class="ttdef"><b>Definition</b> nanosvg.h:170</div></div>
 <div class="ttc" id="astructNSVGpaint_html"><div class="ttname"><a href="structNSVGpaint.html">NSVGpaint</a></div><div class="ttdef"><b>Definition</b> nanosvg.h:128</div></div>
-<div class="ttc" id="astructNSVGpaint_html_a5efac6877bc96d83d6a80f0c081a7286"><div class="ttname"><a href="structNSVGpaint.html#a5efac6877bc96d83d6a80f0c081a7286">NSVGpaint::color</a></div><div class="ttdeci">unsigned int color</div><div class="ttdef"><b>Definition</b> nanosvg.h:131</div></div>
-<div class="ttc" id="astructNSVGpaint_html_ac0c406cd769a715148aa1aecd63816bf"><div class="ttname"><a href="structNSVGpaint.html#ac0c406cd769a715148aa1aecd63816bf">NSVGpaint::gradient</a></div><div class="ttdeci">NSVGgradient * gradient</div><div class="ttdef"><b>Definition</b> nanosvg.h:132</div></div>
-<div class="ttc" id="astructNSVGpaint_html_ac7050715ee54a95b00efe369107c25f3"><div class="ttname"><a href="structNSVGpaint.html#ac7050715ee54a95b00efe369107c25f3">NSVGpaint::type</a></div><div class="ttdeci">signed char type</div><div class="ttdef"><b>Definition</b> nanosvg.h:129</div></div>
 <div class="ttc" id="astructNSVGpath_html"><div class="ttname"><a href="structNSVGpath.html">NSVGpath</a></div><div class="ttdef"><b>Definition</b> nanosvg.h:137</div></div>
 <div class="ttc" id="astructNSVGshape_html"><div class="ttname"><a href="structNSVGshape.html">NSVGshape</a></div><div class="ttdef"><b>Definition</b> nanosvg.h:146</div></div>
 <div class="ttc" id="astructcolor_html"><div class="ttname"><a href="structcolor.html">color</a></div><div class="ttdef"><b>Definition</b> i_video.h:141</div></div>
@@ -1632,6 +1632,7 @@ $(function(){initNavTree('Process_2NetSurf_2nanosvgrast_8h_source.html','',''); 
 <div class="ttc" id="astructpt_html"><div class="ttname"><a href="structpt.html">pt</a></div><div class="ttdef"><b>Definition</b> crypto.c:514</div></div>
 <div class="ttc" id="astructpt_html_a491594fcbc440be2026d57f8c7ee6dfe"><div class="ttname"><a href="structpt.html#a491594fcbc440be2026d57f8c7ee6dfe">pt::x</a></div><div class="ttdeci">fe x</div><div class="ttdef"><b>Definition</b> crypto.c:515</div></div>
 <div class="ttc" id="astructpt_html_ab9287ddf3b9394fb4a1647464c0d958c"><div class="ttname"><a href="structpt.html#ab9287ddf3b9394fb4a1647464c0d958c">pt::y</a></div><div class="ttdeci">fe y</div><div class="ttdef"><b>Definition</b> crypto.c:515</div></div>
+<div class="ttc" id="auac_8cpp_html_a454c9123abb9eaac44b5f1dccef2dcae"><div class="ttname"><a href="uac_8cpp.html#a454c9123abb9eaac44b5f1dccef2dcae">cur</a></div><div class="ttdeci">int32_t cur[2]</div><div class="ttdef"><b>Definition</b> uac.cpp:162</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

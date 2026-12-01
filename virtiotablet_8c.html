@@ -92,15 +92,15 @@ $(function(){initNavTree('virtiotablet_8c.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &lt;<a class="el" href="pcie_8h_source.html">pcie.h</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="aa64lowlevel_8h_source.html">Hal/AA64/aa64lowlevel.h</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="gic_8h_source.html">Hal/AA64/gic.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="BaseHdr_2Hal_2lowlevel_8h_source.html">Hal/lowlevel.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="irqctl_8h_source.html">Hal/irqctl.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="devinput_8h_source.html">Fs/Dev/devinput.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="Drivers_2virtio_8h_source.html">Drivers/virtio.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="uart_8h_source.html">Drivers/uart.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="pmmngr_8h_source.html">Mm/pmmngr.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="aucon_8h_source.html">aucon.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="BaseHdr_2Mm_2vmmngr_8h_source.html">Mm/vmmngr.h</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="Hal_2AA64_2sched_8h_source.html">Hal/AA64/sched.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="Hal_2sched_8h_source.html">Hal/sched.h</a>&gt;</code><br />
 <code>#include &lt;string.h&gt;</code><br />
 <code>#include &lt;<a class="el" href="aubuiltin_8h_source.html">aubuiltin.h</a>&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
@@ -108,84 +108,74 @@ Include dependency graph for virtiotablet.c:</div>
 <div class="dyncontent">
 <div class="center"><img src="virtiotablet_8c__incl.png" border="0" usemap="#aXenevaOS_2KernelAA64_2Drivers_2virtiotablet_8c" loading="lazy" alt=""/></div>
 <map name="aXenevaOS_2KernelAA64_2Drivers_2virtiotablet_8c" id="aXenevaOS_2KernelAA64_2Drivers_2virtiotablet_8c">
-<area shape="rect" title=" " alt="" coords="931,5,1099,50"/>
-<area shape="rect" href="pcie_8h.html" title=" " alt="" coords="648,98,708,126"/>
-<area shape="poly" title=" " alt="" coords="928,50,724,102,722,97,933,49"/>
-<area shape="rect" href="aa64lowlevel_8h.html" title=" " alt="" coords="988,98,1172,126"/>
-<area shape="poly" title=" " alt="" coords="1033,48,1063,86,1058,85,1031,53"/>
-<area shape="rect" href="gic_8h.html" title=" " alt="" coords="1337,98,1453,126"/>
-<area shape="poly" title=" " alt="" coords="1099,44,1325,95,1319,95,1099,50"/>
-<area shape="rect" href="devinput_8h.html" title=" " alt="" coords="885,174,1025,201"/>
-<area shape="poly" title=" " alt="" coords="979,49,954,73,935,99,931,114,932,129,941,161,937,158,926,130,926,113,930,97,950,69,974,52"/>
-<area shape="rect" href="Drivers_2virtio_8h.html" title=" " alt="" coords="1049,174,1168,201"/>
-<area shape="poly" title=" " alt="" coords="997,49,986,69,976,88,973,107,979,124,1004,150,1037,169,1032,169,1000,154,974,127,968,107,971,86,981,66,993,52"/>
-<area shape="rect" href="uart_8h.html" title=" " alt="" coords="1478,98,1589,126"/>
-<area shape="poly" title=" " alt="" coords="1099,38,1466,97,1461,98,1099,44"/>
-<area shape="rect" href="pmmngr_8h.html" title=" " alt="" coords="1197,98,1313,126"/>
-<area shape="poly" title=" " alt="" coords="1079,48,1205,93,1200,93,1078,53"/>
-<area shape="rect" href="aucon_8h.html" title=" " alt="" coords="46,98,118,126"/>
-<area shape="poly" title=" " alt="" coords="929,35,597,60,383,79,167,101,135,105,132,100,167,95,383,73,596,55,934,33"/>
-<area shape="rect" href="BaseHdr_2Mm_2vmmngr_8h.html" title=" " alt="" coords="1834,174,1950,201"/>
-<area shape="poly" title=" " alt="" coords="1099,26,1202,30,1329,41,1466,62,1535,77,1601,96,1627,109,1652,123,1738,151,1822,173,1816,173,1737,156,1650,128,1625,114,1599,100,1533,82,1465,67,1328,46,1202,36,1099,32"/>
-<area shape="rect" href="Hal_2AA64_2sched_8h.html" title=" " alt="" coords="470,98,605,126"/>
-<area shape="poly" title=" " alt="" coords="928,44,621,99,620,94,933,42"/>
-<area shape="rect" title=" " alt="" coords="1662,98,1733,126"/>
-<area shape="poly" title=" " alt="" coords="1099,32,1345,55,1495,73,1645,95,1650,99,1645,99,1644,101,1494,78,1344,60,1099,38"/>
-<area shape="rect" href="aubuiltin_8h.html" title=" " alt="" coords="179,98,270,126"/>
-<area shape="poly" title=" " alt="" coords="930,40,285,107,285,102,931,35"/>
-<area shape="rect" href="BaseHdr_2stdint_8h.html" title=" " alt="" coords="312,258,382,286"/>
-<area shape="poly" title=" " alt="" coords="645,120,618,128,557,134,478,140,403,151,374,162,354,175,346,190,341,207,342,244,338,241,336,207,341,188,350,172,371,157,402,146,478,134,557,129,617,123,650,119"/>
-<area shape="rect" href="BaseHdr_2stddef_8h.html" title=" " alt="" coords="364,174,437,201"/>
-<area shape="poly" title=" " alt="" coords="644,122,453,175,451,170,649,120"/>
-<area shape="rect" href="basicacpi_8h.html" title=" " alt="" coords="742,174,862,201"/>
-<area shape="poly" title=" " alt="" coords="700,124,769,166,764,165,699,129"/>
-<area shape="rect" href="hal_8h.html" title=" " alt="" coords="638,174,717,201"/>
-<area shape="poly" title=" " alt="" coords="679,124,680,159,675,156,676,128"/>
-<area shape="poly" title=" " alt="" coords="394,200,365,247,362,243,390,203"/>
-<area shape="rect" href="__null_8h.html" title=" " alt="" coords="407,258,471,286"/>
-<area shape="poly" title=" " alt="" coords="408,200,429,245,424,243,405,204"/>
-<area shape="rect" title=" " alt="" coords="958,342,1029,370"/>
-<area shape="poly" title=" " alt="" coords="818,199,970,332,965,331,816,204"/>
-<area shape="rect" title=" " alt="" coords="1167,258,1242,286"/>
-<area shape="poly" title=" " alt="" coords="862,197,874,199,1016,217,1078,227,1156,247,1165,252,1160,251,1154,252,1077,232,1015,223,873,204,862,202"/>
-<area shape="poly" title=" " alt="" coords="701,199,871,292,955,335,950,334,868,296,700,204"/>
-<area shape="poly" title=" " alt="" coords="718,196,730,199,850,213,944,217,1038,223,1092,232,1156,247,1166,252,1161,252,1154,252,1091,237,1037,229,943,222,849,219,729,204,718,202"/>
-<area shape="rect" title=" " alt="" coords="611,258,675,286"/>
-<area shape="poly" title=" " alt="" coords="674,200,656,246,653,242,670,204"/>
-<area shape="poly" title=" " alt="" coords="1115,123,1150,143,1181,172,1198,207,1205,245,1200,242,1193,209,1177,175,1147,148,1114,129"/>
-<area shape="poly" title=" " alt="" coords="1391,125,1373,162,1343,208,1304,256,1255,296,1203,322,1146,340,1092,350,1045,355,1044,350,1091,345,1145,335,1201,317,1252,292,1300,252,1339,205,1368,159,1387,128"/>
-<area shape="poly" title=" " alt="" coords="1382,125,1233,250,1230,246,1377,127"/>
-<area shape="rect" href="aa64hcode_8h.html" title=" " alt="" coords="1394,174,1498,201"/>
-<area shape="poly" title=" " alt="" coords="1405,124,1430,162,1425,160,1403,129"/>
-<area shape="poly" title=" " alt="" coords="960,200,990,328,985,326,956,204"/>
-<area shape="poly" title=" " alt="" coords="1004,199,1156,247,1164,252,1159,251,1154,252,1003,205"/>
-<area shape="poly" title=" " alt="" coords="1099,201,1060,251,1010,330,1007,326,1056,248,1094,203"/>
-<area shape="poly" title=" " alt="" coords="1125,199,1180,248,1175,247,1123,204"/>
-<area shape="rect" title=" " alt="" coords="1069,258,1142,286"/>
-<area shape="poly" title=" " alt="" coords="1110,200,1109,244,1105,241,1106,204"/>
-<area shape="poly" title=" " alt="" coords="1540,124,1548,162,1547,183,1539,203,1525,218,1506,233,1454,259,1389,282,1316,302,1166,333,1045,351,1044,346,1165,327,1315,297,1388,277,1452,254,1503,228,1521,214,1534,200,1541,182,1543,162,1537,128"/>
-<area shape="poly" title=" " alt="" coords="1536,124,1532,164,1525,185,1512,203,1493,216,1467,227,1400,245,1325,259,1258,268,1257,262,1324,253,1399,240,1465,222,1490,211,1508,199,1520,183,1527,163,1532,128"/>
-<area shape="poly" title=" " alt="" coords="1520,125,1474,166,1472,161,1515,127"/>
-<area shape="rect" href="imx8mp_8h.html" title=" " alt="" coords="1623,174,1810,201"/>
-<area shape="poly" title=" " alt="" coords="1567,124,1673,168,1667,167,1566,129"/>
-<area shape="rect" href="imx8mp__uart_8h.html" title=" " alt="" coords="1626,249,1801,294"/>
-<area shape="poly" title=" " alt="" coords="1718,200,1717,235,1713,232,1714,204"/>
-<area shape="poly" title=" " alt="" coords="1628,290,1605,297,1445,317,1286,334,1044,354,1044,348,1286,328,1444,312,1604,291,1623,291"/>
-<area shape="poly" title=" " alt="" coords="1253,124,1215,245,1211,241,1249,128"/>
-<area shape="rect" href="BaseHdr_2aurora_8h.html" title=" " alt="" coords="5,174,81,201"/>
-<area shape="poly" title=" " alt="" coords="74,129,59,161,54,159,76,124"/>
-<area shape="poly" title=" " alt="" coords="81,196,299,255,295,259,81,202"/>
-<area shape="poly" title=" " alt="" coords="1889,200,1863,250,1842,276,1815,296,1769,310,1689,321,1467,338,1226,350,1044,356,1044,351,1226,345,1466,333,1688,316,1768,304,1812,292,1838,272,1859,247,1885,203"/>
-<area shape="poly" title=" " alt="" coords="1836,199,1822,204,1502,244,1257,268,1257,263,1501,238,1821,199,1831,200"/>
-<area shape="poly" title=" " alt="" coords="467,120,401,139,367,155,337,176,309,204,290,233,286,248,287,263,292,277,302,292,314,300,335,307,398,320,483,330,581,338,785,348,946,354,940,354,784,353,581,344,482,336,397,326,333,313,312,305,298,296,287,280,281,263,281,247,285,231,304,200,333,172,364,150,399,134,472,118"/>
-<area shape="rect" href="aa64cpu_8h.html" title=" " alt="" coords="462,174,614,201"/>
-<area shape="poly" title=" " alt="" coords="539,124,540,159,535,157,536,128"/>
-<area shape="poly" title=" " alt="" coords="543,199,563,247,579,272,601,292,627,305,663,316,757,332,858,343,946,352,940,352,857,349,756,338,662,321,625,310,597,296,575,275,558,249,540,204"/>
-<area shape="poly" title=" " alt="" coords="614,197,626,199,775,210,893,211,1009,219,1077,229,1156,247,1166,252,1161,252,1154,252,1076,234,1008,224,892,217,775,215,625,204,615,203"/>
-<area shape="poly" title=" " alt="" coords="555,199,617,249,612,248,554,204"/>
-<area shape="poly" title=" " alt="" coords="236,124,330,245,325,246,233,128"/>
-<area shape="rect" href="BaseHdr_2stdbool_8h.html" title=" " alt="" coords="105,174,186,201"/>
-<area shape="poly" title=" " alt="" coords="208,128,173,165,169,161,212,124"/>
+<area shape="rect" title=" " alt="" coords="890,5,1058,50"/>
+<area shape="rect" href="pcie_8h.html" title=" " alt="" coords="418,98,479,126"/>
+<area shape="poly" title=" " alt="" coords="888,44,494,106,493,101,892,40"/>
+<area shape="rect" href="BaseHdr_2Hal_2lowlevel_8h.html" title=" " alt="" coords="1150,98,1264,126"/>
+<area shape="poly" title=" " alt="" coords="1036,48,1158,92,1153,92,1036,53"/>
+<area shape="rect" href="irqctl_8h.html" title=" " alt="" coords="1289,98,1382,126"/>
+<area shape="poly" title=" " alt="" coords="1058,45,1276,96,1271,97,1058,51"/>
+<area shape="rect" href="devinput_8h.html" title=" " alt="" coords="656,174,796,201"/>
+<area shape="poly" title=" " alt="" coords="888,40,824,62,792,79,764,100,744,128,733,161,729,157,739,126,760,96,789,74,822,57,893,38"/>
+<area shape="rect" href="Drivers_2virtio_8h.html" title=" " alt="" coords="1191,174,1309,201"/>
+<area shape="poly" title=" " alt="" coords="1010,48,1139,123,1215,166,1209,166,1137,128,1009,53"/>
+<area shape="rect" href="uart_8h.html" title=" " alt="" coords="966,98,1076,126"/>
+<area shape="poly" title=" " alt="" coords="987,48,1008,85,1003,83,985,53"/>
+<area shape="rect" href="pmmngr_8h.html" title=" " alt="" coords="774,98,891,126"/>
+<area shape="poly" title=" " alt="" coords="939,50,869,92,867,88,934,52"/>
+<area shape="rect" href="aucon_8h.html" title=" " alt="" coords="258,98,330,126"/>
+<area shape="poly" title=" " alt="" coords="889,42,346,107,345,102,891,37"/>
+<area shape="rect" href="BaseHdr_2Mm_2vmmngr_8h.html" title=" " alt="" coords="870,174,987,201"/>
+<area shape="poly" title=" " alt="" coords="970,48,957,99,939,160,935,156,951,97,966,52"/>
+<area shape="rect" href="Hal_2sched_8h.html" title=" " alt="" coords="1405,98,1503,126"/>
+<area shape="poly" title=" " alt="" coords="1058,39,1393,97,1387,98,1058,44"/>
+<area shape="rect" title=" " alt="" coords="1527,98,1597,126"/>
+<area shape="poly" title=" " alt="" coords="1058,34,1261,56,1385,73,1514,97,1509,98,1384,78,1261,61,1058,39"/>
+<area shape="rect" href="aubuiltin_8h.html" title=" " alt="" coords="80,98,170,126"/>
+<area shape="poly" title=" " alt="" coords="889,39,246,101,186,107,184,102,246,95,890,34"/>
+<area shape="rect" href="BaseHdr_2stdint_8h.html" title=" " alt="" coords="194,258,264,286"/>
+<area shape="poly" title=" " alt="" coords="416,121,361,142,330,157,301,176,268,210,244,246,241,242,264,206,298,172,327,152,359,137,420,119"/>
+<area shape="rect" href="BaseHdr_2stddef_8h.html" title=" " alt="" coords="312,174,385,201"/>
+<area shape="poly" title=" " alt="" coords="433,125,380,167,377,162,429,128"/>
+<area shape="rect" href="basicacpi_8h.html" title=" " alt="" coords="512,174,633,201"/>
+<area shape="poly" title=" " alt="" coords="471,124,540,165,535,166,470,129"/>
+<area shape="rect" href="hal_8h.html" title=" " alt="" coords="409,174,488,201"/>
+<area shape="poly" title=" " alt="" coords="450,124,451,159,446,157,447,128"/>
+<area shape="poly" title=" " alt="" coords="332,201,262,251,259,246,327,203"/>
+<area shape="rect" href="__null_8h.html" title=" " alt="" coords="316,258,381,286"/>
+<area shape="poly" title=" " alt="" coords="350,200,351,244,346,241,347,204"/>
+<area shape="rect" title=" " alt="" coords="894,342,964,370"/>
+<area shape="poly" title=" " alt="" coords="592,199,659,244,746,292,815,319,881,342,876,341,813,324,744,296,656,248,590,205"/>
+<area shape="rect" title=" " alt="" coords="795,258,870,286"/>
+<area shape="poly" title=" " alt="" coords="615,199,783,254,777,254,614,205"/>
+<area shape="poly" title=" " alt="" coords="471,199,554,244,608,269,663,291,778,324,881,347,875,347,776,329,661,297,605,274,552,249,470,204"/>
+<area shape="poly" title=" " alt="" coords="489,196,501,199,783,259,777,261,500,204,489,201"/>
+<area shape="rect" title=" " alt="" coords="417,258,480,286"/>
+<area shape="poly" title=" " alt="" coords="450,200,451,244,446,241,447,204"/>
+<area shape="poly" title=" " alt="" coords="731,200,751,245,766,270,785,292,807,308,831,322,881,343,876,342,829,326,804,313,782,296,762,273,746,248,729,204"/>
+<area shape="poly" title=" " alt="" coords="744,199,806,249,801,248,742,204"/>
+<area shape="poly" title=" " alt="" coords="1227,201,968,337,966,332,1222,202"/>
+<area shape="poly" title=" " alt="" coords="1193,200,886,263,885,257,1188,201"/>
+<area shape="rect" title=" " alt="" coords="1213,258,1287,286"/>
+<area shape="poly" title=" " alt="" coords="1252,200,1252,244,1248,241,1248,204"/>
+<area shape="poly" title=" " alt="" coords="1076,117,1353,148,1534,171,1539,179,1539,187,1535,202,1535,253,1531,275,1514,296,1485,309,1432,320,1282,337,1115,349,980,355,980,350,1114,343,1282,332,1431,315,1483,304,1511,292,1526,272,1530,253,1530,201,1534,186,1534,181,1531,176,1352,153,1076,122"/>
+<area shape="poly" title=" " alt="" coords="1023,124,1020,163,1013,184,1001,203,976,226,947,243,886,264,885,259,944,238,973,222,997,200,1008,182,1014,162,1019,128"/>
+<area shape="rect" href="aa64hcode_8h.html" title=" " alt="" coords="1062,174,1166,201"/>
+<area shape="poly" title=" " alt="" coords="1038,124,1088,165,1083,164,1037,129"/>
+<area shape="rect" href="imx8mp_8h.html" title=" " alt="" coords="1334,174,1521,201"/>
+<area shape="poly" title=" " alt="" coords="1076,120,1342,170,1336,171,1076,126"/>
+<area shape="rect" href="imx8mp__uart_8h.html" title=" " alt="" coords="1325,249,1500,294"/>
+<area shape="poly" title=" " alt="" coords="1427,200,1421,236,1417,232,1423,204"/>
+<area shape="poly" title=" " alt="" coords="1327,289,1300,297,980,349,979,344,1299,291,1322,290"/>
+<area shape="poly" title=" " alt="" coords="835,124,835,243,830,241,831,128"/>
+<area shape="rect" href="BaseHdr_2aurora_8h.html" title=" " alt="" coords="162,174,237,201"/>
+<area shape="poly" title=" " alt="" coords="275,128,230,166,226,162,279,124"/>
+<area shape="poly" title=" " alt="" coords="205,200,222,244,216,243,203,204"/>
+<area shape="poly" title=" " alt="" coords="931,200,931,328,927,325,927,204"/>
+<area shape="poly" title=" " alt="" coords="916,201,861,250,858,245,911,203"/>
+<area shape="poly" title=" " alt="" coords="127,123,136,161,152,200,173,225,198,248,193,249,169,229,148,203,131,162,125,129"/>
+<area shape="rect" href="BaseHdr_2stdbool_8h.html" title=" " alt="" coords="5,174,87,201"/>
+<area shape="poly" title=" " alt="" coords="109,129,73,165,69,161,112,124"/>
 </map>
 </div>
 </div><table class="memberdecls">
@@ -199,11 +189,11 @@ Macros</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a43472f53784875ae08a321b410bd1fc8" id="r_a43472f53784875ae08a321b410bd1fc8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a43472f53784875ae08a321b410bd1fc8">AuVirtioTabletInitialize</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> <a class="el" href="structdevice.html">device</a>, int bus, int <a class="el" href="drm__print_8h.html#a1572ef5e3355461e391f0d510070cd36">dev</a>, int func)</td></tr>
+<tr class="memitem:a43472f53784875ae08a321b410bd1fc8" id="r_a43472f53784875ae08a321b410bd1fc8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a43472f53784875ae08a321b410bd1fc8">AuVirtioTabletInitialize</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> <a class="el" href="structdevice.html">device</a>, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> bus, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="drm__print_8h.html#a1572ef5e3355461e391f0d510070cd36">dev</a>, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> func)</td></tr>
 <tr class="memdesc:a43472f53784875ae08a321b410bd1fc8"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuVirtioTabletInitialize &ndash; initialize the virtio tablet.  <br /></td></tr>
-<tr class="memitem:a29446d057d3194c34988fde9ed2e6d8e" id="r_a29446d057d3194c34988fde9ed2e6d8e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a29446d057d3194c34988fde9ed2e6d8e">AuGICDeallocateSPI</a> (int spiID)</td></tr>
+<tr class="memitem:a29446d057d3194c34988fde9ed2e6d8e" id="r_a29446d057d3194c34988fde9ed2e6d8e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a29446d057d3194c34988fde9ed2e6d8e">AuGICDeallocateSPI</a> (<a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> spiID)</td></tr>
 <tr class="memdesc:a29446d057d3194c34988fde9ed2e6d8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuGICDeallocateSPI &ndash; free up an used SPI id.  <br /></td></tr>
-<tr class="memitem:aea9f081429af579365c19999c442c7d3" id="r_aea9f081429af579365c19999c442c7d3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aea9f081429af579365c19999c442c7d3">AuVirtioTabletHandler</a> (int spiNum)</td></tr>
+<tr class="memitem:aea9f081429af579365c19999c442c7d3" id="r_aea9f081429af579365c19999c442c7d3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aea9f081429af579365c19999c442c7d3">AuVirtioTabletHandler</a> (<a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> spiNum)</td></tr>
 <tr class="memdesc:aea9f081429af579365c19999c442c7d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuVirtioTabletHandler &ndash; interrupt handler for virtio tablet.  <br /></td></tr>
 <tr class="memitem:ade28ed3a407e5d96ddecedb291a02a67" id="r_ade28ed3a407e5d96ddecedb291a02a67"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade28ed3a407e5d96ddecedb291a02a67">AuVirtioTabletDown</a> ()</td></tr>
 </table><table class="memberdecls">
@@ -211,18 +201,18 @@ Functions</h2></td></tr>
 Variables</h2></td></tr>
 <tr class="memitem:a188693acb958390057aed51daae03522" id="r_a188693acb958390057aed51daae03522"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structVirtioQueue.html">VirtioQueue</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a188693acb958390057aed51daae03522">TabletQueue</a></td></tr>
 <tr class="memitem:a5a0aa631e49c4c0305b9d77ab1b79fca" id="r_a5a0aa631e49c4c0305b9d77ab1b79fca"><td class="memItemLeft" align="right" valign="top"><a class="el" href="acefiex_8h.html#adf4d876453337156dde61095e1f20223">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5a0aa631e49c4c0305b9d77ab1b79fca">tabletIndex</a></td></tr>
-<tr class="memitem:a17c4779bbe9a3a92d2ed6e2661e8fc6d" id="r_a17c4779bbe9a3a92d2ed6e2661e8fc6d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a17c4779bbe9a3a92d2ed6e2661e8fc6d">tabletQueueSz</a></td></tr>
-<tr class="memitem:a85ea1b63086b31a15d3ed2579c5715a6" id="r_a85ea1b63086b31a15d3ed2579c5715a6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a85ea1b63086b31a15d3ed2579c5715a6">mouseX</a></td></tr>
-<tr class="memitem:a3637abebcaa9d04aa18b1610d0921e16" id="r_a3637abebcaa9d04aa18b1610d0921e16"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3637abebcaa9d04aa18b1610d0921e16">mouseY</a></td></tr>
-<tr class="memitem:a1027155f20d538008ee7454c42566ac9" id="r_a1027155f20d538008ee7454c42566ac9"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1027155f20d538008ee7454c42566ac9">resX</a></td></tr>
-<tr class="memitem:a7758cb61ac79d358e1eb99dd685c1a56" id="r_a7758cb61ac79d358e1eb99dd685c1a56"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7758cb61ac79d358e1eb99dd685c1a56">resY</a></td></tr>
-<tr class="memitem:af601b4da58f07b53cf6cf36ad5b8cd50" id="r_af601b4da58f07b53cf6cf36ad5b8cd50"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af601b4da58f07b53cf6cf36ad5b8cd50">maxX</a></td></tr>
-<tr class="memitem:ae853146681224745b378959c65ee98ce" id="r_ae853146681224745b378959c65ee98ce"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae853146681224745b378959c65ee98ce">maxY</a></td></tr>
-<tr class="memitem:a493bf49a2798088b0b3e87f86a831172" id="r_a493bf49a2798088b0b3e87f86a831172"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a493bf49a2798088b0b3e87f86a831172">buttonLeft</a></td></tr>
-<tr class="memitem:affe7e5adeff7a4deb4287c198dfa4dd2" id="r_affe7e5adeff7a4deb4287c198dfa4dd2"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#affe7e5adeff7a4deb4287c198dfa4dd2">buttonMiddle</a></td></tr>
-<tr class="memitem:a73b242b3ae3f6be18f3d877085cebc9e" id="r_a73b242b3ae3f6be18f3d877085cebc9e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a73b242b3ae3f6be18f3d877085cebc9e">buttonRight</a></td></tr>
-<tr class="memitem:a3071269c40f28b2f7809e3e49af38086" id="r_a3071269c40f28b2f7809e3e49af38086"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3071269c40f28b2f7809e3e49af38086">buttonScrollUp</a></td></tr>
-<tr class="memitem:a22235d8cdc45d50f4cd59d70acbb6d41" id="r_a22235d8cdc45d50f4cd59d70acbb6d41"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22235d8cdc45d50f4cd59d70acbb6d41">buttonScrollDown</a></td></tr>
+<tr class="memitem:a17c4779bbe9a3a92d2ed6e2661e8fc6d" id="r_a17c4779bbe9a3a92d2ed6e2661e8fc6d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a17c4779bbe9a3a92d2ed6e2661e8fc6d">tabletQueueSz</a></td></tr>
+<tr class="memitem:a85ea1b63086b31a15d3ed2579c5715a6" id="r_a85ea1b63086b31a15d3ed2579c5715a6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a85ea1b63086b31a15d3ed2579c5715a6">mouseX</a></td></tr>
+<tr class="memitem:a3637abebcaa9d04aa18b1610d0921e16" id="r_a3637abebcaa9d04aa18b1610d0921e16"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3637abebcaa9d04aa18b1610d0921e16">mouseY</a></td></tr>
+<tr class="memitem:a1027155f20d538008ee7454c42566ac9" id="r_a1027155f20d538008ee7454c42566ac9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1027155f20d538008ee7454c42566ac9">resX</a></td></tr>
+<tr class="memitem:a7758cb61ac79d358e1eb99dd685c1a56" id="r_a7758cb61ac79d358e1eb99dd685c1a56"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7758cb61ac79d358e1eb99dd685c1a56">resY</a></td></tr>
+<tr class="memitem:af601b4da58f07b53cf6cf36ad5b8cd50" id="r_af601b4da58f07b53cf6cf36ad5b8cd50"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af601b4da58f07b53cf6cf36ad5b8cd50">maxX</a></td></tr>
+<tr class="memitem:ae853146681224745b378959c65ee98ce" id="r_ae853146681224745b378959c65ee98ce"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae853146681224745b378959c65ee98ce">maxY</a></td></tr>
+<tr class="memitem:a493bf49a2798088b0b3e87f86a831172" id="r_a493bf49a2798088b0b3e87f86a831172"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a493bf49a2798088b0b3e87f86a831172">buttonLeft</a></td></tr>
+<tr class="memitem:affe7e5adeff7a4deb4287c198dfa4dd2" id="r_affe7e5adeff7a4deb4287c198dfa4dd2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#affe7e5adeff7a4deb4287c198dfa4dd2">buttonMiddle</a></td></tr>
+<tr class="memitem:a73b242b3ae3f6be18f3d877085cebc9e" id="r_a73b242b3ae3f6be18f3d877085cebc9e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a73b242b3ae3f6be18f3d877085cebc9e">buttonRight</a></td></tr>
+<tr class="memitem:a3071269c40f28b2f7809e3e49af38086" id="r_a3071269c40f28b2f7809e3e49af38086"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3071269c40f28b2f7809e3e49af38086">buttonScrollUp</a></td></tr>
+<tr class="memitem:a22235d8cdc45d50f4cd59d70acbb6d41" id="r_a22235d8cdc45d50f4cd59d70acbb6d41"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22235d8cdc45d50f4cd59d70acbb6d41">buttonScrollDown</a></td></tr>
 <tr class="memitem:a342ea2f447bbab2fc043229556f4e7ef" id="r_a342ea2f447bbab2fc043229556f4e7ef"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structVirtioInputEvent.html">VirtioInputEvent</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a342ea2f447bbab2fc043229556f4e7ef">TabletInput</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
@@ -318,7 +308,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="memname">void AuGICDeallocateSPI </td>
           <td>(</td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>spiID</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>spi</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -365,7 +355,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="memname">void AuVirtioTabletHandler </td>
           <td>(</td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>spiNum</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>spiNum</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -395,17 +385,17 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>bus</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>bus</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>dev</em></span>, </td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>dev</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>func</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>func</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -423,7 +413,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int buttonLeft</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> buttonLeft</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -437,7 +427,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int buttonMiddle</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> buttonMiddle</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -451,7 +441,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int buttonRight</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> buttonRight</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -465,7 +455,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int buttonScrollDown</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> buttonScrollDown</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -479,7 +469,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int buttonScrollUp</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> buttonScrollUp</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -493,7 +483,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int maxX</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> maxX</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -507,7 +497,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int maxY</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> maxY</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -521,7 +511,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int mouseX</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> mouseX</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -535,7 +525,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int mouseY</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> mouseY</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -549,7 +539,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int resX</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> resX</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -563,7 +553,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int resY</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> resY</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -619,7 +609,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int tabletQueueSz</td>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> tabletQueueSz</td>
         </tr>
       </table>
 </div><div class="memdoc">

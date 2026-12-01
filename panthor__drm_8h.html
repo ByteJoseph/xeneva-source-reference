@@ -525,8 +525,9 @@ Enumerations</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">    { .stride = <span class="keyword">sizeof</span>((ptr)[0]), .count = (cnt), .array = (<a class="code hl_typedef" href="drm_2drm_8h.html#ac2a2bfb32105ffe8e74b67670b7ec440">__u64</a>)(<a class="code hl_typedef" href="BaseHdr_2stdint_8h.html#a728e973c799f206f0151c8a3bd1e5699">uintptr_t</a>)(ptr) }</div>
+<b>Value:</b><div class="fragment"><div class="line">    { .stride = <span class="keyword">sizeof</span>((ptr)[0]), .<a class="code hl_variable" href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a> = (cnt), .array = (<a class="code hl_typedef" href="drm_2drm_8h.html#ac2a2bfb32105ffe8e74b67670b7ec440">__u64</a>)(<a class="code hl_typedef" href="BaseHdr_2stdint_8h.html#a728e973c799f206f0151c8a3bd1e5699">uintptr_t</a>)(ptr) }</div>
 <div class="ttc" id="aBaseHdr_2stdint_8h_html_a728e973c799f206f0151c8a3bd1e5699"><div class="ttname"><a href="BaseHdr_2stdint_8h.html#a728e973c799f206f0151c8a3bd1e5699">uintptr_t</a></div><div class="ttdeci">unsigned int uintptr_t</div><div class="ttdef"><b>Definition</b> stdint.h:94</div></div>
+<div class="ttc" id="aProcess_2handctl_2main_8c_html_ad43c3812e6d13e0518d9f8b8f463ffcf"><div class="ttname"><a href="Process_2handctl_2main_8c.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a></div><div class="ttdeci">int count</div><div class="ttdef"><b>Definition</b> main.c:83</div></div>
 <div class="ttc" id="adrm_2drm_8h_html_ac2a2bfb32105ffe8e74b67670b7ec440"><div class="ttname"><a href="drm_2drm_8h.html#ac2a2bfb32105ffe8e74b67670b7ec440">__u64</a></div><div class="ttdeci">uint64_t __u64</div><div class="ttdef"><b>Definition</b> drm.h:44</div></div>
 </div><!-- fragment --><p><a class="el" href="#aa35acc8b7c6f1bc841eda432431321e5">DRM_PANTHOR_OBJ_ARRAY()</a> - Initialize a <a class="el" href="structdrm__panthor__obj__array.html">drm_panthor_obj_array</a> field. @cnt: Number of elements in the array. @ptr: Pointer to the array to pass to the kernel.</p>
 <p>Macro initializing a <a class="el" href="structdrm__panthor__obj__array.html">drm_panthor_obj_array</a> based on the object size as known by userspace. </p>
@@ -735,7 +736,7 @@ Enumerations</h2></td></tr>
 <p>Those are flags reflecting BO properties that are not directly coming from the flags passed are creation time, or information on BOs that were imported from other drivers. </p>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a057c641e2a32bb6f5efa0dc3340b3c2aa1b65d36a2dc86f76c024cb89bede773d" name="a057c641e2a32bb6f5efa0dc3340b3c2aa1b65d36a2dc86f76c024cb89bede773d"></a>DRM_PANTHOR_BO_IS_IMPORTED&#160;</td><td class="fielddoc"><p>@DRM_PANTHOR_BO_IS_IMPORTED: BO has been imported from an external driver.</p>
-<p><a class="el" href="piano_8cpp.html#a0eb98bdb4a5ca63e7fb055fa1afb470d">Note</a> that imported dma-buf handles are not flagged as imported if they where exported by panthor. Only buffers that are coming from other drivers (dma heaps, other GPUs, display controllers, V4L, ...).</p>
+<p>Note that imported dma-buf handles are not flagged as imported if they where exported by panthor. Only buffers that are coming from other drivers (dma heaps, other GPUs, display controllers, V4L, ...).</p>
 <p>It's also important to note that all imported BOs are mapped cached and can't be considered IO-coherent even if the GPU is. This means they require explicit syncs that must go through the DRM_PANTHOR_BO_SYNC ioctl (userland cache maintenance is not allowed in that case, because extra operations might be needed to make changes visible to the CPU/device, like buffer migration when the exporter is a GPU with its own VRAM). </p>
 </td></tr>
 </table>

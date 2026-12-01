@@ -55,6 +55,7 @@ var struct__xl__launcher__ =
     [ "rows", "struct__xl__launcher__.html#a14d999d31cbf4850090eb04f302404ef", null ],
     [ "scrollCards", "struct__xl__launcher__.html#a66ce22d5fdfdea27a12909f63d912e38", null ],
     [ "scrollList", "struct__xl__launcher__.html#a4ed97d47ae7c0393229f2d4290064208", null ],
+    [ "scrollWifi", "struct__xl__launcher__.html#aafd5d34ece5b25248e1e010fcb3ae6a6", null ],
     [ "scrubbing", "struct__xl__launcher__.html#a15e29adf364bc06b90b6aac3225d8769", null ],
     [ "springFrom", "struct__xl__launcher__.html#a7127061d42d857b0bde743430dfaf590", null ],
     [ "springStart", "struct__xl__launcher__.html#ab0bdef0453ee543982597dbc68ce42e0", null ],

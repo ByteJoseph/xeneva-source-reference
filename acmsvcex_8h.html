@@ -100,9 +100,9 @@ Macros</h2></td></tr>
 <tr class="memitem:a6aa1aeea3b1af7b5a27c2fdfc294b562" id="r_a6aa1aeea3b1af7b5a27c2fdfc294b562"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6aa1aeea3b1af7b5a27c2fdfc294b562">_AUPBND</a>&#160;&#160;&#160;(sizeof (ACPI_NATIVE_INT) - 1)</td></tr>
 <tr class="memitem:af95c44c133b2d704f71d18da3ce473ed" id="r_af95c44c133b2d704f71d18da3ce473ed"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af95c44c133b2d704f71d18da3ce473ed">_ADNBND</a>&#160;&#160;&#160;(sizeof (ACPI_NATIVE_INT) - 1)</td></tr>
 <tr class="memitem:ae5fc2ddf76b68a071c426ffc4e100e29" id="r_ae5fc2ddf76b68a071c426ffc4e100e29"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae5fc2ddf76b68a071c426ffc4e100e29">_Bnd</a>(<a class="el" href="Process_2Doomgeneric_2sha1_8c.html#add48b1ce38c3ada11068889d7fa0fad0">X</a>,  bnd)</td></tr>
-<tr class="memitem:aeadee2e4cbb1885879319bcb1de03fdc" id="r_aeadee2e4cbb1885879319bcb1de03fdc"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeadee2e4cbb1885879319bcb1de03fdc">va_arg</a>(ap,  T)</td></tr>
+<tr class="memitem:aeadee2e4cbb1885879319bcb1de03fdc" id="r_aeadee2e4cbb1885879319bcb1de03fdc"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeadee2e4cbb1885879319bcb1de03fdc">va_arg</a>(ap,  <a class="el" href="exp_8c.html#a0acb682b8260ab1c60b918599864e2e5">T</a>)</td></tr>
 <tr class="memitem:acd9b3b9085ec072324c5fdac2b40304e" id="r_acd9b3b9085ec072324c5fdac2b40304e"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acd9b3b9085ec072324c5fdac2b40304e">va_end</a>(ap)</td></tr>
-<tr class="memitem:ace1fb90040fd96a6855f39c754bf55ca" id="r_ace1fb90040fd96a6855f39c754bf55ca"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ace1fb90040fd96a6855f39c754bf55ca">va_start</a>(ap,  <a class="el" href="element-type_8h.html#a1c66260caf993024c96c0db098f18088a42a4ade1acd55a49164099104990e09f">A</a>)</td></tr>
+<tr class="memitem:ace1fb90040fd96a6855f39c754bf55ca" id="r_ace1fb90040fd96a6855f39c754bf55ca"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ace1fb90040fd96a6855f39c754bf55ca">va_start</a>(ap,  <a class="el" href="log_8c.html#a955f504eccf76b4eb2489c0adab03121">A</a>)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
@@ -188,14 +188,15 @@ Typedefs</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>T</em></span>&#160;)</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em><a class="el" href="exp_8c.html#a0acb682b8260ab1c60b918599864e2e5">T</a></em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">(*(T *)(((ap) += (<a class="code hl_define" href="#ae5fc2ddf76b68a071c426ffc4e100e29">_Bnd</a> (T, <a class="code hl_define" href="#a6aa1aeea3b1af7b5a27c2fdfc294b562">_AUPBND</a>))) - (<a class="code hl_define" href="#ae5fc2ddf76b68a071c426ffc4e100e29">_Bnd</a> (T,<a class="code hl_define" href="#af95c44c133b2d704f71d18da3ce473ed">_ADNBND</a>))))</div>
+<b>Value:</b><div class="fragment"><div class="line">(*(<a class="code hl_define" href="exp_8c.html#a0acb682b8260ab1c60b918599864e2e5">T</a> *)(((ap) += (<a class="code hl_define" href="#ae5fc2ddf76b68a071c426ffc4e100e29">_Bnd</a> (<a class="code hl_define" href="exp_8c.html#a0acb682b8260ab1c60b918599864e2e5">T</a>, <a class="code hl_define" href="#a6aa1aeea3b1af7b5a27c2fdfc294b562">_AUPBND</a>))) - (<a class="code hl_define" href="#ae5fc2ddf76b68a071c426ffc4e100e29">_Bnd</a> (<a class="code hl_define" href="exp_8c.html#a0acb682b8260ab1c60b918599864e2e5">T</a>,<a class="code hl_define" href="#af95c44c133b2d704f71d18da3ce473ed">_ADNBND</a>))))</div>
 <div class="ttc" id="aacmsvcex_8h_html_a6aa1aeea3b1af7b5a27c2fdfc294b562"><div class="ttname"><a href="#a6aa1aeea3b1af7b5a27c2fdfc294b562">_AUPBND</a></div><div class="ttdeci">#define _AUPBND</div><div class="ttdef"><b>Definition</b> acmsvcex.h:191</div></div>
 <div class="ttc" id="aacmsvcex_8h_html_ae5fc2ddf76b68a071c426ffc4e100e29"><div class="ttname"><a href="#ae5fc2ddf76b68a071c426ffc4e100e29">_Bnd</a></div><div class="ttdeci">#define _Bnd(X, bnd)</div><div class="ttdef"><b>Definition</b> acmsvcex.h:196</div></div>
 <div class="ttc" id="aacmsvcex_8h_html_af95c44c133b2d704f71d18da3ce473ed"><div class="ttname"><a href="#af95c44c133b2d704f71d18da3ce473ed">_ADNBND</a></div><div class="ttdeci">#define _ADNBND</div><div class="ttdef"><b>Definition</b> acmsvcex.h:192</div></div>
+<div class="ttc" id="aexp_8c_html_a0acb682b8260ab1c60b918599864e2e5"><div class="ttname"><a href="exp_8c.html#a0acb682b8260ab1c60b918599864e2e5">T</a></div><div class="ttdeci">#define T</div><div class="ttdef"><b>Definition</b> exp.c:18</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -233,12 +234,12 @@ Typedefs</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em><a class="el" href="element-type_8h.html#a1c66260caf993024c96c0db098f18088a42a4ade1acd55a49164099104990e09f">A</a></em></span>&#160;)</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em><a class="el" href="log_8c.html#a955f504eccf76b4eb2489c0adab03121">A</a></em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">(void) ((ap) = (((<span class="keywordtype">char</span> *) &amp;(<a class="code hl_enumvalue" href="element-type_8h.html#a1c66260caf993024c96c0db098f18088a42a4ade1acd55a49164099104990e09f">A</a>)) + (<a class="code hl_define" href="#ae5fc2ddf76b68a071c426ffc4e100e29">_Bnd</a> (<a class="code hl_enumvalue" href="element-type_8h.html#a1c66260caf993024c96c0db098f18088a42a4ade1acd55a49164099104990e09f">A</a>,<a class="code hl_define" href="#a6aa1aeea3b1af7b5a27c2fdfc294b562">_AUPBND</a>))))</div>
-<div class="ttc" id="aelement-type_8h_html_a1c66260caf993024c96c0db098f18088a42a4ade1acd55a49164099104990e09f"><div class="ttname"><a href="element-type_8h.html#a1c66260caf993024c96c0db098f18088a42a4ade1acd55a49164099104990e09f">A</a></div><div class="ttdeci">@ A</div><div class="ttdef"><b>Definition</b> element-type.h:28</div></div>
+<b>Value:</b><div class="fragment"><div class="line">(void) ((ap) = (((<span class="keywordtype">char</span> *) &amp;(<a class="code hl_define" href="log_8c.html#a955f504eccf76b4eb2489c0adab03121">A</a>)) + (<a class="code hl_define" href="#ae5fc2ddf76b68a071c426ffc4e100e29">_Bnd</a> (<a class="code hl_define" href="log_8c.html#a955f504eccf76b4eb2489c0adab03121">A</a>,<a class="code hl_define" href="#a6aa1aeea3b1af7b5a27c2fdfc294b562">_AUPBND</a>))))</div>
+<div class="ttc" id="alog_8c_html_a955f504eccf76b4eb2489c0adab03121"><div class="ttname"><a href="log_8c.html#a955f504eccf76b4eb2489c0adab03121">A</a></div><div class="ttdeci">#define A</div><div class="ttdef"><b>Definition</b> log.c:16</div></div>
 </div><!-- fragment -->
 </div>
 </div>

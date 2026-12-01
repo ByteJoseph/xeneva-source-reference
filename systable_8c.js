@@ -1,17 +1,30 @@
 var systable_8c =
 [
     [ "utsname", "structutsname.html", "structutsname" ],
+    [ "_au_mem_stats_", "struct__au__mem__stats__.html", "struct__au__mem__stats__" ],
+    [ "_au_proc_mem_", "struct__au__proc__mem__.html", "struct__au__proc__mem__" ],
     [ "_UTSNAME_LENGTH", "systable_8c.html#ab023f97426a53426d10c8090c14a6cf5", null ],
+    [ "SYSCALL_ENTRY_STATE_RESTORE", "systable_8c.html#a97d28dd71a938e7a01c9cb300b04d351", null ],
+    [ "SYSCALL_ENTRY_STATE_SAVE", "systable_8c.html#a4301c0dc324f0ffc4d04632570a3fe75", null ],
+    [ "AuMemStats", "systable_8c.html#a36a7914cd4dbb837848cf0203b90832b", null ],
+    [ "AuProcMem", "systable_8c.html#a67deba33cfccff8862b171c315fdade2", null ],
     [ "syscall_func", "systable_8c.html#ae66b634c54e9e211be9a4dc5ccd4bdc4", null ],
-    [ "AA64GetCurrentRegCtx", "systable_8c.html#ae94255054a5e07765a433da44ac2d1d0", null ],
-    [ "AuAA64SyscallHandler", "systable_8c.html#a3f25cfb6a62b35b6bb5995b269cba9f7", null ],
+    [ "AA64GetCurrentRegCtx", "systable_8c.html#a0cee24fa1413b95717ec48d7fa11092f", null ],
     [ "AuLinuxSyscall", "systable_8c.html#aa63e791fcc99e593876239102c01e0be", null ],
+    [ "AuSyscallFast", "systable_8c.html#a8cfde14466de3df03abe84ec6f89edc3", null ],
+    [ "AuSyscallHandler", "systable_8c.html#a9543e2b9ca519439120a1eadbe4b359f", null ],
+    [ "CpuGetIsolated", "systable_8c.html#ac8422dd0c5e7ef29a9f82d754a806ab9", null ],
+    [ "CpuSetIsolated", "systable_8c.html#ad942f6feaf199f8ac7dfb1f08ce6d38e", null ],
     [ "ExecUname", "systable_8c.html#aabc234013468bc4d72354ba58e8e25e0", null ],
+    [ "GetCPUStats", "systable_8c.html#ab34627e0e46f9c73f912c30edd15ea5f", null ],
+    [ "GetMemStats", "systable_8c.html#a977f77bc9159fc1da3c7862cea921f8a", null ],
     [ "isSyscall", "systable_8c.html#a1e491472a08fed081e8e403533c7fe31", null ],
     [ "modifyx17", "systable_8c.html#ad8d6df9f7559d256db433988fc0962ae", null ],
     [ "null_call", "systable_8c.html#a3685b42dd8616e80d02cdceede8bd93a", null ],
     [ "read_sp", "systable_8c.html#aed75629c4a2d6293f29dbf7ee3ae29c1", null ],
     [ "set_syscall_retval", "systable_8c.html#a1ee782112fea816beba6db4439af6a53", null ],
     [ "test_call", "systable_8c.html#a5437f0eb80409cdf647d75545ce6ab1a", null ],
-    [ "svcCurrentRegs", "systable_8c.html#af8d409ba14c447a8657e5d084059282c", null ]
+    [ "ThreadSetAffinity", "systable_8c.html#adc527eb47ab39c80ee6aac2a122faa9e", null ],
+    [ "proc_first", "systable_8c.html#a58812d8dae332fbdea00f04c57bcf783", null ],
+    [ "svcCurrentRegs", "systable_8c.html#a6ba071a68e135837bcd0a5b6f9df11bd", null ]
 ];
