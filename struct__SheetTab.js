@@ -1,8 +1,28 @@
 var struct__SheetTab =
 [
-    [ "cells", "struct__SheetTab.html#a18562ee380f191230c60d93914c47cf5", null ],
+    [ "chartCount", "struct__SheetTab.html#a4f9d454d31d9c1f5e9539bdec5040a7a", null ],
+    [ "charts", "struct__SheetTab.html#a40cbe85ffa5504514e645e1aef135374", null ],
+    [ "colHidden", "struct__SheetTab.html#a74036b1a571f839141fba03ad70c5c2b", null ],
     [ "colWidths", "struct__SheetTab.html#a6ebd6fa27aa43a709e8d586909d7cfa8", null ],
-    [ "evalVisiting", "struct__SheetTab.html#af8419ff0ce57b1061071c0799179ec53", null ],
+    [ "condRuleCount", "struct__SheetTab.html#ade81cbe345e25def993cc23913f2ed79", null ],
+    [ "condRules", "struct__SheetTab.html#a57ec516eba5b8035a53828c0b81b1e6c", null ],
+    [ "filterActive", "struct__SheetTab.html#afca1dc784bc3afbb3fd708769c249928", null ],
+    [ "filterCol", "struct__SheetTab.html#a9b197572d9dcfbddd0c1340ba5ae9e05", null ],
+    [ "formulaCount", "struct__SheetTab.html#a91535e03ab429e028f907882d5ba33a4", null ],
+    [ "freezeCol", "struct__SheetTab.html#abdaebf0a820c170e9dd8217468c10d10", null ],
+    [ "freezeRow", "struct__SheetTab.html#a53d34a55be94e674834e3a443e9dfac7", null ],
+    [ "hideGridlines", "struct__SheetTab.html#a2f07509a2293e4591ae324afda2fc506", null ],
+    [ "maxUsedCol", "struct__SheetTab.html#aadfdd08214c9954b11c1ab1de646376c", null ],
+    [ "maxUsedRow", "struct__SheetTab.html#a25fe3894a8c2739f480216af4e0b99d5", null ],
+    [ "mergeCount", "struct__SheetTab.html#a1048d7a8ebc2595bc0644114c8178645", null ],
+    [ "merges", "struct__SheetTab.html#acecd8c2e41ce8f3ade4b71bffb190586", null ],
     [ "name", "struct__SheetTab.html#ab5ecca691948897e5e82c5c097ab30d2", null ],
-    [ "rowHeights", "struct__SheetTab.html#ab11a3c41ceeb9b9dadb9c2eb3bfdc2aa", null ]
+    [ "rowHeights", "struct__SheetTab.html#ab11a3c41ceeb9b9dadb9c2eb3bfdc2aa", null ],
+    [ "rowHidden", "struct__SheetTab.html#a679707ef58d87525d29494ab1c2c5a59", null ],
+    [ "tabColor", "struct__SheetTab.html#a7bc3a9c564cd6f8174328462fb82c408", null ],
+    [ "tileCap", "struct__SheetTab.html#ad6acc92a55f44d9f78588ca7bedae8b1", null ],
+    [ "tileCount", "struct__SheetTab.html#a22d80a415cc597e3f356a79483666a33", null ],
+    [ "tiles", "struct__SheetTab.html#a255ee4208efdbb2c6dea3e1152c6a3e6", null ],
+    [ "valRuleCount", "struct__SheetTab.html#adf9223d2ffa89f11df78c2c02c4bfb75", null ],
+    [ "valRules", "struct__SheetTab.html#a93dad69542bd6f82dddc0aa90fcb8c94", null ]
 ];

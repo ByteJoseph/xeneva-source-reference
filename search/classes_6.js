@@ -124,5 +124,6 @@ var searchData=
   ['ftc_5fsbitrec_5f_121',['FTC_SBitRec_',['../structFTC__SBitRec__.html',1,'']]],
   ['ftc_5fscalerrec_5f_122',['FTC_ScalerRec_',['../structFTC__ScalerRec__.html',1,'']]],
   ['func_123',['Func',['../structFunc.html',1,'']]],
-  ['fwnode_5fhandle_124',['fwnode_handle',['../structfwnode__handle.html',1,'']]]
+  ['funcarg_124',['FuncArg',['../structFuncArg.html',1,'']]],
+  ['fwnode_5fhandle_125',['fwnode_handle',['../structfwnode__handle.html',1,'']]]
 ];

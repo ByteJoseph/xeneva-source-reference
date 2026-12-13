@@ -1,5 +1,11 @@
 var NAVTREEINDEX52 =
 {
+"McaInitPmi_8h.html#a012e5fc74d7dc00dbc20fca19ce1cf7d":[7,0,0,2,0,9,110,3],
+"McaInitPmi_8h.html#a0f3d1628854218d5d85a602442491104":[7,0,0,2,0,9,110,6],
+"McaInitPmi_8h.html#a1702f01fea4d5e56fe62807c6b8773f9":[7,0,0,2,0,9,110,2],
+"McaInitPmi_8h.html#a1bd5d00d9eadf6bfd0584151238a6cc1":[7,0,0,2,0,9,110,5],
+"McaInitPmi_8h.html#a5b770520e36eaef7d098df735861e514":[7,0,0,2,0,9,110,10],
+"McaInitPmi_8h.html#a7c9ceb97f729e18f050b89e0c94b3ab9":[7,0,0,2,0,9,110,8],
 "McaInitPmi_8h.html#a7ce0bea225f069508e06ebcb89848a70":[7,0,0,2,0,9,110,4],
 "McaInitPmi_8h.html#adde2eae51a6af4d6cc81ad18d46cd6f2":[7,0,0,2,0,9,110,7],
 "McaInitPmi_8h.html#ae570565c1a4dc65534a82bcc8df0ba0b":[7,0,0,2,0,9,110,9],
@@ -243,11 +249,5 @@ var NAVTREEINDEX52 =
 "MmPciRootBridgeIo_8h.html#a9075a82037f8674757d5556d467e4560":[7,0,0,2,0,9,122,1],
 "MmPciRootBridgeIo_8h.html#ad6ea4f1a7b3c3800f7e1d280cba5c21d":[7,0,0,2,0,9,122,2],
 "MmPciRootBridgeIo_8h_source.html":[7,0,0,2,0,9,122],
-"MmPeriodicTimerDispatch_8h.html":[7,0,0,2,0,9,123],
-"MmPeriodicTimerDispatch_8h.html#a2addd8369bcbacdda0d60640778e8bbe":[7,0,0,2,0,9,123,8],
-"MmPeriodicTimerDispatch_8h.html#a2d01926b6f70508677fd6e85336209c7":[7,0,0,2,0,9,123,3],
-"MmPeriodicTimerDispatch_8h.html#a9544443595819df9f3240d6037ebab23":[7,0,0,2,0,9,123,5],
-"MmPeriodicTimerDispatch_8h.html#aa0bdd132be6f6cd70a33e71c21c49bc7":[7,0,0,2,0,9,123,6],
-"MmPeriodicTimerDispatch_8h.html#ac88296076147074d38c50be535a34038":[7,0,0,2,0,9,123,7],
-"MmPeriodicTimerDispatch_8h.html#acb5d00f04e2209e03eefa8b9e1882c76":[7,0,0,2,0,9,123,4]
+"MmPeriodicTimerDispatch_8h.html":[7,0,0,2,0,9,123]
 };

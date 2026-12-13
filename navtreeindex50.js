@@ -1,5 +1,11 @@
 var NAVTREEINDEX50 =
 {
+"Libs_2XEClib_2includes_2sys_2socket_8h.html#a9c717ae3b4835ca59bd7a387b3b1133f":[7,0,0,7,4,2,2,17,77],
+"Libs_2XEClib_2includes_2sys_2socket_8h.html#a9f55d0e90dc8cc6b2287312435cdde48":[7,0,0,7,4,2,2,17,29],
+"Libs_2XEClib_2includes_2sys_2socket_8h.html#a9f9611d9a6361cc43ed91b117cad34d8":[7,0,0,7,4,2,2,17,86],
+"Libs_2XEClib_2includes_2sys_2socket_8h.html#aa031d76782f9781aea17463e4c87cf08":[7,0,0,7,4,2,2,17,91],
+"Libs_2XEClib_2includes_2sys_2socket_8h.html#aa03706b2738b9a58d4985dfbe99e1bac":[7,0,0,7,4,2,2,17,16],
+"Libs_2XEClib_2includes_2sys_2socket_8h.html#aa3d19630402874789d5d4972e317e859":[7,0,0,7,4,2,2,17,99],
 "Libs_2XEClib_2includes_2sys_2socket_8h.html#ab02981a58c5fcad45944e3a0f1ce743e":[7,0,0,7,4,2,2,17,98],
 "Libs_2XEClib_2includes_2sys_2socket_8h.html#ab18d3d439e4a9c8d0f73e7166e8eb376":[7,0,0,7,4,2,2,17,27],
 "Libs_2XEClib_2includes_2sys_2socket_8h.html#ab332d40b15142f33a88d4fcb1d6a5920":[7,0,0,7,4,2,2,17,21],
@@ -243,11 +249,5 @@ var NAVTREEINDEX50 =
 "LittleBoot_2gpio_8h.html#a1132c5f29917c49fbee063e33c3b5692":[7,0,0,8,5,5],
 "LittleBoot_2gpio_8h.html#a15c78e158faf191ded22d2f67b432651":[7,0,0,8,5,11],
 "LittleBoot_2gpio_8h.html#a210d80264623a8dce1d1a9b069939831":[7,0,0,8,5,12],
-"LittleBoot_2gpio_8h.html#a2ab0b024581adb17389024fee4f6c7eb":[7,0,0,8,5,2],
-"LittleBoot_2gpio_8h.html#a5487c952d4db7640aca2a3885d4eb882":[7,0,0,8,5,10],
-"LittleBoot_2gpio_8h.html#a5caf5d8e852a697878b9b61c9f4d8382":[7,0,0,8,5,7],
-"LittleBoot_2gpio_8h.html#a72ebe861274294fcb5d9f9da026cea76":[7,0,0,8,5,8],
-"LittleBoot_2gpio_8h.html#a856e573a56c5b2d050d2f46c1cbf9ef4":[7,0,0,8,5,0],
-"LittleBoot_2gpio_8h.html#a913f6e2a86a5b609f972d4d8cead44ef":[7,0,0,8,5,15],
-"LittleBoot_2gpio_8h.html#aa72ec0941e0d31e5f32c3e7c86a07d0b":[7,0,0,8,5,4]
+"LittleBoot_2gpio_8h.html#a2ab0b024581adb17389024fee4f6c7eb":[7,0,0,8,5,2]
 };

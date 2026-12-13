@@ -1,5 +1,11 @@
 var NAVTREEINDEX46 =
 {
+"LegacyBiosMpTable_8h.html#a40d4e65168731b7817b4907df023c81a":[7,0,0,2,0,5,36,43],
+"LegacyBiosMpTable_8h.html#a4181c6c8c60d86f3a6a365fe65603194":[7,0,0,2,0,5,36,26],
+"LegacyBiosMpTable_8h.html#a48fb437b443326d383ad79e4b14e6927":[7,0,0,2,0,5,36,47],
+"LegacyBiosMpTable_8h.html#a52939aa4ef7229d47e0ef71a12bb4b85":[7,0,0,2,0,5,36,53],
+"LegacyBiosMpTable_8h.html#a52939aa4ef7229d47e0ef71a12bb4b85a1d87334a8de3562c6ef1ff5547352fe1":[7,0,0,2,0,5,36,53,3],
+"LegacyBiosMpTable_8h.html#a52939aa4ef7229d47e0ef71a12bb4b85aa4999ffcba89a99e158000ab8a6b2fb1":[7,0,0,2,0,5,36,53,2],
 "LegacyBiosMpTable_8h.html#a52939aa4ef7229d47e0ef71a12bb4b85aa951c172a101b348ba07ac289d42e79d":[7,0,0,2,0,5,36,53,0],
 "LegacyBiosMpTable_8h.html#a52939aa4ef7229d47e0ef71a12bb4b85aade9937a7242b5fa3d4cf7b3f38fef14":[7,0,0,2,0,5,36,53,1],
 "LegacyBiosMpTable_8h.html#a5af55de0102235e9a34c3e7a7bc3f241":[7,0,0,2,0,5,36,48],
@@ -243,11 +249,5 @@ var NAVTREEINDEX46 =
 "Libs_2Chitralekha_2widgets_2window_8h.html#a0408b5d0ed1af42b1a78a4aa6b35ea5a":[7,0,0,7,0,3,52,28],
 "Libs_2Chitralekha_2widgets_2window_8h.html#a047a00575ba46016252612c487f2faf6":[7,0,0,7,0,3,52,66],
 "Libs_2Chitralekha_2widgets_2window_8h.html#a08915c32e84a97d4ae357fc427f478f4":[7,0,0,7,0,3,52,37],
-"Libs_2Chitralekha_2widgets_2window_8h.html#a0b4f7b000005b2de84590a0e09fea596":[7,0,0,7,0,3,52,50],
-"Libs_2Chitralekha_2widgets_2window_8h.html#a0d19bc0e76d910c7c34384720e22035a":[7,0,0,7,0,3,52,53],
-"Libs_2Chitralekha_2widgets_2window_8h.html#a0da63a0ed975e6a1f0842bd9b47d5893":[7,0,0,7,0,3,52,11],
-"Libs_2Chitralekha_2widgets_2window_8h.html#a1046f30283053e1330116b5d0c6271b4":[7,0,0,7,0,3,52,58],
-"Libs_2Chitralekha_2widgets_2window_8h.html#a1118a7aa2cb1bc82a257f635cfcfa0be":[7,0,0,7,0,3,52,38],
-"Libs_2Chitralekha_2widgets_2window_8h.html#a1beaa79d801a24d54f1e74185cf1b9f5":[7,0,0,7,0,3,52,36],
-"Libs_2Chitralekha_2widgets_2window_8h.html#a1f971067fecbc6b0b325a99a9c63cb72":[7,0,0,7,0,3,52,8]
+"Libs_2Chitralekha_2widgets_2window_8h.html#a0b4f7b000005b2de84590a0e09fea596":[7,0,0,7,0,3,52,50]
 };

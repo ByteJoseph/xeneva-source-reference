@@ -1,9 +1,12 @@
 var KernelAA64_2Mm_2vmmngr_8c =
 [
+    [ "VmmAsidEntry", "structVmmAsidEntry.html", "structVmmAsidEntry" ],
     [ "PTE_AP_RO", "KernelAA64_2Mm_2vmmngr_8c.html#a967e8c8aedbc98a2dede3c08872637ef", null ],
     [ "PTE_AP_USER", "KernelAA64_2Mm_2vmmngr_8c.html#aa298e5b8620efb26f83a9123b01cf39b", null ],
     [ "PTE_APT_NOUSER", "KernelAA64_2Mm_2vmmngr_8c.html#a6c4c1b676bbb52e26289ab5acf9ae17c", null ],
     [ "PTE_APT_RO", "KernelAA64_2Mm_2vmmngr_8c.html#a00c6b8de095261c8be921f7f571abe55", null ],
+    [ "VMM_ASID_MAP_SIZE", "KernelAA64_2Mm_2vmmngr_8c.html#af8d7722985f0318ff66a475a46cc8b57", null ],
+    [ "VMM_ASID_TOMBSTONE", "KernelAA64_2Mm_2vmmngr_8c.html#a98db177042d1e1961752a614ebd9d9fb", null ],
     [ "VMM_BLOCK_2M", "KernelAA64_2Mm_2vmmngr_8c.html#a0332d3df300eacb8a985f18d9275435a", null ],
     [ "VMM_CONT_PAGES", "KernelAA64_2Mm_2vmmngr_8c.html#ae118608cb16a6b5da6a56230e4fdb989", null ],
     [ "VMM_PHYS_MASK", "KernelAA64_2Mm_2vmmngr_8c.html#ad8d302ef0271f8bb5e6da98deb51f44b", null ],
@@ -21,6 +24,8 @@ var KernelAA64_2Mm_2vmmngr_8c =
     [ "AuMapPage", "KernelAA64_2Mm_2vmmngr_8c.html#a8587f5ce9e59246ed26090b7c25162de", null ],
     [ "AuMapPageEx", "KernelAA64_2Mm_2vmmngr_8c.html#aeacdfb6679ae320c790482c0f80a2ec0", null ],
     [ "AuUpdatePageFlags", "KernelAA64_2Mm_2vmmngr_8c.html#a91d46587afaac853fd2fc435ab96c34a", null ],
+    [ "AuVmmActivate", "KernelAA64_2Mm_2vmmngr_8c.html#a30bf7c097a0f5a4ed0894c5c504f89ab", null ],
+    [ "AuVmmAsidInitialize", "KernelAA64_2Mm_2vmmngr_8c.html#a1efd2ba427b2002e2ec37c56af5f9bd5", null ],
     [ "AuVmmMapUserBlock", "KernelAA64_2Mm_2vmmngr_8c.html#ac69ebb88b32bc90a3c0817d7d29c4961", null ],
     [ "AuVmmMapUserRO", "KernelAA64_2Mm_2vmmngr_8c.html#afac9394b5f5569630d9f93bca49d2de3", null ],
     [ "AuVmmngrBootFree", "KernelAA64_2Mm_2vmmngr_8c.html#a3d90d2a075e51c9ac94125be430514bd", null ],

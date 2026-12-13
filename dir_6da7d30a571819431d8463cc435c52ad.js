@@ -2,6 +2,7 @@ var dir_6da7d30a571819431d8463cc435c52ad =
 [
     [ "x86_64", "dir_eb504d4d0814d9a9d955675c7833ebe2.html", "dir_eb504d4d0814d9a9d955675c7833ebe2" ],
     [ "aa64cpu.c", "aa64cpu_8c.html", "aa64cpu_8c" ],
+    [ "aa64percpu.c", "aa64percpu_8c.html", "aa64percpu_8c" ],
     [ "aa64sched_arch.h", "aa64sched__arch_8h.html", "aa64sched__arch_8h" ],
     [ "aa64smp.c", "aa64smp_8c.html", "aa64smp_8c" ],
     [ "basicacpi.c", "basicacpi_8c.html", "basicacpi_8c" ],

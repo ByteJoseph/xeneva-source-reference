@@ -1,5 +1,11 @@
 var NAVTREEINDEX47 =
 {
+"Libs_2Chitralekha_2widgets_2window_8h.html#a0d19bc0e76d910c7c34384720e22035a":[7,0,0,7,0,3,52,53],
+"Libs_2Chitralekha_2widgets_2window_8h.html#a0da63a0ed975e6a1f0842bd9b47d5893":[7,0,0,7,0,3,52,11],
+"Libs_2Chitralekha_2widgets_2window_8h.html#a1046f30283053e1330116b5d0c6271b4":[7,0,0,7,0,3,52,58],
+"Libs_2Chitralekha_2widgets_2window_8h.html#a1118a7aa2cb1bc82a257f635cfcfa0be":[7,0,0,7,0,3,52,38],
+"Libs_2Chitralekha_2widgets_2window_8h.html#a1beaa79d801a24d54f1e74185cf1b9f5":[7,0,0,7,0,3,52,36],
+"Libs_2Chitralekha_2widgets_2window_8h.html#a1f971067fecbc6b0b325a99a9c63cb72":[7,0,0,7,0,3,52,8],
 "Libs_2Chitralekha_2widgets_2window_8h.html#a22c5542bc2549585835afab91bfb2e24":[7,0,0,7,0,3,52,21],
 "Libs_2Chitralekha_2widgets_2window_8h.html#a23fa5825da45e6ea519e713d33d807bd":[7,0,0,7,0,3,52,41],
 "Libs_2Chitralekha_2widgets_2window_8h.html#a2453aac410b7fe6a4c1ba9d3ca125751":[7,0,0,7,0,3,52,72],
@@ -243,11 +249,5 @@ var NAVTREEINDEX47 =
 "Libs_2XEClib_2includes_2errno_8h.html#acfea92d35e42dd807a7e9beb1e394e4c":[7,0,0,7,4,2,8,25],
 "Libs_2XEClib_2includes_2errno_8h.html#ad2084b03b9e1c7467ab1b8bdbdfc2fe6":[7,0,0,7,4,2,8,52],
 "Libs_2XEClib_2includes_2errno_8h.html#ad581c46fdd4dee9419f60eaff40415e7":[7,0,0,7,4,2,8,101],
-"Libs_2XEClib_2includes_2errno_8h.html#ad88bc6ea94ec1a5e91d3651677d85c00":[7,0,0,7,4,2,8,80],
-"Libs_2XEClib_2includes_2errno_8h.html#ad9913290fef890d46a6b7e8b4bfb1c29":[7,0,0,7,4,2,8,36],
-"Libs_2XEClib_2includes_2errno_8h.html#ad9e159536fe852a5679a99a0b8191d69":[7,0,0,7,4,2,8,20],
-"Libs_2XEClib_2includes_2errno_8h.html#add4258b08af02fbe4590fbaae7260037":[7,0,0,7,4,2,8,23],
-"Libs_2XEClib_2includes_2errno_8h.html#add4408349a756880be9d91efadb8aed0":[7,0,0,7,4,2,8,73],
-"Libs_2XEClib_2includes_2errno_8h.html#add669d31505a077f769cff8e66c780b3":[7,0,0,7,4,2,8,96],
-"Libs_2XEClib_2includes_2errno_8h.html#ae22c3a1e0a38f3896de238cc30d0e19b":[7,0,0,7,4,2,8,43]
+"Libs_2XEClib_2includes_2errno_8h.html#ad88bc6ea94ec1a5e91d3651677d85c00":[7,0,0,7,4,2,8,80]
 };

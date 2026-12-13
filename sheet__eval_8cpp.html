@@ -92,44 +92,59 @@ $(function(){initNavTree('sheet__eval_8cpp.html','',''); });
 </div><!--header-->
 <div class="contents">
 
-<p>High-performance recursive-descent formula parser and evaluator for XESheets.  
+<p>Typed recursive-descent formula engine, cross-sheet refs, and number formatter for XESheets.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="sheet__eval_8h_source.html">sheet_eval.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="sheet__model_8h_source.html">sheet_model.h</a>&quot;</code><br />
 <code>#include &lt;stdio.h&gt;</code><br />
 <code>#include &lt;string.h&gt;</code><br />
 <code>#include &lt;stdlib.h&gt;</code><br />
 <code>#include &lt;ctype.h&gt;</code><br />
 <code>#include &lt;math.h&gt;</code><br />
+<code>#include &lt;time.h&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for sheet_eval.cpp:</div>
 <div class="dyncontent">
 <div class="center"><img src="sheet__eval_8cpp__incl.png" border="0" usemap="#aXenevaOS_2Process_2XESheets_2sheet__eval_8cpp" loading="lazy" alt=""/></div>
 <map name="aXenevaOS_2Process_2XESheets_2sheet__eval_8cpp" id="aXenevaOS_2Process_2XESheets_2sheet__eval_8cpp">
-<area shape="rect" title="High&#45;performance recursive&#45;descent formula parser and evaluator for XESheets." alt="" coords="234,5,442,50"/>
-<area shape="rect" href="sheet__eval_8h.html" title="High&#45;performance recursive&#45;descent formula parser and evaluator for XESheets." alt="" coords="38,98,142,126"/>
-<area shape="poly" title=" " alt="" coords="270,53,145,95,143,90,274,49"/>
-<area shape="rect" title=" " alt="" coords="166,98,232,126"/>
-<area shape="poly" title=" " alt="" coords="299,52,236,92,233,87,303,49"/>
-<area shape="rect" title=" " alt="" coords="256,98,326,126"/>
-<area shape="poly" title=" " alt="" coords="327,49,308,86,304,82,324,52"/>
-<area shape="rect" title=" " alt="" coords="350,98,419,126"/>
-<area shape="poly" title=" " alt="" coords="351,48,372,85,367,84,349,53"/>
-<area shape="rect" title=" " alt="" coords="443,98,512,126"/>
-<area shape="poly" title=" " alt="" coords="375,48,445,90,440,90,375,53"/>
-<area shape="rect" title=" " alt="" coords="536,98,604,126"/>
-<area shape="poly" title=" " alt="" coords="400,48,524,93,519,94,399,53"/>
-<area shape="rect" href="sheet__types_8h.html" title="Core types, constants, and limits for XESheets spreadsheet application." alt="" coords="34,174,146,201"/>
-<area shape="poly" title=" " alt="" coords="91,124,92,159,87,157,89,129"/>
-<area shape="rect" title=" " alt="" coords="5,249,76,277"/>
-<area shape="poly" title=" " alt="" coords="83,200,60,238,56,235,79,203"/>
-<area shape="rect" title=" " alt="" coords="100,249,181,277"/>
-<area shape="poly" title=" " alt="" coords="100,199,125,236,120,236,98,204"/>
+<area shape="rect" title="Typed recursive&#45;descent formula engine, cross&#45;sheet refs, and number formatter for XESheets." alt="" coords="300,5,508,50"/>
+<area shape="rect" href="sheet__eval_8h.html" title="High&#45;performance recursive&#45;descent formula parser and evaluator for XESheets." alt="" coords="5,98,110,126"/>
+<area shape="poly" title=" " alt="" coords="311,53,126,97,124,92,313,48"/>
+<area shape="rect" href="sheet__model_8h.html" title="Data model, multi&#45;sheet workbook management, and cell operations for XESheets." alt="" coords="134,98,251,126"/>
+<area shape="poly" title=" " alt="" coords="346,52,241,94,239,90,350,49"/>
+<area shape="rect" title=" " alt="" coords="205,174,275,201"/>
+<area shape="poly" title=" " alt="" coords="375,49,317,100,261,163,257,159,313,96,371,52"/>
+<area shape="rect" title=" " alt="" coords="326,98,392,126"/>
+<area shape="poly" title=" " alt="" coords="394,49,375,86,371,82,390,52"/>
+<area shape="rect" title=" " alt="" coords="416,98,486,126"/>
+<area shape="poly" title=" " alt="" coords="417,48,438,85,433,84,415,53"/>
+<area shape="rect" title=" " alt="" coords="510,98,579,126"/>
+<area shape="poly" title=" " alt="" coords="442,48,512,90,506,90,441,53"/>
+<area shape="rect" title=" " alt="" coords="602,98,670,126"/>
+<area shape="poly" title=" " alt="" coords="466,48,591,93,585,94,466,53"/>
+<area shape="rect" title=" " alt="" coords="694,98,757,126"/>
+<area shape="poly" title=" " alt="" coords="494,48,681,97,676,98,494,53"/>
+<area shape="rect" href="sheet__types_8h.html" title="Core types, constants, and limits for XESheets spreadsheet application." alt="" coords="59,174,171,201"/>
+<area shape="poly" title=" " alt="" coords="68,124,98,161,93,162,67,129"/>
+<area shape="rect" title=" " alt="" coords="30,249,101,277"/>
+<area shape="poly" title=" " alt="" coords="108,201,85,238,81,235,104,203"/>
+<area shape="rect" title=" " alt="" coords="125,249,206,277"/>
+<area shape="poly" title=" " alt="" coords="125,199,150,236,145,236,123,204"/>
+<area shape="poly" title=" " alt="" coords="180,124,141,165,138,161,176,128"/>
+<area shape="poly" title=" " alt="" coords="202,124,226,161,221,160,200,129"/>
 </map>
 </div>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:Val" id="r_Val"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structVal.html">Val</a></td></tr>
+<tr class="memitem:FuncArg" id="r_FuncArg"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structFuncArg.html">FuncArg</a></td></tr>
 <tr class="memitem:EvalCtx" id="r_EvalCtx"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structEvalCtx.html">EvalCtx</a></td></tr>
+<tr class="memitem:SheetFuncEntry" id="r_SheetFuncEntry"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structSheetFuncEntry.html">SheetFuncEntry</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+Typedefs</h2></td></tr>
+<tr class="memitem:acc26c0c9820656e6c9c4273343d59a77" id="r_acc26c0c9820656e6c9c4273343d59a77"><td class="memItemLeft" align="right" valign="top">typedef <a class="el" href="structVal.html">Val</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc26c0c9820656e6c9c4273343d59a77">SheetBuiltinFn</a>) (<a class="el" href="structEvalCtx.html">EvalCtx</a> *ctx, <a class="el" href="structFuncArg.html">FuncArg</a> *<a class="el" href="seq__buf_8h.html#aa32248a496cdd71e49e619f9c8be5258">args</a>, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> argc)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -137,13 +152,38 @@ Functions</h2></td></tr>
 <tr class="memitem:a43abc90997cb04e91006725517a66284" id="r_a43abc90997cb04e91006725517a66284"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a43abc90997cb04e91006725517a66284">SheetParseCellRef</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *str, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *outCol, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *outRow)</td></tr>
 <tr class="memitem:a97b20d0c59a2c4da2f789ff22687d1ca" id="r_a97b20d0c59a2c4da2f789ff22687d1ca"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a97b20d0c59a2c4da2f789ff22687d1ca">SheetParseRange</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *str, <a class="el" href="sheet__types_8h.html#a6273b12ea8243ff7ea0e888e88fc601c">SheetRange</a> *outRange)</td></tr>
 <tr class="memitem:a89fb0d5f748eafd75580b5d89fe77cca" id="r_a89fb0d5f748eafd75580b5d89fe77cca"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a89fb0d5f748eafd75580b5d89fe77cca">SheetFormatNumber</a> (double val, char *buf, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> maxLen)</td></tr>
+<tr class="memitem:ac994f261ae4f0ad17208ccd7a362d002" id="r_ac994f261ae4f0ad17208ccd7a362d002"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac994f261ae4f0ad17208ccd7a362d002">SheetFormatCellValueEx</a> (double val, <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> numFmt, <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> decPlaces, char *buf, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> maxLen)</td></tr>
+<tr class="memitem:a7be8df39b26488b95a252266486de6f5" id="r_a7be8df39b26488b95a252266486de6f5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7be8df39b26488b95a252266486de6f5">SheetFormatCellValue</a> (double val, <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> numFmt, char *buf, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> maxLen)</td></tr>
+<tr class="memitem:a0401677cc75aa55fe83186195df21517" id="r_a0401677cc75aa55fe83186195df21517"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0401677cc75aa55fe83186195df21517">SheetGetFuncCount</a> (void)</td></tr>
+<tr class="memitem:af0c609108a12f5e833b4ed5d118a08dc" id="r_af0c609108a12f5e833b4ed5d118a08dc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af0c609108a12f5e833b4ed5d118a08dc">SheetGetFuncName</a> (<a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> <a class="el" href="Libs_2XEClib_2includes_2string_8h.html#a48b8e98743833e6ce735f3d9f2fb240f">index</a>)</td></tr>
+<tr class="memitem:ac9daee929491eebaa72b5957b902a045" id="r_ac9daee929491eebaa72b5957b902a045"><td class="memItemLeft" align="right" valign="top"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac9daee929491eebaa72b5957b902a045">SheetGetFuncSignature</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *<a class="el" href="drm__crtc_8h.html#aed88e009d7772dfc9026cb1f5492b458">name</a>)</td></tr>
+<tr class="memitem:a1985de797cd69adef40632ed7de5fd88" id="r_a1985de797cd69adef40632ed7de5fd88"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1985de797cd69adef40632ed7de5fd88">SheetToggleAbsRefAtCursor</a> (char *buf, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> cap, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *<a class="el" href="drm__crtc_8h.html#a41a38162b2e01d69f1165bde36ebe090">cursor</a>)</td></tr>
+<tr class="memitem:a161b6da2f1a6e7df3b7ff485f47918e1" id="r_a161b6da2f1a6e7df3b7ff485f47918e1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a161b6da2f1a6e7df3b7ff485f47918e1">SheetExtractFormulaRefs</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *expr, <a class="el" href="sheet__types_8h.html#a6273b12ea8243ff7ea0e888e88fc601c">SheetRange</a> *outRanges, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> maxRanges)</td></tr>
+<tr class="memitem:afdebc15ae84510c0d8a8c5406ed84609" id="r_afdebc15ae84510c0d8a8c5406ed84609"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afdebc15ae84510c0d8a8c5406ed84609">SheetRewriteFormulaRefs</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *src, char *dst, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> dstMax, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> dCol, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> dRow, <a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> structural, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> atCol, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> atRow)</td></tr>
 <tr class="memitem:a6bb44656cc9e51cc0273b4cf772636e7" id="r_a6bb44656cc9e51cc0273b4cf772636e7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6bb44656cc9e51cc0273b4cf772636e7">SheetEvaluateCell</a> (<a class="el" href="sheet__types_8h.html#aaa345069274b3b6b47a2a015fd7324db">SheetTab</a> *tab, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> row, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> col)</td></tr>
 <tr class="memitem:a8d116ee7be44f0694b36cfad791117db" id="r_a8d116ee7be44f0694b36cfad791117db"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d116ee7be44f0694b36cfad791117db">SheetEvaluateAll</a> (<a class="el" href="sheet__types_8h.html#aaa345069274b3b6b47a2a015fd7324db">SheetTab</a> *tab)</td></tr>
+<tr class="memitem:a89eca45e145be2ea1b6fa0337ae61812" id="r_a89eca45e145be2ea1b6fa0337ae61812"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a89eca45e145be2ea1b6fa0337ae61812">SheetEvaluateWorkbook</a> (<a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *wb)</td></tr>
 <tr class="memitem:a8e56a5f990482e0e1a5317ea29586468" id="r_a8e56a5f990482e0e1a5317ea29586468"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8e56a5f990482e0e1a5317ea29586468">SheetComputeStats</a> (<a class="el" href="sheet__types_8h.html#aaa345069274b3b6b47a2a015fd7324db">SheetTab</a> *tab, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="sheet__types_8h.html#a6273b12ea8243ff7ea0e888e88fc601c">SheetRange</a> *range, <a class="el" href="sheet__types_8h.html#a6150dd89ff3c90a9cd505b76f939f255">SheetStats</a> *outStats)</td></tr>
+<tr class="memitem:a32958ce8384141db05a6be2caa939491" id="r_a32958ce8384141db05a6be2caa939491"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a32958ce8384141db05a6be2caa939491">SheetEvalGoalSeek</a> (<a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *wb, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> targetCol, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> targetRow, double targetVal, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> inputCol, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> inputRow)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>High-performance recursive-descent formula parser and evaluator for XESheets. </p>
-</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<div class="textblock"><p>Typed recursive-descent formula engine, cross-sheet refs, and number formatter for XESheets. </p>
+</div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
+<a id="acc26c0c9820656e6c9c4273343d59a77" name="acc26c0c9820656e6c9c4273343d59a77"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc26c0c9820656e6c9c4273343d59a77">&#9670;&#160;</a></span>SheetBuiltinFn</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef <a class="el" href="structVal.html">Val</a>(* SheetBuiltinFn) (<a class="el" href="structEvalCtx.html">EvalCtx</a> *ctx, <a class="el" href="structFuncArg.html">FuncArg</a> *<a class="el" href="seq__buf_8h.html#aa32248a496cdd71e49e619f9c8be5258">args</a>, <a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> argc)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="a8e56a5f990482e0e1a5317ea29586468" name="a8e56a5f990482e0e1a5317ea29586468"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8e56a5f990482e0e1a5317ea29586468">&#9670;&#160;</a></span>SheetComputeStats()</h2>
 
@@ -201,6 +241,47 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a32958ce8384141db05a6be2caa939491" name="a32958ce8384141db05a6be2caa939491"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a32958ce8384141db05a6be2caa939491">&#9670;&#160;</a></span>SheetEvalGoalSeek()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> SheetEvalGoalSeek </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *</td>          <td class="paramname"><span class="paramname"><em>wb</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>targetCol</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>targetRow</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>targetVal</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>inputCol</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>inputRow</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a8d116ee7be44f0694b36cfad791117db" name="a8d116ee7be44f0694b36cfad791117db"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8d116ee7be44f0694b36cfad791117db">&#9670;&#160;</a></span>SheetEvaluateAll()</h2>
 
@@ -244,6 +325,116 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a89eca45e145be2ea1b6fa0337ae61812" name="a89eca45e145be2ea1b6fa0337ae61812"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a89eca45e145be2ea1b6fa0337ae61812">&#9670;&#160;</a></span>SheetEvaluateWorkbook()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SheetEvaluateWorkbook </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *</td>          <td class="paramname"><span class="paramname"><em>wb</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a161b6da2f1a6e7df3b7ff485f47918e1" name="a161b6da2f1a6e7df3b7ff485f47918e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a161b6da2f1a6e7df3b7ff485f47918e1">&#9670;&#160;</a></span>SheetExtractFormulaRefs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> SheetExtractFormulaRefs </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *</td>          <td class="paramname"><span class="paramname"><em>expr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="sheet__types_8h.html#a6273b12ea8243ff7ea0e888e88fc601c">SheetRange</a> *</td>          <td class="paramname"><span class="paramname"><em>outRanges</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>maxRanges</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7be8df39b26488b95a252266486de6f5" name="a7be8df39b26488b95a252266486de6f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7be8df39b26488b95a252266486de6f5">&#9670;&#160;</a></span>SheetFormatCellValue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SheetFormatCellValue </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>val</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>numFmt</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>buf</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>maxLen</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac994f261ae4f0ad17208ccd7a362d002" name="ac994f261ae4f0ad17208ccd7a362d002"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac994f261ae4f0ad17208ccd7a362d002">&#9670;&#160;</a></span>SheetFormatCellValueEx()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SheetFormatCellValueEx </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>val</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>numFmt</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>decPlaces</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>buf</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>maxLen</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a89fb0d5f748eafd75580b5d89fe77cca" name="a89fb0d5f748eafd75580b5d89fe77cca"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a89fb0d5f748eafd75580b5d89fe77cca">&#9670;&#160;</a></span>SheetFormatNumber()</h2>
 
@@ -264,6 +455,57 @@ Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>maxLen</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0401677cc75aa55fe83186195df21517" name="a0401677cc75aa55fe83186195df21517"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0401677cc75aa55fe83186195df21517">&#9670;&#160;</a></span>SheetGetFuncCount()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> SheetGetFuncCount </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af0c609108a12f5e833b4ed5d118a08dc" name="af0c609108a12f5e833b4ed5d118a08dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af0c609108a12f5e833b4ed5d118a08dc">&#9670;&#160;</a></span>SheetGetFuncName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char * SheetGetFuncName </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>index</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac9daee929491eebaa72b5957b902a045" name="ac9daee929491eebaa72b5957b902a045"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9daee929491eebaa72b5957b902a045">&#9670;&#160;</a></span>SheetGetFuncSignature()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char * SheetGetFuncSignature </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *</td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
+          <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -311,6 +553,83 @@ Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype"><a class="el" href="sheet__types_8h.html#a6273b12ea8243ff7ea0e888e88fc601c">SheetRange</a> *</td>          <td class="paramname"><span class="paramname"><em>outRange</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afdebc15ae84510c0d8a8c5406ed84609" name="afdebc15ae84510c0d8a8c5406ed84609"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afdebc15ae84510c0d8a8c5406ed84609">&#9670;&#160;</a></span>SheetRewriteFormulaRefs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SheetRewriteFormulaRefs </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *</td>          <td class="paramname"><span class="paramname"><em>src</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>dst</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>dstMax</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>dCol</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>dRow</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a></td>          <td class="paramname"><span class="paramname"><em>structural</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>atCol</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>atRow</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1985de797cd69adef40632ed7de5fd88" name="a1985de797cd69adef40632ed7de5fd88"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1985de797cd69adef40632ed7de5fd88">&#9670;&#160;</a></span>SheetToggleAbsRefAtCursor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> SheetToggleAbsRefAtCursor </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>buf</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a></td>          <td class="paramname"><span class="paramname"><em>cap</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="hb-wasm-api_8h.html#ae5ddf38bc47713b2bcad41253d69d372">int</a> *</td>          <td class="paramname"><span class="paramname"><em>cursor</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">

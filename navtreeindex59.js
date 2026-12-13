@@ -1,5 +1,11 @@
 var NAVTREEINDEX59 =
 {
+"PeCoffLib_8h.html#a64fb7c351d064acc0f068e77cc6deb87":[7,0,0,2,0,6,27,6],
+"PeCoffLib_8h.html#a8b2ce78beada49c4dc3ea3102b42dbb6":[7,0,0,2,0,6,27,8],
+"PeCoffLib_8h.html#ab0a0b530c020f17d32e189e950d367c1":[7,0,0,2,0,6,27,3],
+"PeCoffLib_8h.html#ab5c5bcd17794b6de4bb93a8eb2129b94":[7,0,0,2,0,6,27,14],
+"PeCoffLib_8h.html#ad196df062aca79941bbb9c018baf10a5":[7,0,0,2,0,6,27,5],
+"PeCoffLib_8h.html#ae95875d898be0efbc1fbaf43b9d44c6f":[7,0,0,2,0,6,27,15],
 "PeCoffLib_8h.html#afcb9a16380c82e7207b55f2267b6b01b":[7,0,0,2,0,6,27,7],
 "PeCoffLib_8h_source.html":[7,0,0,2,0,6,27],
 "PeImage_8h.html":[7,0,0,2,0,5,52],
@@ -243,11 +249,5 @@ var NAVTREEINDEX59 =
 "PeimEntryPoint_8h_source.html":[7,0,0,2,0,6,29],
 "PerformanceLib_8h.html":[7,0,0,2,0,6,32],
 "PerformanceLib_8h.html#a0194115466dc0f1e646df02427b3c3f3":[7,0,0,2,0,6,32,38],
-"PerformanceLib_8h.html#a022c87517f3a31e4e0c5f892386e7ed3":[7,0,0,2,0,6,32,3],
-"PerformanceLib_8h.html#a06c81135a1602f6651869b510b54eee5":[7,0,0,2,0,6,32,25],
-"PerformanceLib_8h.html#a15df9b9f1199736e22b8b4383768fb79":[7,0,0,2,0,6,32,29],
-"PerformanceLib_8h.html#a18f89e46418b0b2a46eec8e07ce7a104":[7,0,0,2,0,6,32,50],
-"PerformanceLib_8h.html#a1a95448e9a9786006db750822946fcfa":[7,0,0,2,0,6,32,41],
-"PerformanceLib_8h.html#a1ea6b14421160a6b93877f7154e9f748":[7,0,0,2,0,6,32,4],
-"PerformanceLib_8h.html#a2250ed03c95eafaed51f1ab243b81f86":[7,0,0,2,0,6,32,11]
+"PerformanceLib_8h.html#a022c87517f3a31e4e0c5f892386e7ed3":[7,0,0,2,0,6,32,3]
 };

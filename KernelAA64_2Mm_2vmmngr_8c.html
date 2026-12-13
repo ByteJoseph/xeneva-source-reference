@@ -91,7 +91,8 @@ $(function(){initNavTree('KernelAA64_2Mm_2vmmngr_8c.html','',''); });
   <div class="headertitle"><div class="title">vmmngr.c File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &lt;<a class="el" href="BaseHdr_2Mm_2vmmngr_8h_source.html">Mm/vmmngr.h</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Sync_2spinlock_8h_source.html">Sync/spinlock.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="BaseHdr_2Mm_2vmmngr_8h_source.html">Mm/vmmngr.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="aucon_8h_source.html">aucon.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="pmmngr_8h_source.html">Mm/pmmngr.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="aa64lowlevel_8h_source.html">Hal/AA64/aa64lowlevel.h</a>&gt;</code><br />
@@ -105,53 +106,63 @@ Include dependency graph for vmmngr.c:</div>
 <div class="dyncontent">
 <div class="center"><img src="KernelAA64_2Mm_2vmmngr_8c__incl.png" border="0" usemap="#aXenevaOS_2KernelAA64_2Mm_2vmmngr_8c" loading="lazy" alt=""/></div>
 <map name="aXenevaOS_2KernelAA64_2Mm_2vmmngr_8c" id="aXenevaOS_2KernelAA64_2Mm_2vmmngr_8c">
-<area shape="rect" title=" " alt="" coords="362,5,530,50"/>
-<area shape="rect" href="BaseHdr_2Mm_2vmmngr_8h.html" title=" " alt="" coords="5,174,122,201"/>
-<area shape="poly" title=" " alt="" coords="363,52,298,74,229,100,158,134,99,167,96,164,156,130,226,96,297,69,368,49"/>
-<area shape="rect" href="aucon_8h.html" title=" " alt="" coords="506,98,578,126"/>
-<area shape="poly" title=" " alt="" coords="472,48,518,87,512,88,471,53"/>
-<area shape="rect" href="pmmngr_8h.html" title=" " alt="" coords="145,174,262,201"/>
-<area shape="poly" title=" " alt="" coords="360,48,309,69,282,83,259,100,233,129,216,161,212,158,229,126,255,96,280,79,306,64,364,45"/>
-<area shape="rect" href="aa64lowlevel_8h.html" title=" " alt="" coords="286,174,470,201"/>
-<area shape="poly" title=" " alt="" coords="360,42,311,63,288,79,270,99,265,109,265,118,276,136,297,152,325,167,320,168,294,156,272,140,260,120,260,108,265,97,285,75,308,59,364,39"/>
-<area shape="rect" title=" " alt="" coords="411,98,481,126"/>
-<area shape="poly" title=" " alt="" coords="447,48,449,83,444,81,445,53"/>
-<area shape="rect" href="kernelAA64_8h.html" title=" " alt="" coords="279,98,386,126"/>
-<area shape="poly" title=" " alt="" coords="414,52,365,91,362,87,418,49"/>
-<area shape="rect" href="__null_8h.html" title=" " alt="" coords="602,98,666,126"/>
-<area shape="poly" title=" " alt="" coords="496,48,593,91,588,92,496,53"/>
-<area shape="rect" href="uart_8h.html" title=" " alt="" coords="620,174,731,201"/>
-<area shape="poly" title=" " alt="" coords="530,40,620,63,657,79,680,96,688,111,691,128,687,161,682,158,685,128,683,113,676,100,654,83,619,68,530,46"/>
-<area shape="rect" href="profile_8h.html" title=" " alt="" coords="741,98,879,126"/>
-<area shape="poly" title=" " alt="" coords="530,45,739,93,734,95,530,50"/>
-<area shape="rect" title=" " alt="" coords="494,418,564,445"/>
-<area shape="poly" title=" " alt="" coords="80,199,130,235,192,275,269,316,349,353,483,411,478,412,346,358,267,320,189,279,127,240,80,205"/>
-<area shape="rect" title=" " alt="" coords="202,249,277,277"/>
-<area shape="poly" title=" " alt="" coords="95,199,197,242,192,245,95,205"/>
-<area shape="rect" href="BaseHdr_2aurora_8h.html" title=" " alt="" coords="494,174,569,201"/>
-<area shape="poly" title=" " alt="" coords="542,124,538,160,533,157,539,128"/>
-<area shape="rect" href="BaseHdr_2stdint_8h.html" title=" " alt="" coords="326,249,396,277"/>
-<area shape="poly" title=" " alt="" coords="499,203,406,245,404,240,503,201"/>
-<area shape="poly" title=" " alt="" coords="211,199,229,235,224,235,209,204"/>
-<area shape="poly" title=" " alt="" coords="351,203,279,244,276,240,356,200"/>
-<area shape="poly" title=" " alt="" coords="368,124,484,167,479,169,368,129"/>
-<area shape="poly" title=" " alt="" coords="618,197,526,219,485,234,460,251,451,269,448,289,451,310,458,331,481,371,508,407,503,405,477,374,453,333,446,311,443,289,446,268,456,248,482,229,524,214,623,196"/>
-<area shape="poly" title=" " alt="" coords="618,200,293,256,292,250,621,196"/>
-<area shape="rect" href="aa64hcode_8h.html" title=" " alt="" coords="470,249,574,277"/>
-<area shape="poly" title=" " alt="" coords="651,201,564,245,562,240,646,203"/>
-<area shape="rect" href="imx8mp_8h.html" title=" " alt="" coords="598,249,785,277"/>
-<area shape="poly" title=" " alt="" coords="680,200,688,235,683,233,677,204"/>
-<area shape="rect" href="imx8mp__uart_8h.html" title=" " alt="" coords="537,325,712,370"/>
-<area shape="poly" title=" " alt="" coords="683,276,654,315,651,310,678,279"/>
-<area shape="poly" title=" " alt="" coords="602,369,557,410,555,405,597,371"/>
-<area shape="poly" title=" " alt="" coords="813,124,816,192,811,236,799,278,786,309,772,332,753,352,726,372,691,392,652,408,580,426,579,421,650,402,688,387,723,367,750,348,768,329,781,307,794,276,806,235,810,192,810,128"/>
-<area shape="poly" title=" " alt="" coords="789,125,714,169,711,164,784,127"/>
+<area shape="rect" title=" " alt="" coords="546,5,713,50"/>
+<area shape="rect" href="Sync_2spinlock_8h.html" title=" " alt="" coords="5,174,128,201"/>
+<area shape="poly" title=" " alt="" coords="548,52,378,101,128,171,126,166,376,95,552,49"/>
+<area shape="rect" href="BaseHdr_2Mm_2vmmngr_8h.html" title=" " alt="" coords="152,174,269,201"/>
+<area shape="poly" title=" " alt="" coords="571,53,260,170,258,165,573,48"/>
+<area shape="rect" href="aucon_8h.html" title=" " alt="" coords="776,98,848,126"/>
+<area shape="poly" title=" " alt="" coords="678,48,771,91,766,92,678,53"/>
+<area shape="rect" href="pmmngr_8h.html" title=" " alt="" coords="292,174,409,201"/>
+<area shape="poly" title=" " alt="" coords="589,52,388,168,386,163,593,49"/>
+<area shape="rect" href="aa64lowlevel_8h.html" title=" " alt="" coords="433,174,617,201"/>
+<area shape="poly" title=" " alt="" coords="617,49,544,162,540,159,613,52"/>
+<area shape="rect" title=" " alt="" coords="1003,98,1074,126"/>
+<area shape="poly" title=" " alt="" coords="713,41,991,97,986,99,714,46"/>
+<area shape="rect" href="kernelAA64_8h.html" title=" " alt="" coords="872,98,979,126"/>
+<area shape="poly" title=" " alt="" coords="708,48,866,93,860,94,708,53"/>
+<area shape="rect" href="__null_8h.html" title=" " alt="" coords="1098,98,1163,126"/>
+<area shape="poly" title=" " alt="" coords="713,36,880,59,1086,97,1080,98,880,64,714,41"/>
+<area shape="rect" href="uart_8h.html" title=" " alt="" coords="642,174,752,201"/>
+<area shape="poly" title=" " alt="" coords="616,48,600,87,598,106,604,124,623,147,649,167,644,166,619,151,599,127,593,107,595,86,612,52"/>
+<area shape="rect" href="profile_8h.html" title=" " alt="" coords="613,98,752,126"/>
+<area shape="poly" title=" " alt="" coords="644,48,668,85,663,84,642,53"/>
+<area shape="rect" title=" " alt="" coords="445,418,515,445"/>
+<area shape="poly" title=" " alt="" coords="82,199,179,276,246,324,318,367,376,393,433,416,427,415,374,398,316,372,243,328,175,281,81,204"/>
+<area shape="rect" title=" " alt="" coords="286,249,362,277"/>
+<area shape="poly" title=" " alt="" coords="112,199,273,245,269,249,113,205"/>
+<area shape="poly" title=" " alt="" coords="219,199,244,235,276,275,326,325,381,367,445,410,440,409,378,372,322,329,273,279,240,238,218,204"/>
+<area shape="poly" title=" " alt="" coords="231,199,294,240,289,241,231,205"/>
+<area shape="rect" href="BaseHdr_2aurora_8h.html" title=" " alt="" coords="857,174,932,201"/>
+<area shape="poly" title=" " alt="" coords="827,124,871,164,866,163,826,129"/>
+<area shape="rect" href="BaseHdr_2stdint_8h.html" title=" " alt="" coords="859,249,930,277"/>
+<area shape="poly" title=" " alt="" coords="896,200,897,235,892,232,893,204"/>
+<area shape="poly" title=" " alt="" coords="347,200,336,236,332,233,344,204"/>
+<area shape="poly" title=" " alt="" coords="487,203,375,246,373,241,492,201"/>
+<area shape="poly" title=" " alt="" coords="922,124,908,161,904,157,918,128"/>
+<area shape="poly" title=" " alt="" coords="706,199,720,236,721,258,716,278,699,304,678,328,630,367,578,396,530,417,529,411,576,391,627,362,675,324,695,301,711,276,716,257,714,237,703,204"/>
+<area shape="poly" title=" " alt="" coords="639,201,377,252,376,247,644,198"/>
+<area shape="rect" href="aa64hcode_8h.html" title=" " alt="" coords="597,249,701,277"/>
+<area shape="poly" title=" " alt="" coords="691,200,668,238,664,234,686,203"/>
+<area shape="rect" href="imx8mp_8h.html" title=" " alt="" coords="386,249,574,277"/>
+<area shape="poly" title=" " alt="" coords="656,203,534,247,532,241,661,201"/>
+<area shape="rect" href="imx8mp__uart_8h.html" title=" " alt="" coords="392,325,568,370"/>
+<area shape="poly" title=" " alt="" coords="482,276,482,311,478,308,478,280"/>
+<area shape="poly" title=" " alt="" coords="482,368,482,404,478,400,478,372"/>
+<area shape="poly" title=" " alt="" coords="712,124,742,144,756,157,766,173,770,187,769,203,759,236,737,278,710,330,694,351,669,372,636,392,600,407,530,426,530,420,598,402,633,387,666,368,690,347,705,327,732,276,754,234,764,202,765,187,761,175,752,160,739,148,712,129"/>
+<area shape="poly" title=" " alt="" coords="686,124,694,160,689,157,684,129"/>
 </map>
 </div>
 </div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:VmmAsidEntry" id="r_VmmAsidEntry"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structVmmAsidEntry.html">VmmAsidEntry</a></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
 <tr class="memitem:ad8d302ef0271f8bb5e6da98deb51f44b" id="r_ad8d302ef0271f8bb5e6da98deb51f44b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad8d302ef0271f8bb5e6da98deb51f44b">VMM_PHYS_MASK</a>&#160;&#160;&#160;0x0000FFFFFFFFF000ULL</td></tr>
+<tr class="memitem:af8d7722985f0318ff66a475a46cc8b57" id="r_af8d7722985f0318ff66a475a46cc8b57"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af8d7722985f0318ff66a475a46cc8b57">VMM_ASID_MAP_SIZE</a>&#160;&#160;&#160;1024 /* power of two */</td></tr>
+<tr class="memitem:a98db177042d1e1961752a614ebd9d9fb" id="r_a98db177042d1e1961752a614ebd9d9fb"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98db177042d1e1961752a614ebd9d9fb">VMM_ASID_TOMBSTONE</a>&#160;&#160;&#160;UINT64_MAX</td></tr>
 <tr class="memitem:add3d489215545e2f359b1d19e01b0fd1" id="r_add3d489215545e2f359b1d19e01b0fd1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#add3d489215545e2f359b1d19e01b0fd1">VMM_USER_RO</a></td></tr>
 <tr class="memitem:a0332d3df300eacb8a985f18d9275435a" id="r_a0332d3df300eacb8a985f18d9275435a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0332d3df300eacb8a985f18d9275435a">VMM_BLOCK_2M</a>&#160;&#160;&#160;(2<a class="el" href="vdso_2const_8h.html#ae7289206560e57188eb393096c91e575">ULL</a> &lt;&lt; 20)</td></tr>
 <tr class="memitem:ae118608cb16a6b5da6a56230e4fdb989" id="r_ae118608cb16a6b5da6a56230e4fdb989"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae118608cb16a6b5da6a56230e4fdb989">VMM_CONT_PAGES</a>&#160;&#160;&#160;16   /* contiguous hint: 16 <a class="el" href="audrv_8c.html#a68500bf3713e530f85d34c2ce24997d8">pages</a>, one 64 KiB TLB <a class="el" href="process_8h.html#a12532d9e7797b0d9089521c02528e113">entry</a> */</td></tr>
@@ -163,6 +174,10 @@ Macros</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a06cdd1f677170ace3f8935c4e439b0d7" id="r_a06cdd1f677170ace3f8935c4e439b0d7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a06cdd1f677170ace3f8935c4e439b0d7">AuIsVirtualAddressSpaceActive</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> *<a class="el" href="tty_8cpp.html#aa3ddf14a1307cc0427854f3dee730073">root</a>)</td></tr>
+<tr class="memitem:a1efd2ba427b2002e2ec37c56af5f9bd5" id="r_a1efd2ba427b2002e2ec37c56af5f9bd5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1efd2ba427b2002e2ec37c56af5f9bd5">AuVmmAsidInitialize</a> (void)</td></tr>
+<tr class="memdesc:a1efd2ba427b2002e2ec37c56af5f9bd5"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuVmmAsidInitialize &ndash; detect ASID width and switch TCR_EL1 to ASID tagged TTBR0 translations. Boot core, before secondary cores start (they copy this core's TCR_EL1).  <br /></td></tr>
+<tr class="memitem:a30bf7c097a0f5a4ed0894c5c504f89ab" id="r_a30bf7c097a0f5a4ed0894c5c504f89ab"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a30bf7c097a0f5a4ed0894c5c504f89ab">AuVmmActivate</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> pml)</td></tr>
+<tr class="memdesc:a30bf7c097a0f5a4ed0894c5c504f89ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuVmmActivate &ndash; load an address space into TTBR0 of the calling core with its ASID, no TLB flush needed.  <br /></td></tr>
 <tr class="memitem:a376137ed2daef150fde7ca6946007709" id="r_a376137ed2daef150fde7ca6946007709"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a376137ed2daef150fde7ca6946007709">AuVmmngrInitialize</a> ()</td></tr>
 <tr class="memdesc:a376137ed2daef150fde7ca6946007709"><td class="mdescLeft">&#160;</td><td class="mdescRight">AuVmmngrInitialize &ndash; initialize the virtual memory manager.  <br /></td></tr>
 <tr class="memitem:a8587f5ce9e59246ed26090b7c25162de" id="r_a8587f5ce9e59246ed26090b7c25162de"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8587f5ce9e59246ed26090b7c25162de">AuMapPage</a> (<a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> phys_addr, <a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a> virt_addr, <a class="el" href="acefiex_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> attrib)</td></tr>
@@ -262,6 +277,34 @@ Variables</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">#define PTE_APT_RO&#160;&#160;&#160;(1<a class="el" href="vdso_2const_8h.html#ae7289206560e57188eb393096c91e575">ULL</a> &lt;&lt; 62)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af8d7722985f0318ff66a475a46cc8b57" name="af8d7722985f0318ff66a475a46cc8b57"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af8d7722985f0318ff66a475a46cc8b57">&#9670;&#160;</a></span>VMM_ASID_MAP_SIZE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VMM_ASID_MAP_SIZE&#160;&#160;&#160;1024 /* power of two */</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a98db177042d1e1961752a614ebd9d9fb" name="a98db177042d1e1961752a614ebd9d9fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a98db177042d1e1961752a614ebd9d9fb">&#9670;&#160;</a></span>VMM_ASID_TOMBSTONE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VMM_ASID_TOMBSTONE&#160;&#160;&#160;UINT64_MAX</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -697,6 +740,50 @@ Variables</h2></td></tr>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a30bf7c097a0f5a4ed0894c5c504f89ab" name="a30bf7c097a0f5a4ed0894c5c504f89ab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a30bf7c097a0f5a4ed0894c5c504f89ab">&#9670;&#160;</a></span>AuVmmActivate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void AuVmmActivate </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="acefiex_8h.html#ace97e810e06af5096bfe72ee3e7c5316">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>pml</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>AuVmmActivate &ndash; load an address space into TTBR0 of the calling core with its ASID, no TLB flush needed. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">pml</td><td>&ndash; virtual address of the root table (AA64Thread::pml) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1efd2ba427b2002e2ec37c56af5f9bd5" name="a1efd2ba427b2002e2ec37c56af5f9bd5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1efd2ba427b2002e2ec37c56af5f9bd5">&#9670;&#160;</a></span>AuVmmAsidInitialize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void AuVmmAsidInitialize </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>AuVmmAsidInitialize &ndash; detect ASID width and switch TCR_EL1 to ASID tagged TTBR0 translations. Boot core, before secondary cores start (they copy this core's TCR_EL1). </p>
 
 </div>
 </div>

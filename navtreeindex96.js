@@ -1,5 +1,17 @@
 var NAVTREEINDEX96 =
 {
+"UefiSpec_8h.html#ae6e35d2b61ba1879b0fadc6ba4ed2340":[7,0,0,2,0,10,6,65],
+"UefiSpec_8h.html#ae771f0f8967692958bb016e10e3ecd5c":[7,0,0,2,0,10,6,109],
+"UefiSpec_8h.html#aea1688823a7831d1a0063744751b8498":[7,0,0,2,0,10,6,20],
+"UefiSpec_8h.html#aed4a3d6064a02ce4e3421e2d1d5e4459":[7,0,0,2,0,10,6,31],
+"UefiSpec_8h.html#aee5e0c5ccb7e884a287da021b444f0c6":[7,0,0,2,0,10,6,149],
+"UefiSpec_8h.html#aee5e0c5ccb7e884a287da021b444f0c6a04bb1bb7ae4b90da5ba22d4a19617003":[7,0,0,2,0,10,6,149,1],
+"UefiSpec_8h.html#aee5e0c5ccb7e884a287da021b444f0c6a925be7b9bb228f50488049bcd3343ed8":[7,0,0,2,0,10,6,149,2],
+"UefiSpec_8h.html#aee5e0c5ccb7e884a287da021b444f0c6aa3885c7caaabe9e43bafbfaae48ca49a":[7,0,0,2,0,10,6,149,0],
+"UefiSpec_8h.html#aee5e0c5ccb7e884a287da021b444f0c6aa919d7bdd1e81f691e39ca797a850258":[7,0,0,2,0,10,6,149,3],
+"UefiSpec_8h.html#af09e88c8e544d9fbea91e2a61c92069d":[7,0,0,2,0,10,6,14],
+"UefiSpec_8h.html#af0e0b34b2a04b81d85a7e786f9a41492":[7,0,0,2,0,10,6,19],
+"UefiSpec_8h.html#af2b4b122ca1957016b4766c70c29b229":[7,0,0,2,0,10,6,28],
 "UefiSpec_8h.html#af8449d9f31f2f3ddf3bf7f408e35bd78":[7,0,0,2,0,10,6,59],
 "UefiSpec_8h.html#afb7517e4b2e50c8f4b07c88651d6b3a4":[7,0,0,2,0,10,6,138],
 "UefiSpec_8h.html#afd30c89369409ab0e3567d38b3cd59e1":[7,0,0,2,0,10,6,46],
@@ -237,17 +249,5 @@ var NAVTREEINDEX96 =
 "Usb2HostController_8h.html#ac93683553e3e12f6a8ac74058623b160a7afbf488b3e31d41412feb7b8c852df8":[7,0,0,2,0,9,238,44,1],
 "Usb2HostController_8h.html#ac93683553e3e12f6a8ac74058623b160aa9e9122c5aaadf40af9482389dbf6aff":[7,0,0,2,0,9,238,44,2],
 "Usb2HostController_8h.html#ac93683553e3e12f6a8ac74058623b160aecb1891f13db8a4b9a150420c54359e4":[7,0,0,2,0,9,238,44,3],
-"Usb2HostController_8h.html#ad848246bb66f88f33050d62506f3a91b":[7,0,0,2,0,9,238,3],
-"Usb2HostController_8h.html#ae0593ed2c7541ef3770d0a28617445bd":[7,0,0,2,0,9,238,39],
-"Usb2HostController_8h.html#ae2e009d55f5f26178588de0d3d433583":[7,0,0,2,0,9,238,38],
-"Usb2HostController_8h.html#af0a426c2f24d03cf3aba5b40ad1e71a1":[7,0,0,2,0,9,238,41],
-"Usb2HostController_8h.html#af3fc4c6f4cc02bbdaf2fb7dabef6a5b4":[7,0,0,2,0,9,238,27],
-"Usb2HostController_8h.html#af807b53548f52ff8c3652661897e1b23":[7,0,0,2,0,9,238,19],
-"Usb2HostController_8h.html#afa48ca3b4410e42e94e88e02ae39cb5c":[7,0,0,2,0,9,238,20],
-"Usb2HostController_8h_source.html":[7,0,0,2,0,9,238],
-"UsbFunctionIo_8h.html":[7,0,0,2,0,9,239],
-"UsbFunctionIo_8h.html#a084cadebf631b03ee1d1443597d46c5a":[7,0,0,2,0,9,239,31],
-"UsbFunctionIo_8h.html#a0b8457bce4725e3f2895c1f4d2d12035":[7,0,0,2,0,9,239,38],
-"UsbFunctionIo_8h.html#a0b8457bce4725e3f2895c1f4d2d12035a168c999dd94969283bf673827defd8dc":[7,0,0,2,0,9,239,38,2],
-"UsbFunctionIo_8h.html#a0b8457bce4725e3f2895c1f4d2d12035ad336f984cf0a024779379979bf808a6e":[7,0,0,2,0,9,239,38,3]
+"Usb2HostController_8h.html#ad848246bb66f88f33050d62506f3a91b":[7,0,0,2,0,9,238,3]
 };

@@ -1,5 +1,11 @@
 var NAVTREEINDEX49 =
 {
+"Libs_2XEClib_2includes_2poll_8h.html#acc058eb75fbe9bf75064cd675ad96d21":[7,0,0,7,4,2,17,9],
+"Libs_2XEClib_2includes_2poll_8h.html#ae8bffe35c61e12fb7b408b89721896df":[7,0,0,7,4,2,17,5],
+"Libs_2XEClib_2includes_2poll_8h_source.html":[7,0,0,7,4,2,17],
+"Libs_2XEClib_2includes_2signal_8h.html":[7,0,0,7,4,2,20],
+"Libs_2XEClib_2includes_2signal_8h.html#a49692105bf295769f575e17e54c4c318":[7,0,0,7,4,2,20,1],
+"Libs_2XEClib_2includes_2signal_8h.html#af8d60d6f47d016a20e32c773cc1527e6":[7,0,0,7,4,2,20,0],
 "Libs_2XEClib_2includes_2signal_8h_source.html":[7,0,0,7,4,2,20],
 "Libs_2XEClib_2includes_2stdarg_8h.html":[7,0,0,7,4,2,22],
 "Libs_2XEClib_2includes_2stdarg_8h.html#a4327ea38f09755c5ad2ebe74a1948a19":[7,0,0,7,4,2,22,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX49 =
 "Libs_2XEClib_2includes_2sys_2socket_8h.html#a9643e949e179396230792b56fe7f6f06":[7,0,0,7,4,2,2,17,26],
 "Libs_2XEClib_2includes_2sys_2socket_8h.html#a9916b1928a09ec9fdf0281196aecb023":[7,0,0,7,4,2,2,17,93],
 "Libs_2XEClib_2includes_2sys_2socket_8h.html#a9930604d0e32588eae76f43ca38e7826":[7,0,0,7,4,2,2,17,15],
-"Libs_2XEClib_2includes_2sys_2socket_8h.html#a99bc202592bac1adbd525f47b359b722":[7,0,0,7,4,2,2,17,30],
-"Libs_2XEClib_2includes_2sys_2socket_8h.html#a9c717ae3b4835ca59bd7a387b3b1133f":[7,0,0,7,4,2,2,17,77],
-"Libs_2XEClib_2includes_2sys_2socket_8h.html#a9f55d0e90dc8cc6b2287312435cdde48":[7,0,0,7,4,2,2,17,29],
-"Libs_2XEClib_2includes_2sys_2socket_8h.html#a9f9611d9a6361cc43ed91b117cad34d8":[7,0,0,7,4,2,2,17,86],
-"Libs_2XEClib_2includes_2sys_2socket_8h.html#aa031d76782f9781aea17463e4c87cf08":[7,0,0,7,4,2,2,17,91],
-"Libs_2XEClib_2includes_2sys_2socket_8h.html#aa03706b2738b9a58d4985dfbe99e1bac":[7,0,0,7,4,2,2,17,16],
-"Libs_2XEClib_2includes_2sys_2socket_8h.html#aa3d19630402874789d5d4972e317e859":[7,0,0,7,4,2,2,17,99]
+"Libs_2XEClib_2includes_2sys_2socket_8h.html#a99bc202592bac1adbd525f47b359b722":[7,0,0,7,4,2,2,17,30]
 };

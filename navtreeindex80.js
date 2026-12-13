@@ -1,5 +1,17 @@
 var NAVTREEINDEX80 =
 {
+"SmiHandlerProfileLib_8h.html":[7,0,0,2,0,6,48],
+"SmiHandlerProfileLib_8h.html#a092b8d343bb16220f6ee1037ade3955e":[7,0,0,2,0,6,48,0],
+"SmiHandlerProfileLib_8h.html#af643469a258b7122f73619bb39959247":[7,0,0,2,0,6,48,1],
+"SmiHandlerProfileLib_8h_source.html":[7,0,0,2,0,6,48],
+"SmmAccess2_8h.html":[7,0,0,2,0,9,190],
+"SmmAccess2_8h.html#a065fbb55bb62d5a159448ceffc7b1eac":[7,0,0,2,0,9,190,2],
+"SmmAccess2_8h.html#a1d74f3cfd5f2dfd5ff842c6aec2b7748":[7,0,0,2,0,9,190,1],
+"SmmAccess2_8h.html#a2c6a7e7d3b4b1cf1fc0bd0eb9f5a73ae":[7,0,0,2,0,9,190,0],
+"SmmAccess2_8h.html#a85004adcaf90b7ead3ea6472fe1bb699":[7,0,0,2,0,9,190,3],
+"SmmAccess2_8h.html#a8b2bad0c33fa5da55d890ddae04dca8d":[7,0,0,2,0,9,190,4],
+"SmmAccess2_8h.html#a99eec4cdbd73e1fba482ff7c22d5886e":[7,0,0,2,0,9,190,6],
+"SmmAccess2_8h.html#ab026652d08455523548c472e94a6b3ca":[7,0,0,2,0,9,190,5],
 "SmmAccess2_8h_source.html":[7,0,0,2,0,9,190],
 "SmmBase2_8h.html":[7,0,0,2,0,9,191],
 "SmmBase2_8h.html#a840f28b8a22dfa3ca9f4140e1d043276":[7,0,0,2,0,9,191,4],
@@ -237,17 +249,5 @@ var NAVTREEINDEX80 =
 "SmmStatusCode_8h.html#adaa54b72291cf9d05de8b49eac534e6e":[7,0,0,2,0,9,206,3],
 "SmmStatusCode_8h_source.html":[7,0,0,2,0,9,206],
 "SmmSwDispatch2_8h.html":[7,0,0,2,0,9,207],
-"SmmSwDispatch2_8h.html#a7b6cd43ec98a62292abbb70d6775a640":[7,0,0,2,0,9,207,3],
-"SmmSwDispatch2_8h.html#a8d0714f62be60bf901908bbfe8b2649d":[7,0,0,2,0,9,207,7],
-"SmmSwDispatch2_8h.html#a8f6f0689ca0539396208f4e1075c0ff8":[7,0,0,2,0,9,207,4],
-"SmmSwDispatch2_8h.html#aa881d4a889818805c43ce3e22d6456c5":[7,0,0,2,0,9,207,5],
-"SmmSwDispatch2_8h.html#af7de4af43faf9d32732d8c3a9428588c":[7,0,0,2,0,9,207,6],
-"SmmSwDispatch2_8h_source.html":[7,0,0,2,0,9,207],
-"SmmSxDispatch2_8h.html":[7,0,0,2,0,9,208],
-"SmmSxDispatch2_8h.html#a0d0ff946e866b47173872acc7d0264b5":[7,0,0,2,0,9,208,5],
-"SmmSxDispatch2_8h.html#a10d382027fcfe97766eca155d7699e9e":[7,0,0,2,0,9,208,3],
-"SmmSxDispatch2_8h.html#a50d383997ada0a31d6e24b6c16449d97":[7,0,0,2,0,9,208,1],
-"SmmSxDispatch2_8h.html#a88d6cb688a67fd8214895cdb9358efff":[7,0,0,2,0,9,208,2],
-"SmmSxDispatch2_8h.html#ab7c94cf07532bf29fcbf5b84e5db2993":[7,0,0,2,0,9,208,0],
-"SmmSxDispatch2_8h.html#ad71fa4d19fb0b6feca19959318d0c0b2":[7,0,0,2,0,9,208,4]
+"SmmSwDispatch2_8h.html#a7b6cd43ec98a62292abbb70d6775a640":[7,0,0,2,0,9,207,3]
 };

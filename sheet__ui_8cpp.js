@@ -10,10 +10,13 @@ var sheet__ui_8cpp =
     [ "COLOR_TAB_ACTIVE_BG", "sheet__ui_8cpp.html#a663d48f44d9947cec6a7e96d841b23af", null ],
     [ "COLOR_TAB_BAR_BG", "sheet__ui_8cpp.html#aa265d82bcb1b954f96f80c02c0dc401f", null ],
     [ "COLOR_TAB_INACTIVE_BG", "sheet__ui_8cpp.html#a415df70e98ae6b8037535b753d8842f5", null ],
-    [ "SheetUIHandleKey", "sheet__ui_8cpp.html#aba17eeba23b7d626cd59f6d7b4c8c3aa", null ],
+    [ "SheetUIConfirmClose", "sheet__ui_8cpp.html#a5c812fc86b0f7fd1cf33679f43bf12a4", null ],
+    [ "SheetUIHandleKey", "sheet__ui_8cpp.html#aee387985442e55fe8f4ece5011cef3c2", null ],
     [ "SheetUIInit", "sheet__ui_8cpp.html#a8487a3319d84cd8fdecff34799158a14", null ],
     [ "SheetUIRefresh", "sheet__ui_8cpp.html#ad4008e9c98f40e54764640ae23482999", null ],
+    [ "SheetUIRelayout", "sheet__ui_8cpp.html#a9917276bcc826c1b4d9acfca38904f97", null ],
     [ "SheetUISetStatus", "sheet__ui_8cpp.html#a40d0baffa58dbdec638d16c9549273f8", null ],
     [ "SheetUISyncSelection", "sheet__ui_8cpp.html#a0b5c365b6a86271441a8f96a43ac1760", null ],
+    [ "SheetUITriggerAutoSum", "sheet__ui_8cpp.html#a502fae63c516e2af0d88b7fc6144e265", null ],
     [ "g_SheetUI", "sheet__ui_8cpp.html#a2997916f5e50064d9609b8348d046cec", null ]
 ];

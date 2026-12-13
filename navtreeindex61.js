@@ -1,5 +1,11 @@
 var NAVTREEINDEX61 =
 {
+"PiFirmwareVolume_8h.html#a594cc5cfaeb40ad000b6cefb32cf1578":[7,0,0,2,0,7,4,17],
+"PiFirmwareVolume_8h.html#a5c2420c83ef1b30de88efc200e43ebed":[7,0,0,2,0,7,4,55],
+"PiFirmwareVolume_8h.html#a5c910196c7b06fb970567274cc9da91b":[7,0,0,2,0,7,4,9],
+"PiFirmwareVolume_8h.html#a5e174e885bbaf25f9dfce4a107634b89":[7,0,0,2,0,7,4,58],
+"PiFirmwareVolume_8h.html#a5e602af47c1a55dd0c6948061eb37a1a":[7,0,0,2,0,7,4,18],
+"PiFirmwareVolume_8h.html#a68746304e73aa30570dcc18b66aa945a":[7,0,0,2,0,7,4,54],
 "PiFirmwareVolume_8h.html#a68abb23e881611bcef9c456ad9f5e2ed":[7,0,0,2,0,7,4,44],
 "PiFirmwareVolume_8h.html#a6db3d6c9c4e3f2dee3d5f70968bd8f78":[7,0,0,2,0,7,4,23],
 "PiFirmwareVolume_8h.html#a78cb10e1a82d07607a702d8ba632937c":[7,0,0,2,0,7,4,21],
@@ -243,11 +249,5 @@ var NAVTREEINDEX61 =
 "PiSmmCis_8h.html#ac04c6d84eea0c9956b16bc9913f0064f":[7,0,0,2,0,7,11,12],
 "PiSmmCis_8h.html#acc929ca4383911da2bea86fae4076015":[7,0,0,2,0,7,11,8],
 "PiSmmCis_8h.html#ad985f839f10ce78d63c2bfb7e401f6ab":[7,0,0,2,0,7,11,3],
-"PiSmmCis_8h.html#ae29e0d4e8a5643776680d3e5a965da04":[7,0,0,2,0,7,11,11],
-"PiSmmCis_8h.html#aff718fee29694b98e7f6440b5d465f0c":[7,0,0,2,0,7,11,9],
-"PiSmmCis_8h_source.html":[7,0,0,2,0,7,11],
-"PiSmm_8h.html":[7,0,0,2,0,16],
-"PiSmm_8h_source.html":[7,0,0,2,0,16],
-"PiStatusCode_8h.html":[7,0,0,2,0,7,12],
-"PiStatusCode_8h.html#a00870fa5ea63fdc7074a685a055d9242":[7,0,0,2,0,7,12,154]
+"PiSmmCis_8h.html#ae29e0d4e8a5643776680d3e5a965da04":[7,0,0,2,0,7,11,11]
 };

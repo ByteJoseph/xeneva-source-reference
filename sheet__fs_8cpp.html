@@ -99,6 +99,7 @@ $(function(){initNavTree('sheet__fs_8cpp.html','',''); });
 <code>#include &quot;<a class="el" href="sheet__eval_8h_source.html">sheet_eval.h</a>&quot;</code><br />
 <code>#include &lt;<a class="el" href="__kefile_8h_source.html">sys/_kefile.h</a>&gt;</code><br />
 <code>#include &lt;stdio.h&gt;</code><br />
+<code>#include &lt;stdarg.h&gt;</code><br />
 <code>#include &lt;string.h&gt;</code><br />
 <code>#include &lt;stdlib.h&gt;</code><br />
 <code>#include &lt;ctype.h&gt;</code><br />
@@ -107,47 +108,62 @@ Include dependency graph for sheet_fs.cpp:</div>
 <div class="dyncontent">
 <div class="center"><img src="sheet__fs_8cpp__incl.png" border="0" usemap="#aXenevaOS_2Process_2XESheets_2sheet__fs_8cpp" loading="lazy" alt=""/></div>
 <map name="aXenevaOS_2Process_2XESheets_2sheet__fs_8cpp" id="aXenevaOS_2Process_2XESheets_2sheet__fs_8cpp">
-<area shape="rect" title="RFC 4180 CSV file persistence for XESheets." alt="" coords="387,5,594,50"/>
+<area shape="rect" title="RFC 4180 CSV file persistence for XESheets." alt="" coords="384,5,592,50"/>
 <area shape="rect" href="sheet__fs_8h.html" title="RFC 4180 CSV file persistence for XESheets." alt="" coords="5,98,94,126"/>
-<area shape="poly" title=" " alt="" coords="386,49,110,100,108,95,388,44"/>
-<area shape="rect" href="sheet__model_8h.html" title="Data model, multi&#45;sheet workbook management, and cell operations for XESheets." alt="" coords="118,98,235,126"/>
-<area shape="poly" title=" " alt="" coords="405,52,242,96,240,91,409,49"/>
-<area shape="rect" href="sheet__eval_8h.html" title="High&#45;performance recursive&#45;descent formula parser and evaluator for XESheets." alt="" coords="259,98,363,126"/>
-<area shape="poly" title=" " alt="" coords="441,52,355,94,352,89,445,49"/>
-<area shape="rect" href="__kefile_8h.html" title=" " alt="" coords="387,98,488,126"/>
-<area shape="poly" title=" " alt="" coords="479,49,456,86,453,83,475,52"/>
-<area shape="rect" title=" " alt="" coords="513,98,578,126"/>
-<area shape="poly" title=" " alt="" coords="506,48,531,85,526,84,504,53"/>
-<area shape="rect" title=" " alt="" coords="602,98,673,126"/>
-<area shape="poly" title=" " alt="" coords="530,48,603,90,598,90,530,53"/>
-<area shape="rect" title=" " alt="" coords="696,98,766,126"/>
-<area shape="poly" title=" " alt="" coords="555,48,684,93,679,94,554,53"/>
-<area shape="rect" title=" " alt="" coords="790,98,859,126"/>
-<area shape="poly" title=" " alt="" coords="583,48,777,97,772,98,583,53"/>
-<area shape="rect" href="sheet__types_8h.html" title="Core types, constants, and limits for XESheets spreadsheet application." alt="" coords="128,174,240,201"/>
-<area shape="poly" title=" " alt="" coords="73,124,150,165,145,168,74,129"/>
-<area shape="rect" title=" " alt="" coords="282,249,353,277"/>
-<area shape="poly" title=" " alt="" coords="208,199,284,241,278,242,208,205"/>
-<area shape="rect" title=" " alt="" coords="144,249,225,277"/>
-<area shape="poly" title=" " alt="" coords="186,200,187,235,182,233,183,204"/>
-<area shape="poly" title=" " alt="" coords="179,124,184,159,178,157,177,129"/>
-<area shape="poly" title=" " alt="" coords="286,128,221,168,218,164,290,125"/>
-<area shape="poly" title=" " alt="" coords="424,125,374,175,352,207,333,238,329,234,347,204,370,172,419,127"/>
-<area shape="rect" href="__xeneva_8h.html" title=" " alt="" coords="384,174,472,201"/>
-<area shape="poly" title=" " alt="" coords="437,124,434,160,429,157,434,128"/>
-<area shape="rect" title=" " alt="" coords="496,174,592,201"/>
-<area shape="poly" title=" " alt="" coords="457,124,516,165,510,165,456,129"/>
-<area shape="rect" href="Libs_2XEClib_2includes_2stdint_8h.html" title=" " alt="" coords="393,249,463,277"/>
-<area shape="poly" title=" " alt="" coords="430,200,430,235,426,232,426,204"/>
-<area shape="rect" href="size__t_8h.html" title=" " alt="" coords="392,325,464,353"/>
-<area shape="poly" title=" " alt="" coords="430,276,430,311,426,308,426,279"/>
+<area shape="poly" title=" " alt="" coords="383,49,110,100,108,95,385,44"/>
+<area shape="rect" href="sheet__model_8h.html" title="Data model, multi&#45;sheet workbook management, and cell operations for XESheets." alt="" coords="246,98,363,126"/>
+<area shape="poly" title=" " alt="" coords="437,52,349,94,346,89,442,49"/>
+<area shape="rect" title=" " alt="" coords="273,174,343,201"/>
+<area shape="poly" title=" " alt="" coords="466,49,336,165,333,161,461,52"/>
+<area shape="rect" href="sheet__eval_8h.html" title="High&#45;performance recursive&#45;descent formula parser and evaluator for XESheets." alt="" coords="117,98,222,126"/>
+<area shape="poly" title=" " alt="" coords="402,52,236,96,234,91,406,49"/>
+<area shape="rect" href="__kefile_8h.html" title=" " alt="" coords="438,98,539,126"/>
+<area shape="poly" title=" " alt="" coords="490,48,491,84,486,81,487,53"/>
+<area shape="rect" title=" " alt="" coords="564,98,629,126"/>
+<area shape="poly" title=" " alt="" coords="517,48,569,88,564,88,516,53"/>
+<area shape="rect" title=" " alt="" coords="652,98,727,126"/>
+<area shape="poly" title=" " alt="" coords="542,48,646,91,641,92,541,53"/>
+<area shape="rect" title=" " alt="" coords="751,98,820,126"/>
+<area shape="poly" title=" " alt="" coords="567,48,738,96,733,97,567,53"/>
+<area shape="rect" title=" " alt="" coords="844,98,914,126"/>
+<area shape="poly" title=" " alt="" coords="592,45,832,97,827,98,592,51"/>
+<area shape="rect" href="sheet__types_8h.html" title="Core types, constants, and limits for XESheets spreadsheet application." alt="" coords="127,174,239,201"/>
+<area shape="poly" title=" " alt="" coords="73,124,149,165,144,168,73,129"/>
+<area shape="rect" title=" " alt="" coords="317,249,387,277"/>
+<area shape="poly" title=" " alt="" coords="213,199,311,242,306,244,213,205"/>
+<area shape="rect" title=" " alt="" coords="142,249,224,277"/>
+<area shape="poly" title=" " alt="" coords="184,200,185,235,180,233,181,204"/>
+<area shape="poly" title=" " alt="" coords="280,128,219,168,216,163,285,125"/>
+<area shape="poly" title=" " alt="" coords="306,124,309,159,304,157,304,129"/>
+<area shape="poly" title=" " alt="" coords="173,124,180,159,175,158,171,129"/>
+<area shape="poly" title=" " alt="" coords="477,124,430,175,374,239,371,235,426,172,473,127"/>
+<area shape="rect" href="__xeneva_8h.html" title=" " alt="" coords="440,174,528,201"/>
+<area shape="poly" title=" " alt="" coords="489,124,488,159,483,157,486,128"/>
+<area shape="rect" title=" " alt="" coords="552,174,648,201"/>
+<area shape="poly" title=" " alt="" coords="509,124,571,165,565,165,508,129"/>
+<area shape="rect" href="Libs_2XEClib_2includes_2stdint_8h.html" title=" " alt="" coords="449,249,519,277"/>
+<area shape="poly" title=" " alt="" coords="486,200,486,235,482,232,482,204"/>
+<area shape="rect" href="size__t_8h.html" title=" " alt="" coords="448,325,520,353"/>
+<area shape="poly" title=" " alt="" coords="486,276,486,311,482,308,482,279"/>
 </map>
 </div>
 </div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:PdfTabLayout" id="r_PdfTabLayout"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structPdfTabLayout.html">PdfTabLayout</a></td></tr>
+<tr class="memitem:PdfPageSpec" id="r_PdfPageSpec"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structPdfPageSpec.html">PdfPageSpec</a></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a9a637919e77bd7c817c55e1f1a7bdc13" id="r_a9a637919e77bd7c817c55e1f1a7bdc13"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9a637919e77bd7c817c55e1f1a7bdc13">SheetFSExportCSV</a> (<a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *wb, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *filepath)</td></tr>
 <tr class="memitem:a0be4c87b8989e203fbfb4c21e87999aa" id="r_a0be4c87b8989e203fbfb4c21e87999aa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0be4c87b8989e203fbfb4c21e87999aa">SheetFSImportCSV</a> (<a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *wb, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *filepath)</td></tr>
+<tr class="memitem:a776917f61fd1387271503834c0b004b4" id="r_a776917f61fd1387271503834c0b004b4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a776917f61fd1387271503834c0b004b4">SheetFSExportXES</a> (<a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *wb, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *filepath)</td></tr>
+<tr class="memitem:af41343a6610652413d0c0e19bec90bc1" id="r_af41343a6610652413d0c0e19bec90bc1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af41343a6610652413d0c0e19bec90bc1">SheetFSImportXES</a> (<a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *wb, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *filepath)</td></tr>
+<tr class="memitem:aba93dc80cb2a6acaa3fbe9768c8aca6b" id="r_aba93dc80cb2a6acaa3fbe9768c8aca6b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aba93dc80cb2a6acaa3fbe9768c8aca6b">SheetFSSaveWorkbook</a> (<a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *wb, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *filepath)</td></tr>
+<tr class="memitem:ac7aac23113e4f291c35e599fbddc7c3b" id="r_ac7aac23113e4f291c35e599fbddc7c3b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac7aac23113e4f291c35e599fbddc7c3b">SheetFSLoadWorkbook</a> (<a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *wb, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *filepath)</td></tr>
+<tr class="memitem:a33cb45bc9e43090dd71f8419cd161988" id="r_a33cb45bc9e43090dd71f8419cd161988"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a33cb45bc9e43090dd71f8419cd161988">SheetFSExportHTML</a> (<a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *wb, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *filepath)</td></tr>
+<tr class="memitem:a0f8a9ba84cab01c6626138d05b3a6a37" id="r_a0f8a9ba84cab01c6626138d05b3a6a37"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f8a9ba84cab01c6626138d05b3a6a37">SheetFSExportMarkdown</a> (<a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *wb, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *filepath)</td></tr>
+<tr class="memitem:a56f19a536fec0e5df87583bd46252ece" id="r_a56f19a536fec0e5df87583bd46252ece"><td class="memItemLeft" align="right" valign="top"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a56f19a536fec0e5df87583bd46252ece">SheetFSExportPDF</a> (<a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *wb, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *filepath)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>RFC 4180 CSV file persistence for XESheets. </p>
@@ -173,6 +189,90 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a33cb45bc9e43090dd71f8419cd161988" name="a33cb45bc9e43090dd71f8419cd161988"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33cb45bc9e43090dd71f8419cd161988">&#9670;&#160;</a></span>SheetFSExportHTML()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> SheetFSExportHTML </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *</td>          <td class="paramname"><span class="paramname"><em>wb</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *</td>          <td class="paramname"><span class="paramname"><em>filepath</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0f8a9ba84cab01c6626138d05b3a6a37" name="a0f8a9ba84cab01c6626138d05b3a6a37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f8a9ba84cab01c6626138d05b3a6a37">&#9670;&#160;</a></span>SheetFSExportMarkdown()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> SheetFSExportMarkdown </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *</td>          <td class="paramname"><span class="paramname"><em>wb</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *</td>          <td class="paramname"><span class="paramname"><em>filepath</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a56f19a536fec0e5df87583bd46252ece" name="a56f19a536fec0e5df87583bd46252ece"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a56f19a536fec0e5df87583bd46252ece">&#9670;&#160;</a></span>SheetFSExportPDF()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> SheetFSExportPDF </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *</td>          <td class="paramname"><span class="paramname"><em>wb</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *</td>          <td class="paramname"><span class="paramname"><em>filepath</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a776917f61fd1387271503834c0b004b4" name="a776917f61fd1387271503834c0b004b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a776917f61fd1387271503834c0b004b4">&#9670;&#160;</a></span>SheetFSExportXES()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> SheetFSExportXES </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *</td>          <td class="paramname"><span class="paramname"><em>wb</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *</td>          <td class="paramname"><span class="paramname"><em>filepath</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a0be4c87b8989e203fbfb4c21e87999aa" name="a0be4c87b8989e203fbfb4c21e87999aa"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0be4c87b8989e203fbfb4c21e87999aa">&#9670;&#160;</a></span>SheetFSImportCSV()</h2>
 
@@ -181,6 +281,69 @@ Functions</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> SheetFSImportCSV </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *</td>          <td class="paramname"><span class="paramname"><em>wb</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *</td>          <td class="paramname"><span class="paramname"><em>filepath</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af41343a6610652413d0c0e19bec90bc1" name="af41343a6610652413d0c0e19bec90bc1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af41343a6610652413d0c0e19bec90bc1">&#9670;&#160;</a></span>SheetFSImportXES()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> SheetFSImportXES </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *</td>          <td class="paramname"><span class="paramname"><em>wb</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *</td>          <td class="paramname"><span class="paramname"><em>filepath</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac7aac23113e4f291c35e599fbddc7c3b" name="ac7aac23113e4f291c35e599fbddc7c3b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7aac23113e4f291c35e599fbddc7c3b">&#9670;&#160;</a></span>SheetFSLoadWorkbook()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> SheetFSLoadWorkbook </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *</td>          <td class="paramname"><span class="paramname"><em>wb</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> char *</td>          <td class="paramname"><span class="paramname"><em>filepath</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aba93dc80cb2a6acaa3fbe9768c8aca6b" name="aba93dc80cb2a6acaa3fbe9768c8aca6b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba93dc80cb2a6acaa3fbe9768c8aca6b">&#9670;&#160;</a></span>SheetFSSaveWorkbook()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="BaseHdr_2stdbool_8h.html#abb452686968e48b67397da5f97445f5b">bool</a> SheetFSSaveWorkbook </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="sheet__types_8h.html#aa9e70b8f53032c986df3982ee8b829cf">SheetWorkbook</a> *</td>          <td class="paramname"><span class="paramname"><em>wb</em></span>, </td>
         </tr>

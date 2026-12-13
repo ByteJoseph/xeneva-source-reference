@@ -188,10 +188,10 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    <a class="code hl_function" href="emupac_8cpp.html#aa1c690af5f9b51d8892a29598577e4b5">__asm__</a> <span class="keyword">volatile</span> <span class="keywordflow">goto</span>(<span class="stringliteral">&quot;1: ldtrb %w0, [%1]\n&quot;</span>                                                   \</div>
-<div class="line">                          <span class="stringliteral">&quot; .pushsection .rdata$exM,\&quot;a\&quot;\n&quot;</span>                                       \</div>
+<div class="line">                          <span class="stringliteral">&quot; .section .rdata$exM,\&quot;dr\&quot;\n&quot;</span>                                          \</div>
 <div class="line">                          <span class="stringliteral">&quot;.align 3\n&quot;</span>                                                             \</div>
 <div class="line">                          <span class="stringliteral">&quot;.quad 1b, %l[&quot;</span> #faillabel <span class="stringliteral">&quot;]\n&quot;</span>                                         \</div>
-<div class="line">                          <span class="stringliteral">&quot; .popsection\n&quot;</span>                                                         \</div>
+<div class="line">                          <span class="stringliteral">&quot; .text\n&quot;</span>                                                               \</div>
 <div class="line">                          : <span class="stringliteral">&quot;=&amp;r&quot;</span>(dstreg)                                                          \</div>
 <div class="line">                          : <span class="stringliteral">&quot;r&quot;</span>(uptr)                                                              \</div>
 <div class="line">                          : <span class="stringliteral">&quot;memory&quot;</span>                                                               \</div>
@@ -238,10 +238,10 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    <a class="code hl_function" href="emupac_8cpp.html#aa1c690af5f9b51d8892a29598577e4b5">__asm__</a> <span class="keyword">volatile</span> <span class="keywordflow">goto</span>(<span class="stringliteral">&quot;1: sttrb %w0, [%1]\n&quot;</span>                                                   \</div>
-<div class="line">                          <span class="stringliteral">&quot;.pushsection .rdata$exM,\&quot;a\&quot;\n&quot;</span>                                        \</div>
+<div class="line">                          <span class="stringliteral">&quot;.section .rdata$exM,\&quot;dr\&quot;\n&quot;</span>                                           \</div>
 <div class="line">                          <span class="stringliteral">&quot;.align 3\n&quot;</span>                                                             \</div>
 <div class="line">                          <span class="stringliteral">&quot;.quad 1b, %l[&quot;</span> #faillabel <span class="stringliteral">&quot;]\n&quot;</span>                                         \</div>
-<div class="line">                          <span class="stringliteral">&quot;.popsection\n&quot;</span> ::<span class="stringliteral">&quot;r&quot;</span>(srcreg),                                           \</div>
+<div class="line">                          <span class="stringliteral">&quot;.text\n&quot;</span> ::<span class="stringliteral">&quot;r&quot;</span>(srcreg),                                                 \</div>
 <div class="line">                          <span class="stringliteral">&quot;r&quot;</span>(uptr)                                                                \</div>
 <div class="line">                          : <span class="stringliteral">&quot;memory&quot;</span>                                                               \</div>
 <div class="line">                          : faillabel)</div>
@@ -272,10 +272,10 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    <a class="code hl_function" href="emupac_8cpp.html#aa1c690af5f9b51d8892a29598577e4b5">__asm__</a> <span class="keyword">volatile</span> <span class="keywordflow">goto</span>(<span class="stringliteral">&quot;1: sttr %x0, [%1]\n&quot;</span>                                                    \</div>
-<div class="line">                          <span class="stringliteral">&quot;.pushsection .rdata$exM,\&quot;a\&quot;\n&quot;</span>                                        \</div>
+<div class="line">                          <span class="stringliteral">&quot;.section .rdata$exM,\&quot;dr\&quot;\n&quot;</span>                                           \</div>
 <div class="line">                          <span class="stringliteral">&quot;.align 3\n&quot;</span>                                                             \</div>
 <div class="line">                          <span class="stringliteral">&quot;.quad 1b, %l[&quot;</span> #faillabel <span class="stringliteral">&quot;]\n&quot;</span>                                         \</div>
-<div class="line">                          <span class="stringliteral">&quot;.popsection\n&quot;</span> ::<span class="stringliteral">&quot;r&quot;</span>(srcreg),                                           \</div>
+<div class="line">                          <span class="stringliteral">&quot;.text\n&quot;</span> ::<span class="stringliteral">&quot;r&quot;</span>(srcreg),                                                 \</div>
 <div class="line">                          <span class="stringliteral">&quot;r&quot;</span>(uptr)                                                                \</div>
 <div class="line">                          : <span class="stringliteral">&quot;memory&quot;</span>                                                               \</div>
 <div class="line">                          : faillabel)</div>

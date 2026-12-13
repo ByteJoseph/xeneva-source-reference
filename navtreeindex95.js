@@ -1,5 +1,17 @@
 var NAVTREEINDEX95 =
 {
+"UefiPxe_8h.html#abca9fcc30920e254f807d2a0c59e6da9":[7,0,0,2,0,10,5,235],
+"UefiPxe_8h.html#abcfefd76e304328a536f41e3eeaedb41":[7,0,0,2,0,10,5,185],
+"UefiPxe_8h.html#abdaf5833f2bacda0e0b951e87f72da39":[7,0,0,2,0,10,5,74],
+"UefiPxe_8h.html#abdcf2956f2812ee47902c8e01844a086":[7,0,0,2,0,10,5,189],
+"UefiPxe_8h.html#abf162c40e7c245912cc8090bdd5ba5df":[7,0,0,2,0,10,5,131],
+"UefiPxe_8h.html#abf386877f05269fd72981f5608973ebb":[7,0,0,2,0,10,5,54],
+"UefiPxe_8h.html#abf47e6ef831920c684368a938b978718":[7,0,0,2,0,10,5,246],
+"UefiPxe_8h.html#abf74639b2f79d03274c66055cfce6264":[7,0,0,2,0,10,5,276],
+"UefiPxe_8h.html#ac37116b0009e5601bfc9ea530b85ff8e":[7,0,0,2,0,10,5,90],
+"UefiPxe_8h.html#ac40df6032970393510430a68089fdb0a":[7,0,0,2,0,10,5,107],
+"UefiPxe_8h.html#ac417adbb1fdca1cc8de949c80e4fd0e3":[7,0,0,2,0,10,5,161],
+"UefiPxe_8h.html#ac4309d598205598b59fe164cdc40bd2b":[7,0,0,2,0,10,5,159],
 "UefiPxe_8h.html#ac5de28f40350f3f8768cb6de982103c1":[7,0,0,2,0,10,5,151],
 "UefiPxe_8h.html#ac714afb700bae72ca668b7a1acd0575f":[7,0,0,2,0,10,5,247],
 "UefiPxe_8h.html#ac9829be6d66aaf5d640ad8ca0681d143":[7,0,0,2,0,10,5,274],
@@ -237,17 +249,5 @@ var NAVTREEINDEX95 =
 "UefiSpec_8h.html#adf8e6c79edb3a20647fc489d22e329a2":[7,0,0,2,0,10,6,92],
 "UefiSpec_8h.html#adfbb555ff56709f88e36d9456e9d02c1":[7,0,0,2,0,10,6,62],
 "UefiSpec_8h.html#ae0542045aaad3690872acfbed19f772a":[7,0,0,2,0,10,6,83],
-"UefiSpec_8h.html#ae35a1e705a27dd772665f0c39d5ab017":[7,0,0,2,0,10,6,112],
-"UefiSpec_8h.html#ae6e35d2b61ba1879b0fadc6ba4ed2340":[7,0,0,2,0,10,6,65],
-"UefiSpec_8h.html#ae771f0f8967692958bb016e10e3ecd5c":[7,0,0,2,0,10,6,109],
-"UefiSpec_8h.html#aea1688823a7831d1a0063744751b8498":[7,0,0,2,0,10,6,20],
-"UefiSpec_8h.html#aed4a3d6064a02ce4e3421e2d1d5e4459":[7,0,0,2,0,10,6,31],
-"UefiSpec_8h.html#aee5e0c5ccb7e884a287da021b444f0c6":[7,0,0,2,0,10,6,149],
-"UefiSpec_8h.html#aee5e0c5ccb7e884a287da021b444f0c6a04bb1bb7ae4b90da5ba22d4a19617003":[7,0,0,2,0,10,6,149,1],
-"UefiSpec_8h.html#aee5e0c5ccb7e884a287da021b444f0c6a925be7b9bb228f50488049bcd3343ed8":[7,0,0,2,0,10,6,149,2],
-"UefiSpec_8h.html#aee5e0c5ccb7e884a287da021b444f0c6aa3885c7caaabe9e43bafbfaae48ca49a":[7,0,0,2,0,10,6,149,0],
-"UefiSpec_8h.html#aee5e0c5ccb7e884a287da021b444f0c6aa919d7bdd1e81f691e39ca797a850258":[7,0,0,2,0,10,6,149,3],
-"UefiSpec_8h.html#af09e88c8e544d9fbea91e2a61c92069d":[7,0,0,2,0,10,6,14],
-"UefiSpec_8h.html#af0e0b34b2a04b81d85a7e786f9a41492":[7,0,0,2,0,10,6,19],
-"UefiSpec_8h.html#af2b4b122ca1957016b4766c70c29b229":[7,0,0,2,0,10,6,28]
+"UefiSpec_8h.html#ae35a1e705a27dd772665f0c39d5ab017":[7,0,0,2,0,10,6,112]
 };
